@@ -1,0 +1,33 @@
+{
+  "episode_num": "55",
+  "episode_title": "Assignment: Earth",
+  "creatures": [
+    {
+      "name": "Isis",
+      "creature_type": "animal",
+      "context": "Gary Seven's cat accompanies him aboard the Enterprise and is referenced in multiple scenes, including Spock commenting on it and Seven addressing Isis by name.",
+      "description": "Black cat named Isis; described as a trained cat and integral to Seven's persona, later involved in the plot as more than a pet.",
+      "lines": [
+        "SEVEN: (to the cat) Yes, I heard him, Isis.",
+        "SPOCK: Quite a lovely animal, Captain. I find myself strangely drawn to it.",
+        "KIRK: What do you make of the cat, Mister Spock?",
+        "SEVEN: Thank you, Isis. I'll be right in.",
+        "SEVEN: It's a trained cat, Just like guard dogs, that kind of thing.",
+        "SEVEN: Meow? You are nervous, aren't you, doll? All right. I'm going as fast as I can.",
+        "SEVEN: You're right, Isis. It is primitive. It's incredible that people can exist like this. At least we won't have to. Not for long. Computer on.",
+        "SEVEN: That, Miss Lincoln, is simply my cat."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "guard dogs",
+      "creature_type": "animal",
+      "context": "Used in a simile to compare Isis the cat.",
+      "description": "Guard dogs; referenced as a comparison to Isis.",
+      "lines": [
+        "SEVEN: It's a trained cat, Just like guard dogs, that kind of thing."
+      ],
+      "is_simile": true
+    }
+  ]
+}

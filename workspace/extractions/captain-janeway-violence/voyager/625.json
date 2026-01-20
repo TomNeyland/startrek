@@ -1,0 +1,15 @@
+{
+  "episode_num": "625",
+  "episode_title": "Unimatrix Zero",
+  "moments": [
+    {
+      "lines": [
+        "You're Commander Tuvok, Tactical Officer of the starship Voyager. I'm your captain. Step aside, that's an order."
+      ],
+      "context": "In the Borg Cube central plexus, Torres has just disconnected a panel and Janeway replaces it; Tuvok blocks their path as they press into the central plexus, and Janeway asserts command by ordering him to move aside.",
+      "target": "Commander Tuvok",
+      "reason": "To proceed into the central plexus and continue the mission against the Borg.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

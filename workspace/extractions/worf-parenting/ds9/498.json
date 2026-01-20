@@ -1,0 +1,74 @@
+{
+  "episode_num": "498",
+  "episode_title": "Broken Link",
+  "moments": [
+    {
+      "description": "Worf reflexively argues Odo would not want visitors because being seen weak would be shameful, projecting a stoic/avoidant model of vulnerability and emotional support.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In the wardroom, Sisko/Kira/Dax discuss Odo’s illness and whether someone should visit him in the infirmary.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Assumes privacy and not being seen weakened is preferable; values stoicism over emotional connection.",
+      "lines": [
+        "WORF: I doubt that he would wish to be seen in such a weakened state."
+      ]
+    },
+    {
+      "description": "Worf endorses emotional isolation by insisting Odo doesn’t socialize and that it’s not an act—again reinforcing the idea that avoiding companionship is normal/virtuous rather than encouraging support.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Same wardroom conversation about checking on Odo; Dax suggests Odo may want company.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Takes Odo’s statements at face value; frames social/emotional support as unnecessary.",
+      "lines": [
+        "DAX: What if he wants some company? Someone to take his mind off his problems?",
+        "WORF: That is doubtful. Odo values his privacy. He does not like to socialise.",
+        "DAX: I think it's all an act.",
+        "WORF: It is not an act. He told me so himself."
+      ]
+    },
+    {
+      "description": "Worf shows default suspicion and prejudice toward Garak (“Cardassian spies”), advocating exclusion rather than pragmatic cooperation—poor judgment/role-modeling in a tense mission where unity matters.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Defiant bridge, Garak requests permission to come aboard for the mission to find the Founders.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames Garak as inherently untrustworthy due to being Cardassian/spy.",
+      "lines": [
+        "DAX: Benjamin, someone's asking permission to come aboard.",
+        "SISKO: Who is it?",
+        "DAX: Garak.",
+        "WORF: Tell him the ship is off limits to Cardassian spies."
+      ]
+    },
+    {
+      "description": "Worf escalates distrust toward Dominion procedure by advising against allowing Dominion representatives aboard, emphasizing threat-first thinking over diplomacy.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Defiant receives Jem’Hadar attention after transmitting request for help; they request to beam a representative aboard.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security-first posture; assumes contact equals danger.",
+      "lines": [
+        "DAX: We're being hailed. They want to beam someone aboard to discuss our request.",
+        "WORF: I would advise against allowing Dominion representatives aboard this ship."
+      ]
+    },
+    {
+      "description": "Worf physically fights Garak after calling his plan genocidal/murderous; while Worf is morally correct to stop sabotage, the scene still models violence as the primary conflict-resolution tool aboard ship.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Defiant, Worf catches Garak attempting to override quantum torpedo launch controls to destroy the Founder homeworld (killing Odo/Sisko/Bashir and committing genocide).",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames his stance as warrior honor vs murder: he won’t commit genocide even for “self-defence.”",
+      "lines": [
+        "WORF: You were trying to override the launch controls for the quantum torpedoes.",
+        "GARAK: ...We have enough firepower on this ship to turn that planet into a smoking cinder.",
+        "GARAK: ...Don't tell me you'd object to a little genocide in the name of self-defence?",
+        "WORF: I am a warrior, not a murderer.",
+        "GARAK: What you are is a great disappointment.",
+        "(They fight.)",
+        "WORF: You fight well for a tailor."
+      ]
+    }
+  ]
+}

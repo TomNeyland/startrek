@@ -1,0 +1,37 @@
+{
+  "episode_num": "488",
+  "episode_title": "Bar Association",
+  "moments": [
+    {
+      "description": "Bashir diagnoses and removes a growing sebaceous cyst on the back of O'Brien's neck; O'Brien is grossed out and distressed, insisting it be removed immediately.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "In the Infirmary, O'Brien pushes Bashir to remove an unsightly, enlarging cyst; Bashir jokes while performing the minor procedure.",
+      "inflicted_by": "Medical condition (sebaceous cyst) and Bashir's flippant bedside manner",
+      "obrien_reaction": "Embarrassed and disgusted; demands Bashir remove it and shows impatience with the jokes.",
+      "lines": [
+        "BASHIR: \"What you have there is a sebaceous cyst.\"",
+        "O'BRIEN: \"I know it's a cyst. But it's getting bigger.\"",
+        "O'BRIEN: \"I'm perfectly healthy except I've got a disgusting cyst on the back of my neck.\"",
+        "O'BRIEN: \"Julian, get it off of me!\"",
+        "BASHIR: \"All right, all right. But you know what they say, two heads are better than one.\""
+      ]
+    },
+    {
+      "description": "O'Brien is arrested and locked in a holding cell overnight after a Promenade altercation involving Worf and Bashir; Bashir is visibly injured (cut forehead), and O'Brien is blamed as part of the brawl.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "O'Brien tries to confront Worf about crossing the strike line; the argument escalates into shoving, with Bashir shoved over a table. Sisko finds all three senior officers in a cell and orders they remain until morning.",
+      "inflicted_by": "Escalating conflict with Worf during the strike tensions; station disciplinary action (Sisko/Odo)",
+      "obrien_reaction": "Defensive and minimizing what happened; accepts the overnight confinement while asking to be released.",
+      "lines": [
+        "SISKO: \"I cannot believe what I'm seeing.\"",
+        "SISKO: \"Three of my senior staff brawling on the Promenade.\"",
+        "O'BRIEN: \"With all due respect, sir. We weren't brawling.\"",
+        "SISKO: \"Maybe you should take a closer look at Doctor Bashir's forehead.\"",
+        "O'BRIEN: \"He shouldn't have got in the way.\"",
+        "SISKO: \"I'll tell Constable Odo to let you go (pause) in the morning.\""
+      ]
+    }
+  ]
+}

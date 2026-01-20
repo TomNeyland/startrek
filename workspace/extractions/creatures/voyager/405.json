@@ -1,0 +1,27 @@
+{
+  "episode_num": "405",
+  "episode_title": "The Raven",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Seven experiences recurring visions of a bird during her Borg-related trauma and in the Sickbay sequence, which the crew discuss as a raven.",
+      "description": "A large black bird referenced by Seven in her visions; used as a symbol of fear and intrusion by the Borg.",
+      "lines": [
+        "SEVEN: I am being pursued by the Borg. They want to assimilate me. I'm running from them, and then, and then, each time I see a bird."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "raven",
+      "creature_type": "animal",
+      "context": "Kim identifies the bird as a raven during the crew’s investigation, linking the creature to Seven’s memories and the ship’s motif The Raven.",
+      "description": "A large black bird with yellow eyes and a powerful triangular beak; described as a raven and tied to fear in Seven’s visions.",
+      "lines": [
+        "SEVEN: Yes. A large black bird, flying toward me, shrieking, attacking me.",
+        "KIM: The feathers are black, wingspan approximately one half metre. The eyes are yellow and it has a powerful triangular beak. When it looks at me, I am paralysed. I cannot move. It seems to know me, but I don't understand how that's possible. It's merely a bird, an inferior form of life, but the sight of it fills me with fear. It sounds like she's describing a member of the corvidae family like a crow, or a raven. She's describing a raven."
+      ],
+      "is_simile": false
+    }
+  ]
+}

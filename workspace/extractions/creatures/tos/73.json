@@ -1,0 +1,40 @@
+{
+  "episode_num": "73",
+  "episode_title": "The Lights Of Zetar",
+  "creatures": [
+    {
+      "name": "Zetar",
+      "creature_type": "monster",
+      "context": "The Zetars reveal themselves through Mira, explaining their origin and their attempt to inhabit Mira's body and live through her.",
+      "description": "Alien life form from the planet Zetar that inhabits Mira Romaine's body and speaks through her; explains their history and reason for inhabiting a host. They believe they can live out their lives through a willing host and are willing to kill to ensure their survival.",
+      "lines": [
+        "ZETAR: Yes, we understand you. We have searched for a millennium for one through whom we can see and speak and hear and live out our lives.",
+        "ZETAR: We are from Zetar.",
+        "ZETAR: The desires, the hopes, the mind and the will of the last hundred of Zetar.",
+        "ZETAR: The force of our life could not be wiped out.",
+        "ZETAR: We did not wish to kill.",
+        "ZETAR: No. Resisting us killed those people. We did not kill them.",
+        "ZETAR: The body of the one you inhabit has its own life to lead.",
+        "ZETAR: She will accept ours.",
+        "ZETAR: Her mind will accept our thoughts.",
+        "ZETAR: Our lives will be fulfilled.",
+        "ZETAR: We only want the girl.",
+        "ZETAR: You can't have her. You're entitled to your own life, but not another's.",
+        "ZETAR: Do not fight us.",
+        "ZETAR: You will all die."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien life units",
+      "creature_type": "parasite",
+      "context": "Spock discusses the internal life forms within the alien life form and their role in the attack on the crew.",
+      "description": "Ten distinct life units within the alien life form; these life units are capable of powerful, brain-wave attacks on hosts and are the means by which the Zetars control their victims.",
+      "lines": [
+        "SPOCK: Not what is it, Captain. What are they? There are ten distinct life units within it, all powerfully alive and vital.",
+        "SPOCK: Captain, we are dealing with a community of life units. Their attack is in the form of brain waves directed against the brain, which is most compatible."
+      ],
+      "is_simile": false
+    }
+  ]
+}

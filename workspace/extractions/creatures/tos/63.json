@@ -1,0 +1,16 @@
+{
+  "episode_num": "63",
+  "episode_title": "The Empath",
+  "creatures": [
+    {
+      "name": "sand-bats of Manark Four",
+      "creature_type": "animal",
+      "context": "While examining the planet, Spock notes a life-form reading and McCoy mentions the sand-bats, later describing them as appearing to be rock crystals until they attack.",
+      "description": "Sand-bats native to Manark Four; they initially appear as inanimate rock crystals but can attack living beings.",
+      "lines": [
+        "SPOCK: The sand-bats of Manark Four appear to be inanimate rock crystals, Doctor, until they attack."
+      ],
+      "is_simile": false
+    }
+  ]
+}

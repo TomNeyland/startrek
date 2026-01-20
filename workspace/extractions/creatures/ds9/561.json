@@ -1,0 +1,31 @@
+{
+  "episode_num": "561",
+  "episode_title": "Prodigal Daughter",
+  "creatures": [
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "A worm-like Ferengi delicacy arrives in cargo bay; Ezri notes there are several varieties of gagh (Torgud, Filden, and Meshta).",
+      "description": "A worm-like edible creature; multiple varieties are mentioned, each with distinct movements (wiggles, squirms, jumps).",
+      "lines": [
+        "ODO: By the way, your gagh has arrived.",
+        "KIRA: Your gagh?",
+        "EZRI: There are varieties of gagh?",
+        "EZRI: Oh, yes. I can remember what each one tastes like, and the way they feel when you swallow them. Torgud gagh wiggles. Filden gagh squirms. Meshta gagh jumps.",
+        "EZRI: Bithool gagh has feet. Flush it out the airlock. All of it.",
+        "EZRI: Wistan gagh is packed in targ blood."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "Mention of targ blood as part of the gagh preparation; targ appears in the dialogue as a reference to the blood of a targ.",
+      "description": "A large beast whose blood is referenced as an ingredient in gagh preparation. ",
+      "lines": [
+        "EZRI: Wistan gagh is packed in targ blood."
+      ],
+      "is_simile": false
+    }
+  ]
+}

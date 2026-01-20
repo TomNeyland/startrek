@@ -1,0 +1,77 @@
+{
+  "episode_num": "413",
+  "episode_title": "Battle Lines",
+  "moments": [
+    {
+      "description": "O'Brien is part of the frantic, deteriorating search effort when Sisko’s runabout goes missing with Kai Opaka aboard; he has to field the reality that the crew is overdue and Bajoran expectations/panic are mounting because the Kai is involved.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In Ops, hours after the Yangtzee Kiang fails to return, Odo and Dax discuss the lack of contact while Bajor keeps demanding updates due to Opaka’s importance.",
+      "inflicted_by": "The runabout’s disappearance; political/religious pressure from Bajor; unknown hostile conditions beyond the wormhole",
+      "obrien_reaction": "Keeps working the problem and tries to manage Bajoran anxiety with a practical cover explanation, but shows concern as the overdue time keeps increasing.",
+      "lines": [
+        "ODO: Still no contact with Sisko?",
+        "DAX: Not yet.",
+        "ODO: But they're nearly three hours overdue.",
+        "O'BRIEN: Three and a half.",
+        "ODO: Opaka's people are on subspace to me every five minutes.",
+        "O'BRIEN: Tell them one of our runabouts found a trace of a warp eddy current. It's got to be from their ship.",
+        "O'BRIEN: Constable, tell them we're doing the best we can, okay?"
+      ]
+    },
+    {
+      "description": "O'Brien and Dax search a hazardous, radiation-fouled system where long-range sensors are unreliable, leaving them to conduct a painstaking planet-by-planet/moon-by-moon hunt—an anxious, time-critical 'needle in a haystack' scenario while the missing crew’s survival is uncertain.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Aboard the Rio Grande, O'Brien realizes abnormal delta radiation is distorting scans, forcing a manual survey of many bodies while the clock is ticking.",
+      "inflicted_by": "Environmental interference (delta radiation) and lack of transponder signal; the unknown defence system on/around the prison moon",
+      "obrien_reaction": "Vents frustration, then pivots into problem-solving, inventing a way to detect the runabout via magnetic resonance patterns.",
+      "lines": [
+        "O'BRIEN: I'm not reading a single M Class planet in the system. If they went down anywhere around here, they couldn't have survived.",
+        "DAX: I'm not sure we can believe the scans, Chief. The star is putting out abnormal levels of delta radiation.",
+        "O'BRIEN: That'd foul up our long range scanners.",
+        "DAX: We'll have to survey each planet, one at a time.",
+        "O'BRIEN: Not to mention two dozen or so moons and an asteroid belt. Bloody needle in a haystack.",
+        "O'BRIEN: What we need is a magnet.",
+        "O'BRIEN: We could send out a few probes to scan the system for those specific magnetic resonance patterns...",
+        "O'BRIEN: They will, if I can outfit them with a differential magnetomer."
+      ]
+    },
+    {
+      "description": "O'Brien brings the rescue runabout into a hostile orbital environment: they’re scanned by an artificial satellite defence net that can shoot them down (as it did to Sisko’s runabout), while also suppressing communications and preventing transporter locks—raising the stakes of any rescue attempt.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In orbit, the Rio Grande detects life signs but is immediately scanned; O'Brien deduces a broad-band damping/mutual induction field blocks ~99% of transmissions and interferes with transport, forcing him to attempt risky workarounds under threat of armed satellites.",
+      "inflicted_by": "Automated satellite defence/damping field around the prison moon/planetary system",
+      "obrien_reaction": "Cautious and tactical—backs off to safer altitude, rapidly analyzes the interference, and tries to force a comm line and then a transport solution despite minimal signal margin.",
+      "lines": [
+        "DAX: We're being scanned",
+        "O'BRIEN: Increasing orbital altitude.",
+        "O'BRIEN: The only thing that could block out a transponder signal is a broad band damping field...",
+        "O'BRIEN: See, they're putting out a mutual induction field that would block out ninety nine percent of all transmissions to and from the surface.",
+        "DAX: Is there any way for us to get a comm. line through the field?",
+        "O'BRIEN: Well, I've got one percent to work with, don't I?",
+        "O'BRIEN: we've got to find a way to penetrate this network of satellites. They're making it impossible to lock on to anything down there."
+      ]
+    },
+    {
+      "description": "O'Brien is forced into a high-risk extraction attempt: he must \"poke a hole\" in the satellite net by sacrificing a probe; the satellites immediately destroy it, and he still has to attempt a transporter lock with hostile weapons nearby and only a small window of opportunity.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "The Rio Grande launches a probe to create an opening in the induction net; a satellite breaks orbit, powers up, and destroys the probe, after which O'Brien attempts to establish a transporter pattern lock anyway.",
+      "inflicted_by": "Automated satellite defence network that actively counters intrusion (destroys probe; threatens the rescue ship and blocks transport)",
+      "obrien_reaction": "Determined and urgent, openly willing the plan to work (“Come on…”), then immediately transitions into trying to lock on and energise transport under pressure.",
+      "lines": [
+        "O'BRIEN: You know, all we really need to do is find a way to create a gap in the net.",
+        "O'BRIEN: all I need is about a fifteen percent increase in the opening in the net.",
+        "DAX: One of the satellites is breaking orbit, moving toward the probe.",
+        "O'BRIEN: That's it.",
+        "DAX: The satellite is showing a power buildup, about eight hundred megawatts.",
+        "DAX: Probe destroyed",
+        "O'BRIEN: Rio Grange to Sisko. Trying to lock on, Commander.",
+        "O'BRIEN [OC]: Establishing pattern lock.",
+        "O'BRIEN [OC]: Energising."
+      ]
+    }
+  ]
+}

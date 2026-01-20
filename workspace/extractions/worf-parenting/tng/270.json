@@ -1,0 +1,42 @@
+{
+  "episode_num": "270",
+  "episode_title": "Eye Of The Beholder",
+  "moments": [
+    {
+      "description": "Worf shows emotional repression and formal, duty-first behavior even while working closely with Troi on a traumatic suicide investigation, largely limiting himself to procedural/logical responses rather than engaging with the emotional reality of the death.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "After Kwan jumps into the plasma stream, the senior staff debrief. Worf’s contributions focus on messages/logs and reassurance to Riker, without any emotional processing beyond blunt acceptance.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied Klingon stoicism/pragmatism: focus on actionable facts and the idea that blame is irrelevant once duty was done.",
+      "lines": [
+        "WORF: Commander, you did everything you could. It was not your fault.",
+        "WORF: Maybe he left a message of some kind, explaining why he did it."
+      ]
+    },
+    {
+      "description": "Worf frames spiritual/vision-seeking as normal (“visions in fire”), reinforcing his mystic-warrior worldview rather than encouraging grounded emotional coping—an example of the kind of role-modeling that can steer a child away from healthy communication.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Troi discusses childhood experiences and hearing her grandfather’s stories; Worf relates it to Klingon vision practices instead of encouraging clearer, reality-based self-care given her distressing empathic episode.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Cultural acceptance of the unknowable; Klingon tradition treating visions as meaningful.",
+      "lines": [
+        "WORF: Yes. Yes, I too have sought visions in fire.",
+        "WORF: There are things we do not understand, yet they exist nonetheless."
+      ]
+    },
+    {
+      "description": "Worf’s approach to relationships is rigidly propriety/permission-based—he treats dating like a chain-of-command honor issue, suggesting the same inflexible ‘rules over feelings’ mindset that repeatedly harms Alexander when Worf prioritizes Klingon codes over emotional needs.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "In Ten Forward, Worf awkwardly interrogates Riker about whether he is ‘involved’ with someone, framing potential romance as something requiring formal clearance to preserve “honor” and avoid conflict.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/loyalty: avoiding ‘coming between’ someone and a partner, treating it like an obligation.",
+      "lines": [
+        "WORF: No. But if I were, I would of course discuss the situation with you before proceeding further.",
+        "WORF: I mean I would never want to come between you and someone you are involved with, or had ever been involved with."
+      ]
+    }
+  ]
+}

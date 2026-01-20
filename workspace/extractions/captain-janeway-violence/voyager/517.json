@@ -1,0 +1,60 @@
+{
+  "episode_num": "517",
+  "episode_title": "Dark Frontier",
+  "moments": [
+    {
+      "lines": [
+        "Break off your pursuit or we'll open fire."
+      ],
+      "context": "Voyager detects a Borg vessel and Janeway warns from the monitor that they will fire if the Borg continue pursuit.",
+      "target": "Borg vessel (Unimatrix Borg pursuit vessel)",
+      "reason": "To deter pursuit and defend Voyager from assimilation or attack by the Borg.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Don't listen to her. She's irrelevant. Call them off or I'll destroy you."
+      ],
+      "context": "On the Borg Sphere during Seven of Nine's confrontation with the Borg Queen; Janeway exercises authority and threatens Seven to resist the Queen's coercion.",
+      "target": "Seven of Nine",
+      "reason": "To prevent Seven from joining the Borg Collective and to enforce Voyager's plan.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Let her go, or I'll give the order to fire."
+      ],
+      "context": "Delta Flyer assault on the Borg Sphere; Seven is being held and Voyager is negotiating her release.",
+      "target": "Borg drones holding Seven / Borg Sphere projected captors",
+      "reason": "To secure Seven's release and rescue the away team.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Tom, high-yield torpedoes, full spread. Fire on my command."
+      ],
+      "context": "Following the ultimatum, Janeway orders weapon fire to disrupt the Borg and facilitate Seven's rescue.",
+      "target": "Borg Sphere and associated drones",
+      "reason": "To disable the Borg and rescue Seven.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Time for the bio-dampeners. Tom, hold our position. Target that chamber with full weapons. Stand by to fire on my command."
+      ],
+      "context": "Delta Flyer approaches Borg Queen's chamber; mission to disable the bio-dampeners and attack.",
+      "target": "Chamber within Borg Queen's chamber",
+      "reason": "To disable the Borg defenses and continue the operation against the Sphere.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "They've adapted. This way."
+      ],
+      "context": "Bridge sequence where Borg resistance forces Janeway to move in and engage a drone as the Borg adapt to their weapons.",
+      "target": "Borg drone",
+      "reason": "To press the attack and reach Seven despite Borg adaptation.",
+      "violence_type": "physical"
+    }
+  ]
+}

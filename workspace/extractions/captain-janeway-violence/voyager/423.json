@@ -1,0 +1,42 @@
+{
+  "episode_num": "423",
+  "episode_title": "Hope and Fear",
+  "moments": [
+    {
+      "lines": [
+        "Take him to Voyager. Throw him the brig."
+      ],
+      "context": "Arturis has sabotaged the Starfleet transmission and sabotaged Voyager's navigation; Janeway orders Arturis seized and sent to the brig.",
+      "target": "Arturis",
+      "reason": "To detain the saboteur and secure the ship from his actions.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I'll be there with a full security team within minutes."
+      ],
+      "context": "Following the arrest order, Janeway asserts she will bring a security detail to transport Arturis.",
+      "target": "Arturis",
+      "reason": "To ensure immediate custody and removal from Voyager.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Let's get weapons."
+      ],
+      "context": "In the Dauntless engineering/bridge sequence, Janeway orders arming the crew in anticipation of confrontations with Arturis.",
+      "target": "Arturis",
+      "reason": "To prepare for a potential violent confrontation and protect the ship.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "End this."
+      ],
+      "context": "On the Dauntless Bridge, Janeway commands Arturis to stop the confrontation and end the threat.",
+      "target": "Arturis",
+      "reason": "To terminate the threat posed by Arturis and prevent further harm to the crew.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

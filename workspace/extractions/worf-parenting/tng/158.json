@@ -1,0 +1,22 @@
+{
+  "episode_num": "158",
+  "episode_title": "The Defector",
+  "moments": [
+    {
+      "description": "Worf immediately defaults to suspicion and threat-based posturing toward the Romulan defector in Sickbay, implying violent 'Klingon' handling of spies and needing to be restrained by Riker. This is a display of aggressive, punitive 'warrior' behavior that would be a terrible example for a child (and aligns with Worf’s tendency to solve uncertainty with intimidation).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Sickbay interrogation scene: Setal (later revealed as Admiral Jarok) is being treated; Riker and Crusher question him while Worf provides security. Setal provokes Worf with Klingon insults; Worf escalates rather than de-escalates.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security paranoia and 'we know how to deal with spies'—implying Klingon methods/warrior justice as superior to Starfleet restraint.",
+      "lines": [
+        "WORF: You are aware of a great deal for a logistics clerk.",
+        "WORF: Forged credentials are a simple matter for a spy.",
+        "SETAL: How do you allow Klingon pahtk to walk around in a Starfleet uniform?",
+        "WORF: You are lucky this is not a Klingon ship. We know how to deal with spies.",
+        "SETAL: Remove this tohzah from my sight.",
+        "RIKER: ...only a veruul would use such language in public. Mister Worf, please see to the security arrangements for our guest's stay."
+      ]
+    }
+  ]
+}

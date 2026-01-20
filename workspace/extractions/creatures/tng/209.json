@@ -1,0 +1,37 @@
+{
+  "episode_num": "209",
+  "episode_title": "A Matter of Time",
+  "creatures": [
+    {
+      "name": "Telurian plague",
+      "creature_type": "microorganism",
+      "context": "In the Ready Room, Beverly Crusher mentions the Telurian plague while discussing the historian Rasmussen and future events.",
+      "description": "A historical disease known as the Telurian plague; no details about it are given.",
+      "lines": [
+        "CRUSHER: Telurian plague.",
+        "CRUSHER: The telurian plague. Was it cured? I mean, did they find the cure by your century? Oh, it can't do any harm to ask that."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "fly",
+      "creature_type": "animal",
+      "context": "In Engineering, Rasmussen describes himself as a fly on the wall to emphasize that he is observing without being noticed.",
+      "description": "A metaphorical reference to a fly; not an actual creature.",
+      "lines": [
+        "RASMUSSEN: It'd be best if you just thought of me as a fly on the wall, and went about your business."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "In Engineering, Rasmussen says \"We're birds of a feather\" to express camaraderie and similarity between him and the crew.",
+      "description": "A metaphor using birds to express camaraderie; not an actual animal.",
+      "lines": [
+        "RASMUSSEN: We're birds of a feather. We're colleagues. We could learn a lot from each other."
+      ],
+      "is_simile": true
+    }
+  ]
+}

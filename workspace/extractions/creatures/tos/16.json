@@ -1,0 +1,16 @@
+{
+  "episode_num": "16",
+  "episode_title": "The Menagerie",
+  "creatures": [
+    {
+      "name": "Horse",
+      "creature_type": "animal",
+      "context": "In a memory recounted during Pike’s discussion about his life before the Enterprise, he recalls having two horses and riding out with them.",
+      "description": "A domestic horse, a real Earth animal used for riding.",
+      "lines": [
+        "PIKE: Remember I told you I had two horses, and we used to take some food and ride out all day."
+      ],
+      "is_simile": false
+    }
+  ]
+}

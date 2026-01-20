@@ -1,0 +1,26 @@
+{
+  "episode_num": "424",
+  "episode_title": "Invasive Procedures",
+  "creatures": [
+    {
+      "name": "Andorian redbat",
+      "creature_type": "animal",
+      "context": "Verad recalls memories with Dax, including a line about eight helpings of Andorian redbat.",
+      "description": "A bat-like creature from Andorian lore; referenced here as part of a memory and possibly a meal.",
+      "lines": [
+        "VERAD: And Science officer Kustanovich. What was it, eight helpings of Andorian redbat?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "t'gla",
+      "creature_type": "monster",
+      "context": "Yeto uses it in a metaphor to criticize Jadzia's fate, comparing her to a mindless t'gla during the operation.",
+      "description": "A presumably dangerous alien creature; mentioned only as a simile without further description.",
+      "lines": [
+        "YETO: Why should I? She let herself be slaughtered like a mindless t'gla. If she wanted to live, she should have fought back."
+      ],
+      "is_simile": true
+    }
+  ]
+}

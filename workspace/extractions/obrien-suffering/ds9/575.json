@@ -1,0 +1,53 @@
+{
+  "episode_num": "575",
+  "episode_title": "What You Leave Behind",
+  "moments": [
+    {
+      "description": "During the final battle above Cardassia, O'Brien suffers a serious shoulder injury (likely dislocation or similar), requiring on-the-spot treatment by Bashir while the Defiant is being rocked by impacts. He’s in pain, under fire, and forced to keep working until Sisko orders him to Sickbay.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "On the Defiant’s bridge/medical area mid-battle, Bashir works on O’Brien’s shoulder while explosions and casualties mount; later Bashir insists he must be taken to Sickbay and Sisko backs the order.",
+      "inflicted_by": "Dominion/Breen battle damage to the Defiant (combat impacts)",
+      "obrien_reaction": "Endures the treatment with strain and gallows humor, tries to keep functioning at his station, but ultimately complies when Sisko orders him to go.",
+      "lines": [
+        "BASHIR: \"I can't look away for a second.\"",
+        "O'BRIEN: \"Just fix the shoulder.\"",
+        "O'BRIEN: \"Careful!\"",
+        "BASHIR: \"Sit still or you'll end up with one arm shorter than the other.\"",
+        "BASHIR: \"Miles, this is no good. I'm going to have to get you to Sickbay.\"",
+        "O'BRIEN: \"I'm kind of busy right now.\"",
+        "BASHIR: \"That's an order.\"",
+        "SISKO: \"You heard him, Chief.\"",
+        "O'BRIEN: \"Yes, sir.\""
+      ]
+    },
+    {
+      "description": "O'Brien faces the emotional pain of leaving DS9 and separating from his closest friendship (Bashir). In the middle of combat, he breaks the news that he’s moving back to Earth after the war—an abrupt, high-stress goodbye moment that hits both of them hard.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Still under fire in the Dominion War’s final battle, with the ship taking hits, O’Brien tells Bashir he’s accepted a Starfleet Academy post and will leave DS9 when the war ends.",
+      "inflicted_by": "War-driven life changes / impending separation",
+      "obrien_reaction": "Matter-of-fact but clearly emotional; frames it with humor, then admits he’ll miss their routines together.",
+      "lines": [
+        "O'BRIEN: \"I'm going to miss our games, Julian.\"",
+        "O'BRIEN: \"I'm leaving DS Nine, Julian. I'm moving back to Earth.\"",
+        "BASHIR: \"Why?\"",
+        "O'BRIEN: \"I've been offered a position at Starfleet Academy. Professor of Engineering.\"",
+        "BASHIR: \"Oh. I see.\""
+      ]
+    },
+    {
+      "description": "O’Brien experiences significant family-separation stress: he prepares to go into a potentially fatal final battle while trying to ‘parent’ from a distance—reminding Keiko about Kirayoshi’s checkup, warning Keiko not to stay up too late, and repeatedly worrying despite her reassurance. The scene underscores the danger to him (and what it would mean for his family) as he departs for combat.",
+      "suffering_type": "family_endangered",
+      "severity": "moderate",
+      "context": "In O’Brien’s quarters before departure with the Defiant, he fusses over Keiko and the kids’ near-term needs, telegraphing fear of not returning and the fragility of family normalcy during wartime.",
+      "inflicted_by": "Dominion War / imminent combat deployment",
+      "obrien_reaction": "Anxious, over-preparatory, tries to control small details; accepts reassurance but can’t fully stop worrying.",
+      "lines": [
+        "O'BRIEN: \"Oh, and don't forget Kirayoshi has his checkup at oh nine hundred tomorrow.\"",
+        "O'BRIEN: \"Yeah, well, try to get some sleep.\"",
+        "KEIKO: \"Honey, we'll be fine. Stop worrying.\""
+      ]
+    }
+  ]
+}

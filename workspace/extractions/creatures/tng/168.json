@@ -1,0 +1,33 @@
+{
+  "episode_num": "168",
+  "episode_title": "Tin Man",
+  "creatures": [
+    {
+      "name": "Gomtuu (Tin Man)",
+      "creature_type": "animal",
+      "context": "A space-born organic life form encountered by the Enterprise; Tam Elbrun reveals its alias Tin Man and later identifies its true name as Gomtuu.",
+      "description": "An ancient, intelligent organic life form that travels with a starship-like presence; it is described as having roamed the universe for thousands of years and possibly being the last of its kind.",
+      "lines": [
+        "TAM: Oh. Data don't waste time. They call it Tin Man.",
+        "TAM: It calls itself Gomtuu. It's old, Captain. It's roamed the universe for many thousands of years.",
+        "TAM: It hasn't seen another of its kind for millennia. It's alone. It may be the last of its species.",
+        "TAM: Captain, Gomtuu knows that the star will go nova soon. That's why it's here. It wants to die.",
+        "TAM: There was an explosion in space. Radiation penetrating the outer layers. The crew. Oh, the crew died. Such loss. Empty pain, Hollowness.",
+        "TAM: Tin Man hurts and wants to die. I can't do any more from out here. If you want me to really reach Tin Man, I have got to be in physical contact. I have got to go aboard.",
+        "TAM: This intelligence that swims naked through space like a fish in the sea. Totally alien, mysterious, not like us at all. Ancient. And alone. So lonely, for so long.",
+        "TAM: Is to save Tin Man. And I will. But he's going to save me as well. All my life I have waited for this. A chance to find peace. Finally all the voices are silent. Only Tin Man speaks to me now. Don't you see, Data? This is where I belong."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "The word fish is used in a simile to describe Tin Man's intelligence and alien nature.",
+      "description": "A real Earth fish used as the object of a simile in reference to Tin Man's nature.",
+      "lines": [
+        "TAM: This intelligence that swims naked through space like a fish in the sea. Totally alien, mysterious, not like us at all. Ancient. And alone. So lonely, for so long."
+      ],
+      "is_simile": true
+    }
+  ]
+}

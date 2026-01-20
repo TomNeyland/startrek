@@ -1,0 +1,77 @@
+{
+  "episode_num": "602",
+  "episode_title": "Barge of the Dead",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "Neelix mentions the targ while discussing Klingon artefacts/history; it's cited as part of Klingon lore surrounding the Knife of Kirom.",
+      "description": "A Klingon beast referenced in Klingon culture; a wild boar-like creature.",
+      "lines": [
+        "NEELIX: Some of the greatest discoveries in Klingon history were accidents. When Sarpek the Fearless unearthed the Knife of Kirom he was searching for his lost targ. Isn't that amazing? I've been doing some research."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "During a Klingon ritual meal in the Afterlife sequence, Neelix mentions gagh as a dish.",
+      "description": "Live worms served as food in Klingon culture; the line suggests the dish is a moving, worm-like creature.",
+      "lines": [
+        "NEELIX: Gagh, anyone? Sop joq jih yuv gagh drek."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sea monsters",
+      "creature_type": "monster",
+      "context": "In Torres' Barge of the Dead experience, a Klingon leaps overboard to be eaten by sea monsters.",
+      "description": "Mythical sea creatures imagined to dwell in the afterlife realm depicted in Torres' Barge of the Dead experience.",
+      "lines": [
+        "(A Klingon jumps overboard, to be eaten by sea monsters.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kos'Karii",
+      "creature_type": "mythological",
+      "context": "The Kos'Karii are described as beings that lure the living away in Klingon mythology.",
+      "description": "A mythological lure in Klingon belief meant to draw the living away.",
+      "lines": [
+        "HIJ'QA: It's the Kos'Karii. They'll try to lure you to them. Don't listen."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tooth fairy",
+      "creature_type": "mythological",
+      "context": "Torres references Kahless and the tooth fairy among Klingon myth as she contemplates her task.",
+      "description": "Mythological figure referenced by Klingon lore.",
+      "lines": [
+        "TORRES: You. Kahless. The tooth fairy. Anybody who will tell me what I am supposed to do."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kahless",
+      "creature_type": "mythological",
+      "context": "Kahless is discussed in Klingon myth context; he is referenced as returning from the dead.",
+      "description": "Klingon mythological hero associated with the afterlife; appears in scrolls and myth.",
+      "lines": [
+        "PARIS: The eleventh tome of Klavek. It's a story about Kahless returning from the dead still bearing a wound from the afterlife. A warning that what he experienced wasn't a dream.",
+        "TORRES: She prayed to Kahless every day to guide me in the ways of the warrior. I guess he wasn't listening."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wolf",
+      "creature_type": "mythological",
+      "context": "Chakotay recounts his grandfather's belief he could transform into a wolf to explore the spirit realm.",
+      "description": "A shapeshifting belief; a man believed he could become a wolf.",
+      "lines": [
+        "CHAKOTAY: My grandfather used to think he could transform himself into a wolf so that he could venture out to explore the spirit realm. It was real to him, as real as what your experience was to you, but that doesn't mean he grew hair all over his body and walked around on all fours."
+      ],
+      "is_simile": false
+    }
+  ]
+}

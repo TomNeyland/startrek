@@ -1,0 +1,51 @@
+{
+  "episode_num": "214",
+  "episode_title": "Dreadnought",
+  "moments": [
+    {
+      "lines": [
+        "Move us into weapons range, Mister Paris."
+      ],
+      "context": "Bridge action during the Dreadnought confrontation as Voyager closes to engage.",
+      "target": "Dreadnought (Cardassian missile)",
+      "reason": "To bring Voyager within firing range to disable the missile.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Give them some cover fire. Red alert."
+      ],
+      "context": "Bridge commands to support the attack while raising alert status.",
+      "target": "Dreadnought",
+      "reason": "To provide offensive support while engaging the Dreadnought.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Fire."
+      ],
+      "context": "Bridge, Janeway orders torpedoes to fire at the Dreadnought.",
+      "target": "Dreadnought",
+      "reason": "To breach shields and destroy the Dreadnought.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I'm prepared to use this ship to detonate the warhead before it reaches you."
+      ],
+      "context": "Direct communication with First Minister Kellan; Janeway threatens to initiate a self-detonation to destroy the warhead and save Rakosa Five.",
+      "target": "Rakosan missile warhead",
+      "reason": "To prevent the missile from reaching Rakosa Five by sacrificing Voyager.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "You stand down your weapons and I'll stand down mine."
+      ],
+      "context": "Standoff with the Dreadnought during the weapon engagement.",
+      "target": "Dreadnought",
+      "reason": "To de-escalate the confrontation and avoid mutual destruction.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

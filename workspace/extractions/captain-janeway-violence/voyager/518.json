@@ -1,0 +1,15 @@
+{
+  "episode_num": "518",
+  "episode_title": "Course: Oblivion",
+  "moments": [
+    {
+      "lines": [
+        "Target their weapons systems. Fire."
+      ],
+      "context": "On the bridge, Voyager is under attack by an alien vessel whose weapons are being fired at the ship; Janeway orders Voyager to fire to disable the alien vessel's weapons systems.",
+      "target": "Alien vessel's weapons systems",
+      "reason": "Defend Voyager by disabling the alien vessel's weapons during hostilities.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

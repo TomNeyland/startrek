@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Transcripts (download your own)
+workspace/transcripts/

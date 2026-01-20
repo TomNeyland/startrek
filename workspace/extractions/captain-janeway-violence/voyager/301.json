@@ -1,0 +1,37 @@
+{
+  "episode_num": "301",
+  "episode_title": "The Chute",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Mister Tuvok, raise shields.",
+        "JANEWAY: Mister Chakotay, take the conn.",
+        "JANEWAY: I'd like to resolve this situation peacefully, Ambassador, but let me clarify my position. I will not allow this ship to be boarded."
+      ],
+      "context": "Voyager is confronted by Akritirian ships attempting to board. Janeway asserts defensive posture and rejects boarding.",
+      "target": "Akritirian boarding party / Akritirian ships",
+      "reason": "To prevent Voyager from being boarded and protect the crew",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "JANEWAY: No, as a matter of fact. But I suspect you will.",
+        "JANEWAY: I don't think you understand the way this works. You tell me what I want to know, and after I get my people back, I let you and your sister go.",
+        "JANEWAY: Because if you don't, you and your sister are going to spend the rest of your lives in prison."
+      ],
+      "context": "In the Ready Room, Janeway negotiates with Vel; she issues an ultimatum to secure cooperation and release.",
+      "target": "Vel and Vel's sister",
+      "reason": "To obtain information and secure the release of her crew",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Do it! Now!"
+      ],
+      "context": "In Akritirian prison, during a tense moment with Paris and Kim, Janeway descends the chute with a phaser rifle and orders action to subdue threats.",
+      "target": "Two Akritirian inmates/prisoners",
+      "reason": "To neutralize an immediate threat and protect Paris and Kim",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

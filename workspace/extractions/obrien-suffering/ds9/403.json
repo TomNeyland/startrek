@@ -1,0 +1,52 @@
+{
+  "episode_num": "403",
+  "episode_title": "A Man Alone",
+  "moments": [
+    {
+      "description": "Public, heated marital argument with Keiko in Quark's, with their unhappiness about living on DS9 spilling out in front of others (Quark and Odo openly comment on it).",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "In Quark's, Keiko confronts Miles about a major life decision (staying on DS9) and feels he decided for them; the fight is loud enough to draw attention.",
+      "inflicted_by": "Relationship stress and the difficult DS9 posting; Keiko and Miles' conflict",
+      "obrien_reaction": "Tries to de-escalate and get Keiko to sit down; insists they decided together.",
+      "lines": [
+        "O'BRIEN: We made the decision together.",
+        "KEIKO: Not true. That's not true. You decided and asked me to agree with it.",
+        "O'BRIEN: Keiko, sit down, please.",
+        "QUARK: Grapevine says Chief O'Brien and the missus are having problems."
+      ]
+    },
+    {
+      "description": "Keiko’s crisis about feeling useless and trapped on DS9 creates ongoing strain: she says she’s 'lost,' that Starfleet doesn’t need her, rejects Miles 'favours,' and questions raising Molly on the station—putting Miles in a painful no-win between his new job/promotion and his family’s well-being.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "On the Promenade upper level, Miles follows Keiko after she storms out; she expresses despair about her career and their future on the station.",
+      "inflicted_by": "DS9 assignment realities; lack of opportunities for Keiko; family displacement",
+      "obrien_reaction": "Offers to request a transfer; tries to problem-solve and encourage her with ideas (Gamma Quadrant botany, arboretum, runabout trips).",
+      "lines": [
+        "O'BRIEN: Look, I'm willing to ask for a transfer if that'll make you happy.",
+        "KEIKO: I wish I knew the right thing to do. I'm just lost here. Starfleet doesn't need a botanist on this station.",
+        "O'BRIEN: We'll be sending runabouts through the wormhole. I'll see to it you get to go.",
+        "KEIKO: I don't need favours from you. I just need to be useful.",
+        "KEIKO: Do you really want to raise your daughter in this place, Miles?"
+      ]
+    },
+    {
+      "description": "O'Brien and Kira are drawn into violent mob unrest on the Promenade: note a deputy is struck by a thrown object, O'Brien helps fight people hand-to-hand while security arms with phasers. This is a dangerous near-riot situation with real risk of serious injury.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "A crowd gathers outside Odo’s office chanting for his death; O’Brien calls for security, coordinates response, and gets physically involved when missiles are thrown and the situation turns violent.",
+      "inflicted_by": "Bajoran mob incited by suspicion/fear (led by Zayra)",
+      "obrien_reaction": "Acts as security coordinator (calling Ops/Sisko), then physically restrains/engages rioters; helps clear the area once Bashir interrupts with evidence.",
+      "lines": [
+        "O'BRIEN: O'Brien to Ops.",
+        "O'BRIEN [OC]: Security to the Promenade on the double.",
+        "O'BRIEN [OC]: We've got a crowd, more like a mob, outside Odo's office.",
+        "SISKO: I want more security here and I want them armed.",
+        "O'BRIEN: Aye, sir",
+        "(Missiles are thrown, one hits a deputy in the face. O'Brien and Kira go hand to hand with a couple of men.)",
+        "O'BRIEN: All right. break it up now."
+      ]
+    }
+  ]
+}

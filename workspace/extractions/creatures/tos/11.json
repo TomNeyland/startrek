@@ -1,0 +1,16 @@
+{
+  "episode_num": "11",
+  "episode_title": "Dagger Of The Mind",
+  "creatures": [
+    {
+      "name": "sponge",
+      "creature_type": "animal",
+      "context": "During Gelder's explanation of the neural neutraliser's effects, he compares their minds to a sponge, indicating emptiness.",
+      "description": "A real Earth organism (poriferan); used in a simile to describe mental emptiness.",
+      "lines": [
+        "Our minds so empty like a sponge, needing thoughts, begging."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "623",
+  "episode_title": "Muse",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "CHORUS: A wave as high as a mountain struck the Delta Flyer.",
+      "speaker": "CHORUS",
+      "adjective": "high",
+      "referent": "mountain",
+      "referent_type": "place",
+      "is_scifi": false
+    }
+  ]
+}

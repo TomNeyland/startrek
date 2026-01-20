@@ -1,0 +1,124 @@
+{
+  "episode_num": "463",
+  "episode_title": "Visionary",
+  "moments": [
+    {
+      "description": "Suffers a plasma conduit blowout while working, leaving him on the Ops floor in pain with radiation poisoning and requiring medical treatment and restricted duty.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "In Ops, Bashir treats O'Brien immediately after an accident during station maintenance.",
+      "inflicted_by": "Plasma conduit blowout / ionising radiation exposure during repair work",
+      "obrien_reaction": "Disoriented and hurting, asks what happened; later complies with light duty.",
+      "lines": [
+        "(O'Brien is on the floor of the pit, in pain.)",
+        "O'BRIEN: What happened?",
+        "SISKO: You were re-routing a phase inducer when one of the plasma conduits blew out.",
+        "BASHIR: Easy there, Chief. You have a mild case of radiation poisoning."
+      ]
+    },
+    {
+      "description": "Begins uncontrollably time-shifting and experiencing intense, reality-bending déjà vu—watching and interacting with a future version of himself—paired with painful spasms and fear that his perceptions (and life) are coming apart.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "After the radiation exposure, O'Brien repeatedly 'jumps' a few hours ahead and briefly coexists with his future self, confirming it’s not mere hallucination.",
+      "inflicted_by": "Temporal displacement effects linked to radiation in his body and a nearby quantum singularity",
+      "obrien_reaction": "Insists it was real, tries to understand it medically/technically, becomes increasingly unsettled.",
+      "lines": [
+        "O'BRIEN: It was anything but mild. I really felt I was standing on the Promenade watching myself talking to Quark.",
+        "DAX: ...I did find evidence of a minor temporal disturbance...",
+        "SISKO: So it would seem that you did travel into the future and then returned to the same moment that you left."
+      ]
+    },
+    {
+      "description": "Learns the time-shifting is physically damaging his nervous system and may become irreversible or fatal if it continues.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In Infirmary, Bashir diagnoses cumulative cerebrospinal nerve cell damage from the time shifts and warns it could eventually kill him.",
+      "inflicted_by": "Cumulative neurological injury from repeated temporal displacement",
+      "obrien_reaction": "Worried but tries to stay focused on finding the cause; continues operating under mounting risk.",
+      "lines": [
+        "BASHIR: ...detected minute damage to his cerebrospinal nerve cells which might have been caused by the time shifting.",
+        "BASHIR: ...the effect is cumulative... there may come a point where the damage becomes irreparable. Eventually, it might even kill you."
+      ]
+    },
+    {
+      "description": "Witnesses his own death: he time-shifts to a moment where he sees another O'Brien shot by a booby-trapped wall panel and realizes that 'in a few hours' he will die the same way.",
+      "suffering_type": "psychological_trauma",
+      "severity": "extreme",
+      "context": "In a corridor, O'Brien sees his future self open a panel and get killed instantly by a hidden weapon; later he awakens convinced his death is imminent.",
+      "inflicted_by": "Booby-trapped wall panel weapon (planted by station infiltrators) plus the forced time shift that makes him witness it",
+      "obrien_reaction": "Horrified certainty; urgently tries to convince command/security to prevent it; spirals into fatalistic dread.",
+      "lines": [
+        "(As the panel is opened O'Brien is shot by a booby trap. He's dead, Miles.)",
+        "O'BRIEN: No, I'm not. In a few hours I'm going to be dead."
+      ]
+    },
+    {
+      "description": "Expresses profound existential dread from the experience of feeling his own corpse—describing checking his neck for a pulse 'that wasn't there'—and being shaken by the intimacy of watching himself die.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "In Quark's, after avoiding the corridor death once, he confides to Bashir how destabilizing it was to experience his own death so directly.",
+      "inflicted_by": "The time shifts forcing him to experience/remember his own death",
+      "obrien_reaction": "Visibly rattled; tries to laugh it off but admits it has gotten under his skin.",
+      "lines": [
+        "O'BRIEN: I feel like someone just walked over my grave.",
+        "O'BRIEN: ...watching myself being killed, feeling my own neck for a pulse that wasn't there."
+      ]
+    },
+    {
+      "description": "Time-shifts to a future where he is already dead on an Infirmary bed, then confronts Bashir performing his autopsy; is told the doctor missed hidden brainstem arterial damage until it was too late.",
+      "suffering_type": "psychological_trauma",
+      "severity": "extreme",
+      "context": "O'Brien arrives in a future Infirmary, pulls back a sheet to see his own body, and learns he died despite medical efforts; he has to use this information to try to save himself in the present.",
+      "inflicted_by": "Radiation damage leading to fatal basilar artery failure; the time shift that forces him to witness the aftermath",
+      "obrien_reaction": "Shocked and angry; lashes out at Bashir (“How could you just let me die?”) and scrambles for a diagnostic to avert it.",
+      "lines": [
+        "(There's no one around except a shrouded body on a bed. O'Brien draws back the sheet to look at himself.)",
+        "O'BRIEN: What the hell happened to me, Julian?",
+        "BASHIR: ...I was doing the autopsy.",
+        "O'BRIEN: Autopsy?",
+        "O'BRIEN: How could you just let me die?"
+      ]
+    },
+    {
+      "description": "Voluntarily agrees to be injected with toxic delta-series radioisotopes to force another time jump, fully aware it could cause permanent nervous-system damage or kill him; records/mentions a message for Keiko 'if' something happens.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "With DS9’s destruction looming, O'Brien chooses self-sacrificial medical risk to gather intel from the future; Bashir warns the radiation symptoms could be fatal without prompt treatment.",
+      "inflicted_by": "Self-chosen extreme radiation exposure as a last-resort plan to prevent station-wide catastrophe",
+      "obrien_reaction": "Determined, pragmatic, and fatalistic; takes the risk for others and prepares for death emotionally (Keiko message).",
+      "lines": [
+        "BASHIR: ...those isotopes are toxic. It could cause permanent damage to your nervous system. It might even kill you.",
+        "O'BRIEN: ...a lot of people are going to get killed when the station explodes. It's a risk I'm willing to take.",
+        "BASHIR: ...Your body will be experiencing symptoms of severe radiation poisoning. If you don't get treatment it will kill you.",
+        "O'BRIEN: Julian, there's a message in my quarters for Keiko if"
+      ]
+    },
+    {
+      "description": "In the future attack scenario, collapses in agony from severe radiation poisoning while the station comes under Romulan assault; realizes he cannot survive another shift and effectively hands off his mission (and his place in time) to his future self.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "On the Ops floor during the future timeline, Romulans decloak and cripple DS9; O'Brien is incapacitated by radiation effects and must rely on 'O'Brien 2' to return to the past with the warning.",
+      "inflicted_by": "Severe radiation poisoning plus the stress/violence of the Romulan attack timeline",
+      "obrien_reaction": "Panicked but resolute; admits he can’t endure another jump, gives the device away, orders his other self to go.",
+      "lines": [
+        "(Our O'Brien collapses in agony.)",
+        "O'BRIEN: I can't. I can't get through another shift. It's the radiation poisoning.",
+        "O'BRIEN: You go. Just activate it. It's set for the return trip.",
+        "O'BRIEN: I'm you, you're me, it doesn't matter. Just go. Go!"
+      ]
+    },
+    {
+      "description": "After the crisis, suffers an identity/reality fracture: he retains memories of events that, in this timeline, 'his' body may not have lived through, leaving him disturbed that he might be the wrong Miles O'Brien living someone else’s life.",
+      "suffering_type": "wtf",
+      "severity": "moderate",
+      "context": "In Quark’s, he tells Bashir he remembers future events and feels displaced, questioning whether he belongs in this version of his life.",
+      "inflicted_by": "Temporal mechanics/time shifts causing mismatched memories and continuity of self",
+      "obrien_reaction": "Quietly unsettled and exhausted; doubts his own place in reality and withdraws to bed.",
+      "lines": [
+        "O'BRIEN: It's also a little disturbing. I have this nagging feeling that I don't really belong here.",
+        "O'BRIEN: This isn't really my life. Maybe this life belongs to that other Miles O'Brien."
+      ]
+    }
+  ]
+}

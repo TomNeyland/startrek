@@ -1,0 +1,36 @@
+{
+  "episode_num": "108",
+  "episode_title": "Lonely Among Us",
+  "creatures": [
+    {
+      "name": "mongoose",
+      "creature_type": "animal",
+      "context": "Describes the Antican teeth in the Antican quarters.",
+      "description": "Antican teeth described as sharp and like a mongoose.",
+      "lines": [
+        "(The Anticans have long white eyebrows, and white facial hair, and have sharp teeth like a mongoose)"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "unknown animal",
+      "creature_type": "animal",
+      "context": "Anticans remark about a large meal; mentions 'an interesting animal' as part of eating.",
+      "description": "A large meal described and referred to as an interesting animal; no specific species given.",
+      "lines": [
+        "It was a large meal, Lieutenant Yar. And a very interesting animal."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "reptile",
+      "creature_type": "animal",
+      "context": "A cook is asked to broil reptile for the Anticans.",
+      "description": "A reptile used as food for the Anticans.",
+      "lines": [
+        "The problem is that one of the cooks has just been asked to broil reptile for the Anticans, and it looks like the Selay delegate."
+      ],
+      "is_simile": false
+    }
+  ]
+}

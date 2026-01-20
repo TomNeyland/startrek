@@ -1,0 +1,36 @@
+{
+  "episode_num": "624",
+  "episode_title": "The Haunting of Deck Twelve",
+  "moments": [
+    {
+      "lines": [
+        "You're going to kill everyone on this ship. Do you understand what that means?",
+        "Yes, and if you extinguish us, you'll be extinguishing yourself. You need this crew."
+      ],
+      "context": "Janeway confronts the electromagnetic lifeform that has seized control of Voyager’s systems and threatens the crew; she directly warns it of the consequences if it continues to kill or harm crew.",
+      "target": "electromagnetic lifeform / alien lifeform",
+      "reason": "To prevent the lifeform from killing the crew and to compel it to cease hostile actions.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Not until you restore life-support and give me back control of my ship.",
+        "Then we'll die here together. I'm guessing I've got about two more minutes and then you're on your own.",
+        "I won't be your prisoner. You'll have to kill me."
+      ],
+      "context": "With life-support failing and the lifeform maintaining control, Janeway issues a forceful ultimatum to regain life-support and ship control, even signaling readiness to die rather than be captured.",
+      "target": "electromagnetic lifeform",
+      "reason": "To regain essential ship systems and preserve the crew's safety by coercing the lifeform to relinquish control.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I told you. The only way I'm helping is if you return control of my ship."
+      ],
+      "context": "Janeway emphasizes that assistance will only be given if the lifeform restores control of Voyager, reinforcing her demand with a clear condition.",
+      "target": "electromagnetic lifeform",
+      "reason": "To secure return of ship control as a prerequisite for any further assistance.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

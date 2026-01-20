@@ -1,0 +1,33 @@
+{
+  "episode_num": "132",
+  "episode_title": "Loud As A Whisper",
+  "moments": [
+    {
+      "description": "Worf reacts with visible unease and strong emotion at the idea of transporting/escorting Riva, specifically because Riva is a peacemaker who negotiated Klingon-Federation treaties. Troi notes Worf’s emotions spike mainly when he anticipates battle, implying his default emotional center is combat rather than diplomacy.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "Transporter room before beaming down to meet Riva; Troi probes Worf’s feelings and Worf resists discussing them.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied Klingon warrior mindset: peacemaking is culturally suspect/alien; he denies the emotion rather than process it.",
+      "lines": [
+        "TROI: \"Yes. I've never known you to have such strong emotions, except when you're expecting to do battle.\"",
+        "WORF: \"I am not expecting battle.\"",
+        "RIKER: \"Then what is bothering you?\"",
+        "WORF: \"Riva.\"",
+        "PICARD: \"Riva negotiated several treaties between the Klingons and the Federation.\"",
+        "WORF: \"Before him, there was no Klingon word for peacemaker.\""
+      ]
+    },
+    {
+      "description": "Worf shows tactical/violent interest in sign language as a 'silent and covert' technique that 'could be very useful,' framing communication primarily as a battlefield tool. This is a poor role-model signal: even empathy/understanding gets filtered into warrior utility.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Bridge after Riva’s Chorus is killed; Data begins learning multiple signing systems to communicate with Riva.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pragmatism/warrior thinking—assessing everything for combat advantage.",
+      "lines": [
+        "WORF: \"Interesting. A technique of communication which is both silent and covert. It could be very useful.\""
+      ]
+    }
+  ]
+}

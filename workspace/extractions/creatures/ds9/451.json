@@ -1,0 +1,27 @@
+{
+  "episode_num": "451",
+  "episode_title": "Second Skin",
+  "creatures": [
+    {
+      "name": "hara cat",
+      "creature_type": "animal",
+      "context": "Referenced during a memory sequence where Iliana/Kira discusses events in the Bestri Woods; she states she killed a hara cat.",
+      "description": "A hara cat, described as a mother hara cat nursing her young.",
+      "lines": [
+        "KIRA: I killed a hara cat.",
+        "ENTEK: A mother hara cat, who was nursing her young."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "screech rhino",
+      "creature_type": "animal",
+      "context": "Used as a holographic disguise example when DAX offers to alter the ship's comm image.",
+      "description": "A three-thousand-ton screech rhino, a large rhinoceros-like creature used for imagery.",
+      "lines": [
+        "DAX: I can make your comm. image look like a three thousand ton screech rhino if you want me to."
+      ],
+      "is_simile": true
+    }
+  ]
+}

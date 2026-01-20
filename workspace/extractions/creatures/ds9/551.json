@@ -1,0 +1,47 @@
+{
+  "episode_num": "551",
+  "episode_title": "Image In The Sand",
+  "creatures": [
+    {
+      "name": "clam",
+      "creature_type": "animal",
+      "context": "Mentioned during a scene in Sisko's restaurant alley where Jake asks how many clams have been cleaned and Sisko jokes about not wanting to see another clam.",
+      "description": "Earth seafood mollusk; edible; referenced as part of the characters' meals and as a task Sisko performs.",
+      "lines": [
+        "JAKE: How many clams do you think you've cleaned since we got here?",
+        "SISKO: Jake, if I never see another clam."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "shrimp",
+      "creature_type": "animal",
+      "context": "Mentioned in a restaurant dialogue as Joseph mentions a shrimp dish (shrimp creole/barbecued shrimp).",
+      "description": "Crustacean; used in a dish mentioned as shrimp creole or barbecued shrimp.",
+      "lines": [
+        "JOSEPH: Today's special is shrimp creole. Ah, actually, it's barbecued shrimp."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "crawfish",
+      "creature_type": "animal",
+      "context": "Mentioned when Joseph suggests crawfish etoufee as a meal in Sisko's restaurant.",
+      "description": "Freshwater crustacean; listed as crawfish etoufee on the menu.",
+      "lines": [
+        "JOSEPH: If I were you, I'd order the crawfish etoufee. And if it's good enough for you, it's good enough for him."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gagh",
+      "creature_type": "parasite",
+      "context": "Referenced in a conversation about Klingon cuisine and Sto-vo-kor; used to illustrate Klingon culture's delicacy.",
+      "description": "Worm-like lifeform eaten by Klingons; considered a delicacy; sometimes described as a parasite in dialogue.",
+      "lines": [
+        "O'BRIEN: A lot of things. His son, Alexander. Growing up in Russia. The proper way to eat gagh."
+      ],
+      "is_simile": false
+    }
+  ]
+}

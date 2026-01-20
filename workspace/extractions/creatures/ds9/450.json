@@ -1,0 +1,16 @@
+{
+  "episode_num": "450",
+  "episode_title": "Equilibrium",
+  "creatures": [
+    {
+      "name": "redfish",
+      "creature_type": "animal",
+      "context": "Mentioned as the dinner item being served. The dish is described as Blackened redfish with creamed spinach and sautéed beets.",
+      "description": "A species of fish; referenced as the main protein of the dinner, described as Blackened redfish with creamed spinach and sautéed beets.",
+      "lines": [
+        "JAKE: Blackened redfish with creamed spinach and sautéed beets."
+      ],
+      "is_simile": false
+    }
+  ]
+}

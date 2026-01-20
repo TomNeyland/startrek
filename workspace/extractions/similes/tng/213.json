@@ -1,0 +1,15 @@
+{
+  "episode_num": "213",
+  "episode_title": "The Masterpiece Society",
+  "series": "tng",
+  "similes": [
+    {
+      "line": "CONOR: We are every bit as fragile as an egg and as impossible to",
+      "speaker": "CONOR",
+      "adjective": "fragile",
+      "referent": "egg",
+      "referent_type": "object",
+      "is_scifi": false
+    }
+  ]
+}

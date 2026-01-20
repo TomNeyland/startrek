@@ -1,0 +1,24 @@
+{
+  "episode_num": "109",
+  "episode_title": "Prime Factors",
+  "moments": [
+    {
+      "lines": [
+        "I don't have the luxury of throwing you in the brig for the rest of this voyage. I need you. I need every person on this ship. But I want you to know how very deeply you have disappointed me. If there are any further transgressions, even a minor one, you will no longer be an officer on this crew. Is that clear?"
+      ],
+      "context": "Janeway reprimands Torres in the Ready Room after the trajector incident, warning of severe consequences for future missteps.",
+      "target": "Lieutenant B'Elanna Torres",
+      "reason": "To discipline Torres for disobedience and to underscore the importance of following orders and maintaining crew discipline.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I understand your reluctance to share your technology with us. We have similar restrictions. But I wondered, would it make any difference if I gave you my word that we would destroy the trajector matrix as soon as we'd used it?"
+      ],
+      "context": "In Janeway's quarters, negotiating with Gath about using the trajector technology; she offers to destroy it after use to reassure Sikarian lawkeepers and gain access to the device.",
+      "target": "Gathhorel Labin (Gath)",
+      "reason": "To reassure the Sikarian leader and secure permission to access the trajector technology while committing to destroy it after use.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

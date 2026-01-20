@@ -1,0 +1,38 @@
+{
+  "episode_num": "58",
+  "episode_title": "The Paradise Syndrome",
+  "creatures": [
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "In Miramanee's village, a boy becomes entangled in the fishnets and sinks to the bottom of the river; Lumo rescues him but he does not move.",
+      "description": "Fish in the river near the Salish settlement; nets used to catch them; not specified species.",
+      "lines": [
+        "MIRAMANEE: Salish, a terrible thing has happened. The boy was attending the fishnets, and he became entangled in them and sank to the bottom of the river. Lumo brought him up quickly, but he doesn't move."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Preservers",
+      "creature_type": "other",
+      "context": "The obelisk is a marker left by an ancient advanced alien race called the Preservers, who seeded civilizations across the galaxy.",
+      "description": "An unnamed ancient alien race described as rescuing primitive cultures and seeding them; they left the obelisk as a marker and to facilitate rescue and growth.",
+      "lines": [
+        "SPOCK: Yes. The obelisk is a marker, just as I thought. It was left by a super-race known as the Preservers. They passed through the galaxy rescuing primitive cultures which were in danger of extinction and seeding them, so to speak, where they could live and grow."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kirok",
+      "creature_type": "mythological",
+      "context": "Kirk is briefly transformed into a mythic god figure by the memory beam, becoming 'Kirok' in the eyes of the Salish; he declares his identity and leads the people.",
+      "description": "A god-like persona adopted by Kirk; becomes central to the Salish's legend and their hope for salvation.",
+      "lines": [
+        "KIRK: I am Kirok! I have come! I am Kirok!",
+        "BOTH: I am Kirok. I am Kirok.",
+        "SALISH: Well, what do you wait for, god? Your robes?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

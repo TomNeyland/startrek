@@ -1,0 +1,43 @@
+{
+  "episode_num": "184",
+  "episode_title": "The Loss",
+  "creatures": [
+    {
+      "name": "moth",
+      "creature_type": "animal",
+      "context": "Used by Troi to illustrate instinct and thinking in two dimensions, culminat­ing in the simile 'like the moth to a flame.'",
+      "description": "An insect often attracted to light or flame; referenced as a natural example of instinctive behavior.",
+      "lines": [
+        "TROI: Moths fly toward a flame. Horses sometimes run into a burning barn. Data, don't you see? We've been thinking in three dimensions. We have to get two-dimensional.",
+        "TROI: What if they've chosen a course to the cosmic string? A case of pure stimulus response, driven by instinct, just like the moth to a flame."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Mentioned in the same analogy about two-dimensional thinking as the moth, highlighting instinct.",
+      "description": "A terrestrial mammal; used to illustrate instinctive, potentially reckless behavior.",
+      "lines": [
+        "TROI: Moths fly toward a flame. Horses sometimes run into a burning barn. Data, don't you see? We've been thinking in three dimensions. We have to get two-dimensional."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "two-dimensional beings",
+      "creature_type": "other",
+      "context": "Alien life forms encountered by the Enterprise; discussed in terms of their nature and potential sentience.",
+      "description": "Alien life forms that exist in two dimensions and are moving in a graviton wake; debated as to whether they are alive or sentient.",
+      "lines": [
+        "RIKER: The two-dimensional beings seem to be caught in the gravitational pull of the string. Their course is taking them directly toward it.",
+        "DATA: The movement pattern within the cluster is not a naturally occurring phenomenon in the Newtonian sense. They appear to be alive.",
+        "PICARD: Are they a lifeform?",
+        "TROI: I feel as two-dimensional as our friends out there. In the universe but barely aware of it. Just trying to survive on instinct.",
+        "DATA: Possibly. However, the beings may perceive them as negligible noise rather than an attempt at communication.",
+        "TROI: Is there any evidence at all that they're sentient?",
+        "DATA: Negative. The nature of their movement suggests a simple order of intelligence."
+      ],
+      "is_simile": true
+    }
+  ]
+}

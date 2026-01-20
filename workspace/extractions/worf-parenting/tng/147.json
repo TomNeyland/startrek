@@ -1,0 +1,68 @@
+{
+  "episode_num": "147",
+  "episode_title": "Peak Performance Stardate: 42923.4 Original Airdate: 10 Jul, 1989",
+  "moments": [
+    {
+      "description": "Worf dismisses the Zakdorn (Kolrami) as ‘not a formidable warrior’ and argues that a non-combat reputation ‘means nothing,’ reducing strategic competence to physical combat-worthiness.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Early briefing/Observation Lounge discussion about Kolrami and Zakdorn reputation for strategy; Worf frames value and legitimacy through willingness to fight.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior ethos: only combat-testing and physical formidability confer real worth; reputation without battle is meaningless.",
+      "lines": [
+        "WORF: Despite their reputations, this Zakdorn does not appear to be a very formidable warrior",
+        "WORF: So no one is willing to test that perception in combat.",
+        "WORF: Then the reputation means nothing."
+      ]
+    },
+    {
+      "description": "Worf derides the entire combat simulation as ‘useless’ because there is ‘nothing to lose’ and therefore ‘nothing to gain,’ glorifying sacrifice/risk as the only meaningful path to improvement.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Worf’s quarters, Riker asks Worf’s thoughts on the upcoming war-game; Worf insists only real stakes/sacrifice matter.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon-style belief that worth comes from real danger and sacrifice; training without risk is inherently pointless.",
+      "lines": [
+        "WORF: Waste of time.",
+        "WORF: Useless. If there is nothing to lose, no sacrifice, then there is nothing to gain."
+      ]
+    },
+    {
+      "description": "Worf financially and emotionally invests in Riker’s performance, threatening irritation if Riker fails his wager (‘I have wagered heavily… If I don’t? I will be irritated’), modeling conditional approval tied to competitive outcomes.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Ten Forward during Strategema setup; Worf emphasizes betting and personal annoyance if the expected performance isn’t met.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Competitive/warrior mindset where results and pride are paramount; treats performance as obligation to others’ expectations.",
+      "lines": [
+        "WORF: I have wagered heavily in the ship's pool that you will take him past the sixth plateau.",
+        "RIKER: And if I don't?",
+        "WORF: I will be irritated."
+      ]
+    },
+    {
+      "description": "Worf proposes deception/hacking as a primary tactic—using Enterprise override knowledge to feed false sensor data and a fake viewscreen image—normalizing ‘guile’ and manipulation as default solutions rather than restraint or transparency.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Aboard the Hathaway, Worf outlines a plan to override Enterprise sensor codes so they ‘lie’ and show a fake ship image, enabling the Hathaway to score hits in the simulation.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon ‘guile’ as legitimate victory tool; success in conflict justifies deceptive means.",
+      "lines": [
+        "WORF: With my knowledge of the Enterprise's security override, we may be able to convince the sensors that an enemy ship is approaching. Their instruments would lie to them.",
+        "WORF: If I am successful, the computer will project a false image of the enemy ship on the main viewscreen."
+      ]
+    },
+    {
+      "description": "Worf bluntly embraces fatalism about the high-risk plan: ‘We will be dead,’ reinforcing a grim, emotionally flat attitude toward lethal consequences—useful in war, but a terrible emotional model for a child seeking safety/connection.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "During Picard/Data’s plan to fire torpedoes at the Hathaway to fake its destruction and trigger a millisecond-timed warp jump; Worf coldly states the likely outcome.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior acceptance of death as an expected cost; prioritizes mission/tactics over fear or emotional processing.",
+      "lines": [
+        "WORF [OC]: Very unfortunate.",
+        "WORF: We will be dead."
+      ]
+    }
+  ]
+}

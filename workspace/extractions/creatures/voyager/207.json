@@ -1,0 +1,16 @@
+{
+  "episode_num": "207",
+  "episode_title": "Maneuvers",
+  "creatures": [
+    {
+      "name": "Seska's mole",
+      "creature_type": "animal",
+      "context": "Chakotay comments on Seska's mole as a physical feature during a tense moment.",
+      "description": "A skin mole on Seska's stomach.",
+      "lines": [
+        "CHAKOTAY: One thing I especially liked? The little mole on her stomach. I guess you've seen it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

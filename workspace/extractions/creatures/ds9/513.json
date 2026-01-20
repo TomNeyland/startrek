@@ -1,0 +1,16 @@
+{
+  "episode_num": "513",
+  "episode_title": "By Inferno's Light",
+  "creatures": [
+    {
+      "name": "Kahless",
+      "creature_type": "mythological",
+      "context": "Martok praises Worf in combat, invoking Klingon myth by stating that he has the spirit of Kahless within him.",
+      "description": "Klingon mythological figure and legendary hero.",
+      "lines": [
+        "MARTOK: Five matches and five victories. You truly have the spirit of Kahless within you."
+      ],
+      "is_simile": false
+    }
+  ]
+}

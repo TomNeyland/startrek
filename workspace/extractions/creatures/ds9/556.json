@@ -1,0 +1,48 @@
+{
+  "episode_num": "556",
+  "episode_title": "Treachery, Faith and",
+  "creatures": [
+    {
+      "name": "ape-like creatures",
+      "creature_type": "animal",
+      "context": "Weyoun describes the ancestors of the Vorta as forest dwellers who were described as 'ape-like creatures living in hollowed out trees.'",
+      "description": "Small, timid ancestral beings of the Vorta, described as ape-like.",
+      "lines": [
+        "WEYOUN: We were forest dwellers. Small, timid, ape-like creatures living in hollowed out trees."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "changeling",
+      "creature_type": "monster",
+      "context": "A wounded changeling travels through the forest; later it is said that a family of Vorta hid the changeling and that it promised transformation.",
+      "description": "A shapeshifting alien life form; in the narrative, it promises to transform the Vorta and help build a new empire.",
+      "lines": [
+        "WEYOUN: One day, a wounded changeling came stumbling through the forest fleeing from a mob of angry solids.",
+        "WEYOUN: A family of Vorta hid the changeling from his pursuers.",
+        "WEYOUN: And in return for saving his life, the changeling promised the Vorta that one day we would be transformed into powerful beings. That we would become an important part of a great new empire that would stretch across the Galaxy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "The Prophets are wormhole-dwelling aliens; Bajorans worship them as gods; this is contrasted with Starfleet's view.",
+      "description": "Wormhole-dwelling alien life forms revered as gods by some Bajorans; discussed as deities vs. their scientific classification.",
+      "lines": [
+        "KIRA: I know to Starfleet the Prophets are nothing more than wormhole aliens, but to me they're gods."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Saurian",
+      "creature_type": "animal",
+      "context": "A reference to Saurian branding used in a discussion about gifts and provisions; mentions Saurian brandy.",
+      "description": "A brandy named after Saurians; references a reptilian alien species in the Star Trek universe.",
+      "lines": [
+        "NOG: By the way, Gant mentioned that he's got ten cases of Saurian brandy. It's the Captain's favourite, you know."
+      ],
+      "is_simile": false
+    }
+  ]
+}

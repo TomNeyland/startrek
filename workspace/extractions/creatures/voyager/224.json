@@ -1,0 +1,16 @@
+{
+  "episode_num": "224",
+  "episode_title": "False Profits",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Used in a simile to describe the wormhole's movement, comparing its wandering exit point to the wagging tail of a dog.",
+      "description": "Domestic canine; mentioned only as a metaphor in relation to the wormhole's erratic position.",
+      "lines": [
+        "JANEWAY: It may not be fixed on this end, nut if it's shown up in the same location more than once, it's possible its exit point is constant, and it's wagging around the Delta Quadrant like the tail on a dog."
+      ],
+      "is_simile": true
+    }
+  ]
+}

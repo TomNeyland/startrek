@@ -1,0 +1,15 @@
+{
+  "episode_num": "624",
+  "episode_title": "The Haunting of Deck Twelve",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "something as innocuous as a cloud.",
+      "speaker": "STAGE DIRECTION",
+      "adjective": "innocuous",
+      "referent": "cloud",
+      "referent_type": "object",
+      "is_scifi": false
+    }
+  ]
+}

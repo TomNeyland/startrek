@@ -1,0 +1,25 @@
+{
+  "episode_num": "505",
+  "episode_title": "Once Upon A Time",
+  "moments": [
+    {
+      "lines": [
+        "If you can't do it, I will."
+      ],
+      "context": "On the Ready Room, Neelix has been avoiding telling Naomi about her mother. Janeway asserts she will disclose the truth if Neelix cannot do so.",
+      "target": "Neelix",
+      "reason": "To ensure Naomi is told the truth about her mother.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "We'll turn that planetoid inside out if we have to, but I think we have to be prepared for the worst.",
+        "Maybe it's time you told Naomi."
+      ],
+      "context": "On the Bridge, during planetoid/ rescue discussions, Janeway warns that extreme actions may be taken and pushes Neelix to reveal the truth to Naomi.",
+      "target": "Planetoid environment and Neelix",
+      "reason": "To deter unwillingness to disclose Naomi's mother's status and to signal readiness to take drastic measures if needed.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

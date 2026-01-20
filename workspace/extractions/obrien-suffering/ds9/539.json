@@ -1,0 +1,118 @@
+{
+  "episode_num": "539",
+  "episode_title": "Honour Among Thieves",
+  "moments": [
+    {
+      "description": "Forced to live undercover among Orion Syndicate criminals, repeatedly reminded that if his cover is blown he will be killed; he’s pressured to take risks and prolong the assignment even after he’s delivered the key intel.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Chadwick runs O'Brien as an unofficial/outsider asset to identify a Starfleet informant; O'Brien must embed with Bilby’s crew, do crimes with them, and keep his identity hidden while the Syndicate has been killing undercover operatives.",
+      "inflicted_by": "Starfleet Intelligence (mission), Orion Syndicate (lethal threat)",
+      "obrien_reaction": "Resents being stuck in the operation, takes calculated risks to make contact, repeatedly asks to end the mission and go home, shows mounting stress.",
+      "lines": [
+        "CHADWICK: O'Brien. Don't take any more unnecessary risks. These are dangerous men. If they find out who you are, they'll kill you.",
+        "O'BRIEN: ...I had to get noticed. I want to get this mission over with and go home.",
+        "CHADWICK: The Syndicate killed another one of our undercover operatives last week.",
+        "O'BRIEN: That makes five in the last year.",
+        "O'BRIEN: So do I get to go home now?",
+        "CHADWICK: Not until you find out what's going on.",
+        "O'BRIEN: I was afraid you were going to say that."
+      ]
+    },
+    {
+      "description": "Emotional isolation and inability to contact Keiko: he asks for a way to tell his wife he’s alive/okay and is refused for operational security.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "During a clandestine alley meeting, O'Brien—deep in cover—requests to contact his wife; Chadwick denies it to avoid risking the operation.",
+      "inflicted_by": "Starfleet Intelligence operational restrictions (Chadwick)",
+      "obrien_reaction": "Quiet frustration; swallows it and returns to the dangerous cover role.",
+      "lines": [
+        "O'BRIEN: Listen, is there any way I could talk to my wife and let her know I'm all right?",
+        "CHADWICK: We can't risk it. I'm sorry."
+      ]
+    },
+    {
+      "description": "Witnesses brutal murder at close range and is powerless to stop it: Bilby shoots and then executes Yint, with O'Brien trying to intervene.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "In the tavern, Bilby confronts Yint about faulty disruptors; to protect himself from Raimus’s retaliation, Bilby escalates and kills Yint after torturing him.",
+      "inflicted_by": "Bilby (Orion Syndicate violence)",
+      "obrien_reaction": "Attempts to stop Bilby; forced to stand by and maintain cover while a man is murdered.",
+      "lines": [
+        "(Bilby shoots Yint in the leg.)",
+        "O'BRIEN: Bilby!",
+        "BILBY: Do you know what would've happened if I'd given Raimus three useless disruptors? He'd have killed me.",
+        "YINT: If you want your money back, you can have it.",
+        "BILBY: Why would I want my money back? It works fine now.",
+        "(Bilby kills Yint.)"
+      ]
+    },
+    {
+      "description": "Watching an associate executed and realising how precarious his own position is: Flith is shot dead during a loyalty purge, and O'Brien is singled out as a suspected traitor.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Raimus and a Vorta test the group for betrayal; the bartender shoots Flith in the back, and the Vorta points to O'Brien as the likely traitor.",
+      "inflicted_by": "Raimus’s syndicate enforcement; Dominion Vorta influence; bartender as executioner",
+      "obrien_reaction": "Keeps composure to preserve cover; asks what Flith did, absorbing the warning that death can come instantly.",
+      "lines": [
+        "VORTA: Him. (pointing at O'Brien.)",
+        "FLITH: I've been saying so all along.",
+        "(The bartender shoots Flith in the back.)",
+        "O'BRIEN: What did he do?",
+        "RAIMUS: Let's just say he conducted some business on the side and neglected to pay his fare.",
+        "RAIMUS: It's a good thing you never witnessed for him or you'd be lying there too, Bilby."
+      ]
+    },
+    {
+      "description": "Moral injury/betrayal by his own side: learns Starfleet Intelligence intends to let the Klingons kill Bilby’s crew (rather than arrest), and that Chadwick lied to keep O'Brien compliant. O'Brien snaps and knocks Chadwick out.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "After the assassination plan is revealed, Chadwick says warning the Klingons is ‘procedure’ and dismisses what happens to Bilby; he also admits misleading O'Brien about building a case/prison to keep him from wavering.",
+      "inflicted_by": "Starfleet Intelligence (Chadwick)",
+      "obrien_reaction": "Anger and disillusionment; refuses extraction; physically assaults Chadwick to try to stop the setup.",
+      "lines": [
+        "CHADWICK: That's not really our business, is it?",
+        "O'BRIEN: You're setting them up to be murdered?",
+        "CHADWICK: What happens after that is not my concern.",
+        "CHADWICK: Miles, listen to me. You've lost perspective.",
+        "CHADWICK: Your assignment's over.",
+        "O'BRIEN: You told me we were going to make a case against Bilby. You told me he was going to prison!",
+        "CHADWICK: I'm sorry. I didn't want to mislead you, but you were starting to waver.",
+        "(O'Brien knocks him out.)"
+      ]
+    },
+    {
+      "description": "Crushing guilt and grief: O'Brien confesses his true identity to Bilby to try to save him; Bilby realises he’s ‘dead already’ because he witnessed for O’Brien, fears Syndicate retaliation against his family, and goes to his death. O'Brien later says he “killed him” by betraying his trust.",
+      "suffering_type": "loss_and_grief",
+      "severity": "extreme",
+      "context": "In Bilby’s apartment, O'Brien tries to stop the assassination and extraction trap by warning Bilby; Bilby understands there’s no safe option that won’t endanger his wife/children. Afterward, O’Brien debriefs with Bashir, haunted by Bilby’s face and his own perceived responsibility.",
+      "inflicted_by": "Starfleet Intelligence operation; Orion Syndicate code of ‘witnessing’; Dominion/Syndicate power structure",
+      "obrien_reaction": "Breaks cover out of empathy; tries to offer escape/prison; ends in self-blame and persistent guilt; openly anguished in quarters.",
+      "lines": [
+        "O'BRIEN: It's a trap. Listen to me. The Klingons know what you're planning to do.",
+        "O'BRIEN: I am working for Starfleet.",
+        "BILBY: I'm dead already. Can't you see that? I witnessed for you. Do you have any idea what that means?",
+        "BILBY: No! They'd go after my family. They'd make an example of me.",
+        "O'BRIEN: Well then, turn yourself in. You'll be safe in prison.",
+        "BILBY: There's no hiding from the Syndicate.",
+        "BILBY: The smart thing would be to kill you, but I guess I've already proved I'm not too smart.",
+        "O'BRIEN: I'm sorry, Bilby.",
+        "BILBY: You'll never know how little comfort that is.",
+        "O'BRIEN: I'll never forget the look on his face when he found out who I really was.",
+        "O'BRIEN: Bilby trusted me. He put his life in my hands and I killed him just as surely as if I'd pulled the trigger myself."
+      ]
+    },
+    {
+      "description": "Collateral family endangerment (through Bilby’s plight) intensifies O’Brien’s moral anguish: Bilby explicitly says turning himself in would trigger the Syndicate to go after his wife and children, leaving O’Brien trapped between saving Bilby and condemning an innocent family.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "Bilby rejects prison/extraction because the Syndicate would retaliate against his family; O’Brien is forced to accept that his attempt to ‘do the right thing’ can’t protect innocents from syndicate vengeance.",
+      "inflicted_by": "Orion Syndicate retaliation structure under Raimus",
+      "obrien_reaction": "Desperate bargaining—offers hiding/prison—then helplessness as Bilby chooses death.",
+      "lines": [
+        "BILBY: No! They'd go after my family. They'd make an example of me.",
+        "BILBY: Raimus may leave them alone if he thinks that I died not knowing about you."
+      ]
+    }
+  ]
+}

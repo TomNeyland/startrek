@@ -1,0 +1,71 @@
+{
+  "episode_num": "418",
+  "episode_title": "Dramatis Personae",
+  "moments": [
+    {
+      "description": "O'Brien attempts an emergency transport of the Klingon first officer as the Toh'Kaht explodes; the beam is unstable and the man rematerializes only to collapse, mortally wounded and dying moments later in sickbay.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Ops detects the Klingon ship returning unexpectedly; it explodes, and O'Brien races to catch a last-second transporter signal while interference disrupts rematerialisation.",
+      "inflicted_by": "Unknown interference/aftereffects of the Klingon ship’s destruction; the battle damage to the Klingon",
+      "obrien_reaction": "Keeps working the problem under pressure (boosting containment/locking on), then has to watch the rescued target die anyway.",
+      "lines": [
+        "O'BRIEN: I'm reading a transporter signal. Someone must have beamed off the ship just as it exploded.",
+        "O'BRIEN: Something's interfering with the rematerialisation process.",
+        "DAX: Lock on with our transporter signal. Try boosting the annular containment field.",
+        "O'BRIEN: I'm already there.",
+        "BASHIR: He's dead."
+      ]
+    },
+    {
+      "description": "O'Brien becomes mentally compromised by the telepathic 'power struggle' matrix, turning intensely paranoid and authoritarian—treating Bajoran staff as enemies, ordering Sisko hidden/guarded, and later advocating a Federation attack-force return to purge 'enemies.'",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "After exposure in Ops, affected crew begin reenacting the Saltah'na civil conflict dynamics; O'Brien shifts into a hardline loyalist/plotter role without realizing he's being influenced.",
+      "inflicted_by": "Telepathic energy matrix from the Saltah'na spheres (brought back by the Klingons)",
+      "obrien_reaction": "Escalates into suspicion and militarized thinking; takes station-security actions (guards, comm restrictions) and encourages Sisko toward forceful reprisals.",
+      "lines": [
+        "O'BRIEN: What if it's more than a difference of opinion? What if Kira thinks the Bajorans don't need us on DS Nine?",
+        "O'BRIEN: Well, I wouldn't get too friendly with the natives if I were you. Remember where your loyalties lie.",
+        "O'BRIEN: In his quarters, where he's safe.",
+        "O'BRIEN: Don't worry. If Major Kira tries anything we'll be ready.",
+        "O'BRIEN: Kira's already locked down the Valerian ship, and she's diverted half the station's systems to her control.",
+        "SISKO: I want you to arrest them. Kira and every Bajoran officer on this station. I want the names of every sympathizer",
+        "O'BRIEN: That's not a good idea, sir.",
+        "O'BRIEN: Hear me out, sir. We leave the station, raise a Federation attack force and return. On that day, we'll get rid of all your enemies."
+      ]
+    },
+    {
+      "description": "In Ops, O'Brien is caught in a sudden coup attempt/assassination moment: he shouts a warning as a Bajoran moves to attack Sisko, then immediately turns violent under the matrix’s influence—knocking Dax unconscious to prevent her from calling Kira.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "A Bajoran officer tries to inject/attack Sisko; chaos erupts, and O'Brien reacts with protective aggression and then internal 'factional' violence against a colleague.",
+      "inflicted_by": "Telepathic matrix-induced factional behavior; Bajoran conspirators acting under the same influence",
+      "obrien_reaction": "Protective alarm for Sisko followed by brutal, impulsive force against Dax; participates in the violent scramble and escape.",
+      "lines": [
+        "BAJORAN: I really think you should see this, sir.",
+        "O'BRIEN: Commander!",
+        "DAX: Dax to Kira!",
+        "(O'Brien knocks out Dax)"
+      ]
+    },
+    {
+      "description": "O'Brien is hunted with Sisko through the station, loses transporter control due to Kira’s countermeasures, and is ultimately trapped in cargo bay four under level-five lockdown—believing Odo has betrayed them—while Kira prepares to execute them.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Sisko and O'Brien beam out of Ops, are rerouted by a forcefield, ditch comm badges, and race for the Valerian ship; Odo (appearing compromised) feeds Kira their location, and the cargo bay is sealed as Kira closes in.",
+      "inflicted_by": "Major Kira’s station controls/lockdowns (under the matrix’s influence); apparent Odo betrayal; station security protocols",
+      "obrien_reaction": "Frustrated problem-solving and grim realism; tries to keep Sisko from walking into Kira, attempts to override door controls, realizes they’re boxed in.",
+      "lines": [
+        "O'BRIEN: Damn it. Kira must have set up a force field to keep us from beaming onto the Valerian ship. The transporter rerouted us here.",
+        "O'BRIEN: Odo's our only chance. He might be able to override the field.",
+        "SISKO: You're sure we can trust him?",
+        "O'BRIEN: I don't see we have any choice.",
+        "O'BRIEN: It's been sealed.",
+        "O'BRIEN: It's completely locked down. Someone's activated a level five security protocol.",
+        "SISKO: Odo!",
+        "KIRA: Relax, Commander. He'll be here any minute."
+      ]
+    }
+  ]
+}

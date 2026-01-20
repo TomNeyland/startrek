@@ -1,0 +1,60 @@
+{
+  "episode_num": "707",
+  "episode_title": "Body and Soul",
+  "moments": [
+    {
+      "lines": [
+        "Target their weapons array and fire."
+      ],
+      "context": "Bridge confrontation during the Lokirrim encounter when the Voyager is under attack from a photonic disruptor directed at holodeck two; Janeway orders to fire to counter the threat.",
+      "target": "Lokirrim weaponry systems / Lokirrim ship",
+      "reason": "To neutralize the photonic disrupter and defend Voyager and its crew.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "The other alternative is, we destroy your ship."
+      ],
+      "context": "Bridge negotiation with Lokirrim Captain after Voyager proposes escort through Lokirrim territory; Janeway asserts dominance and uses the threat of destruction to secure cooperation.",
+      "target": "Lokirrim ship",
+      "reason": "To coerce compliance and secure Voyager's safe passage.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Sometimes diplomacy requires a little sabre rattling. Begin long range scans."
+      ],
+      "context": "Bridge encounter with Lokirrim where Janeway signals willingness to escalate if diplomacy fails.",
+      "target": "Lokirrim Captain / Lokirrim vessel",
+      "reason": "To intimidate the Lokirrim and show readiness to use force if needed.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "We don't want a fight. Return my people and we'll be on our way."
+      ],
+      "context": "Bridge negotiation during the Lokirrim capture, demanding the return of Voyager personnel.",
+      "target": "Lokirrim Captain",
+      "reason": "To retrieve her crew and avoid confrontation while leaving the option of force open.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "You're not in a position to be making demands."
+      ],
+      "context": "Bridge exchange in which Janeway asserts Voyager's authority after the Lokirrim press their demands.",
+      "target": "Lokirrim Captain",
+      "reason": "To deter aggression and assert Starfleet authority.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "We don't want to disable your ship, but we will if we have to."
+      ],
+      "context": "Bridge negotiation with Lokirrim, signaling willingness to take action if demands aren't met.",
+      "target": "Lokirrim Captain",
+      "reason": "To deter interference and secure safe passage for Voyager and crew.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "701",
+  "episode_title": "Imperfection",
+  "moments": [
+    {
+      "lines": [
+        "A cortical node. We need it to save one of my crew.",
+        "Put down your weapons and I'll consider not activating this laser scalpel."
+      ],
+      "context": "On the salvage vessel in the Borg debris field, Janeway confronts a salvage alien to obtain a cortical node needed to save Seven of Nine. She grabs the alien by the throat and holds a laser scalpel to his head, issuing a threat to force cooperation.",
+      "target": "Salvage alien",
+      "reason": "To obtain a cortical node to save Seven of Nine.",
+      "violence_type": "physical"
+    }
+  ]
+}

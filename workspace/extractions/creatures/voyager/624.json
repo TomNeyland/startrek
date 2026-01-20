@@ -1,0 +1,43 @@
+{
+  "episode_num": "624",
+  "episode_title": "The Haunting of Deck Twelve",
+  "creatures": [
+    {
+      "name": "vampire bat",
+      "creature_type": "animal",
+      "context": "In the nebula imagery, Paris suggests the image resembles something alive while Seven and the crew observe the clouds. Kim then identifies a bat-like shape.",
+      "description": "An Earth mammal; referenced as a bat with wings and ears in the cloud imagery. No actual bat is observed.",
+      "lines": [
+        "PARIS: There's a creepy image. Reminds me of something out of Edgar Allan Poe.",
+        "KIM: Looks like a vampire bat. You can make out the wings, even the ears. What do you see, Tuvok?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "electromagnetic lifeform",
+      "creature_type": "other",
+      "context": "A mysterious stowaway aboard Voyager is introduced and later described as an electromagnetic lifeform that infiltrates the ship’s environment and systems.",
+      "description": "A non-corporeal, intelligent lifeform capable of using environmental controls to sustain itself and infiltrate ship systems; interacts with the ship by moving between systems and causing EM effects.",
+      "lines": [
+        "ICHEB: It was obviously a space-dwelling lifeform.",
+        "NEELIX: What none of us knew was that a mysterious stowaway had come aboard Voyager.",
+        "TORRES: Captain. Bad news. The lifeform's infiltrated the main computer matrix.",
+        "JANEWAY: This lifeform, whatever it is, has already injured at least eleven crewmen.",
+        "JANEWAY: I'm not so sure. The lifeform's been moving from system to system. If it's intelligent, it may be learning how to use those systems in some rudimentary way. Are you attempting to communicate?",
+        "ICHEB: Haven't you learned anything about letting your imagination get the best of you?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ogre",
+      "creature_type": "mythological",
+      "context": "Neelix discusses fairy tales with the crew, noting that ogres are among frightening creatures in stories.",
+      "description": "Mythological humanoid monster from fairy tales; used as an example of frightening beings from stories.",
+      "lines": [
+        "NEELIX: Certainly not. Some of those fairy tales can be frightening.",
+        "Ogres and child eating monsters. Speaking of which, is everything okay?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "episode_num": "46",
+  "episode_title": "The Gamesters Of Triskelion",
+  "creatures": [
+    {
+      "name": "goose",
+      "creature_type": "animal",
+      "context": "The term wild goose chase is used in dialogue to dismiss pursuing a lead about their disappearance. Spock refers to the idea of following such a lead as a wild goose chase, and McCoy later echoes the sentiment in a direct line.",
+      "description": "A wild goose (goose, a waterfowl) is used metaphorically to describe chasing a misleading or fruitless lead.",
+      "lines": [
+        "MCCOY: You're going to leave here without them and run off on some wild goose chase halfway across the galaxy just because you found a discrepancy in a hydrogen cloud?",
+        "SPOCK: Doctor, I am chasing the Captain, Lieutenant Uhura, and Ensign Chekov, not some wild aquatic fowl."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "lion",
+      "creature_type": "animal",
+      "context": "Spock uses the phrase \"lion's den\" to warn about the danger of venturing into a risky situation, implying a predator's lair as a metaphor for danger.",
+      "description": "A lion is a large predatory cat; referenced as a metaphorical danger to be faced if proceeding with their mission.",
+      "lines": [
+        "MCCOY: Well, Mister Spock, if you're going into the lion's den, you'll need a medical officer."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "episode_num": "153",
+  "episode_title": "The Next Generation Transcripts -The Bonding",
+  "moments": [
+    {
+      "description": "After an away-team member dies under his command, Worf shuts down emotionally with Troi, insisting a leader must be alone and refusing to talk through anger/guilt—modeling emotional repression and isolation as the \"right\" response to trauma.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Troi checks on Worf after the mission; she senses anger and tries to get him to process it, but he stonewalls and idealizes solitary leadership.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Belief that \"a leader must stand alone\" (invoking Klingon/warrior stoicism and Picard as example).",
+      "lines": [
+        "TROI: \"I'm more interested in how you feel about what happened. I sense great anger.\"",
+        "WORF: \"I cannot seek revenge... Her death was senseless.\"",
+        "TROI: \"If you can't learn to release the anger and the guilt, to talk about it\"",
+        "WORF: \"A leader must stand alone. As Captain Picard does.\"",
+        "TROI: \"Captain Picard talks to me.\""
+      ]
+    },
+    {
+      "description": "Worf pushes to perform a Klingon bonding ritual (R'uustai) with a recently orphaned human child, framing it as his \"right\" and assuming shared orphanhood means the boy will understand—prioritizing Klingon tradition over the child's immediate emotional readiness and cultural needs.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "In Troi's office, Worf asks to bond with Jeremy very soon after the mother's death; Troi warns Jeremy isn't Klingon and isn't ready.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon custom/entitlement and identification with the boy's orphan status; desire to \"honour\" the dead.",
+      "lines": [
+        "WORF: \"Then may I seek your counsel about my plan to make the R'uustai with the boy.\"",
+        "WORF: \"It is my right.\"",
+        "TROI: \"It's very generous, Worf, but he's not a Klingon child. He has different sensibilities.\"",
+        "WORF: \"He is an orphan. I am an orphan. He will understand.\"",
+        "WORF: \"I only wish to honour his mother.\""
+      ]
+    },
+    {
+      "description": "In his first direct conversation with Jeremy, Worf immediately reframes the death through a Klingon warrior lens—\"every Klingon hopes to die in the line of duty\" and \"we do not grieve\"—pressuring the child toward stoicism/celebration rather than meeting him where he is emotionally.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Worf visits Jeremy in his quarters shortly after the death notification and introduces Klingon attitudes toward death and duty.",
+      "alexander_reaction": "Jeremy tries to present composure/acceptance (\"I understand\"), but is still in a numbed state; no outward pushback yet.",
+      "worf_justification": "Klingon tradition about honorable death and celebrating the spirit; making meaning through duty.",
+      "lines": [
+        "WORF: \"Did they also teach you that every Klingon hopes to die in the line of duty as your mother did?\"",
+        "WORF: \"In my tradition, we do not grieve the loss of the body. We celebrate the releasing of the spirit.\"",
+        "JEREMY: \"I understand death. They teach us all about it.\"",
+        "WORF: \"...we must bring meaning to your mother's death. Perhaps we can do it together.\""
+      ]
+    }
+  ]
+}

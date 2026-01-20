@@ -1,0 +1,58 @@
+{
+  "episode_num": "227",
+  "episode_title": "Time's Arrow part two",
+  "creatures": [
+    {
+      "name": "ophidian",
+      "creature_type": "animal",
+      "context": "Mentioned as the creature the aliens were carrying, later associated with the energy-focused devices the aliens use.",
+      "description": "A snake-like creature; described as being carried by the aliens and later involved in the energy-distribution mechanism.",
+      "lines": [
+        "RIKER: We have the ophidian.",
+        "LAFORGE: The ophidian the aliens were carrying."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "werewolf",
+      "creature_type": "mythological",
+      "context": "Clemens blurts out 'A werewolf!' when Worf enters, as a humorous in-world reference to a mythic creature.",
+      "description": "A mythological shapeshifter from folklore.",
+      "lines": [
+        "CLEMENS: A werewolf!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Titania",
+      "creature_type": "mythological",
+      "context": "Shakespearean allusion during a scene where the Enterprise crew recites lines from A Midsummer Night's Dream; Titania is named as a character.",
+      "description": "Queen of the fairies in Shakespeare's A Midsummer Night's Dream.",
+      "lines": [
+        "RIKER: Ill met by moonlight, proud Titania.",
+        "PICARD: Ladies and gentlemen, I think we have found our Titania. Don't you agree?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Oberon",
+      "creature_type": "mythological",
+      "context": "Shakespearean exchange; Oberon is referenced as part of the fairy world in the dialogue.",
+      "description": "King of the fairies in Shakespeare's A Midsummer Night's Dream.",
+      "lines": [
+        "CARMICHAEL: What, jealous Oberon. Fairies skip hence. I have foresworn his bed and company."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Fairies",
+      "creature_type": "mythological",
+      "context": "Mentioned explicitly in a line about Oberon; part of the same Shakespearean reference to the fairy world.",
+      "description": "Groups of mythological fairy beings referenced in the scene.",
+      "lines": [
+        "CARMICHAEL: What, jealous Oberon. Fairies skip hence. I have foresworn his bed and company."
+      ],
+      "is_simile": false
+    }
+  ]
+}

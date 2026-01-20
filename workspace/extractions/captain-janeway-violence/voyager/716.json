@@ -1,0 +1,42 @@
+{
+  "episode_num": "716",
+  "episode_title": "Q2",
+  "moments": [
+    {
+      "lines": [
+        "Don't bother. I trapped your crew in a temporal loop. They keep experiencing the last thirty seconds over and over."
+      ],
+      "context": "Janeway exposes that she has trapped the Q Continuum's crew in a time loop to coerce cooperation and deter further interference.",
+      "target": "Q Continuum crew / Q",
+      "reason": "To assert Voyager's authority and prevent further meddling by the Continuum.",
+      "violence_type": "implied_threat"
+    },
+    {
+      "lines": [
+        "Reroute power to aft shields and return fire."
+      ],
+      "context": "Voyager is under Borg attack on the bridge during a confrontation involving Junior/Q; Janeway orders a defense.",
+      "target": "Borg vessel(s)",
+      "reason": "Self-defense and to repel the Borg threat.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "What you no longer have, Q, is unlimited control of space and time. Which means I give the orders around here. Do I make myself clear? Your quarters."
+      ],
+      "context": "Corridor confrontation where Janeway reasserts command over the ship and orders Q to retreat to his quarters.",
+      "target": "Q (the Continuum’s representative, Junior’s father)",
+      "reason": "To reestablish authority and curtail Q’s interference.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "But step out of line again and I'm through with you. Understood?"
+      ],
+      "context": "Ready Room encounter with Junior where Janeway warns of consequences for further misbehavior.",
+      "target": "Junior (the young Q)",
+      "reason": "To enforce discipline and ensure progress.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

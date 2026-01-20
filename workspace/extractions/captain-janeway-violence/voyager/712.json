@@ -1,0 +1,33 @@
+{
+  "episode_num": "712",
+  "episode_title": "Prophecy",
+  "moments": [
+    {
+      "lines": [
+        "Fire phasers."
+      ],
+      "context": "Voyager, under attack by a Klingon cruiser whose cloak has failed, goes on the offensive as Tuvok locates the ship and Janeway orders weapons fire.",
+      "target": "Klingon cruiser commanded by Kohlar",
+      "reason": "To counter the aggressive Klingon ship and protect Voyager after their disruptor blast and cloak failure.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Not without your assurance that you won't fire on my ship again."
+      ],
+      "context": "Kohlar demands continued contact amid the standoff; Janeway constrains dialogue until Kohlar pledges not to fire on Voyager again.",
+      "target": "Klingon cruiser commanded by Kohlar",
+      "reason": "To prevent further aggression and de-escalate the confrontation by requiring a guarantee of non-aggression.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Gentlemen, I'm afraid Lieutenant Paris had no authority to accept this challenge. There will be no death matches aboard my ship."
+      ],
+      "context": "In the arena aboard Voyager, Paris is about to fight T'Greth; Janeway intervenes to stop the death-match scenario and assert Voyager's rules.",
+      "target": "Kohlar and T'Greth (Klingon participants in the challenge)",
+      "reason": "To protect crew and uphold Voyager's policy against killing on board; prevent casualties.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

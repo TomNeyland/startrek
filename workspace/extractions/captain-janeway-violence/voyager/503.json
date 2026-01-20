@@ -1,0 +1,18 @@
+{
+  "episode_num": "503",
+  "episode_title": "Extreme Risk",
+  "moments": [
+    {
+      "lines": [
+        "Starship Voyager to the Malon vessel. That probe belongs to us. Release it immediately.",
+        "Tom, how fast can you get us there?",
+        "They'll be long gone.",
+        "Do it."
+      ],
+      "context": "Bridge scene where Voyager confronts the Malon freighter that has locked onto their probe. Janeway orders the use of a weaponized tactic to disrupt the Malon tractor beam by emitting a polaron burst.",
+      "target": "Malon freighter (ship)",
+      "reason": "To prevent the Malon from seizing the probe and retrieve it",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "episode_num": "405",
+  "episode_title": "Babel",
+  "creatures": [
+    {
+      "name": "aphasia virus",
+      "creature_type": "microorganism",
+      "context": "Aphasia virus is the central plot device; it spreads across DS9 through replicated food and is tied to sabotage; later traced to Dekon Elig and Surmak Ren.",
+      "description": "A synthetic, airborne aphasia virus with a nucleotide sequence that's too perfect; an adaptive synaptic inhibitor embedded in replicated food; mutated into an airborne variety; linked to Bajoran underground and Cardassian sabotage; antidote developed by Surmak Ren.",
+      "lines": [
+        "Station log, stardate 46423.7. Nearly sixty percent of DS Nine's population has now contracted the aphasia virus. We've initiated standard quarantine procedures, and are advising all incoming ships to maintain their distance from the station until further notice.",
+        "BASHIR: The virus is synthetic, Commander. Its nucleotide sequence is too perfect. It's clearly not natural.",
+        "BASHIR: This virus is highly adaptable. Its incubation period seems to vary within each individual.",
+        "BASHIR: The virus mutated into an airborne variety.",
+        "KIRA: I found it inside the replicator's pattern generator.",
+        "KIRA: According to Bashir, it introduced an anomalous programming sequence into the materialisation subroutine. In effect, it built the virus directly into the replicated food at a molecular level.",
+        "GALIS [on monitor]: Eighteen years ago. Sounds like something Dekon Elig might have thought up.",
+        "GALIS: The last I heard he was in a Cardassian prison.",
+        "KIRA: How can I find him?",
+        "GALIS: The Velos Seven Internment Camp.",
+        "KIRA: And you have no idea where he is now? Think, Galis. This is important.",
+        "GALIS: I'm sorry, Kira, but it was all so long ago.",
+        "BASHIR: The Bajorans, sir. I believe it must have been a terrorist plot to sabotage the Cardassians while they were here.",
+        "BASHIR: Well that's what I thought at first, but I've studied Cardassian genetic engineering. They always build distinctive monoclonial links into their DNA. This virus has none of those features.",
+        "SURMAK: Virus protein sheath. Nucleotide sequence. Yes, that's right. It's an adaptive, synaptic inhibitor. Dekon was brilliant, no doubt of that. I think we've found your antidote, Major.",
+        "KIRA: Meaning I've been infected with your virus, Doctor. So now you're infected too.",
+        "SURMAK [on monitor]: Virus protein sheath. Nucleotide sequence. Yes, that's right. It's an adaptive, synaptic inhibitor. Dekon was brilliant, no doubt of that. I think we've found your antidote, Major.",
+        "SISKO: With the help of Doctor Bashir's notes, Doctor Surmak was able to find an antidote for the aphasia virus.",
+        "Station log, stardate 46425.8. With the help of Doctor Bashir's notes, Doctor Surmak was able to find an antidote for the aphasia virus. We are continuing to administer it throughout the station, and things are slowly returning to normal."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "larks",
+      "creature_type": "animal",
+      "context": "O'Brien's aphasia-distorted speech includes references to birds; 'larks' appears in his garbled utterance.",
+      "description": "Plural of lark; used in gibberish speech during aphasia episode.",
+      "lines": [
+        "O'BRIEN: Major, larks true pepper."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "birds",
+      "creature_type": "animal",
+      "context": "In the same distorted speech, O'Brien says 'Let birds go further loose maybe.' referring to birds in a garbled manner.",
+      "description": "General reference to birds; appears as garbled aphasic speech.",
+      "lines": [
+        "O'BRIEN: Let birds go further loose maybe. Shout easy play."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Jaheel mutters 'Dog fellow distance' in a garbled speech while discussing the quarantine/escape situation.",
+      "description": "Dog mentioned in a garbled aphasic line.",
+      "lines": [
+        "JAHEEL: Dog fellow distance."
+      ],
+      "is_simile": false
+    }
+  ]
+}

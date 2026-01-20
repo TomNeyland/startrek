@@ -1,0 +1,27 @@
+{
+  "episode_num": "136",
+  "episode_title": "The Dauphin",
+  "creatures": [
+    {
+      "name": "allasomorph",
+      "creature_type": "monster",
+      "context": "Referenced in dialogue as a shapeshifting alien life form; Anya is later revealed to be such a creature.",
+      "description": "Shapeshifting alien life form capable of altering its molecular structure to assume other life forms.",
+      "lines": [
+        "PULASKI: There is mention in the galactic zoological catalogue of a species called allasomorph, which is supposed to possess the power to alter their molecular structure into other life forms.",
+        "PICARD: The woman, Anya, is not what she appears to be. She is an allasomorph."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "prion",
+      "creature_type": "microorganism",
+      "context": "Anya notes that the defocused area could lead to excess prion production, implying a potential biohazard.",
+      "description": "A microorganism (prion) associated with misfolded proteins; production in excess could be hazardous.",
+      "lines": [
+        "ANYA: It could also lead to excess prion production."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "435",
+  "episode_title": "Paradise",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "The crew beam down into a sylvan forest where the environment is described and punctuated by birdsong, establishing a natural, peaceful setting.",
+      "description": "A generic bird species is referenced as part of the forest ambiance.",
+      "lines": [
+        "They beam down into a sylvan land, with birdsong,"
+      ],
+      "is_simile": false
+    }
+  ]
+}

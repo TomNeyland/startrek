@@ -1,0 +1,46 @@
+{
+  "episode_num": "443",
+  "episode_title": "Crossover",
+  "creatures": [
+    {
+      "name": "Drathan puppy lig",
+      "creature_type": "animal",
+      "context": "Used in a simile by Garak to describe the Intendant's affection for him; he says, 'She's taken you into her heart like a Drathan puppy lig left on her doorstep.'",
+      "description": "A Drathan puppy (alien animal).",
+      "lines": [
+        "She's taken you into her heart like a Drathan puppy lig left on her doorstep."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Ferengi toad",
+      "creature_type": "animal",
+      "context": "Kira comments on Quark by describing him as a 'Ferengi toad' in a simile about his character.",
+      "description": "Toad; amphibious Earth animal, used as metaphor.",
+      "lines": [
+        "the only one on this station I have met who seemed to give a damn was a Ferengi toad named Quark."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "shape-shifter",
+      "creature_type": "monster",
+      "context": "Telok mentions that the new Terran killed the shape-shifter during the escape sequence.",
+      "description": "A shapeshifting alien life form; killed during the incident.",
+      "lines": [
+        "TELOK: Intendant. The new Terran killed the shape-shifter and O'Brien tried to help him escape."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Terran pig",
+      "creature_type": "animal",
+      "context": "Telok insults a Terran by calling him 'pig' during a confrontation.",
+      "description": "Pig; Earth farm animal used as insult.",
+      "lines": [
+        "TELOK: Clumsy fool. (knock the human down) Stupid Terran pig!"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "episode_num": "199",
+  "episode_title": "In Theory",
+  "moments": [
+    {
+      "description": "Worf advises Data about pursuing a relationship in overtly aggressive, conquest-oriented Klingon terms, framing romance as something to 'conquer' rather than mutual consent and emotional responsibility. He also adds a thinly veiled threat of retaliation if Jenna is 'mistreated,' modeling intimidation as appropriate interpersonal conduct.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Data is seeking advice from senior officers about how to proceed with Lieutenant D'Sora. On the Bridge, Worf offers a Klingon perspective on relationships and warns Data about consequences.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon cultural norms (relationships as conquest) and protective duty as her superior officer ('under my command').",
+      "lines": [
+        "WORF: Klingons do not pursue relationships. They conquer that which they desire.",
+        "WORF: However, Lieutenant D'Sora serves under my command. If she were mistreated, I would be very displeased, sir."
+      ]
+    }
+  ]
+}

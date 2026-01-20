@@ -1,0 +1,27 @@
+{
+  "episode_num": "404",
+  "episode_title": "Past Prologue",
+  "creatures": [
+    {
+      "name": "Joranian ostrich",
+      "creature_type": "animal",
+      "context": "Odo uses the Joranian ostrich as a metaphor during a discussion about honesty and not betraying oneself.",
+      "description": "A Joranian ostrich, an ostrich-like bird that hides its head underwater.",
+      "lines": [
+        "ODO: The Joranian ostrich hides by sticking its head under water. Sometimes even until it drowns."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Rodent",
+      "creature_type": "animal",
+      "context": "A rodent is seen scurrying in the cargo bay; it is later revealed to be a shapeshifted Odo.",
+      "description": "A small rodent observed in the cargo bay; later shown to transform into Odo.",
+      "lines": [
+        "(A rodent runs over a crate)",
+        "(The rodent turns into Odo)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

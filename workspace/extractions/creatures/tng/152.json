@@ -1,0 +1,16 @@
+{
+  "episode_num": "152",
+  "episode_title": "Who Watches The",
+  "creatures": [
+    {
+      "name": "hornbuck",
+      "creature_type": "animal",
+      "context": "Hali describes Mintakan hunting and following a hornbuck into a cave, establishing it as an animal encountered by the Mintakans.",
+      "description": "An animal mentioned as part of a hunting scene; no further description provided.",
+      "lines": [
+        "HALI: Riga and I were hunting on the third ridge. We followed a hornbuck into a cave."
+      ],
+      "is_simile": false
+    }
+  ]
+}

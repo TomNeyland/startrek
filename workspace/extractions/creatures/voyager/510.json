@@ -1,0 +1,20 @@
+{
+  "episode_num": "510",
+  "episode_title": "Counterpoint",
+  "creatures": [
+    {
+      "name": "Ogre of Fire's Castle",
+      "creature_type": "mythological",
+      "context": "Neelix tells a fairy tale to the children in the Mess Hall; the Ogre is part of that tale.",
+      "description": "A fearsome mythical monster whose castle hovers over a forest and can burn the forest down; described as turning day into night.",
+      "lines": [
+        "NEELIX: The Ogre of Fire's Castle hovered over the forest like a great black",
+        "spaceship, turning day into night. Flotter and Trevis knew they had to",
+        "find a way to keep the Ogre from burning the forest down, but his",
+        "castle, it was higher than the tallest tree. It seemed hopeless, until",
+        "they discovered"
+      ],
+      "is_simile": true
+    }
+  ]
+}

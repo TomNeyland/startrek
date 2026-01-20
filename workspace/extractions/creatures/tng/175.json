@@ -1,0 +1,18 @@
+{
+  "episode_num": "175",
+  "episode_title": "The Best of Both",
+  "creatures": [
+    {
+      "name": "nanites",
+      "creature_type": "microorganism",
+      "context": "In discussions about fighting the Borg, Crusher and Data propose using nanotechnology to introduce nanites into the Borg; later Troi mentions nanites as a potential threat to the Federation.",
+      "description": "Robots small enough to enter living cells; a destructive breed of nanites is proposed as a weapon against the Borg.",
+      "lines": [
+        "CRUSHER: With our recent experience in nanotechnology, we might be able to introduce a destructive breed of nanites into the Borg.",
+        "DATA: Robots small enough to enter living cells.",
+        "TROI: In two or three weeks, nanites may be all that's left of the Federation."
+      ],
+      "is_simile": false
+    }
+  ]
+}

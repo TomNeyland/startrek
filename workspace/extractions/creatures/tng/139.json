@@ -1,0 +1,16 @@
+{
+  "episode_num": "139",
+  "episode_title": "Time Squared",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "During a combat scene, Picard is zapped and thrown against a bulkhead. Riker uses a simile to describe the force, saying it is like a rag in a dog's mouth.",
+      "description": "Referenced in a simile; no explicit description of a dog is provided.",
+      "lines": [
+        "RIKER: Like a rag in a dog's mouth."
+      ],
+      "is_simile": true
+    }
+  ]
+}

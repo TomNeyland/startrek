@@ -1,0 +1,28 @@
+{
+  "episode_num": "413",
+  "episode_title": "Battle Lines",
+  "creatures": [
+    {
+      "name": "microbes",
+      "creature_type": "microorganism",
+      "context": "Bashir explains on the moon that microbes restored bodies after death and render the revived host permanently dependent on them for cellular functions; the designers made them environment-specific.",
+      "description": "Microbes that can restore a body after death and, if removed from their ecosystem, stop functioning; they create a permanent dependence in the host and are tailored to their environment.",
+      "lines": [
+        "The analysis is very clear. Once the microbes have restored a body after death, that body becomes permanently dependent on them for all cellular functions.",
+        "Permanently?",
+        "It gets worse. The designers made them environment specific. If the microbes are removed from this ecosystem, they'll stop functioning."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Vayan horn flies",
+      "creature_type": "animal",
+      "context": "O'Brien uses them in a simile to describe how the defense satellites might swarm like flies if one is shot down.",
+      "description": "A species of horn fly referenced in a simile; used to convey a swarm response; no other details provided.",
+      "lines": [
+        "O'BRIEN: Maybe, but you'd think they'd build a defence network with that in mind. You shoot one, the rest might swarm up like Vayan horn flies. We need to go for something simpler. all I need is about a fifteen percent increase in the opening in the net. Rio Grande to Sisko."
+      ],
+      "is_simile": true
+    }
+  ]
+}

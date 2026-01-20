@@ -1,0 +1,26 @@
+{
+  "episode_num": "320",
+  "episode_title": "Worst Case Scenario",
+  "creatures": [
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "During a briefing about the anonymous holonovel, Captain Janeway uses the idiom 'the cat's out of the bag' to indicate that information about the anonymous author has been uncovered.",
+      "description": "A reference to the domestic cat used in an idiomatic expression; no actual cat is present.",
+      "lines": [
+        "JANEWAY: I understand that the author of this little opus has chosen to remain anonymous. Perhaps because of the controversial nature of the story, which depicts Commander Chakotay as the leader of a Maquis mutiny. Well, now that the cat's out of the bag, I want each of you to talk to your staff and find out who our anonymous author is."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "rodents",
+      "creature_type": "animal",
+      "context": "In the holographic mutiny sequence, Seska refers to two crew members as rodents, implying they are traitors.",
+      "description": "A metaphorical use of 'rodents' to describe two people who betrayed the group.",
+      "lines": [
+        "HOLO-SESKA: These two rodents betrayed us. They deserve to die."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "episode_num": "409",
+  "episode_title": "Concerning Flight",
+  "creatures": [
+    {
+      "name": "pigeon",
+      "creature_type": "animal",
+      "context": "Da Vinci remarks on the cooing of pigeons in the streets of Florence.",
+      "description": "Pigeons; the cooing sound referenced in conversation.",
+      "lines": [
+        "DA VINCI: The cooing of pigeons and the babbling of fools."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sparrow",
+      "creature_type": "animal",
+      "context": "Leonardo contemplates what world he would have if he were a sparrow; followed by a line about sparrow mind size as a simile.",
+      "description": "A small bird used in a hypothetical to discuss intellect.",
+      "lines": [
+        "If you were a different kind of animal. If you were a small bird, a sparrow. What would your world be like?",
+        "As a sparrow your mind would be too small? Even with the best of teachers?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "dragon",
+      "creature_type": "mythological",
+      "context": "Da Vinci has drawn a dragon with a Vulcan ear on its rump.",
+      "description": "A dragon drawn by Da Vinci; Vulcan ear on its rump.",
+      "lines": [
+        "da Vinci has drawn a curious dragon with a Vulcan ear on its rump."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "phoenix",
+      "creature_type": "mythological",
+      "context": "Da Vinci references resurrecting his Great Bird and compares it to the Phoenix of legend.",
+      "description": "Phoenix of legend used as a metaphor for his Great Bird.",
+      "lines": [
+        "I have even resurrected my Great Bird, like the Phoenix of legend."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "Da Vinci describes what a sparrow would hunt for food.",
+      "description": "Insects, as prey for a sparrow.",
+      "lines": [
+        "DA VINCI: I should hunt insects for food,",
+        "straw for my nest, and in the springtime I should sing for a companion."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Janeway and Da Vinci reference birds in a simile about flight.",
+      "description": "General reference to birds as a group in simile with flight.",
+      "lines": [
+        "DA VINCI: Like the birds!",
+        "JANEWAY: Like the birds!"
+      ],
+      "is_simile": true
+    }
+  ]
+}

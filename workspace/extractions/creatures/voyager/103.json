@@ -1,0 +1,29 @@
+{
+  "episode_num": "103",
+  "episode_title": "Time and Again",
+  "creatures": [
+    {
+      "name": "demon",
+      "creature_type": "mythological",
+      "context": "Latika describes seeing demons; later Paris claims being demons, while a guard denies their existence.",
+      "description": "Mythological beings; Latika describes beings that appeared from thin air and the crew discuss demon-like beings.",
+      "lines": [
+        "LATIKA: I saw them. They appeared out of thin air! They're some kind of demons. I saw them with my own eyes.",
+        "GUARD: Shh. Now, calm down. You've been reading too many of those Dark Storm tales, young fellow. There's no such thing as demons.",
+        "PARIS: We ate him, because we are demons and we eat children and I haven't had my supper yet."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Drakian forest dwellers",
+      "creature_type": "other",
+      "context": "Kes mentions telepathic visions and Neelix adds that Drakian forest dwellers are a tribe with paranormal abilities; used to illustrate telepathy and presence.",
+      "description": "An alien life form described as a tribe with paranormal abilities; capable of walking into an empty room.",
+      "lines": [
+        "KES: Telepathy is a message, words, a voice. What you're describing, why, its almost like the visions of Drakian forest dwellers.",
+        "NEELIX: A tribe with para-normal abilities. They can walk into an empty room"
+      ],
+      "is_simile": true
+    }
+  ]
+}

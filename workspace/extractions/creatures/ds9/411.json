@@ -1,0 +1,26 @@
+{
+  "episode_num": "411",
+  "episode_title": "The Nagus",
+  "creatures": [
+    {
+      "name": "tube grubs",
+      "creature_type": "animal",
+      "context": "In Quark's quarters, Zek comments on the food and notes that the tube grubs are chilled to perfection.",
+      "description": "Tube grubs served as food; described as chilled to perfection.",
+      "lines": [
+        "ZEK: Are you sure? (The alien nods, and Zek tucks in.) My compliments, Quark. These tube grubs are chilled to perfection."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tympanic membrane infection",
+      "creature_type": "microorganism",
+      "context": "During the infirmary discussion about Zek's death, Krax mentions the cause as a tympanic membrane infection.",
+      "description": "Massive infection of the tympanic membrane; described as a chronic condition.",
+      "lines": [
+        "KRAX: There was nothing suspicious about my father's death. It was caused by a massive infection of the tympanic membrane. A chronic condition."
+      ],
+      "is_simile": false
+    }
+  ]
+}

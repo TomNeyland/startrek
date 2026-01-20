@@ -1,0 +1,42 @@
+{
+  "episode_num": "112",
+  "episode_title": "Cathexis",
+  "creatures": [
+    {
+      "name": "Coyote",
+      "creature_type": "mythological",
+      "context": "In Sickbay, the EMH discusses Chakotay's medicine wheel and references the Coyote Stone as part of his tribe's ritual beliefs.",
+      "description": "A mythological animal central to Chakotay's cultural medicine wheel; the Coyote Stone is a talisman linked to guiding Chakotay's soul.",
+      "lines": [
+        "You've placed the Coyote Stone at the crossroads of the fifth and sixth realms, which would divert Commander Chakotay's soul, that is his consciousness, into the Mountains of the Antelope Women. According to his tradition, an extremely attractive locale."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Antelope Women",
+      "creature_type": "mythological",
+      "context": "The Mountains of the Antelope Women are invoked as part of Chakotay's tradition when discussing the Coyote Stone.",
+      "description": "Mythological beings associated with the antelope; mentioned as a locale in Chakotay's tradition.",
+      "lines": [
+        "You've placed the Coyote Stone at the crossroads of the fifth and sixth realms, which would divert Commander Chakotay's soul, that is his consciousness, into the Mountains of the Antelope Women. According to his tradition, an extremely attractive locale."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Komar",
+      "creature_type": "monster",
+      "context": "The ship is attacked by an unknown alien presence that can possess crew members; the Komar are later identified as the energy beings responsible.",
+      "description": "Noncorporeal energy beings capable of possessing crew members; later identified as the Komar.",
+      "lines": [
+        "TUVOK: We are the Komar. This is our domain.",
+        "KIM: Captain, we're being bombarded by the energy beings.",
+        "PARIS: The magneton scan identified the entity before it left the ship. It was a trianic-based energy being.",
+        "JANEWAY: Those beings out there, are they your people?",
+        "KIM: The energy beings are heading this way.",
+        "DURST: The thing is watching from above.",
+        "EMH: One possible explanation, and the only one I can think of at the moment, is that an unknown alien entity momentarily took control of their minds."
+      ],
+      "is_simile": false
+    }
+  ]
+}

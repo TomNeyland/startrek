@@ -1,0 +1,71 @@
+{
+  "episode_num": "537",
+  "episode_title": "One Little Ship",
+  "moments": [
+    {
+      "description": "O'Brien is involuntarily miniaturized during the subspace anomaly mission and fears the change may be permanent when they discover they failed to re-enlarge after exiting the anomaly (reduced to roughly one centimetre).",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "Aboard the runabout Rubicon while passing through the accretion disc; after losing contact with the Defiant and realizing the Defiant is now a massive 'wall' to them, they diagnose that they exited the anomaly on a different trajectory and the reversal failed.",
+      "inflicted_by": "Subspace anomaly/miniaturisation field mechanics; mission circumstances",
+      "obrien_reaction": "Anxious, sarcastic coping, then alarmed and angry at the prospect of being permanently tiny; demands a plan to fix it.",
+      "lines": [
+        "O'BRIEN: Now you're certain we'll return to normal size once we clear the anomaly?",
+        "O'BRIEN: No, I'm fine. I'm just not in love with the idea of being small.",
+        "O'BRIEN: What the hell is that?",
+        "O'BRIEN: I thought you said we'd return to our normal size once we left the anomaly.",
+        "O'BRIEN: Are you telling me that I'm going to be this bloody tall for the rest of my life?"
+      ]
+    },
+    {
+      "description": "O'Brien and the others face imminent death when the Defiant’s impulse prestart sequence superheats the plasma conduit they are flying through; O'Brien states plainly they will be vaporised if he can’t find an exit, and they barely escape by ramming an inspection hatch as plasma flames chase them.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Miniaturized Rubicon is inside Defiant’s internal conduits while the captured Defiant is being brought back online by Jem'Hadar; the conduit begins heating and then fills with superheated plasma.",
+      "inflicted_by": "Defiant systems activation under Jem'Hadar control (impulse prestart)",
+      "obrien_reaction": "Immediate crisis-mode leadership; gives rapid navigation orders; bluntly communicates the stakes; survives by forcing an emergency exit.",
+      "lines": [
+        "O'BRIEN: Uh oh.",
+        "O'BRIEN: The magnetic plasma guides are heating up.",
+        "O'BRIEN: If I can't find another way out of here, we'll be vaporised. Is that clear?",
+        "O'BRIEN: There's a distribution manifold coming up. Take the left conduit, then make a quick right into the relays."
+      ]
+    },
+    {
+      "description": "O'Brien volunteers for an extremely dangerous EVA-like task inside the Defiant’s bridge circuitry: he must leave the runabout and traverse live optronic circuitry at one-centimetre scale with only a temporary 'bubble' of air. He’s at risk of suffocation and electrocution, becomes disoriented/hypoxic, and is shown gasping for air while rushing to complete the rewiring before passing out.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "Rubicon sneaks onto the captured Defiant’s bridge; to bypass encryption lockouts, O'Brien and Bashir beam into a circuit housing with limited breathable air to manually reroute encryption subprocessors and transfer command functions to Engineering.",
+      "inflicted_by": "Miniaturization side-effects (unbreathable atmosphere at their scale), live electrical systems, time pressure while Defiant is under Jem'Hadar control",
+      "obrien_reaction": "Reluctant but determined; openly fearful of how easily he could be killed; becomes stressed and disoriented, then forces focus and finishes the job under hypoxic distress.",
+      "lines": [
+        "O'BRIEN: But I'd have to leave the ship to do it. And I have to say I'm not fond of the idea. I can think of about a thousand ways a one centimetre man could get fried walking around inside a circuit housing.",
+        "BASHIR: The oxygen molecules outside are almost two thousand times larger than anything your haemoglobin could assimilate. You'd suffocate.",
+        "O'BRIEN: Well, that takes care of that idea.",
+        "BASHIR: The air would be thin, but you'd be able to breathe for about twenty minutes.",
+        "BASHIR: You'd pass out.",
+        "O'BRIEN: We'd pass out. You're coming with me.",
+        "O'BRIEN: That chip behind you is carrying twenty microamps of electric current...",
+        "BASHIR: But it's enough to fry every synapse in my tiny body.",
+        "O'BRIEN: Yes, we're lost! I can draw these circuits in my sleep. I've just never seen them from this perspective.",
+        "(O'Brien uses his phaser to spot weld it in place.)",
+        "O'BRIEN: (gasps) Rubicon. Mission complete."
+      ]
+    },
+    {
+      "description": "After the mission, O'Brien (and Bashir) appear to have not fully returned to normal size—still a couple of centimetres shorter—meaning the bizarre, invasive miniaturisation effects may be lingering and require immediate medical attention.",
+      "suffering_type": "wtf",
+      "severity": "moderate",
+      "context": "In Quark's bar during post-mission storytelling, Odo observes their height difference and they rush to the infirmary.",
+      "inflicted_by": "Incomplete reversal of anomaly/miniaturisation process",
+      "obrien_reaction": "Confident denial followed by alarm and immediate flight to the infirmary.",
+      "lines": [
+        "ODO: Are you sure you've returned to your normal size?",
+        "O'BRIEN: Of course.",
+        "ODO: Well, you both appear to be a couple of centimetres shorter than you were the last time I saw you.",
+        "QUARK: I didn't want to say anything, but you do look a little on the petite side.",
+        "BASHIR: Infirmary."
+      ]
+    }
+  ]
+}

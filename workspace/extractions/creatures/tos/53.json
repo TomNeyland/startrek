@@ -1,0 +1,27 @@
+{
+  "episode_num": "53",
+  "episode_title": "The Ultimate Computer",
+  "creatures": [
+    {
+      "name": "fox",
+      "creature_type": "animal",
+      "context": "Wesley tells Kirk he will be the fox in the hunt during the war-games setup.",
+      "description": "A metaphor comparing Kirk to a hunting fox.",
+      "lines": [
+        "WESLEY: You've had a singular honour conferred on you, Jim. You're",
+        "going to be the fox in the hunt."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "goose",
+      "creature_type": "animal",
+      "context": "Spock uses a hunting metaphor to describe their pursuit of a fruitless lead, saying they've been pursuing a wild goose.",
+      "description": "The phrase 'pursuing a wild goose' is an idiom for pursuing a futile objective.",
+      "lines": [
+        "SPOCK: It appears, Captain, we've been doing what used to be called pursuing a wild goose. M-5 has rerouted helm and navigational controls, bypassing this primary system."
+      ],
+      "is_simile": true
+    }
+  ]
+}

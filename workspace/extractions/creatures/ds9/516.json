@@ -1,0 +1,46 @@
+{
+  "episode_num": "516",
+  "episode_title": "Business as Usual",
+  "creatures": [
+    {
+      "name": "Palamarian sea urchin",
+      "creature_type": "animal",
+      "context": "Mentioned as part of a dish description listing the Regent's favorite dishes in Hagath's quarters.",
+      "description": "An edible Palamarian sea urchin, sautéed in garlic and moon grass.",
+      "lines": [
+        "QUARK: Palamarian sea urchin, lightly sautéed in garlic and moon grass."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Wentlian condor snake",
+      "creature_type": "animal",
+      "context": "Mentioned as the main course in the Regent's feast during Hagath's quarters.",
+      "description": "A stuffed Wentlian condor snake served as the main course.",
+      "lines": [
+        "QUARK: And for the main course, stuffed Wentlian condor snake."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prions",
+      "creature_type": "microorganism",
+      "context": "Discussed by Hagath as a potential means to increase casualties.",
+      "description": "A prion, considered as a bioweapon (infectious protein).",
+      "lines": [
+        "HAGATH: Now, what would be most effective? Prions?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Mutagenic retrovirus",
+      "creature_type": "microorganism",
+      "context": "Discussed by Gaila as an alternative biogenic weapon.",
+      "description": "A mutagenic retrovirus, suggested as a weapon to cause mass casualties.",
+      "lines": [
+        "GAILA: Either that or a mutagenic retrovirus. What do you think, Quark?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

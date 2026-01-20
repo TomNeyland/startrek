@@ -1,0 +1,41 @@
+{
+  "episode_num": "401",
+  "episode_title": "Emissary",
+  "creatures": [
+    {
+      "name": "slug (Dax symbiont)",
+      "creature_type": "parasite",
+      "context": "Sisko mentions the Dax symbiont by referring to a 'slug inside of you' during a conversation about joined Trill physiology.",
+      "description": "The Dax symbiont is a life form that resides inside Trill hosts; casually referred to as a slug in dialogue.",
+      "lines": [
+        "SISKO: Three hundred twenty-eight, maybe. Did you tell him about that slug inside of you?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dog",
+      "creature_type": "animal",
+      "context": "Dukat comments on Bajoran/Cardassian relations with a light jab, saying 'we'll try to keep the dog off your lawn.'",
+      "description": "An Earth animal is mentioned in a political exchange.",
+      "lines": [
+        "SISKO: We\u00117ll try to keep the dog off your lawn."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Unknown wormhole lifeform",
+      "creature_type": "monster",
+      "context": "The crew encounters an unknown hostile lifeform inside the wormhole; Picard and others discuss destroying it to prevent destruction.",
+      "description": "A hostile lifeform inside the wormhole; described as malevolent and a threat; its nature is not elaborated in the episode.",
+      "lines": [
+        "PICARD: The creature must be destroyed before it destroys us.",
+        "LOCUTUS [on viewscreen]: It is malevolent.",
+        "PICARD: It must be destroyed.",
+        "PICARD: We seek contact with other lifeforms, not corporeal creatures who annihilate us.",
+        "KIRA: We encountered a hostile lifeform inside.",
+        "The lifeforms who created the wormhole have agreed to allow safe passage for all ships traveling to the Gamma Quadrant."
+      ],
+      "is_simile": false
+    }
+  ]
+}

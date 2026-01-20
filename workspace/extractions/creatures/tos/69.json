@@ -1,0 +1,47 @@
+{
+  "episode_num": "69",
+  "episode_title": "That Which Survives",
+  "creatures": [
+    {
+      "name": "silicon creatures",
+      "creature_type": "other",
+      "context": "Sulu references silicon-based life forms encountered on Janus Six, recalling a prior encounter with non-organic life forms.",
+      "description": "Silicon-based life forms described as creatures on Janus Six.",
+      "lines": [
+        "SULU: You remember on Janus Six, the silicon creatures"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "deadly organism",
+      "creature_type": "microorganism",
+      "context": "Losira's message explains that a deadly organism was produced by creating the planet and is the cause of sickness among the Kalandans.",
+      "description": "A deadly organism that causes a sickness killing the Kalandans; produced accidentally by the planet's creation.",
+      "lines": [
+        "LOSIRA: Too late the physicians discovered the cause of this sickness that kills us.",
+        "LOSIRA: In creating this planet, we have accidentally produced a deadly organism."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "plant parasite",
+      "creature_type": "parasite",
+      "context": "McCoy identifies an organism picked up by Sulu near the planet's vegetation, described as almost a virus and like a plant parasite.",
+      "description": "An organism described as almost a virus and a plant parasite; the nearest biological life form McCoy can find.",
+      "lines": [
+        "MCCOY: Sulu's picked up an organism that's almost a virus, like a a plant parasite. It's the nearest biological form of life I can find."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "unnamed life form",
+      "creature_type": "other",
+      "context": "McCoy detects a life form reading of tremendous intensity on the Enterprise, which is later associated with the hostile intruder.",
+      "description": "A generic life form detected by McCoy; not named in the moment of detection.",
+      "lines": [
+        "MCCOY: Jim, I just got a life form reading of tremendous intensity. Suddenly it was just there."
+      ],
+      "is_simile": false
+    }
+  ]
+}

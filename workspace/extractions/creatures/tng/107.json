@@ -1,0 +1,32 @@
+{
+  "episode_num": "107",
+  "episode_title": "The Last Outpost",
+  "creatures": [
+    {
+      "name": "Portal six three",
+      "creature_type": "other",
+      "context": "An alien energy guardian of the Tkon Empire encountered on the planet; it engages with the Enterprise crew, tests them, and later restores power.",
+      "description": "An energy-based being capable of projecting energy and taking on humanoid forms; introduces itself as Portal six three and acts as a guardian of the Tkon Empire, weighing the humans' actions and offering terms during a negotiation.",
+      "lines": [
+        "PORTAL: Be you barbarians? Speak!",
+        "PORTAL: Who meets the challenge? Who will it be?",
+        "PORTAL: Biped. Excellent.",
+        "PORTAL: There has never been an Age of Makto.",
+        "PORTAL: We are forever.",
+        "PORTAL: I admit I had my doubts as your ships battled each other in overt acts of belligerence. Normally, I would have destroyed all of you and your ships, but something confused me.",
+        "PORTAL: First, you wanted to murder each other. Then you were willing to help each other.",
+        "PORTAL: You must tell me more of this wisdom, so much like our own.",
+        "PORTAL: You have awakened Portal six three. Do you petition to enter the Empire?",
+        "PORTAL: A guardian of the Tkon Empire.",
+        "PORTAL: Why do you attempt deception? The Empire is forever.",
+        "PORTAL: We are forever.",
+        "PORTAL: Speak.",
+        "PORTAL: You are accused of deceit and treachery. Do you give yourself up for judgement?",
+        "PORTAL: It is released. All power is restored.",
+        "PORTAL: The universe exists to me to create life. I shall sleep, until needed again.",
+        "PORTAL: Unlike these little ones who close their minds, your mind holds interesting thoughts. Know your enemy and know yourself, and you will always be victorious. Why that thought? And who is this Sun Tzu you revere?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

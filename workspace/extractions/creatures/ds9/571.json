@@ -1,0 +1,38 @@
+{
+  "episode_num": "571",
+  "episode_title": "When It Rains...",
+  "creatures": [
+    {
+      "name": "Morphogenic virus",
+      "creature_type": "microorganism",
+      "context": "Mentioned during the medical investigation of Odo's infection; Bashir describes the virus and its effects, and Hilliard later references it as a focus of study in finding a cure.",
+      "description": "A morphogenic virus that infects changelings (Founders) and is carried by Odo; it replicates and is the subject of a search for a cure, with notes linking its origin to Odo's past encounter with a female shapeshifter.",
+      "lines": [
+        "BASHIR [on monitor]: The disease that's killing your people. You're infected. My guess is you became infected the last time you Linked with the Female Shape shifter.",
+        "BASHIR [on monitor]: So far. But from what I can tell, the virus is replicating quickly and it may not be long before symptoms start to surface.",
+        "HILLIARD [on monitor]: The morphogenic virus that's infected the Founders.",
+        "HILLIARD [on monitor]: How did he contract it?",
+        "BASHIR: To use as a point of comparison in hopes of finding a cure, sir.",
+        "HILLIARD [on monitor]: A cure?",
+        "BASHIR: The Founders have nothing to do with it. Odo's life is at stake.",
+        "HILLIARD [on monitor]: Odo, who by your own admission has been known to consort with the enemy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pah wraiths",
+      "creature_type": "mythological",
+      "context": "Referenced as a supernatural/demonic force connected to Dukat and Winn, central to the plot arc involving the Kosst Amojan and Dukat’s transformation.",
+      "description": "A mythical/demonic force in Bajoran religion; capable of judgement and transformation, associated with the Kosst Amojan and linked to Dukat’s changes and the ongoing plot to release them.",
+      "lines": [
+        "DUKAT: The Pah wraiths have changed me.",
+        "WINN: The Pah wraiths have taken your sight in punishment for your arrogance. Only they can give it back to you.",
+        "DUKAT: When we so release the Pah wraiths from the fire caves, your hands will be stained as well.",
+        "WINN: The Pah wraiths will spare those whom they find worthy. The rest are of no consequence.",
+        "DUKAT: Pray with me, Adami. Help me earn the Pah wraiths' forgiveness.",
+        "DUKAT: Adami, I'm not the same man I was during the occupation. The Pah wraiths have changed me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

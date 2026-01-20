@@ -1,0 +1,46 @@
+{
+  "episode_num": "159",
+  "episode_title": "The Hunted",
+  "moments": [
+    {
+      "description": "Worf frames a dangerous fugitive encounter in warrior-blood terms, complimenting Danar’s cunning by comparing it to Klingon heritage—romanticizing/valorizing violent, predator-like behavior as a cultural virtue rather than condemning it.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Cargo Bay 3 standoff: Worf finds Danar hiding among cargo after the anestazine sweep and tries to end the confrontation verbally.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon cultural pride: equating battlefield cunning with Klingon qualities and treating the confrontation like a concluded ‘battle.’",
+      "lines": [
+        "WORF: Danar! You are cunning. You must have Klingon blood. But the battle is over.",
+        "ROGA: My battle is never over."
+      ]
+    },
+    {
+      "description": "Worf physically escalates by stepping into an apparently booby-trapped turbolift to avert an overloaded phaser. It’s brave, but it’s also reckless heroics that model self-sacrificial, violence-adjacent problem solving over safer command-and-control choices (e.g., remote disable, engineering containment).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Security sets a trap for Danar using a turbolift diversion; the lift opens with an audible whine indicating a phaser on overload.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/protection of the ship: acting immediately to prevent an explosion and protect crew.",
+      "lines": [
+        "(The turbolift door opens and there a high-pitched whining, but no person)",
+        "WORF: Phaser on overload! Seal this deck.",
+        "(Worf steps into the lift to deactivate the phaser)",
+        "WORF [OC]: Captain, the overload has been averted."
+      ]
+    },
+    {
+      "description": "Worf fails to secure Danar once located in Cargo Bay 3, leading to a hand-to-hand defeat and Danar’s escape. As security chief, getting physically outplayed and allowing the prisoner to escape is a serious judgment/tactics failure with lethal potential for the crew—poor ‘protector’ modeling.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After the anestazine sweep, Worf posts security and searches; Danar remains hidden and then ambushes Worf during the confrontation amid a power outage caused by an explosive phaser.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit confidence/combat framing: treating it as a concluded fight (“the battle is over”) and attempting to end it by assertion rather than immediate containment.",
+      "lines": [
+        "WORF: Worf to Bridge. I have Danar.",
+        "(The hidden phaser explodes, the lights go out, and Danar jumps Worf)",
+        "(Danar finally defeats Worf by toppling a lot of cargo boxes on top of him. Then he beams himself onto the transport ship)",
+        "WORF: Danar has escaped."
+      ]
+    }
+  ]
+}

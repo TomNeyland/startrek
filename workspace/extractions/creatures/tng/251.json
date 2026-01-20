@@ -1,0 +1,51 @@
+{
+  "episode_num": "251",
+  "episode_title": "Timescape",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "Riker mentions feeding Data's cat Spot, leading Crusher to recall Data's cat and Riker reacting to a hissing cat. The cat later appears again when Riker asks Data about Spot.",
+      "description": "A domestic cat owned by Data, referred to as Spot. It appears in a scene about feeding the cat.",
+      "lines": [
+        "RIKER: I was trying to feed Spot.",
+        "CRUSHER: Data's cat?",
+        "RIKER: I told him I'd feed him while he was gone. I was just putting down the bowl of food. The next thing I know there's a hissing ball of fur coming at my face. I hate cats.",
+        "RIKER: Where's that cat of yours?",
+        "DATA: Spot is sleeping, sir. Why do you ask?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien nest",
+      "creature_type": "parasite",
+      "context": "Data observes dark organic spots in the temporal aperture and notes they resemble cellular patterns; Picard and the aliens discuss an alien nest inside the Romulan engine core that incubates young.",
+      "description": "An alien life form described as an alien nest inside the artificial singularity in the Romulan engine core, housing alien young. It is central to the plot as the source of temporal disturbances and the focus of the aliens' efforts to save their young.",
+      "lines": [
+        "DATA: This is a biospectral analysis of the temporal aperture. The organic readings originated from these dark spots.",
+        "PICARD: They appear to contain some sort of energy patterns. Can you isolate one of them and magnify?",
+        "DATA: They look like cellular clusters.",
+        "DATA: Its bioelectric patterns are similar to those of the alien's. However, they are significantly less complex. Its cellular structure appears to be in a state of mitosis.",
+        "PICARD: Data, this could be some sort of embryo.",
+        "ALIEN: Must save. No.",
+        "ALIEN: We had to come to save them. They were in danger.",
+        "ALIEN: Our young are trapped. We must get them out, return them to our time.",
+        "DATA: When the power transfer came into contact with the alien nest, I believe it disrupted the space-time continuum.",
+        "ALIEN: Power transfer. Must stop the power transfer. Ruptured time, destroy our young",
+        "ALIEN: We must use a natural gravity well to incubate our young. We thought the Romulan core would suffice. It did not.",
+        "DATA: Captain, I believe the aliens mistook the artificial singularity, which the Romulans use in their engine, for a natural one. A black hole. They tried to use it as a nest."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien embryo",
+      "creature_type": "other",
+      "context": "In discussing the alien life form, Picard notes that the readings could indicate an embryo within the nest.",
+      "description": "A developing alien embryo observed within the alien nest inside the Romulan engine core, identified by Picard as a possible embryo.",
+      "lines": [
+        "PICARD: Data, this could be some sort of embryo."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "105",
+  "episode_title": "The Cloud",
+  "moments": [
+    {
+      "lines": [
+        "All our crews are busy preparing for this mission. I'm not pulling them off their duties to prepare your ship for launch. And I'm not going drop you off on the side of the road every time we hit a bump. When we finished, if you want to leave that's your business, but for the moment, find yourself a seat with a good view, because just like Jonah and the whale, you're going in."
+      ],
+      "context": "Neelix expressing doubt about returning to the life-form nebula; Janeway asserts command and insists Neelix accompany them into the life-form encounter.",
+      "target": "Neelix",
+      "reason": "To ensure Neelix accompanies the mission despite his objections.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Give me a two second blast from the forward phaser bank."
+      ],
+      "context": "On the Bridge during the effort to breach the energy barrier around the life-form to allow re-entry and healing attempts.",
+      "target": "life form's energy barrier (and life form)",
+      "reason": "To breach the energy barrier so the ship can re-enter the life-form and continue the healing process.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

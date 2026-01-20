@@ -1,0 +1,46 @@
+{
+  "episode_num": "505",
+  "episode_title": "Let He Who Is Without",
+  "creatures": [
+    {
+      "name": "berserker cat",
+      "creature_type": "animal",
+      "context": "Dax uses the image of a berserker cat to describe Worf's courage during a discussion about their relationship.",
+      "description": "A ferocious, fearless cat used as a metaphor for courage.",
+      "lines": [
+        "DAX: Because he has the courage of a berserker cat and he has the heart of a poet."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "snail",
+      "creature_type": "animal",
+      "context": "Quark comments about ordering snail juice on the Risa runabout, a humorous moment.",
+      "description": "An aquatic/land snail used as the source of juice in a drink.",
+      "lines": [
+        "QUARK: Excuse me, but I believe I ordered a snail juice, hand-squeezed."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kahless",
+      "creature_type": "mythological",
+      "context": "Worf references Kahless, a legendary Klingon figure, to illustrate martial prowess and Klingon culture.",
+      "description": "Legendary Klingon figure who fought off an entire army; central to Klingon mythology.",
+      "lines": [
+        "WORF: Kahless fought off an entire army at Three Turn Bridge, and he was only one man."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "Leeta invokes Bajoran deities during a moment of farewell on the Solarium.",
+      "description": "Bajoran prophets (deities) referenced as guides/blessings.",
+      "lines": [
+        "LEETA: The time of sharing is over. (breaks the bowl) May the Prophets guide you toward the path of happiness."
+      ],
+      "is_simile": false
+    }
+  ]
+}

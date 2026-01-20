@@ -1,0 +1,16 @@
+{
+  "episode_num": "479",
+  "episode_title": "Starship Down",
+  "creatures": [
+    {
+      "name": "Tarkalian sheep",
+      "creature_type": "animal",
+      "context": "Mentioned during a discussion of tariffs and taxes related to trade, to illustrate the economic impact on Tarkalian livestock.",
+      "description": "A species of sheep from Tarkalia, raised by Tarkalian herders; referenced in the dialogue as the source of income for those herders.",
+      "lines": [
+        "And a six percent tariff was imposed to help offset the lost income of Tarkalian sheep herders."
+      ],
+      "is_simile": false
+    }
+  ]
+}

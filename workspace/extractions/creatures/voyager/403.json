@@ -1,0 +1,47 @@
+{
+  "episode_num": "403",
+  "episode_title": "Day of Honor",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "monster",
+      "context": "In the holodeck, Moklor introduces a ritual task where Torres must eat from the heart of a sanctified targ as part of the Day of Honour ceremony.",
+      "description": "A Klingon beast whose heart is eaten in a ritual to gain courage.",
+      "lines": [
+        "MOKLOR: It will be a lengthy ordeal. First, you must eat from the heart of a sanctified targ.",
+        "MOKLOR: Pak'logh! Yes, the heart of targ brings courage to one who eats it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "whale",
+      "creature_type": "animal",
+      "context": "Paris recounts a Klingon on the holodeck who ended up with a large black eye, illustrating the day’s mishaps.",
+      "description": "The phrase 'whale of a black eye' is used to emphasize the size of the injury.",
+      "lines": [
+        "PARIS: Yeah, and he was nursing a whale of a black eye. Looked like he'd had a run in with someone having a really bad day."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "spitting cobra",
+      "creature_type": "animal",
+      "context": "Paris comments on Torres's holodeck behavior, describing her as resembling a spitting cobra in a metaphor.",
+      "description": "A venomous snake; used as a simile to describe Torres's demeanor.",
+      "lines": [
+        "PARIS: You have been like a spitting cobra all day and it's getting boring."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "pig",
+      "creature_type": "animal",
+      "context": "Torres retorts to Paris, using a pig as a metaphor for Paris's perceived arrogance.",
+      "description": "A pig used as a metaphorical insult for Paris’s conduct.",
+      "lines": [
+        "TORRES: I thought you were an arrogant, self-absorbed pig."
+      ],
+      "is_simile": true
+    }
+  ]
+}

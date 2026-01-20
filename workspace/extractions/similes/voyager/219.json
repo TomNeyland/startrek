@@ -1,0 +1,15 @@
+{
+  "episode_num": "219",
+  "episode_title": "The Thaw",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "CLOWN: Of course it's real. As real as a nightmare.",
+      "speaker": "CLOWN",
+      "adjective": "real",
+      "referent": "a nightmare",
+      "referent_type": "abstract",
+      "is_scifi": false
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "episode_num": "575",
+  "episode_title": "What You Leave Behind",
+  "creatures": [
+    {
+      "name": "tribble",
+      "creature_type": "animal",
+      "context": "Mentioned in a memory montage on DS9 as part of Miles and Keiko's life; tribbles are a familiar small furry Earth creature from Star Trek.",
+      "description": "Small, furry alien creature known for rapid reproduction; harmless and memorable in DS9 lore.",
+      "lines": [
+        "the tribbles, meals,"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "A line in which Martok jokes about targ hunting; used as a cultural reference to a Klingon beast.",
+      "description": "A large, aggressive beast in Klingon ecology; hunted for sport.",
+      "lines": [
+        "MARTOK: Excellent. An Ambassador who'll go targ hunting with me.",
+        "MARTOK: Well, perhaps being Chancellor won't be so bad after all."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dominion beast",
+      "creature_type": "monster",
+      "context": "Garak uses the term 'Dominion beast in its lair' to describe the enemy.",
+      "description": "Metaphorical reference to the Dominion as a monstrous beast.",
+      "lines": [
+        "GARAK: Isn't it obvious? Here we are, ready to storm the castle, willing to sacrifice our lives in a noble effort to slay the Dominion beast in its lair and we can't even get inside the gate."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snake",
+      "creature_type": "animal",
+      "context": "Garak uses a proverb about cutting off the head of a snake to illustrate a point about removing the source of trouble.",
+      "description": "Earth snake; used here as a metaphor about eliminating the source of trouble.",
+      "lines": [
+        "GARAK: Chop off a snake's head and the body will die."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pah wraiths",
+      "creature_type": "mythological",
+      "context": "Demon-like alien life forms central to Bajoran mythology; Winn and Dukat discuss unleashing them to destroy the Prophets.",
+      "description": "Demon-like beings associated with Bajoran religion; malevolent energy life forms.",
+      "lines": [
+        "WINN: I see the Pah wraiths have restored your sight.",
+        "WINN: The Pah wraiths demand a sacrifice. Someone worthy of them. Who better than you?",
+        "WINN: Dorra tolka bre tri pah wran. Kosst Amojan, come to me! I await you.",
+        "WINN: Bring me the book. Meek rak dorrah Pah wran Yelim cha ono Kosst Amojan shay ta hel ter rah no'vala de ram"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kosst Amojan",
+      "creature_type": "mythological",
+      "context": "The demon's name invoked during the ritual; Winn calls to Kosst Amojan to aid the Pah wraiths.",
+      "description": "Demon entity; name of the Kosst Amojan used in ritual to unleash Pah wraiths.",
+      "lines": [
+        "WINN: The Kosst Amojan have been revealed to me, yes."
+      ],
+      "is_simile": false
+    }
+  ]
+}

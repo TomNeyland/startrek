@@ -1,0 +1,46 @@
+{
+  "episode_num": "185",
+  "episode_title": "Data's Day",
+  "creatures": [
+    {
+      "name": "ginger cat",
+      "creature_type": "animal",
+      "context": "Data keeps a hairy ginger domestic cat in his quarters; the cat is fed feline supplement seventy four and interacts with Data.",
+      "description": "A domestic cat with ginger fur, kept as a pet by Data.",
+      "lines": [
+        "DATA: Feline supplement seventy four."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "During a tense moment on the Bridge, Commander Riker uses a bear as a metaphor for luck/danger: 'Some days you get the bear, and some days the bear gets you.'",
+      "description": "A metaphorical reference to a bear used to describe unpredictable fortune.",
+      "lines": [
+        "RIKER: Some days you get the bear, and some days the bear gets you."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "goose",
+      "creature_type": "animal",
+      "context": "Crusher comments on Data's pursuit of a clue by referencing the common idiom 'wild-goose chase' during the investigation scene.",
+      "description": "The phrase 'wild-goose chase' invokes a playful metaphor about pursuing a fruitless lead.",
+      "lines": [
+        "CRUSHER: A wild-goose chase?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "ornithoid",
+      "creature_type": "animal",
+      "context": "Data speculates he could be chasing an untamed ornithoid without a cause, referencing a hypothetical alien bird-like life form.",
+      "description": "An alien, bird-like life form referenced hypothetically.",
+      "lines": [
+        "DATA: I could be chasing an untamed ornithoid without a cause."
+      ],
+      "is_simile": false
+    }
+  ]
+}

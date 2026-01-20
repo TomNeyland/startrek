@@ -1,0 +1,30 @@
+{
+  "episode_num": "264",
+  "episode_title": "The Pegasus",
+  "moments": [
+    {
+      "description": "Worf engages in intense bat'leth training with Riker hard enough to break Riker’s rib, illustrating Worf’s propensity for dangerous, martial behavior in a casual/off-duty setting.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Sickbay, Crusher treats Riker for a broken rib sustained while practicing bat'leth moves with Worf; Riker notes he could have died if the weapons were real.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied Klingon martial training/warrior discipline; no explicit justification from Worf in-scene.",
+      "lines": [
+        "RIKER: I was doing bat'leth moves with Mister Worf. I jabbed when I should've blocked. He caught me right in the side. It's a good thing we were using sticks instead of the real blades.",
+        "RIKER: I knew what I was supposed to do and I didn't do it. If those had real bat'leths I might be dead right now."
+      ]
+    },
+    {
+      "description": "Worf is ordered to escort Picard to his quarters during Pressman’s attempted takeover, but he visibly refuses to comply (folds his arms), demonstrating impulsive defiance/physical posturing rather than de-escalation and lawful procedure.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, Pressman declares he is taking command and orders Worf to remove Picard. Worf does not move and instead folds his arms; the situation is tense and near-mutineer territory.",
+      "alexander_reaction": "not present",
+      "worf_justification": "No verbal justification; body-language signals loyalty to Picard and resistance to an illegitimate-seeming order.",
+      "lines": [
+        "PRESSMAN: Now that's enough. I'm taking command of this vessel. Mister Worf, escort the Captain to his quarters.",
+        "(Worf folds his arms)"
+      ]
+    }
+  ]
+}

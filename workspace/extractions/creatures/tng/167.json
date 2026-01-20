@@ -1,0 +1,26 @@
+{
+  "episode_num": "167",
+  "episode_title": "Captain's Holiday",
+  "creatures": [
+    {
+      "name": "Frogs",
+      "creature_type": "animal",
+      "context": "During a night in the cavern, the scene notes ambient sounds as the travelers camp for the night, mentioning frogs.",
+      "description": "Amphibians whose croaking is part of the environmental soundscape in the cavern.",
+      "lines": [
+        "(It's night. Frogs are singing and crickets are chirping. The pair have made camp)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Crickets",
+      "creature_type": "animal",
+      "context": "During a night in the cavern, the scene notes ambient sounds as the travelers camp for the night, mentioning crickets.",
+      "description": "Insects whose chirping accompanies the nighttime setting in the cavern.",
+      "lines": [
+        "(It's night. Frogs are singing and crickets are chirping. The pair have made camp)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

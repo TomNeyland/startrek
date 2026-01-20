@@ -1,0 +1,35 @@
+{
+  "episode_num": "575",
+  "episode_title": "What You Leave Behind",
+  "moments": [
+    {
+      "description": "Worf treats lethal violence as a joke in front of crewmates, casually threatening to kill Bashir over Ezri choosing him, reinforcing possessive/violent Klingon norms as an acceptable response to romantic disappointment.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Defiant bridge, Ezri and Worf discuss her having told Bashir she loves him. Worf claims to be happy, then pivots into a \"joke\" about killing Bashir.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as Klingon/dark humor and denies seriousness by invoking that others said he lacked a sense of humour.",
+      "lines": [
+        "WORF: Why should I be angry? I have been asking you to tell the doctor how you feel about him for the past month.",
+        "WORF: I am happy for you.",
+        "EZRI: That's a relief.",
+        "WORF: But I am going to kill him.",
+        "EZRI: You're kidding, right?",
+        "WORF: And Jadzia said I did not have a sense of humour."
+      ]
+    },
+    {
+      "description": "Worf advocates an uncompromising, fatalistic outcome if the Founder dies—accepting total war to the last man rather than prioritizing de-escalation—modeling a rigid warrior mindset that valorizes annihilation over problem-solving.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "After Kira reports the Founder is weak and being held, the crew discusses the stakes of her dying before ordering a surrender.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit Klingon-style all-or-nothing framing of conflict; treats continued fighting as the natural/inevitable consequence rather than something to prevent.",
+      "lines": [
+        "KIRA [on viewscreen]: ...She's in pretty bad shape. She just sits at her desk, deteriorating.",
+        "WORF: If she dies before ordering the Jem'Hadar to surrender",
+        "SISKO: Then they will fight to the last man."
+      ]
+    }
+  ]
+}

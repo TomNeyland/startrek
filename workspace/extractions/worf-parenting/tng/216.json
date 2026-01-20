@@ -1,0 +1,114 @@
+{
+  "episode_num": "216",
+  "episode_title": "Ethics",
+  "moments": [
+    {
+      "description": "After being paralyzed, Worf refuses to let Alexander visit because he is ashamed/embarrassed, leaving Alexander scared and thinking others are keeping him away.",
+      "fail_type": "embarrassment",
+      "severity": "severe",
+      "context": "Troi tells Alexander Worf doesn’t want to be seen injured; later Troi confronts Worf that Alexander is terrified and hurt by the refusal.",
+      "alexander_reaction": "Upset and accusatory; says he just wants to see his father; dismisses Klingon honor as “dumb ideas”; is scared/confused/hurt.",
+      "worf_justification": "Frames it as a matter of Klingon honour and asks Troi to respect his wishes; implies being seen disabled is shameful.",
+      "lines": [
+        "ALEXANDER: Why won't you let me see him?",
+        "TROI: He's been injured, and he's embarrassed. And to have anyone see him now would make him feel worse, even if it were you.",
+        "ALEXANDER: This is part of that Klingon stuff, isn't it. My mother always said that Klingons had a lot of dumb ideas about honour.",
+        "TROI: Alexander is scared, confused, hurt, all because his father is refusing to see him.",
+        "WORF: It is a question of honour, and I would ask you that you respect my wishes in this matter, Counsellor.",
+        "TROI: Maybe it's time you stopped lying here worrying about your honour, and started thinking about someone else, like your son."
+      ]
+    },
+    {
+      "description": "When Alexander is finally brought in, Worf tries to perform stoic ‘Klingon strength’ fathering—immediately turning the moment into a lecture about being strong—then, when he falls, he coldly orders Alexander removed and lashes out at Troi, prioritizing pride over his child’s emotional safety.",
+      "fail_type": "emotional_neglect",
+      "severity": "severe",
+      "context": "Worf, wearing motor-assist bands, stands to present strength to Alexander. He falls, then abruptly shuts down the interaction and drives everyone away.",
+      "alexander_reaction": "Runs to him in fear—“Father!”—and is then ushered out; the moment reinforces that his father’s shame overrides connection.",
+      "worf_justification": "Implicitly driven by not wanting to be seen weak/disabled; maintains control via command voice and rejection rather than reassurance.",
+      "lines": [
+        "ALEXANDER: Father?",
+        "ALEXANDER: I was worried about you.",
+        "WORF: There is much to discuss. There will be difficult times ahead. You must be strong.",
+        "(a leg gives way and he falls to the floor)",
+        "ALEXANDER: Father!",
+        "WORF: Take him away.",
+        "TROI: Worf, let me help you.",
+        "WORF: Leave!"
+      ]
+    },
+    {
+      "description": "Worf treats suicide as the honorable ‘Klingon’ solution to disability, a value system Alexander is already struggling with—modeling that shame and death are preferable to living with limitations.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Worf asks Riker to help him perform the Hegh'bat ritual because he sees himself as a burden and refuses a life with partial mobility/assistive tech.",
+      "alexander_reaction": "Not present (but the consequences are explicitly on Alexander’s life: he’s frightened about losing his father; later is asked to remove the death-knife from the quarters).",
+      "worf_justification": "Explicitly frames it as Klingon honor and dignity; refusal to be an ‘object of pity or shame.’",
+      "lines": [
+        "WORF: I want you to assist me in performing the Hegh'bat ceremony. I want you to help me die.",
+        "WORF: When a Klingon can no longer stand... when he becomes a burden to his friends and family, it is time for the Hegh'bat. Time for him to die.",
+        "WORF: I will not live as an object of pity or shame. My life as a Klingon is over.",
+        "WORF: No! ... I will not be seen lurching through corridors like some half-Klingon machine, the object of ridicule and disgust."
+      ]
+    },
+    {
+      "description": "Worf initially rejects a workable treatment that could let him live and parent (neural transducers/assist units), because he cannot tolerate being seen as less than a ‘full’ warrior—again putting honor-image over staying present for Alexander.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Crusher and Russell present assistive mobility options; Worf tears off the device and refuses, preferring death to visible disability.",
+      "alexander_reaction": "Not present.",
+      "worf_justification": "Shame and ‘ridicule/disgust’ framing; desire to preserve Klingon warrior identity.",
+      "lines": [
+        "CRUSHER: ...you can eventually regain sixty to seventy percent of your motor control.",
+        "WORF: No! (rips the band off) I will not live like that.",
+        "WORF: Sixty percent of my mobility. No, I will not be seen lurching through corridors like some half-Klingon machine, the object of ridicule and disgust."
+      ]
+    },
+    {
+      "description": "Riker explicitly calls out Worf for putting his desires above family/friends and forces the issue that Klingon tradition would make Alexander the one to assist in Worf’s suicide—highlighting how Worf’s honor-obsession would emotionally brutalize his child.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Riker refuses to help with the Hegh'bat and points out Klingon law says the role belongs to Worf’s family member—preferably the oldest son—meaning Alexander.",
+      "alexander_reaction": "Not present during the argument; later, Alexander obediently offers “Anything, Father,” showing his vulnerability to being used in adult rituals/choices.",
+      "worf_justification": "Attempts to dismiss Alexander as ‘impossible’ because he’s a child/part human; effectively tries to avoid the parental horror without abandoning the suicidal premise.",
+      "lines": [
+        "RIKER: A Klingon does not put his desires above those of his family or his friends.",
+        "RIKER: ...According to tradition, that honour falls to a family member. Preferably the oldest son.",
+        "WORF: That is impossible. He is a child.",
+        "RIKER: The son of a Klingon is a man the day he can first hold a blade. True?",
+        "WORF: Alexander is not fully Klingon he is part human.",
+        "RIKER: That's an excuse."
+      ]
+    },
+    {
+      "description": "Worf makes contingency plans to offload Alexander to someone else if he dies—first rejecting his adoptive parents as unable—then asking Troi to raise Alexander, reinforcing Worf’s pattern of arranging alternative caregivers rather than building stable parenting himself.",
+      "fail_type": "abandonment",
+      "severity": "moderate",
+      "context": "Before the dangerous surgery, Worf discusses Alexander’s future and asks Troi to raise him if Worf dies, saying the Rozhenkos are too old.",
+      "alexander_reaction": "Not present (Alexander is seen shortly before this, proudly sharing school achievements, then is sent away).",
+      "worf_justification": "Pragmatism framed as responsibility: if Worf dies, Alexander must be cared for; claims his parents are too elderly.",
+      "lines": [
+        "WORF: If I die, he must be cared for.",
+        "TROI: I'll make sure he reaches your parents' home safely.",
+        "WORF: No. They are elderly. They cannot care for Alexander.",
+        "WORF: Counsellor, I have a serious request to make of you. Would you consider?",
+        "TROI: You want me to raise Alexander?"
+      ]
+    },
+    {
+      "description": "Worf’s communication style with Alexander is formal, command-driven, and emotionally distant (calling him ‘Alexander,’ giving orders, ‘Yes, sir’ dynamics), reinforcing an emotionally cold parent-child relationship even in crisis moments.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Across multiple scenes, Worf interacts with Alexander through clipped directives and duty/strength messaging rather than comfort and reassurance.",
+      "alexander_reaction": "Eager to please and compliant; repeatedly answers “Yes, Father/sir,” and seeks proximity/approval.",
+      "worf_justification": "Implicit ‘Klingon’ stoicism and hierarchy; prioritizes strength and discipline over emotional attunement.",
+      "lines": [
+        "WORF: Come in, Alexander.",
+        "WORF: There is much to discuss... You must be strong.",
+        "ALEXANDER: Anything, Father.",
+        "WORF: Return this to our quarters.",
+        "ALEXANDER: Yes, sir.",
+        "ALEXANDER: Yes, Father."
+      ]
+    }
+  ]
+}

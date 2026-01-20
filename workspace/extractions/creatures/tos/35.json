@@ -1,0 +1,40 @@
+{
+  "episode_num": "35",
+  "episode_title": "The Doomsday Machine",
+  "creatures": [
+    {
+      "name": "planet killer",
+      "creature_type": "monster",
+      "context": "Described by Commodore Decker as a miles-long autonomous weapon with a maw that could swallow starships, capable of destroying planets. It is the object the Enterprise pursues and fights.",
+      "description": "Miles long, with a maw that could swallow a dozen starships; destroys planets and chops them into rubble; an automated weapon.",
+      "lines": [
+        "DECKER: Well, it's miles long, with a maw that could swallow a dozen starships. It destroys planets, chops them into rubble.",
+        "SPOCK: It looks very much like Commodore Decker's planet killer. And it is pursuing us."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "doomsday machine",
+      "creature_type": "monster",
+      "context": "Kirk introduces the term and discusses the concept of a doomsday machine; later identifies the object as such, and notes its historical use as a weapon.",
+      "description": "A weapon built primarily as a bluff; extremely powerful, designed to destroy both sides in a war; possibly an ancient weapon.",
+      "lines": [
+        "KIRK: Bones, did you ever hear of a doomsday machine?",
+        "KIRK: It's a weapon built primarily as a bluff. It's never meant to be used. So strong, it could destroy both sides in a war. Something like the old H-Bomb was supposed to be. That's what I think this is. A doomsday machine that somebody used in a war uncounted years ago.",
+        "KIRK: They don't exist anymore, but the machine is still destroying.",
+        "KIRK: Indeed it shall, Mister Spock. Ironic, isn't it? Way back in the 20th century, the H-Bomb was the ultimate weapon, their doomsday weapon, and we used something like it to destroy another doomsday machine."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "devil",
+      "creature_type": "mythological",
+      "context": "Decker uses a mythological figure to describe the alien threat, referring to it as a devil from hell.",
+      "description": "A mythological creature used metaphorically to convey fear of the machine.",
+      "lines": [
+        "DECKER: They say there's no devil, Jim, but there is. Right out of hell, I saw it."
+      ],
+      "is_simile": true
+    }
+  ]
+}

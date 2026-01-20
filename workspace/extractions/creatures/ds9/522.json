@@ -1,0 +1,16 @@
+{
+  "episode_num": "522",
+  "episode_title": "Empok Nor",
+  "creatures": [
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Vols are referenced during a discussion about booby traps on Empok Nor, where Stolzoff notes that the crew will be using weapons to shoot voles due to the abandoned station.",
+      "description": "A small rodent mentioned as pests likely to be encountered on the abandoned Cardassian station.",
+      "lines": [
+        "STOLZOFF: (Female security) Hate to disappoint you, Pechetti. But the only thing you'll be using that for is shooting voles. Empok Nor's been abandoned so long, they're going to be hungry."
+      ],
+      "is_simile": false
+    }
+  ]
+}

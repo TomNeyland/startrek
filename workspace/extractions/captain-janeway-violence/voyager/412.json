@@ -1,0 +1,44 @@
+{
+  "episode_num": "412",
+  "episode_title": "Waking Moments",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Auxiliary power to the shields. Return fire.",
+        "JANEWAY: Arm photon torpedoes. We seem to have a knack for provoking strangers these days.",
+        "JANEWAY: Fire."
+      ],
+      "context": " Voyager comes under attack by dream-dwelling aliens during the dream-induced crisis; Janeway takes decisive offensive action to defend the ship.",
+      "target": "Dream-dwelling alien ships (the attacking aliens)",
+      "reason": "To defend Voyager and counter the attack",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Then we turn this dream world of theirs into a nightmare."
+      ],
+      "context": "In the dream state aboard the ship, Janeway threatens the dream-dwelling aliens if they interfere further.",
+      "target": "Dream aliens",
+      "reason": "To deter the aliens and gain leverage in the lucid-dream confrontation",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "JANEWAY: Red alert. All hands to battle stations."
+      ],
+      "context": "The situation escalates as the crew prepares for combat within the dream-reality intrusion.",
+      "target": "Dream aliens",
+      "reason": "To escalate readiness and prepare to defend the ship",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "JANEWAY: Janeway to the crew. We're under attack. Implement defence procedure omega."
+      ],
+      "context": "During the ongoing alien assault, Janeway calls for the crew to enact a defense protocol to counter the threat.",
+      "target": "Alien attackers",
+      "reason": "To coordinate defensive measures and attempt to regain control",
+      "violence_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "episode_num": "551",
+  "episode_title": "Image In The Sand",
+  "moments": [
+    {
+      "description": "Worf berates Nog for expressing relief that convoy duty is safer than front-line combat, implying a soldier’s duty is to fight and framing safety as cowardice. This is classic warrior-obsession and shaming that would be a damaging model for a child (or any junior officer) to witness.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Defiant after returning to DS9, Nog comments that convoy duty is usually safer. Worf snaps at him and lectures him on wartime duty and glorious battle, then storms off.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior code / duty in wartime; belief that soldiers should seek battle rather than safety.",
+      "lines": [
+        "WORF: Is that the reason you joined Starfleet, Ensign? To be safe?",
+        "WORF: In wartime, it is the duty of every soldier fight.",
+        "WORF: It is a time for warriors to do great deeds, to triumph in glorious battle, not waste away protecting a shipment of stembolts."
+      ]
+    },
+    {
+      "description": "Worf coercively orders Vic Fontaine to sing Jadzia’s favorite song and then violently destroys the holosuite lounge in grief. This is uncontrolled aggression and intimidation—terrible emotional regulation and a frightening behavioral model.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Unable to sleep and still mourning Jadzia, Worf goes to Vic’s holosuite. Vic hesitates, warning him; Worf insists, invoking Vic’s programming. The song plays and Worf smashes the place up.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Grief; entitlement/control (“you are programmed to do as I say”) rather than healthy coping.",
+      "lines": [
+        "WORF: Sing the song.",
+        "VIC: I don't think that's such a good idea.",
+        "WORF: You are a hologram. You are programmed to do as I say. Sing the song.",
+        "(My favourite James Darren song 'All the Way' ends with Worf smashing up the joint.)"
+      ]
+    },
+    {
+      "description": "Worf’s grief is framed through Klingon “honor math”: he becomes fixated on the belief that Jadzia isn’t in Sto-vo-kor because she didn’t meet warrior criteria, and that he must win a great battle in her name to ‘earn’ her afterlife. This prioritizes martial glory over emotional processing, reinforcing a harsh, culturally rigid worldview (the same kind of pressure he often puts on Alexander).",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "O’Brien reports what Worf finally admitted while drinking: Worf believes Jadzia is barred from Sto-vo-kor because she didn’t die in glorious battle and didn’t perform specific Klingon warrior acts; he thinks he can fix it only via a major victory.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon afterlife/honor doctrine; belief that only glory in battle (and specific warrior acts) grant worthiness.",
+      "lines": [
+        "O'BRIEN: She's not in Sto-vo-kor.",
+        "O'BRIEN: For one thing, she never ate the heart of one of her enemies.",
+        "O'BRIEN: And secondly, she didn't die in glorious battle.",
+        "O'BRIEN: Apparently there is a way for Worf to ensure that Jadzia gets into Sto-vo-kor. He has to win a great battle in her name."
+      ]
+    },
+    {
+      "description": "Worf eagerly accepts a ‘dangerous enough’ mission specifically because it will assure Jadzia a place in Sto-vo-kor—again choosing honor-driven bloodshed as the solution. The scene reinforces that violence and risk-taking are his preferred coping mechanism and moral yardstick.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Martok tests Worf in combat training and offers him a dangerous mission. When Martok links the mission’s danger to Jadzia’s admission to Sto-vo-kor, Worf immediately commits and vows to force a victory.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor obligation to his dead wife; belief that victory in battle can redeem/secure spiritual honor.",
+      "lines": [
+        "MARTOK: I need a first officer for a dangerous mission.",
+        "WORF: How dangerous?",
+        "MARTOK: Dangerous enough to assure Jadzia a place in Sto-vo-kor.",
+        "WORF: In that case, you have found your first officer.",
+        "WORF: I will make sure of it."
+      ]
+    }
+  ]
+}

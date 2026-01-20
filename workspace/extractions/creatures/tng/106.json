@@ -1,0 +1,52 @@
+{
+  "episode_num": "106",
+  "episode_title": "Where No One Has Gone Before",
+  "creatures": [
+    {
+      "name": "Klingon Targ",
+      "creature_type": "animal",
+      "context": "Worf's pet, a Klingon targ, appears in the Enterprise after the ship jumps to a distant area; it is described as Worf's pet and later identified as a targ.",
+      "description": "hairy pig with a horn and wicked looking spines. A Klingon Targ! My pet. From home, but when I was a child.",
+      "lines": [
+        "A Klingon Targ! My pet. From home, but when I was a child."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Domestic cat",
+      "creature_type": "animal",
+      "context": "A ginger cat lands on Tasha's console after the Targ scene; Tasha comments on it and identifies it as a kitty-cat.",
+      "description": "ginger cat that lands on Tasha's console; later referred to as a kitty-cat.",
+      "lines": [
+        "TASHA: You're telling me that's a kitty-cat?",
+        "WORF: Yes, I suppose you could call it that."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Traveller",
+      "creature_type": "other",
+      "context": "A mysterious alien life form traveling through space; the Traveller becomes involved in the warp experiment and helps navigate the crew back home before ultimately departing.",
+      "description": "A dying alien who is generally humanoid but with a physiology sufficiently different from our own to create medical problems in caring for him. He possesses abilities to manipulate propulsion and thoughts; his thought-energy allows reality to be shaped.",
+      "lines": [
+        "TRAVELLER: I am a Traveller.",
+        "TRAVELLER: Destination?",
+        "TRAVELLER: Ah, place. No. There is no specific place I wish to go.",
+        "TRAVELLER: Curiosity.",
+        "TRAVELLER: I have certain abilities. They give me an understanding of propulsion.",
+        "TRAVELLER: I've been trading this for passage on Starfleet vessels.",
+        "TRAVELLER: It seemed the sensible way.",
+        "TRAVELLER: I will try.",
+        "TRAVELLER: You do understand, don't you that thought is the basis of all reality? The energy of thought, to put it in your terms, is very powerful.",
+        "TRAVELLER: I have the ability to act like a lens which focuses thought.",
+        "TRAVELLER: It pains me I was so careless, Captain. My intent was only to observe, not to cause this.",
+        "TRAVELLER: I seek only transportation in order to see and experience your reality. I am no a threat to you, your ship or your crew.",
+        "TRAVELLER: Oh yes. He and a few like him are why I travel.",
+        "TRAVELLER: I have made some mistakes.",
+        "TRAVELLER: Please believe me, I mean no harm to this vessel or those in it.",
+        "TRAVELLER: I am a Traveller."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "episode_num": "548",
+  "episode_title": "Time's Orphan",
+  "moments": [
+    {
+      "description": "Worf is abrupt and territorial about childcare, questioning why an infant (Yoshi) is in his home, then insists on taking over despite Dax’s concern—framing competence with children as something to be proven rather than a nurturing responsibility.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Dax is babysitting Yoshi so the O'Briens can focus on traumatized, returned-from-the-past Molly. Worf comes home and challenges the situation, then pushes Dax to leave so he can handle it himself.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pride/need to prove capability; implied duty and self-sufficiency.",
+      "lines": [
+        "WORF: And what exactly is this infant doing in my home?",
+        "DAX: ...I offered to watch him so that the O'Briens could spend time with Molly.",
+        "WORF: Go. I will take care of Yoshi."
+      ]
+    },
+    {
+      "description": "Worf dismisses Dax’s practical guidance and emotionally shuts her out while Yoshi is crying, ordering her to leave instead of collaborating—showing cold, authoritarian handling of a vulnerable child’s needs.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "Worf tries to soothe Yoshi; the baby cries; Dax corrects how Worf is holding him. Worf reacts by expelling her from the room.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Authority/control; unwillingness to accept help.",
+      "lines": [
+        "(Yoshi cries.)",
+        "DAX: You're holding him wrong.",
+        "WORF: Leave us."
+      ]
+    },
+    {
+      "description": "Worf uses “I raised Alexander” as proof he can handle a baby—despite the well-established fact that he avoided early caregiving and later sent Alexander away. This is a denial/minimization of his parenting failures and a troubling self-assessment as a role model.",
+      "fail_type": "denial",
+      "severity": "moderate",
+      "context": "Dax doubts Worf’s ability with babies and notes Alexander was four when he moved in—no diapers, no infancy care. Worf insists his past fatherhood equals competence now.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Appeal to past status/identity as a father; pride.",
+      "lines": [
+        "DAX: ...You're not very good with babies.",
+        "WORF: I raised Alexander.",
+        "DAX: That's different. He was four years old when he moved in with you. You didn't have to change diapers."
+      ]
+    },
+    {
+      "description": "Worf’s ‘warrior ego’ speech reframes babysitting as a test of Klingon toughness and personal conquest rather than empathy—modeling toxic masculinity and warped priorities (battle feats vs. soothing a baby).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Exhausted, Worf refuses to let Dax take over, listing combat achievements and romantic conquest as reasons he must be able to force the baby to sleep.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior identity; pride/honor; refusal to accept limits.",
+      "lines": [
+        "WORF: No. I am a Klingon warrior and a Starfleet officer...",
+        "WORF: I have piloted starships through Dominion minefields...",
+        "WORF: If I can do these things, I can make this child go to sleep."
+      ]
+    },
+    {
+      "description": "Worf admits (unprompted) that Dax was right to question his fitness as a father, then explicitly states “I failed Alexander,” acknowledging long-term harm. He then chooses avoidance—leaving so he won’t be present when Yoshi wakes up—echoing his established pattern of absence rather than repair.",
+      "fail_type": "absence",
+      "severity": "severe",
+      "context": "After Yoshi gets injured while Worf roughhouses (chasing him as a ‘grint hound’), Worf spirals into shame about fatherhood, connects it to failing Alexander, and attempts to remove himself instead of staying and learning.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Shame and self-condemnation framed as protecting others from his perceived unfitness.",
+      "lines": [
+        "WORF: I was too rough with him. I was careless. You were right to question my fitness as a father.",
+        "WORF: I failed Alexander, I failed Kirayoshi, and I would have failed our children as well.",
+        "WORF: I should not be here when he wakes up."
+      ]
+    },
+    {
+      "description": "Worf’s childcare approach centers on turning a toddler into a warrior (Klingon hand-eye ‘hehh DUHPP’ training) rather than age-appropriate care—an example of imposing warrior culture/expectations on children, the same pattern that damaged Alexander.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "In the O'Briens’ quarters, Worf uses a rattle as a Klingon training tool and frames it as early warrior development.",
+      "alexander_reaction": "not present",
+      "worf_justification": "“It is the Klingon way”/warrior socialization as inherently correct.",
+      "lines": [
+        "WORF: I was instructing your son in hehh DUHPP.",
+        "WORF: It's a Klingon exercise designed to teach children hand eye coordination, so they will grow to become warriors."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "episode_num": "215",
+  "episode_title": "Power Play",
+  "creatures": [
+    {
+      "name": "spirits/ghosts",
+      "creature_type": "mythological",
+      "context": "In Ten Forward, Troi questions whether the Essex crew’s consciousness could be spirits or ghosts as an explanation for their persistence aboard the ship.",
+      "description": "Mentions of spirits and ghosts as possible explanations for the possessed crew; used to reference mythological beings.",
+      "lines": [
+        "TROI: Spirits? Ghosts? But you're a man who would never believe in ghosts, Picard. Isn't that true? You see, Troi knows you. And so I do as well."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "jat'yIn",
+      "creature_type": "mythological",
+      "context": "Worf references Klingon history to explain the phenomenon as a spiritual possession.",
+      "description": "Klingon mythological possession called jat'yIn, the taking of the living by the dead.",
+      "lines": [
+        "WORF: Spiritual possessions of this sort have been reported throughout Klingon history. It is called jat'yIn, the taking of the living by the dead."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "anionic energy",
+      "creature_type": "parasite",
+      "context": "Crusher and the medical team identify an alien energy form that inhabits and manipulates the crew’s minds; the team works to contain it.",
+      "description": "An energy-based life form (anionic energy) that can inhabit minds and superimpose neural patterns on people; containment is pursued.",
+      "lines": [
+        "CRUSHER: This anionic energy seems to be vulnerable to the same magnetic flux density we monitored in the storms. If we can duplicate it, we can trap it",
+        "CRUSHER [OC]: Once it's out of our people.",
+        "CRUSHER: Some kind of anionic energy. It may be another lifeform superimposing its neural patterns on our people.",
+        "DATA: My entity's artificial substructure may be useful."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "episode_num": "165",
+  "episode_title": "Sins of the Father",
+  "moments": [
+    {
+      "description": "Worf accepts discommendation (social excommunication and lifelong dishonour) to protect the Klingon Empire’s political stability and to keep Kurn alive, effectively choosing abstract notions of Klingon ‘honour’/statecraft over personal/family wellbeing. This models self-destructive, emotionally repressive martyrdom as the ‘right’ choice—exactly the kind of value system that later poisons his relationships (including with Alexander).",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "After Picard exposes that Mogh was framed to prevent civil war, K’mpec insists the lie must stand. Worf offers to take discommendation so Kurn can live and the Council’s secret remains protected.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty to the Empire; Klingon concept that personal/family honour can be sacrificed for the Empire’s survival; willingness to die (or live dishonoured) as the ‘Klingon’ solution.",
+      "lines": [
+        "K'MPEC: \"The Empire will not be destroyed for one family's honour.\"",
+        "WORF: \"I will die for the Empire.\"",
+        "WORF: \"If you allow him to live... I will accept discommendation.\"",
+        "K'MPEC: \"It would be the same as admitting your father's guilt, Worf.\"",
+        "WORF: \"So be it.\""
+      ]
+    },
+    {
+      "description": "Worf orders Kurn to conceal his true family identity and later accepts the outcome that forces Kurn into silence and complicity, reinforcing a family dynamic built on secrecy, suppression, and obedience rather than trust and emotional openness—patterns that later show up in his parenting with Alexander.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "Preparing for the Council challenge, Worf insists Kurn must not reveal he is Mogh’s son, and later the resolution requires the truth ‘never be spoken’ again; Worf also tells Kurn he must turn his back on him in the ritual.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protocol and survival; maintaining strategic advantage; protecting Kurn from sharing Worf’s sentence; ‘what has been said here will never be spoken of again.’",
+      "lines": [
+        "WORF: \"For the proceeding, you will not reveal your true father.\"",
+        "WORF: \"On this ship, you are my commander... In Council chamber, you are my cha'DIch... You obey.\"",
+        "K'MPEC: \"What has been said here will never be spoken of again.\"",
+        "WORF: \"You must also, brother.\""
+      ]
+    },
+    {
+      "description": "Worf expresses fatalistic disregard for Kurn’s survival (‘we should have let him die’), valuing ‘honour outcomes’ over a loved one’s life. Even though said in crisis, it’s a stark example of Worf’s warped priorities and the kind of cold calculus that would be traumatic for a child to witness from a parent.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "In Sickbay after Kurn is stabbed by assassins, Crusher says he’ll recover; Worf responds that it ‘does not matter’ and that Kurn should have been allowed to die because their bloodline is now known.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Fear of Klingon justice; belief that exposure of bloodlines makes execution inevitable; honour logic that death can be preferable to living under dishonour/doom.",
+      "lines": [
+        "CRUSHER: \"Fortunately his metabolic recovery is phenomenal. He will be all right\"",
+        "WORF: \"It does not matter. We should have let him die.\"",
+        "WORF: \"Now that Duras knows his bloodlines, we will both be executed.\""
+      ]
+    },
+    {
+      "description": "Worf escalates to sudden violence (throwing furniture) and provokes a dominance-based confrontation to ‘prove’ Klingon identity. This is a harmful masculinity/warrior-performance model: when emotionally threatened, he responds with rage and physical aggression rather than communication—exactly the kind of behavior that would be damaging for a child (like Alexander) to learn is normal.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Kurn’s quarters, Kurn needles Worf about being ‘really’ Klingon and having ‘thin blood’ from living among humans. Worf reacts with explosive anger and threatens a ‘demonstration.’",
+      "alexander_reaction": "not present",
+      "worf_justification": "Identity defense (‘I am a Klingon’); Klingon cultural framing that aggression proves authenticity and earns respect.",
+      "lines": [
+        "KURN: \"Perhaps your blood has thinned in this environment.\"",
+        "KURN: \"I simply don't want to hurt you.\"",
+        "(Worf throws a chair across the room in rage)",
+        "WORF: \"I am a Klingon! if you doubt it, a demonstration can be arranged.\""
+      ]
+    }
+  ]
+}

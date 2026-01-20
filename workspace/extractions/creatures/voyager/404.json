@@ -1,0 +1,44 @@
+{
+  "episode_num": "404",
+  "episode_title": "Revulsion",
+  "creatures": [
+    {
+      "name": "Spectrum",
+      "creature_type": "animal",
+      "context": "Dejaren's holographic fish companion created to keep him company; Spectrum exists in a bowl and is referenced as a pet.",
+      "description": "A holographic fish programmed by Dejaren as a companion; it appears in an angular fish bowl and is described as peaceful and content.",
+      "lines": [
+        "DEJAREN: I'd like you to meet someone. Doctor, this is Spectrum.",
+        "EMH: A holographic fish?",
+        "DEJAREN: Magnificent, isn't he? So peaceful, and so content. I programmed him to keep me company. Don't you have a pet?",
+        "DEJAREN: They wouldn't let me have one either. I had to hide him.",
+        "EMH: He's very lifelike. I didn't realise you had such a talent for holographic design.",
+        "DEJAREN: Oh, I've programmed all sorts of things.",
+        "DEJAREN: You nibble, like a fish.",
+        "(Because Spectrum the fish is still swimming in his bowl.)"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "deadly virus",
+      "creature_type": "microorganism",
+      "context": "Two crew members left to survey a planet; upon return they were infected by a deadly virus which spread to organics aboard the ship.",
+      "description": "A deadly virus that infected crew members and spread quickly to other organics, causing many deaths.",
+      "lines": [
+        "DEJAREN: Two of the crew members left to survey a planet. When they came back they'd been infected by a deadly virus. It spread quickly to the other organics on board, and one by one, well, I watched them all die.",
+        "DEJAREN: When the crew got sick there was nothing I could do. I'm not designed for medical functions. I, I"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "germs",
+      "creature_type": "microorganism",
+      "context": "Dejaren mentions his fastidiousness about germs, highlighting his concern with microscopic life.",
+      "description": "Generic microorganisms; unspecified.",
+      "lines": [
+        "DEJAREN: I'm fastidious about germs. I know that must sound strange coming from an artificial being."
+      ],
+      "is_simile": false
+    }
+  ]
+}

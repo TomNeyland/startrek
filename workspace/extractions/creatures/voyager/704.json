@@ -1,0 +1,27 @@
+{
+  "episode_num": "704",
+  "episode_title": "Repression",
+  "creatures": [
+    {
+      "name": "Gill Man",
+      "creature_type": "monster",
+      "context": "On the holodeck cinema, the crew watches the film Revenge of the Creature; during the screening, an emergency line references the Gill Man escaping from the oceanarium.",
+      "description": "A humanoid amphibious monster from the Creature from the Black Lagoon series; in the film Revenge of the Creature, the Gill Man escapes from the oceanarium.",
+      "lines": [
+        "This is an emergency! The Gill Man has escaped! Please, clear the oceanarium! Get out, everybody!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Lobster People",
+      "creature_type": "monster",
+      "context": "In the holodeck cinema, Chakotay mentions the film Attack of the Lobster People and asks about the species.",
+      "description": "A fictional alien lobster-like humanoid species featured in a film titled Attack of the Lobster People.",
+      "lines": [
+        "All ready for Attack of the Lobster People?",
+        "I am not familiar with that species."
+      ],
+      "is_simile": false
+    }
+  ]
+}

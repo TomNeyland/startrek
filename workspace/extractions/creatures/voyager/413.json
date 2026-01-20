@@ -1,0 +1,36 @@
+{
+  "episode_num": "413",
+  "episode_title": "Hunters",
+  "creatures": [
+    {
+      "name": "Traykan Beast",
+      "creature_type": "monster",
+      "context": "Chakotay references a Traykan Beast during a tense exchange, using the beast as a benchmark for the danger they've faced.",
+      "description": "A dangerous alien predator referenced in conversation; no further details provided in the episode.",
+      "lines": [
+        "CHAKOTAY: You'd say that if you'd just had your legs torn off by a Traykan Beast."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Mollie's puppies",
+      "creature_type": "animal",
+      "context": "Mentioned in a letter read on Voyager from Mark Johnson; the birth of Mollie's puppies is described along with a kitten.",
+      "description": "Puppies born to Mollie's dog; described as growing and their relations with Mollie's new kitten.",
+      "lines": [
+        "Kathryn Janeway from Mark Johnson. Dear Kathryn, I was just remembering about the birth of Mollie's puppies and how long ago that seemed. You should see how big they are now and how well they get along with my new kitten. Things at work are still crazy; the production schedule never seems to let up...however I do need to relate some rather difficult news...since you've been gone, it's been so difficult for me to assume... Janeway starts out smiling, but then it fades."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Mollie's kitten",
+      "creature_type": "animal",
+      "context": "Mentioned in the same line as Mollie's puppies in Mark Johnson's letter; a newborn kitten is referenced along with the puppies.",
+      "description": "The kitten belonging to Mollie's dog; part of the same family update in the letter.",
+      "lines": [
+        "Kathryn Janeway from Mark Johnson. Dear Kathryn, I was just remembering about the birth of Mollie's puppies and how long ago that seemed. You should see how big they are now and how well they get along with my new kitten. Things at work are still crazy; the production schedule never seems to let up...however I do need to relate some rather difficult news...since you've been gone, it's been so difficult for me to assume... Janeway starts out smiling, but then it fades."
+      ],
+      "is_simile": false
+    }
+  ]
+}

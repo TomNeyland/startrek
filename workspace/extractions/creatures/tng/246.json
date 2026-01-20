@@ -1,0 +1,16 @@
+{
+  "episode_num": "246",
+  "episode_title": "The Chase",
+  "creatures": [
+    {
+      "name": "proto-hominid",
+      "creature_type": "animal",
+      "context": "Mentioned as part of Ruah Four's lifeforms: its landmass contains multiple animal species, including a genus of proto-hominids.",
+      "description": "An early hominid genus; primitive human-like life form present on Ruah Four.",
+      "lines": [
+        "DATA: Ruah Four is a class-M planet. Sixty seven percent of its surface is covered with water. Its landmass contains multiple animal species, including a genus of proto-hominids."
+      ],
+      "is_simile": false
+    }
+  ]
+}

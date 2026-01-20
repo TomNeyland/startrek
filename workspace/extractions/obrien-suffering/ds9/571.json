@@ -1,0 +1,29 @@
+{
+  "episode_num": "571",
+  "episode_title": "When It Rains...",
+  "moments": [
+    {
+      "description": "O'Brien helps Bashir piece together that Section 31 likely created the morphogenic virus, deliberately infected Odo, and used him as an unwitting carrier—meaning Odo is being left to die and that Starfleet/Section 31 are covering up an attempted genocide. O'Brien is forced into a paranoid, high-stakes conspiracy where even involving Sisko could get them stopped (or worse).",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In the infirmary/Replimat, O'Brien is Bashir’s sounding board as Bashir hits classified-roadblocks, receives a likely forged file, and then re-derives the infection date; O'Brien realizes the implications: Odo was infected at Starfleet Medical (stardate 49419), implying Section 31’s involvement and that they may act against Bashir and O'Brien to prevent a cure.",
+      "inflicted_by": "Section 31 (implied) and Starfleet’s classification/cover-up apparatus",
+      "obrien_reaction": "Skeptical but increasingly alarmed; he validates Bashir’s suspicions, draws the key inferences with him, worries about retaliation, and shifts into urgent, cautious action-oriented mode.",
+      "lines": [
+        "O'BRIEN: \"I can't believe Starfleet Medical would actually make up a fake file just to throw you off.\"",
+        "BASHIR: \"You're right. It isn't something Starfleet Medical would do.\"",
+        "O'BRIEN: \"Are you thinking what I'm thinking?\"",
+        "BASHIR: \"Section Thirty One.\"",
+        "O'BRIEN: \"And to keep that from happening, they're willing to let Odo die.\"",
+        "O'BRIEN: \"I don't know, Julian. If Section Thirty One is involved in this, maybe we should tell the Captain.\"",
+        "BASHIR: \"...once they realise we figured out the files are fake, they'll take steps to make sure we don't find a cure.\"",
+        "O'BRIEN: \"I see your point. What steps do you think they might take?\"",
+        "BASHIR: \"Believe me, we don't want to find out.\"",
+        "O'BRIEN: \"So that when he Linked with another changeling, he'd pass it on, and eventually the entire race would be infected.\"",
+        "BASHIR: \"Thirty one isn't just trying to stop us from finding a cure... they're trying to cover up the fact that they set out to commit genocide.\"",
+        "O'BRIEN: \"Well if they gave Odo this disease, then they must have a cure.\"",
+        "O'BRIEN: \"Before Thirty One gets their hands on us.\""
+      ]
+    }
+  ]
+}

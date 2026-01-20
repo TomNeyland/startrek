@@ -1,0 +1,47 @@
+{
+  "episode_num": "204",
+  "episode_title": "Persistence of Vision",
+  "creatures": [
+    {
+      "name": "Dog (holodeck memory)",
+      "creature_type": "animal",
+      "context": "A domestic dog appears in the Gothic holodeck program as part of Janeway's memories with Mark; later the dog image surfaces again in a hallway hallucination.",
+      "description": "A small domestic dog that yaps; referenced as part of a memory and later appears in a hallucination.",
+      "lines": [
+        "MARK [OC]: Come look at the puppies.",
+        "(A small dog yaps. Janeway puts on the bedroom light, but there is no one there.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "goose",
+      "creature_type": "animal",
+      "context": "Beatrice’s line in the holodeck Gothic scenario uses the word goose as a mild insult.",
+      "description": "A goose (bird) used as a mild insult.",
+      "lines": [
+        "HENRY: It's just a cup. Don't be a goose."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, the Doctor proposes scanning for airborne bacteria as part of the investigation into the psionic field and potential alien intruder.",
+      "description": "Airborne bacteria.",
+      "lines": [
+        "EMH: There are other possibilities we should consider. I want to scan for airborne bacteria and viruses. We should investigate the possibility of an alien intruder. And I'd like to do a cerebro-cortical scan on you."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "viruses",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, the Doctor proposes scanning for airborne viruses as part of the investigation into the psionic field.",
+      "description": "Airborne viruses.",
+      "lines": [
+        "EMH: There are other possibilities we should consider. I want to scan for airborne bacteria and viruses. We should investigate the possibility of an alien intruder. And I'd like to do a cerebro-cortical scan on you."
+      ],
+      "is_simile": false
+    }
+  ]
+}

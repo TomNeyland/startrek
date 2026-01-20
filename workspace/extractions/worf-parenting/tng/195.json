@@ -1,0 +1,73 @@
+{
+  "episode_num": "195",
+  "episode_title": "The Drumhead",
+  "moments": [
+    {
+      "description": "Worf uses physical violence during an interrogation/escort, striking J'Dan in his quarters to intimidate him and extract information.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After being ordered to accompany J'Dan back to his quarters, J'Dan tries to bribe Worf by offering to leverage contacts on Qo'noS to restore Worf's dishonored family name. Worf responds by hitting him and threatening Klingon High Council execution.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied duty/security imperative and Klingon retributive justice; frames it as stopping a traitor and ensuring Klingon punishment.",
+      "lines": [
+        "J'DAN: \"I have friends, powerful friends, on the homeworld. I could talk to them. They might help to restore your name, if you could just take me to a shuttlecraft.\"",
+        "J'DAN: \"It could be done without any one knowing about it.\"",
+        "(Worf hits J'Dan)",
+        "WORF: \"I don't know how you transferred secret information to the Romulans, but I will find out.\"",
+        "WORF: \"When we inform the Klingon High Council, they will put you to a slow death.\""
+      ]
+    },
+    {
+      "description": "Worf eagerly aligns himself with Admiral Satie’s escalating witch-hunt, pushing continued investigation of Tarses on vibes/intuition rather than evidence, and moving immediately to invasive surveillance and polygraph measures—poor judgment that models paranoia and authoritarianism.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After engineering concludes the warp-core explosion was accidental (not sabotage), Satie and Sabin insist a broader conspiracy still exists. Worf reinforces their suspicion of Simon Tarses despite a lack of proof and proceeds to order tracking of his movements, lists of associates, and a polygraph scan.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security mindset: belief that ‘enemies exist’ and suspicion/refusal to answer implies guilt; duty to ‘seek them out.’",
+      "lines": [
+        "PICARD: \"If my crew say there was no sabotage, then you can be sure there was none.\"",
+        "WORF: \"We should continue to investigate Tarses. He was hiding something.\"",
+        "WORF: \"You and Crewman Marcus will coordinate to track Tarses' movements over the last five years... I want a list of all relatives, known associates... And make arrangements to do an encephalographic polygraph scan.\""
+      ]
+    },
+    {
+      "description": "Worf endorses the idea that exercising a legal right (refusing to answer an incriminating question) indicates guilt, showing a punitive, rigid worldview that Picard has to correct—authoritarian reasoning that would be damaging as a parental model.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Picard confronts Worf about the proceedings becoming a ‘drumhead trial.’ Worf argues that Tarses’ refusal to answer about Romulan ancestry is effectively an admission and that fear of truth equals guilt.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protect-the-Federation logic; assumes innocence should be provable via compliance; prioritizes rooting out enemies over civil liberties.",
+      "lines": [
+        "PICARD: \"This is not unlike a drumhead trial.\"",
+        "WORF: \"But we know there is a traitor here. J'Dan has admitted his guilt.\"",
+        "PICARD: \"That is not a crime... Nor can we infer his guilt because he didn't respond.\"",
+        "WORF: \"Sir, if a man were not afraid of the truth, he would answer.\"",
+        "WORF: \"Sir, the Federation does have enemies. We must seek them out.\""
+      ]
+    },
+    {
+      "description": "Worf’s family dishonor/‘bloodline’ stigma is leveraged in the hearing (\"your father was a Romulan collaborator\"), and Worf reacts physically (stepping forward) as if ready to escalate—modeling volatile, honor-triggered aggression rather than restraint.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "During Picard’s interrogation, Sabin pivots to attack Worf’s credibility based on his father’s alleged collaboration. Worf visibly moves forward until Picard reins him in with a warning.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/family name sensitivity; implied instinct to confront insult/attack on honor.",
+      "lines": [
+        "SABIN: \"Don't you think it's questionable judgment, Captain, to have a security officer whose father was a Romulan collaborator?\"",
+        "(Worf takes a couple of steps forward)",
+        "PICARD: \"Lieutenant.\""
+      ]
+    },
+    {
+      "description": "After enabling Satie’s process, Worf acknowledges he was taken in (\"I believed her. I helped her.\"), highlighting a consequential lapse in judgment: he lent his authority and credibility to an unjust proceeding until it was too late.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Following Satie’s collapse and Admiral Henry ending the hearings, Worf privately admits to Picard that he supported her and failed to see what she was doing.",
+      "alexander_reaction": "not present",
+      "worf_justification": "No real justification—he confesses error and lack of discernment.",
+      "lines": [
+        "WORF: \"I believed her. I helped her. I did not see what she was.\""
+      ]
+    }
+  ]
+}

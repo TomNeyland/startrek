@@ -1,0 +1,27 @@
+{
+  "episode_num": "197",
+  "episode_title": "The Host",
+  "creatures": [
+    {
+      "name": "Odan (Trill symbiont)",
+      "creature_type": "parasite",
+      "context": "In sickbay, Odan reveals that the body hosting him is a mere vessel and that he is a parasite within the host, illustrating the Trill host–symbiont relationship.",
+      "description": "The Trill symbiont named Odan inhabits a host and can move to a new host; it explains the joined nature of Trill life and the need for a replacement host when injured.",
+      "lines": [
+        "ODAN: This body is just a host. I am that parasite. That is what must survive. It has always been this way. The Trill are a joined species. A host and a symbiont, and in this fashion we have survived for millennia.",
+        "ODAN: The host body is dying. You must contact the Trill quickly. Tell them I need another host. They will send a replacement."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Monsters under the bed",
+      "creature_type": "monster",
+      "context": "Lieutenant Troi recalls her father protecting her from imaginary monsters in childhood during Ten Forward.",
+      "description": "Imaginary creatures that supposedly hid under a child’s bed; used as a memory/metaphor for fear and protection.",
+      "lines": [
+        "He chased away the monsters that hid under my bed at night."
+      ],
+      "is_simile": false
+    }
+  ]
+}

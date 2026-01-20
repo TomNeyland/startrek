@@ -1,0 +1,20 @@
+{
+  "episode_num": "514",
+  "episode_title": "Doctor Bashir, I",
+  "moments": [
+    {
+      "description": "O'Brien is complicit (at least by inaction) in Zimmerman running the LMH program while Bashir's parents unexpectedly walk in, resulting in Bashir's parents being humiliated on a holorecording experiment. Bashir later confronts O'Brien, accusing him of laughing while his parents 'made fools of themselves,' creating guilt and strain between friends.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Zimmerman and O'Brien are testing the prototype holographic Bashir in the infirmary. Bashir's parents enter during the test. Later, in Bashir's quarters, Bashir is furious at both Zimmerman and O'Brien for letting it happen.",
+      "inflicted_by": "Louis Zimmerman’s unethical test; O'Brien's participation/allowing it to continue",
+      "obrien_reaction": "Apologetic and defensive; acknowledges it was wrong but pivots to the practical danger of Starfleet learning the genetic-enhancement secret.",
+      "lines": [
+        "BASHIR: \"I can't believe you set them up like that!\"",
+        "O'BRIEN: \"We didn't set them up. They just happened to walk in when the programme was running.\"",
+        "BASHIR: \"And you let it go on? You let them stand there and make fools of themselves while the two of you sat in the back room and laughed?\"",
+        "O'BRIEN: \"Look, I'm sorry about this. I wish it had never happened, but it has and now we've got a problem.\""
+      ]
+    }
+  ]
+}

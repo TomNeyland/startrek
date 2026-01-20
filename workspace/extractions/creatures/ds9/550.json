@@ -1,0 +1,80 @@
+{
+  "episode_num": "550",
+  "episode_title": "Tears Of The Prophets",
+  "creatures": [
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "Wormhole-dwelling aliens that Bajorans worship as gods and that communicate with Sisko, guiding his decisions and testing his role as Emissary.",
+      "description": "Wormhole aliens inhabiting the Bajoran wormhole; they are treated as deities by Bajorans and speak to Sisko, influencing his choices about whether to stay on Bajor or go to Cardassia.",
+      "lines": [
+        "SISKO: The Prophets don't see me as a Starfleet captain. They see me as their Emissary.",
+        "SISKO: They told me not to go to Cardassia. That I should stay here.",
+        "SISKO: It's not about what I want. It's about what the Prophets want.",
+        "SISKO: They spoke to me last night.",
+        "SISKO: The Prophets told me not to go to Cardassia. That I should stay here.",
+        "SISKO: The Prophets spoke to me last night.",
+        "SISKO: The Prophets don’t see me as a Starfleet captain. They see me as their Emissary.",
+        "Sahgi: Emissary! My mother says all the Orbs are dark, that the Prophets have abandoned us. You have to find them, Emissary. You have to ask them to come back.",
+        "DAX: The Prophets can be helpful in such matters.",
+        "DAX: Did you hear that? We have the Prophets on our side.",
+        "DAX: I’m not sure if I’m doing this correctly. I don’t come here a lot. And to be perfectly honest, I feel more comfortable thinking of you as wormhole # aliens, but Kira believes you’re much more than that. Maybe she’s right, I don’t know. But if you are Prophets, and you’re listening, I just want to say",
+        "DAX: I hope they’re listening."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Pah Wraith",
+      "creature_type": "parasite",
+      "context": "Malevolent non-corporeal life form whose energies can inhabit hosts and be unleashed through the wormhole; Dukat and the Bajoran lore become tangled with its power.",
+      "description": "A Pah Wraith is a hostile energy/entity that can possess hosts and manipulate events from the spiritual/physical realm; in this episode it uses Dukat and eventually transfers into the Orb box, playing a pivotal role in the plot against Sisko.",
+      "lines": [
+        "DUKAT: Dorrah tolka bretri pah'rahn, meedor. Dorrah tolka ullkess pah'rahn.",
+        "the red Pah Wraith energy lifts her off the floor.",
+        "the Pah wraith energy rushes into it.",
+        "WEYOUN: Pah wraiths and Prophets. All this talk of gods strikes me as nothing more than superstitious nonsense."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Targ",
+      "creature_type": "monster",
+      "context": "A reference in Klingon discourse to a dangerous animal used as a metaphorical insult.",
+      "description": "Targ is a dangerous, boar-like beast in Klingon lore; referenced here as a metaphorical insult.",
+      "lines": [
+        "MARTOK: But this p'tagh would rather sit home and count his dead."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Jackal",
+      "creature_type": "animal",
+      "context": "Letant uses a canine insult to describe a Klingon—comparing a Klingon to a jackal.",
+      "description": "Jackal is an animal used metaphorically to demean a Klingon as cowardly or vicious.",
+      "lines": [
+        "LETANT: Really, Captain, I see no reason why I should sit here and allow this Klingon jackal to call me a coward."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Horse",
+      "creature_type": "animal",
+      "context": "Vic Fontaine uses equine metaphors to joke about Dax and Bashir’s love life.",
+      "description": "Equine terms (filly, foal, stallions) used as a metaphor for romantic prospects and relationships.",
+      "lines": [
+        "VIC: It's simple. You take one beautiful, happily married filly, add the possibility of her giving birth to a foal, and what's that leave you? A couple of lovesick stallions that never got out of the starting gate."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Dax symbiont",
+      "creature_type": "other",
+      "context": "Bashir saves Jadzia Dax’s symbiont; the symbiont is a life form living in a host.",
+      "description": "The Dax symbiont is a long-lived life form that resides in Jadzia Dax, critical to Trill physiology and identity.",
+      "lines": [
+        "BASHIR: I managed to save the Dax symbiont. We have to get it to Trill as soon as possible. There was nothing I could do for Jadzia."
+      ],
+      "is_simile": false
+    }
+  ]
+}

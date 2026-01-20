@@ -1,0 +1,26 @@
+{
+  "episode_num": "408",
+  "episode_title": "Random Thoughts",
+  "creatures": [
+    {
+      "name": "Dobermann",
+      "creature_type": "animal",
+      "context": "In Guill's telepathic mind imagery during the mind meld, a list of violent images includes a Dobermann barking. This line shows Guill conjuring a dog as part of the violence visualized in his thoughts.",
+      "description": "A Dobermann is mentioned as part of Guill's violent imagery in a mind-meld sequence.",
+      "lines": [
+        "Images of a dagger striking flesh, an alien sinking its teeth into an arm, someone being engulfed in a plasma fire, a Dobermann barking, security men shooting, something Cube-like exploding."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kradin",
+      "creature_type": "monster",
+      "context": "Another violent image in Guill's mind imagery during interrogation includes a Kradin, indicating a monster-like creature.",
+      "description": "A creature named Kradin appears among the violent mental images described during Guill's mind-imagery sequence.",
+      "lines": [
+        "(Screaming people, a man burning alive, a Kradin.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "episode_num": "495",
+  "episode_title": "The Quickening",
+  "creatures": [
+    {
+      "name": "Kukalaka",
+      "creature_type": "animal",
+      "context": "Bashir recounts his childhood and his first patient, a teddy bear named Kukalaka; he describes repairing it and keeping it in one piece.",
+      "description": "A teddy bear (soft puppet) that Bashir treated as a patient; it was threadbare with a torn leg and fallen stuffing, which he repaired by re-stuffing and sewing.",
+      "lines": [
+        "BASHIR: Kukalaka.",
+        "EKORIA: What's that?",
+        "BASHIR: Oh, it's a sort of a soft puppet. Anyway, when I was a boy I took him everywhere I went. After a few years, he became a little threadbare until eventually his leg tore and some of the stuffing fell out. My mother was all set to throw him out, but I wouldn't have it, because at the tender age of five, I performed my first surgery. I re-stuffed him and sewed his leg closed. From that day on, I did everything I could to keep Kukalaka in one piece. I must have sewn and stitched and re-patched every square inch of that bear."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Blight",
+      "creature_type": "microorganism",
+      "context": "A deadly viral disease known as the Blight; Bashir and Dax work to diagnose and develop a vaccine, isolating the virus and studying its progression.",
+      "description": "A virulent disease with symptoms including lesions and rapid progression; described as quickening the body’s deterioration and eventually fatal; a vaccine is developed to inoculate pregnant women to protect babies.",
+      "lines": [
+        "EPRAN: (red veins) The Blight's quickened in her. There's nothing you can do. You should leave here. now. Go back to where you came from and forget about this place.",
+        "TREVEAN: The Blight kills slowly. No one wants to suffer needlessly. Not like that woman you brought me.",
+        "TREVEAN: The Blight will take him in the end.",
+        "BASHIR: There is no cure.",
+        "DAX: We've isolated the virus.",
+        "BASHIR: I remember running a haematology scan on Epran the other day. There were changes in the viral base-pair sequence, and I didn't know why.",
+        "COMPUTER: Nucleotide sequencing complete. Viral reproduction normal.",
+        "BASHIR: The mutation rate hasn't slowed. The effect must be cumulative.",
+        "TREVEAN: I am right. There is no cure. The Dominion made sure of that. But I was so arrogant I thought I could find one in a week.",
+        "BASHIR: I cured that Blight thing those people had.",
+        "EKORIA: Not since the baby. My little boy. Can your machines tell me what he's going to look like when he grows up?",
+        "COMPUTER: Nucleotide sequencing complete. Viral reproduction normal.",
+        "BASHIR: Initiate reshuffling sequence."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "episode_num": "190",
+  "episode_title": "Galaxy's Child",
+  "moments": [
+    {
+      "description": "Worf immediately recommends raising shields when the Enterprise is probed by the unknown space-dwelling life form, framing first contact as a tactical threat response rather than cautious engagement.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, the crew encounters an uncharted, potentially living plasma-based entity. As it scans/probes the Enterprise, Worf urges a defensive posture.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit security-first instinct: unknown contact equals potential hostile action; standard tactical caution.",
+      "lines": [
+        "WORF: Captain, we are being probed. Recommend we raise shields."
+      ]
+    },
+    {
+      "description": "Worf escalates to recommending weapons readiness during the encounter, reinforcing a default-to-force mindset in an exploratory situation.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "The life form’s energy output rises and it approaches; the Enterprise cannot maneuver free and radiation spikes. Worf prepares phasers when ordered, contributing to the lethal outcome even though the Captain makes the final call.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Ship protection/duty: prepare weapons to counter an apparent attack and lethal radiation exposure.",
+      "lines": [
+        "PICARD: Mister Worf, ready phasers. Minimum power.",
+        "WORF: Ready."
+      ]
+    },
+    {
+      "description": "Worf argues against assisting the newborn after the parent is killed, prioritizing perceived threat assessment over the crew’s moral responsibility for the parent’s death—an abandonment-adjacent posture toward a vulnerable ‘child.’",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "In the Observation Lounge, Crusher proposes freeing the premature offspring from the dead parent. Worf objects on the grounds that the parent was dangerous and the offspring might be too.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security/risk-avoidance: since the parent threatened the ship, the offspring could also be hostile; safer to disengage than help.",
+      "lines": [
+        "WORF: I advise against this, Captain. The parent proved to be a threat to the ship. We do not know how the offspring will react."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "episode_num": "504",
+  "episode_title": "The Assignment",
+  "moments": [
+    {
+      "description": "Keiko is possessed by a non-corporeal entity that takes her body hostage and forces O'Brien to comply with demands under threat of killing her instantly (stopping her heart, causing brain hemorrhage). O'Brien is trapped into obedience and secrecy because any attempt to seek help risks Keiko’s immediate death.",
+      "suffering_type": "family_transformed",
+      "severity": "extreme",
+      "context": "Keiko returns from Bajor and suddenly reveals she is not Keiko; she demonstrates control by stopping Keiko's heart and later describes how fragile her body is and how easily it can be killed.",
+      "inflicted_by": "A Pah-wraith (non-corporeal entity) possessing Keiko",
+      "obrien_reaction": "Panic and disbelief, tries to rationalize it as illness and to get Bashir; then grimly complies while searching for a way to incapacitate the possessor without killing Keiko.",
+      "lines": [
+        "KEIKO: \"I'm not Keiko.\"",
+        "KEIKO: \"I have taken possession of your wife's body. I will hold it hostage until you do everything I tell you\"",
+        "KEIKO: \"If you don't do precisely what I ask, I'll kill your wife.\"",
+        "(Keiko convulses and collapses.)",
+        "O'BRIEN: \"Keiko! Keiko!\"",
+        "KEIKO: \"If you do, I'll stop her heart forever.\"",
+        "KEIKO: \"All I need is a split second to cause a massive brain haemorrhage and she's gone.\""
+      ]
+    },
+    {
+      "description": "O'Brien is forced to share a bed and maintain normal domestic life (including hosting his own birthday party) while the entity puppeteers Keiko, using intimacy, guests, and Molly as leverage to prevent him from seeking help—creating sustained fear, revulsion, and hypervigilant performance under surveillance.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "The possessor insists the birthday dinner proceed to avoid suspicion, controls when O'Brien can speak, and later orders him to sleep in bed with her to maintain appearances and access to Molly.",
+      "inflicted_by": "Pah-wraith manipulating Keiko’s body and O’Brien’s social environment",
+      "obrien_reaction": "Barely contained stress; snaps at friends, breaks a glass, tries to isolate Molly for safety, and is coerced back into compliance.",
+      "lines": [
+        "KEIKO: \"It's better if the dinner goes on as planned.\"",
+        "O'BRIEN: \"I want to talk to you.\" / KEIKO: \"Not right now, Miles. We have guests.\"",
+        "(O'Brien breaks the glass he's holding.)",
+        "O'BRIEN: \"I said I'm all right!\"",
+        "O'BRIEN: \"I'll sleep on the couch.\"",
+        "KEIKO: \"You'll sleep in bed with me, just like you always do.\"",
+        "KEIKO: \"Another weakness of you corporeal lifeforms. Your need for physical intimacy.\""
+      ]
+    },
+    {
+      "description": "O'Brien considers incapacitating Keiko (stasis, anesthetic gas, phaser stun) and realizes even the fastest option gives the entity enough time to kill her—forcing him to confront a no-win choice where trying to save her could be what kills her.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Alone on level five, he queries the computer for how quickly different methods could render Keiko unconscious, calculating fractions of a second while weighing Keiko’s life against stopping the threat.",
+      "inflicted_by": "Pah-wraith's 'kill-switch' threat combined with Keiko's bodily fragility",
+      "obrien_reaction": "Horrified resignation; abandons the idea in despair.",
+      "lines": [
+        "O'BRIEN: \"How long would it take for a level three stasis field to render Keiko O'Brien unconscious?\"",
+        "COMPUTER: \"All cognitive reflexes would cease in two point one seconds.\"",
+        "O'BRIEN: \"Too long.\"",
+        "COMPUTER: \"What about a phaser set to stun?\" \"Zero point nine seconds.\"",
+        "O'BRIEN: \"God help me.\""
+      ]
+    },
+    {
+      "description": "When O'Brien tries to reach Sisko to get help, the entity retaliates by making Keiko fall from the upper level of the Promenade, severely injuring her (broken femur, skull fracture) and reinforcing that any resistance will physically harm or kill his wife.",
+      "suffering_type": "family_endangered",
+      "severity": "extreme",
+      "context": "O'Brien heads toward Security; Keiko calls out and then falls. In the infirmary the extent of her injuries is described; O'Brien is questioned and must lie while terrified and guilt-ridden.",
+      "inflicted_by": "Pah-wraith using Keiko's body to punish O'Brien",
+      "obrien_reaction": "Shock and anguish; desperation to see her immediately; then coerced back into obedience.",
+      "lines": [
+        "KEIKO: \"Miles!\"",
+        "(Keiko falls from the upper level.)",
+        "O'BRIEN: \"No!\"",
+        "BASHIR: \"She has a broken femur and a hairline fracture of the right parietal bone.\"",
+        "O'BRIEN: \"Julian, I really need to see her now.\""
+      ]
+    },
+    {
+      "description": "At Keiko’s bedside, the possessor directly threatens that Keiko’s body cannot take more damage and imposes an impossible deadline (13 hours) to complete the real work—explicitly leveraging her continued injury and vulnerability to force O'Brien into frantic compliance.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In surgery, the entity confronts O'Brien about trying to expose it, demands agreement, and accelerates the timeline, making failure synonymous with Keiko’s death.",
+      "inflicted_by": "Pah-wraith coercion",
+      "obrien_reaction": "Rage and helplessness; forced verbal submission; immediately begins a countdown and races to comply.",
+      "lines": [
+        "KEIKO: \"You were going to tell them about me.\"",
+        "KEIKO: \"How much more damage do you think this body can take?\"",
+        "KEIKO: \"Say it.\"",
+        "O'BRIEN: \"Agreed.\"",
+        "KEIKO: \"You have thirteen and not a minute more.\"",
+        "O'BRIEN: \"I can't do it that fast.\""
+      ]
+    },
+    {
+      "description": "O'Brien is compelled to endanger the station and the Bajoran Prophets by secretly reconfiguring systems into a chroniton beam meant to kill the wormhole aliens, while simultaneously engineering a cover story (framing Rom) and enduring active suspicion from his command staff.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "He enlists Rom in 'top secret' modifications, creates hundreds of relay fluctuations, then stands in a briefing where the crew hunts a saboteur—while he must lie and misdirect to protect Keiko and stop the entity’s plan.",
+      "inflicted_by": "Pah-wraith coercion; institutional pressure/suspicion from Sisko/Odo/security",
+      "obrien_reaction": "Compartmentalizes and lies under pressure; uses Rom as a scapegoat; continues work under countdown.",
+      "lines": [
+        "O'BRIEN: \"Since I'll be working alone today... I don't want to be interrupted by anything unimportant.\"",
+        "DAX: \"We have a saboteur on the station.\"",
+        "SISKO: \"Chief? ... Do you think it's someone on your staff?\"",
+        "O'BRIEN: \"I think I have an idea.\"",
+        "ROM: \"Why are we focusing a chroniton beam at the wormhole?\"",
+        "ROM: \"Why are we trying to kill the wormhole aliens?\""
+      ]
+    },
+    {
+      "description": "The possessor weaponizes Molly emotionally (and implicitly physically) to control O'Brien, including precise tracking of his deadline and a moment of pain inflicted during grooming, while O'Brien is forced to reassure Molly and keep her unaware.",
+      "suffering_type": "family_endangered",
+      "severity": "moderate",
+      "context": "During the wardroom meeting, Keiko appears on a monitor with Molly, emphasizes that O'Brien has exactly 'two hours, twenty two minutes...' and a hairbrush tug makes Molly cry out—underscoring how close Molly is to the hostage situation.",
+      "inflicted_by": "Pah-wraith leveraging Keiko’s role as mother to manipulate O'Brien",
+      "obrien_reaction": "Anxious, protective, forced calm; lies to colleagues and comforts Molly while feeling trapped.",
+      "lines": [
+        "MOLLY: \"Ow! Mommy, that hurt.\"",
+        "KEIKO: \"I told her you had to work another two hours, twenty two minutes and thirteen seconds.\"",
+        "O'BRIEN: \"Soon. I'll be home very soon.\"",
+        "KEIKO: \"Good. We both miss you.\""
+      ]
+    },
+    {
+      "description": "O'Brien assaults Odo (knocking him unconscious) to buy time and prevent discovery, driven into morally compromising action by the coercion and the ticking deadline.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Odo confronts O'Brien about scrambled holding-cell surveillance and missing logs; O'Brien admits he didn't have time. He incapacitates Odo and takes his comm badge to proceed.",
+      "inflicted_by": "Pah-wraith-created coercive scenario; Odo’s investigation pressure",
+      "obrien_reaction": "Cold, desperate decisiveness; apologizes while doing it.",
+      "lines": [
+        "ODO: \"Enough, Chief. You didn't cover your tracks very well. Why?\"",
+        "O'BRIEN: \"I didn't have time. I still don't.\"",
+        "(O'Brien punches Odo's lights out and takes his badge.)",
+        "O'BRIEN: \"Sorry, Odo.\""
+      ]
+    },
+    {
+      "description": "O'Brien is forced to pilot Keiko (still possessed) to the wormhole to carry out mass murder of the Prophets, while being ordered around and contacted by Sisko—an immediate life-or-death crisis where the wrong move could doom Keiko, the station, and Bajor’s faith.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "On the runabout, Keiko orders targeting and activation; Sisko orders O'Brien to return. O'Brien proceeds with a counter-plan under extreme pressure.",
+      "inflicted_by": "Pah-wraith; escalating crisis with DS9 command",
+      "obrien_reaction": "Focused, grim, prioritizes saving Keiko while trying to stop the attack; outwardly compliant until the last second.",
+      "lines": [
+        "KEIKO: \"Target the centre of the wormhole.\"",
+        "KEIKO: \"They'll all be dead before they even see it.\"",
+        "SISKO [OC]: \"Chief, what's going on out there? I'm ordering you to return to the station. Now!\"",
+        "KEIKO: \"Activate.\""
+      ]
+    },
+    {
+      "description": "O'Brien succeeds in expelling the entity by redirecting the chroniton beam through the runabout into Keiko's body, causing her intense pain and collapse—saving her life but at the cost of subjecting her (and himself) to a terrifying near-fatal exorcism-like event.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "The station fires; the energy strikes Keiko instead of the wormhole. She screams, collapses, and then re-emerges as herself, disoriented.",
+      "inflicted_by": "Chroniton beam (O'Brien’s countermeasure) used against the Pah-wraith inhabiting Keiko",
+      "obrien_reaction": "Immediate fear for Keiko, urgent checking for consciousness; relief when she returns to herself; then faces reckoning with Sisko.",
+      "lines": [
+        "(The beam zaps straight into Keiko instead of going on to the wormhole. She screams and finally collapses.)",
+        "O'BRIEN: \"Keiko? Keiko.\"",
+        "KEIKO: \"Miles?\"",
+        "SISKO: \"Chief. You have some explaining to do.\""
+      ]
+    },
+    {
+      "description": "Aftermath trauma: Keiko describes being trapped inside her own mind/body while the entity used her—validating the prolonged violation O'Brien witnessed and fought through, leaving both with lingering psychological scars.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "Back in their quarters, Keiko explains the experience of possession: awareness without control, crushing pressure, and sensing the entity’s cold rage; O'Brien encourages her not to relive it unless she wants to.",
+      "inflicted_by": "Pah-wraith possession",
+      "obrien_reaction": "Gentle, protective, emotionally exhausted; tries to shield her from further pain while processing what happened.",
+      "lines": [
+        "KEIKO: \"It was more like having something coiled around inside my head.\"",
+        "KEIKO: \"I could see and hear through it, but any time I tried to do anything, it was like being stuck in sand and squeezed.\"",
+        "KEIKO: \"Kind of a cold rage. I don't think it had any intention of leaving either one of us alive.\"",
+        "O'BRIEN: \"You don't have to talk about it if you don't want to.\""
+      ]
+    }
+  ]
+}

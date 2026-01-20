@@ -1,0 +1,17 @@
+{
+  "episode_num": "718",
+  "episode_title": "Friendship One",
+  "creatures": [
+    {
+      "name": "Hadrosaurs",
+      "creature_type": "animal",
+      "context": "During a briefing about Earth's evolutionary history, Hendricks asks if Earth evolved from dinosaurs; Janeway clarifies Hadrosaurs as the precise ancestors.",
+      "description": "Hadrosaurs are duck-billed herbivorous dinosaurs; in this episode, their ancestors are mentioned as having settled in the Delta Quadrant twenty million years ago.",
+      "lines": [
+        "HENDRICKS [on screen]: They evolved from dinosaurs?",
+        "JANEWAY: Hadrosaurs, to be precise. Their ancestors settled in the Delta Quadrant twenty million years ago."
+      ],
+      "is_simile": false
+    }
+  ]
+}

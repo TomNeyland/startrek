@@ -1,0 +1,26 @@
+{
+  "episode_num": "538",
+  "episode_title": "Far Beyond The Stars",
+  "creatures": [
+    {
+      "name": "bug-eyed monster",
+      "creature_type": "monster",
+      "context": "Described as part of Roy's drawn illustrations in the magazine office sequence, where readers are shown various fantasy creatures.",
+      "description": "A monster with prominent eyes climbing over the ledge of a building, where a buxom beauty is sunbathing.",
+      "lines": [
+        "A bug eyed monster climbing over the ledge of a building, where a buxom beauty is sunbathing."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "worm",
+      "creature_type": "parasite",
+      "context": "Mentioned by Darlene while discussing Benny's story in the magazine office.",
+      "description": "A worm referenced as a parasite in the story Benny wrote.",
+      "lines": [
+        "DARLENE: She's got a worm in her belly. Oh, that's disgusting. That's interesting, but that's disgusting."
+      ],
+      "is_simile": false
+    }
+  ]
+}

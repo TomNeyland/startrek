@@ -1,0 +1,54 @@
+{
+  "episode_num": "481",
+  "episode_title": "The Sword of Kahless",
+  "creatures": [
+    {
+      "name": "armoured lizard",
+      "creature_type": "monster",
+      "context": "The crew encounters an armoured lizard in a cave during their pursuit of the Sword; the lizard is killed and later cooked for food.",
+      "description": "A large armoured lizard; five metres long; eyes ablaze; fangs like daggers; breathes fire.",
+      "lines": [
+        "DAX: (Dax shoots something. Kor picks it up by the tail. An armoured lizard.)",
+        "KOR: Lunch!",
+        "(The animal is cooked over red-hot stones.)",
+        "KOR: Delicious, isn't it?",
+        "DAX: It's disgusting.",
+        "KOR: Ah, but it'll make a good part of the story. How we slew the beast. Remember? It attacked us from the dark, five metres long.",
+        "DAX: Oh, ten, at least.",
+        "KOR: Eyes ablaze, fangs like daggers.",
+        "DAX: Breathing great plumes of fire."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alvanian cave sloth",
+      "creature_type": "animal",
+      "context": "Kor mentions sleeping 'like an Alvanian cave sloth' during a moment on the ship.",
+      "description": "A fictional Alvanian cave-dwelling sloth; used here in a simile.",
+      "lines": [
+        "KOR: Ahh. I slept like an Alvanian cave sloth."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Degebian mountain goat",
+      "creature_type": "animal",
+      "context": "Kor uses 'For a Degebian mountain goat, not a Klingon warrior' as a comparison.",
+      "description": "Fictional Degebian mountain goat; used as a standard of comparison.",
+      "lines": [
+        "KOR: For a Degebian mountain goat, not a Klingon warrior."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "serpent of Xol",
+      "creature_type": "mythological",
+      "context": "Kahless himself used it to skin the serpent of Xol, a myth referenced in a boast about Kahless.",
+      "description": "Mythical serpent associated with Kahless; used to skin, harvest fields, and carve a statue.",
+      "lines": [
+        "KOR: Look at him. He's like the Hur'q. He thinks it's a museum piece. Why, Kahless himself used it to skin the serpent of Xol, to harvest his father's field, to carve a statue of his own beloved."
+      ],
+      "is_simile": false
+    }
+  ]
+}

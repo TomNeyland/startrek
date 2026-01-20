@@ -1,0 +1,31 @@
+{
+  "episode_num": "220",
+  "episode_title": "Cost of Living",
+  "creatures": [
+    {
+      "name": "Wind Dancer",
+      "creature_type": "mythological",
+      "context": "Mentioned in the holodeck Shiralea sequence as a guard with access to enter the mud bath area; only those with joyous hearts may enter.",
+      "description": "A Wind Dancer—a multicoloured head in a bubble that pulls faces and changes his colours; guards the Shiralea holodeck area.",
+      "lines": [
+        "A Wind Dancer. He stands guard. You see, only those whose hearts are joyous may enter. Come on."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "metal parasite",
+      "creature_type": "parasite",
+      "context": "Alien life form that invaded the Enterprise after destroying an asteroid near Tessen Three; it consumes nitrium and moves through the ship’s hull and systems.",
+      "description": "A metal parasite that infiltrates the ship, metabolises nitrium, and can move through hull and equipment; its presence threatens critical systems like warp controllers and downstream life support.",
+      "lines": [
+        "Once we saw that photonic trail moving through the wall, we realised we must be dealing with a metal parasite of some kind.",
+        "DATA: We believe the parasites came through the ship's hull after we destroyed the asteroid near Tessen Three.",
+        "LAFORGE: The parasites could possibly be lured back to the asteroids for a meal that's more appealing than we are.",
+        "LAFORGE: The parasites must've gotten into the primary warp controllers, Captain. Trying to do a bypass patch to isolate the backup controllers but it looks like warp six is about the best I'm going to be able to give you.",
+        "DATA: If we reconfigure a particle beam with a high concentration of nitrium, and project it toward one of the asteroids.",
+        "PICARD: Then they would follow the beam like a trail of breadcrumbs."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "episode_num": "466",
+  "episode_title": "Through The Looking",
+  "moments": [
+    {
+      "description": "Mirror-universe O'Brien abducts Sisko at phaserpoint, hijacks DS9 systems, and forces an illegal transport to the Mirror Universe—risking immediate lethal retaliation on the station and committing himself to a desperate rebellion cause.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In Ops, O'Brien (actually Mirror O'Brien) pulls a weapon on Sisko, orders him onto the transporter pad, tampers with the console, and initiates transport without consent.",
+      "inflicted_by": "Mirror Miles O'Brien (\"Smiley\") and the desperation of the Terran Rebellion",
+      "obrien_reaction": "Coldly determined and mission-focused; asserts total control because only he can send Sisko back.",
+      "lines": [
+        "(O'Brien sticks a weapon in Sisko's back.)",
+        "O'BRIEN: Get on the transporter pad. Move.",
+        "O'BRIEN: Computer, energise on my command.",
+        "O'BRIEN: Energise.",
+        "SISKO: Where are we?",
+        "O'BRIEN: I guess you could say we just stepped through the looking glass."
+      ]
+    },
+    {
+      "description": "Mirror O'Brien is captured by the Intendant and condemned as a Terran slave, then is dragged to ore processing to be 'reminded where he belongs'—explicit imprisonment/dehumanization with implied brutal forced labor.",
+      "suffering_type": "false_accusation",
+      "severity": "severe",
+      "context": "After Sisko and O'Brien are seized, Kira decides Sisko will be toyed with and O'Brien will be sent to ore processing as punishment for betrayal/rebellion.",
+      "inflicted_by": "Intendant Kira, Alliance guards, and the Alliance slave system",
+      "obrien_reaction": "Defiant; states his motive plainly and accepts the risk.",
+      "lines": [
+        "KIRA: What about Sisko?",
+        "KIRA: ...whatever shall we do about O'Brien?",
+        "KIRA: Free? You're a Terran. You were born a slave and you'll die a slave. Take him to ore processing. Remind him where he belongs.",
+        "O'BRIEN: I wanted to be free."
+      ]
+    },
+    {
+      "description": "In ore processing, O'Brien is under armed guard and threatened while performing dangerous sabotage; he is confronted and forced to improvise, then incapacitates a Cardassian overseer to avoid being stopped—escalating to violent, life-or-death escape conditions.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "O'Brien covertly reroutes systems to spring prisoners/disable security, gets challenged by a Cardassian, then knocks him out and sparks a firefight during the breakout.",
+      "inflicted_by": "Alliance security/overseers and the station’s captivity conditions",
+      "obrien_reaction": "Resourceful, sarcastic under pressure; immediately takes command of escaping workers.",
+      "lines": [
+        "CARDASSIAN: Terran, what are you doing down there?",
+        "O'BRIEN: Re-routing the central ODN processor. The Intendant's orders.",
+        "CARDASSIAN: I don't recall receiving clearance for any repairs.",
+        "(O'Brien knocks him out.)",
+        "O'BRIEN: You don't say?",
+        "O'BRIEN: All right, anyone who wants to get out of here, follow me. Come on."
+      ]
+    },
+    {
+      "description": "O'Brien is caught in an active manhunt and firefight while escorting Sisko/Jennifer; he warns that surrender means execution, and later must sprint into weapons fire to manually seal the ore-processing doors—narrowly avoiding being shot and trapped.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "After the escape attempt collapses (pilot dead, ship locked down), Kira’s forces close in; O'Brien and Sisko retreat to ore processing and O'Brien performs a high-risk manual door seal under fire.",
+      "inflicted_by": "Kira’s security forces and the station lockdown",
+      "obrien_reaction": "Pragmatic and grim; prioritizes survival and buys time with decisive action.",
+      "lines": [
+        "KIRA: I'm afraid there's no escape. Your ship's locked down, your pilot's dead. There's no way out. You might as well surrender.",
+        "O'BRIEN: If we surrender, she'll kill us.",
+        "SISKO: Smiley, seal the doors.",
+        "O'BRIEN: Sure. It's easy for you to say.",
+        "(O'Brien dashes forward under fire, pulls the levers and gets back before the doors shut tight)"
+      ]
+    }
+  ]
+}

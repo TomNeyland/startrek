@@ -1,0 +1,17 @@
+{
+  "episode_num": "225",
+  "episode_title": "The Inner Light",
+  "creatures": [
+    {
+      "name": "anaerobic bacteria",
+      "creature_type": "microorganism",
+      "context": "During Meribor's discussion of soil in the drought-stricken community, he mentions that there isn't any anaerobic bacteria, implying the soil is lifeless.",
+      "description": "A type of microorganism that does not require oxygen; mentioned as absent in the soil.",
+      "lines": [
+        "Analysing soil samples. There isn't any anaerobic bacteria.",
+        "The soil is dead."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "315",
+  "episode_title": "Favorite son",
+  "moments": [
+    {
+      "lines": [
+        "Target their weapons array and fire."
+      ],
+      "context": "On the bridge, after Voyager comes under attack from the Narada and engineering reports a plasma conduit explosion that disables propulsion; Janeway orders a weapons response to stop the assault.",
+      "target": "Narada (Alben's ship)",
+      "reason": "To disable the enemy's weapons and stop the attack on Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "During the pursuit by Nasari ships, Voyager is being pursued and attacked; Janeway orders the crew to retaliate as the Nasari threaten Voyager.",
+      "target": "Nasari ships attacking Voyager",
+      "reason": "To defend Voyager and retaliate against the pursuing ships.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

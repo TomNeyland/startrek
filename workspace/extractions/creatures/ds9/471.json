@@ -1,0 +1,30 @@
+{
+  "episode_num": "471",
+  "episode_title": "Facets",
+  "creatures": [
+    {
+      "name": "Dax symbiont",
+      "creature_type": "microorganism",
+      "context": "During the zhian'tara, the Dax symbiont is described as the life form that carries memories across hosts and is involved in telepathic memory transfer.",
+      "description": "The Dax symbiont is a joined Trill life form that cycles through multiple hosts, enabling memories to be transferred between hosts during the zhian'tara ritual.",
+      "lines": [
+        "LELA: They spend most of their time underground tending symbiont pools full of this stuff. I love the smell of it, don't you? It looks like you've ended up a long way from home, Jadzia. What is it?",
+        "DAX: I remember when I first got the Dax symbiont, I was worried that it might affect my coordination in some way.",
+        "DAX: The memories are transferred telepathically by a Guardian.",
+        "GUARDIAN: Excellent. The transference seems to be complete.",
+        "DAX: It's a little disorienting, like part of me is suddenly missing."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alvanian cave sloth",
+      "creature_type": "animal",
+      "context": "Quark comments on Nog's pacing while discussing his future and Academy prospects, using the sloth as a simile.",
+      "description": "An Alvanian cave-dwelling sloth referenced by Quark as a slow-moving creature used in a simile to describe Nog's pacing.",
+      "lines": [
+        "QUARK: Well, pacing around like some Alvanian cave sloth isn't going to help him."
+      ],
+      "is_simile": true
+    }
+  ]
+}

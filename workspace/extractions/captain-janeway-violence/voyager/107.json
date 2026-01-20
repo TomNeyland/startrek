@@ -1,0 +1,26 @@
+{
+  "episode_num": "107",
+  "episode_title": "Ex Post Facto",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: This is Captain Kathryn Janeway of the Federation Starship Voyager. You have illegally seized one of our shuttlecraft.",
+        "JANEWAY: The shuttle is carrying forty tons of thalmerite explosives. Enough to destroy your ship.",
+        "JANEWAY: I'm prepared to detonate those explosives in thirty seconds if you do not release our vessel."
+      ],
+      "context": "The Voyager shuttle carrying Ensign Kim and Lieutenant Paris has been seized by Numiri patrols. Janeway steps in from the bridge to demand the release of the shuttle and to warn of a drastic action if the Numiri refuse.",
+      "target": "Numiri captain/ship (shuttle seizure)",
+      "reason": "To compel the release of Voyager's shuttle and protect the Voyager crew.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: The stakes are too high to send a shuttlecraft this time. I want to show our flag to make it clear we mean business."
+      ],
+      "context": "Janeway contemplates escalating Voyager's display of power in the Numiri system to deter further aggression.",
+      "target": "Numiri (general)",
+      "reason": "To demonstrate resolve and deter intimidation by showing force.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

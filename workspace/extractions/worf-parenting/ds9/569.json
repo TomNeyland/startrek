@@ -1,0 +1,71 @@
+{
+  "episode_num": "569",
+  "episode_title": "Strange Bedfellows",
+  "moments": [
+    {
+      "description": "Worf violently attacks a Breen guard while being held prisoner, ignoring Ezri's attempts to stop him and getting repeatedly stunned.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In a Breen holding area, Worf reacts to being \"caged\" by lunging at a Breen and is repeatedly zapped; Ezri yells at him to stop.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Outrage at captivity and indignity; reflexive Klingon aggression in response to being treated \"like animals.\"",
+      "lines": [
+        "WORF: This is intolerable! They have us caged up like animals!",
+        "(A Breen enters. Worf goes for him and gets zapped multiple times.)",
+        "EZRI: Stop it!"
+      ]
+    },
+    {
+      "description": "Worf kills Weyoun by snapping his neck in custody, escalating the situation and demonstrating lethal violence as a first resort.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On Cardassia Prime, Weyoun threatens Ezri and Worf with trial/execution and tries psychological manipulation; Worf responds by grabbing Weyoun and breaking his neck in front of guards.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly framed as dealing with an enemy interrogator and refusing humiliation/psychological games; no explicit remorse, treats it as tactical/justified violence.",
+      "lines": [
+        "WEYOUN: You know, my dear it would be such a shame for you to die without the good Doctor Bashir knowing how you felt about him.",
+        "(Worf grabs Weyoun's head and breaks his neck.)",
+        "DAMAR: They'll just make another copy of him, you know.",
+        "WORF: I will keep that in mind."
+      ]
+    },
+    {
+      "description": "Worf dismisses Ezri's attempt to help escape as weakness, insisting she \"lacks the necessary strength\"—a habitual contempt for vulnerability/competence that reads as Klingon macho posturing.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In the holding cell, they try to dismantle a cot to escape; Ezri asks to try, Worf shuts her down bluntly.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pragmatism and physical-strength hierarchy (Klingon-style competence/value).",
+      "lines": [
+        "EZRI: Let me try.",
+        "WORF: No. You lack the necessary strength."
+      ]
+    },
+    {
+      "description": "Worf’s escape attempt includes immediate lethal force and a self-sacrificial command (“Leave me!”), prioritizing warrior martyrdom over teamwork/survival, requiring Ezri to override him.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "During the breakout, Worf kills a guard and keeps fighting despite being injured; he orders Ezri to abandon him, and she refuses.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon stoicism and warrior code (die fighting; don’t be a burden).",
+      "lines": [
+        "(The cell door opens with a bang. Worf kills the guard, and they take both his weapons.)",
+        "WORF: Leave me!",
+        "EZRI: Oh, shut up."
+      ]
+    },
+    {
+      "description": "Worf emotionally shuts down Ezri with harsh Klingon moralizing (“There is no honour in self pity”) rather than offering comfort, modeling coldness and disdain for emotional expression.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "Back in the cell awaiting execution, Ezri spirals into fear and grief about dying and ending the Dax line; Worf responds with a Klingon aphorism instead of empathy.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor-based emotional suppression; belief that expressing fear/grief is self-indulgent and dishonorable.",
+      "lines": [
+        "EZRI: ...And now it's all going to end with an execution on Cardassia.",
+        "WORF: There is no honour in self pity.",
+        "EZRI: ...stop acting like such a self righteous targ."
+      ]
+    }
+  ]
+}

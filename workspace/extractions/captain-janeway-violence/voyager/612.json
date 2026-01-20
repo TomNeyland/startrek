@@ -1,0 +1,24 @@
+{
+  "episode_num": "612",
+  "episode_title": "Blink Of An Eye",
+  "moments": [
+    {
+      "lines": [
+        "Unless we want to live our lives in the blink of an eye, I suggest we find a way out of here."
+      ],
+      "context": "In the Astrometrics lab, Janeway notes the planet’s extreme time dilation: for each second on Voyager, a day passes on the planet. She warns that staying could be fatal and urges leaving the area.",
+      "target": "Voyager crew (the ship)",
+      "reason": "To avoid the crew aging rapidly or perishing due to the time differential.",
+      "violence_type": "implied_threat"
+    },
+    {
+      "lines": [
+        "You've got to go back. It's the only way. Make them understand who we are. You have the specifications of this ship. Your scientists might be able to use them to help free us. At the very least, get them to hold their fire."
+      ],
+      "context": "On the Bridge during the confrontation with the Sky Ship; Voyager is being attacked with antimatter torpedoes. Janeway urges the away team to return to Voyager and use the ship’s capabilities to communicate and deter further aggression.",
+      "target": "Central Protectorate/ Sky Ship inhabitants (the attackers)",
+      "reason": "To end the hostilities without further damage and leverage Voyager’s knowledge to influence the attackers.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

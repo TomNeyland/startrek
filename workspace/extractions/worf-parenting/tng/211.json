@@ -1,0 +1,22 @@
+{
+  "episode_num": "211",
+  "episode_title": "Hero Worship",
+  "moments": [
+    {
+      "description": "Worf, as Tactical Officer on the bridge, repeatedly pushes the ship into/through a dangerous region (the Black Cluster) while handling distorted sensor readings, calling tactical actions (red alert, shields, phaser firing) in a high-stress situation that—if Alexander were present—would model a militarized, force-first approach to unknown phenomena rather than caution or de-escalation.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "While investigating the destroyed science vessel Vico and then navigating the Enterprise through extreme gravitational wavefront distortions, Worf performs his tactical duties: raising shields, recommending/handling sensor sweeps, and firing phasers as part of Picard’s “experiment.”",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/protocol as Tactical Officer; following the Captain’s orders to raise shields, adjust sensors, and fire phasers to test the phenomenon.",
+      "lines": [
+        "WORF: The gravitational forces will affect sensor accuracy. Detecting an enemy vessel will be difficult.",
+        "RIKER: Red alert.",
+        "WORF: Shields up.",
+        "PICARD: Mister Worf, fire phasers, maximum intensity, limited spectrum. Zero zero one mark zero four five.",
+        "WORF: Firing phasers.",
+        "WORF: Wavefront intensity has increased."
+      ]
+    }
+  ]
+}

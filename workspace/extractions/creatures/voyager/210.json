@@ -1,0 +1,56 @@
+{
+  "episode_num": "210",
+  "episode_title": "Death Wish",
+  "creatures": [
+    {
+      "name": "Rabbit",
+      "creature_type": "animal",
+      "context": "In the mess hall scene, Neelix questions Janeway about rabbits after mentioning Welsh rarebit, using a rabbit as a casual reference in relation to cooking preferences.",
+      "description": "Earth mammal mentioned as part of a casual dialogue about what Janeway might like to eat.",
+      "lines": [
+        "NEELIX: Rabbit? She never told me she likes rabbits. What is a rabbit anyway? Is this some new chef she's interviewing?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bloodhound",
+      "creature_type": "animal",
+      "context": "During a surreal sequence on the Q Continuum road, the group passes by a panting bloodhound as part of the landscape.",
+      "description": "A dog breed depicted in the desert road environment within the Continuum scenario.",
+      "lines": [
+        "(The group walk past a panting bloodhound.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Gorokian midwife toad",
+      "creature_type": "animal",
+      "context": "Quinn taunts Janeway with a threatened fate for himself, asking how he would like to spend eternity as a Gorokian midwife toad.",
+      "description": "A fictional alien amphibian used as a threat/insult in dialogue.",
+      "lines": [
+        "QUINN: How would you like to spend eternity as a Gorokian midwife toad."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dog",
+      "creature_type": "animal",
+      "context": "Quinn describes experiences on the road through life in the Continuum, mentioning that he has been the dog among his many roles.",
+      "description": "A dog mentioned as a role Quinn has played during his existence.",
+      "lines": [
+        "QUINN: I traveled the road many times, sat on the porch, played the games, been the dog, everything."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Valkyries",
+      "creature_type": "mythological",
+      "context": "A line references Norse myth by asking if this is the ship of the Valkyries, illustrating a mythological allusion.",
+      "description": "Mythological beings (Valkyries) referenced in a metaphorical question about the ship.",
+      "lines": [
+        "Q: Have you heard about little me? Oh, do tell. Has Jean-Luc been whispering about me behind my back? Say, is this the ship of the Valkyries, or have you human women finally done away with your men altogether?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

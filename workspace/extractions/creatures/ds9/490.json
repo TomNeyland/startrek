@@ -1,0 +1,28 @@
+{
+  "episode_num": "490",
+  "episode_title": "Rules of Engagement",
+  "creatures": [
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "During a cross-examination, CH'POK describes Worf as a predator among sheep, using sheep to mirror the civilians in Klingon rhetoric.",
+      "description": "Domestic sheep; used as a metaphor for civilians in Klingon mind‑set.",
+      "lines": [
+        "CH'POK: \"a killer, a predator among sheep.\""
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bird of prey",
+      "creature_type": "animal",
+      "context": "O'Brien describes Klingon ships during the space battle, naming one as a 'bird of prey'.",
+      "description": "Bird of prey is a Klingon warship class; noted for its cloaking capability.",
+      "lines": [
+        "O'BRIEN: (to camera) There were two Klingon ships. A bird of prey and an old battle cruiser. One would engage us while the",
+        "other went after the convoy, then they'd switch, the first ship going",
+        "after the Cardassians while the second ship came after us."
+      ],
+      "is_simile": false
+    }
+  ]
+}

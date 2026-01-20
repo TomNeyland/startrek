@@ -1,0 +1,18 @@
+{
+  "episode_num": "44",
+  "episode_title": "Journey to Babel",
+  "creatures": [
+    {
+      "name": "sehlat",
+      "creature_type": "animal",
+      "context": "Mentioned during a discussion of Spock's upbringing; Amanda notes that Spock had a pet sehlat, and Spock later explains that on Vulcan teddy bears (sehlats) are alive.",
+      "description": "A Vulcan mammal kept as a pet; described as a 'fat teddy bear' and noted to be living with six-inch fangs when alive.",
+      "lines": [
+        "AMANDA: Well, he, he did have a pet sehlat he was very fond of.",
+        "AMANDA: It's sort of a fat teddy bear.",
+        "SPOCK: Not precisely, Doctor. On Vulcan, the teddy bears are alive, and they have six-inch fangs."
+      ],
+      "is_simile": true
+    }
+  ]
+}

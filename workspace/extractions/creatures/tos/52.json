@@ -1,0 +1,49 @@
+{
+  "episode_num": "52",
+  "episode_title": "Patterns Of Force",
+  "creatures": [
+    {
+      "name": "Zeon pig",
+      "creature_type": "animal",
+      "context": "During the Ekos street segment, Zeon soldiers use 'pig' as a dehumanizing label for Ekosians/Zeons.",
+      "description": "A pig is used as a dehumanizing epithet toward Zeon/Ekosians; multiple lines reference this insult.",
+      "lines": [
+        "YELLOW: Zeon pig. On your feet, pig.",
+        "KIRK: All right, Zeon pigs, move. (He stumbles against the Nazi.) Zeon pigs. They do nothing right. Don't worry. They're on their way to the laboratory, for experimental work. They'll pay. Move!",
+        "OFFICER: With all Zeon pigs, Lieutenant."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Zeon monsters",
+      "creature_type": "monster",
+      "context": "Propaganda broadcast during Gill’s exposure labels Zeon as a monstrous threat.",
+      "description": "Zeon is described as monsters in a state-sponsored broadcast to justify elimination and fear.",
+      "lines": [
+        "MAN [on screen]: Today, the Fuhrer has ordered our glorious capital to be made Zeon-free. Starting at dawn, our heroic troops have begun flushing out the Zeon monsters who've been poisoning our planet.",
+        "SOLDIER: You, Zeons! What kind of monsters are the Zeons sending against us?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "cancer",
+      "creature_type": "microorganism",
+      "context": "Melakon uses cancer as a metaphor for the Zeon threat to Ekos.",
+      "description": "Cancer is used as a metaphor for a pernicious threat within the state that must be excised.",
+      "lines": [
+        "MELAKON: But despite our best efforts, they remain like a cancer, eating away at our state."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "trapped animal",
+      "creature_type": "animal",
+      "context": "Melakon describes Gill’s expression as the dull look of a trapped animal.",
+      "description": "Gill is dehumanized by comparing his expression to that of a trapped animal.",
+      "lines": [
+        "MELAKON: Note the low forehead, denoting stupidity. The dull look of a trapped animal."
+      ],
+      "is_simile": false
+    }
+  ]
+}

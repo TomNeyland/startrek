@@ -1,0 +1,33 @@
+{
+  "episode_num": "621",
+  "episode_title": "Live Fast And Prosper",
+  "moments": [
+    {
+      "lines": [
+        "Because if you don't, I'm turning you over to Telsian security."
+      ],
+      "context": "Brig scene where Janeway admonishes the impostor Dala after the deception is revealed; she warns of turning Dala over to the Telsian security unless restitution is made.",
+      "target": "DALA",
+      "reason": "To coerce restitution to the victims and deter further deception.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Lock onto them."
+      ],
+      "context": "Bridge sequence during the confrontation with the impostor ship; Voyager has disabled the tractor beam and Dala's ship is trying to escape. Janeway orders targeting to capture/disable the impostors.",
+      "target": "Impostor vessel (Varn’s ship)",
+      "reason": "To prevent escape and secure the impostors.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Seven, transport everyone on that vessel directly to the Brig."
+      ],
+      "context": "Bridge after taking control of the situation; Janeway orders the transporter to move all aboard the impostor vessel to the Brig for detention.",
+      "target": "Crew of the impostor vessel",
+      "reason": "To detain the impostors and prevent their escape.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "episode_num": "410",
+  "episode_title": "Mortal Coil",
+  "creatures": [
+    {
+      "name": "monster (in replicator)",
+      "creature_type": "monster",
+      "context": "Naomi fears a monster in the replicator; the crew discuss the possibility of monsters aboard Voyager.",
+      "description": "A generic fearsome creature referenced by Naomi, associated with the replicator.",
+      "lines": [
+        "WILDMAN [OC]: Naomi thought she saw a monster in the replicator. Neelix, what's going on?",
+        "CHAKOTAY: That little girl needs you, Neelix. Monsters in the replicator? Who else on this ship can handle that?",
+        "NEELIX: Attention all monsters. Get out of this room.",
+        "NEELIX: No monsters here.",
+        "NEELIX: Ah, there's not a monster in sight.",
+        "NAOMI: Did a monster get you?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "monster plush toy",
+      "creature_type": "monster",
+      "context": "In Naomi's bedroom, Neelix reveals Naomi's fluffy monster plush and reassures her.",
+      "description": "A fluffy toy that Naomi treats as a monster; used as a comforting object.",
+      "lines": [
+        "NEELIX: Ah, it's a monster!",
+        "NAOMI: Scared you!",
+        "NEELIX: You certainly did. Pleasant dreams, sweeting."
+      ],
+      "is_simile": false
+    }
+  ]
+}

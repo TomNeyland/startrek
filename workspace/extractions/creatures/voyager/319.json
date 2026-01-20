@@ -1,0 +1,16 @@
+{
+  "episode_num": "319",
+  "episode_title": "Displaced",
+  "creatures": [
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "During Dammar's abduction and transfer to Voyager, he describes a sensation of insects crawling on his skin.",
+      "description": "Generic insects described as crawling on the skin; no species specified.",
+      "lines": [
+        "There was a moment of blackness and I felt a curious sensation of insects crawling on my skin."
+      ],
+      "is_simile": false
+    }
+  ]
+}

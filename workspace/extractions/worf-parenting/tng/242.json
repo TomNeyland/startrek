@@ -1,0 +1,84 @@
+{
+  "episode_num": "242",
+  "episode_title": "Birthright part 1",
+  "moments": [
+    {
+      "description": "Worf lashes out at Ensign Lopez over an 'unacceptable' duty roster, displaying impatience and harshness over a minor mistake—modeling intimidating, emotionally volatile authority rather than calm leadership.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Enterprise bridge after Worf has been emotionally destabilized by the claim that Mogh might be alive.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied justification is strict adherence to precision/priority and duty; he frames it as correcting an error.",
+      "lines": [
+        "WORF: Ensign Lopez. This duty roster is unacceptable. The assignments should be listed in order of priority. Prepare it again. I will expect it no later than oh nine hundred hours. Dismissed."
+      ]
+    },
+    {
+      "description": "Worf is visibly irritable and short with Riker, suggesting emotional spillover into duty and poor self-regulation—behavior that would normalize moodiness and brusqueness as acceptable responses to stress.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Bridge interaction immediately after Worf snaps at Lopez; Riker checks on him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Denial/minimization—insists he's fine rather than acknowledging distress.",
+      "lines": [
+        "RIKER: Lieutenant, are you all right?",
+        "WORF: Yes, sir. I am fine. I will send your schedule, sir. Excuse me."
+      ]
+    },
+    {
+      "description": "Worf vents his anger physically by destroying furniture (smashing a glass table), demonstrating violent emotional coping that would be a dangerous model for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Worf's quarters, practicing martial arts and escalating into property destruction before Troi arrives.",
+      "alexander_reaction": "not present",
+      "worf_justification": "No real justification; implicitly treats it as an outlet rather than a problem.",
+      "lines": [
+        "(he is practising his martial arts, but gets angry and smashes a glass table.)",
+        "TROI: Did the table do something wrong?",
+        "WORF: No."
+      ]
+    },
+    {
+      "description": "Worf explicitly centers Klingon 'dishonour' and generational shame over truth, rescue, or compassion, and uses Alexander as a rhetorical prop—claiming that if Mogh were alive as a prisoner it would dishonour the family and 'Even Alexander would bear the burden of guilt.' This frames Alexander's identity as an inherited shame-burden rather than a person to protect emotionally.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Counseling conversation with Troi about the Yridian's claim that Mogh is alive in a Romulan prison camp.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior ideology: 'A Klingon would never allow himself to be captured' and the belief that capture dishonours descendants.",
+      "lines": [
+        "WORF: A Klingon would never allow himself to be captured. A warrior fights to the death.",
+        "WORF: If my father were alive it would dishonour his sons and their sons for three generations. Even Alexander would bear the burden of guilt.",
+        "TROI: So, you're willing to ignore the possibility because you're concerned about dishonour?",
+        "WORF: My father is dead. That Yridian is selling lies!"
+      ]
+    },
+    {
+      "description": "Worf rejects emotional processing and doubles down on denial and anger ('selling lies'), despite Troi pointing out he is avoiding the possibility because he doesn't want it to be true—modeling repression rather than healthy reflection.",
+      "fail_type": "denial",
+      "severity": "moderate",
+      "context": "Continuation of Troi scene; she challenges his motivation and offers support.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protecting honor/avoiding shame; insists certainty ('My father is dead') to shut down the topic.",
+      "lines": [
+        "TROI: If you're so sure about that, why are you still so upset?",
+        "TROI: Worf, you can't deny the possibility just because you don't want it to be true.",
+        "WORF: My father is dead. That Yridian is selling lies!"
+      ]
+    },
+    {
+      "description": "Worf uses physical intimidation and threats of murder to coerce Jaglom Shrek into compliance (dangling him over a railing; 'If you are lying... I will kill you'), showing brutality and escalation to violence as a first resort—deeply toxic role-model behavior.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On DS9's Promenade, Worf confronts the Yridian informant and forces him to provide transportation and information.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames coercion as justified by personal/family honor and truth-seeking; treats lethal threat as acceptable enforcement.",
+      "lines": [
+        "(Worf dangles Shrek over the railing)",
+        "WORF: What is the real reason you do not wish to take me? Is it because what you have told me is not true?",
+        "WORF: Dangerous? It would be more dangerous for you to refuse.",
+        "(Worf leans him further over the railing)",
+        "WORF: If you are lying, if there is no prison camp, I will kill you."
+      ]
+    }
+  ]
+}

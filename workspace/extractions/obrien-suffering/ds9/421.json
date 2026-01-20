@@ -1,0 +1,66 @@
+{
+  "episode_num": "421",
+  "episode_title": "The Homecoming",
+  "moments": [
+    {
+      "description": "O’Brien is sent with Kira on an illegal incursion into Cardassian space to break Bajoran prisoners out of a Cardassian labour camp—explicitly framed as a mission that may end in death if they’re caught.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Sisko assigns O’Brien to accompany Kira to Cardassia Four; Kira sets the stakes that they may not come back.",
+      "inflicted_by": "The mission circumstances / Cardassian jurisdiction and threat of capture",
+      "obrien_reaction": "Accepts the assignment and the suicidal stakes without complaint; steels himself and focuses on execution.",
+      "lines": [
+        "SISKO: \"And to tell you that Chief O'Brien will be accompanying you on your mission.\"",
+        "O'BRIEN: \"Besides, I've seen how the Cardassians treat their prisoners. No one should have to suffer like that.\"",
+        "KIRA: \"If the Cardassians get their hands on us, we'll be the ones suffering.\"",
+        "KIRA: \"Either we bring back Li Nalas or we don't come back at all.\"",
+        "O'BRIEN: \"Understood.\""
+      ]
+    },
+    {
+      "description": "O’Brien and Kira are scanned and hailed by Cardassian control while sneaking toward Cardassia Four; they must bluff convincingly or risk interception, arrest, and likely torture/imprisonment.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Runabout approaches Cardassian space; Cardassian post detects signature anomalies and offers to dispatch a repair ship—raising suspicion and danger.",
+      "inflicted_by": "Cardassian navigational control / risk of detection",
+      "obrien_reaction": "Rapid technical diagnosis and improvisation; keeps calm and helps maintain the deception.",
+      "lines": [
+        "KIRA: \"Hold on. We're being scanned.\"",
+        "KIRA: \"We're being hailed.\"",
+        "O'BRIEN: \"Then again, we could be in serious trouble.\"",
+        "CARDASSIAN [OC]: \"According to our scan, your subspace field emitters appear to be malfunctioning.\"",
+        "O'BRIEN: \"The field buffers must be distorting our power signature.\""
+      ]
+    },
+    {
+      "description": "O’Brien infiltrates the Cardassian labour camp under cover, then immediately enters a firefight during the breakout; prisoners are shot (one is killed in the escape), and O’Brien is under direct threat from armed Cardassians while trying to get everyone out.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "They abandon beaming due to multiple prisoners and decide to land and breach the camp; violence erupts as they fight their way out under pursuit.",
+      "inflicted_by": "Cardassian guards and camp security",
+      "obrien_reaction": "Fights effectively and pushes urgency (“save this discussion for later”); prioritises extraction while under fire.",
+      "lines": [
+        "O'BRIEN: \"As soon as we beam the first two up, all hell is going to break loose in that camp.\"",
+        "KIRA: \"We're going to have to land. It's our only chance of getting them all out of there.\"",
+        "(Li is wounded by another guard up the cliff, but O'Brien gets him. A prisoner at the back of the group is killed.)",
+        "O'BRIEN: \"Gentlemen, I suggest you save this discussion for later, okay?\""
+      ]
+    },
+    {
+      "description": "O’Brien is forced into a no-win moral/operational decision: they cannot wait for the prisoners who stay behind to cover their retreat because Cardassian warships are arriving; leaving means abandoning allies to likely death or recapture.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After Borum and others stay to hold off Cardassians, Kira hesitates to launch; O’Brien’s sensors pick up two Galor-class warships closing in, making immediate departure mandatory.",
+      "inflicted_by": "Incoming Cardassian warships / tactical reality of the escape",
+      "obrien_reaction": "Gives a hard deadline and presses Kira to leave; complies instantly once ordered, carrying the burden of abandoning those left behind.",
+      "lines": [
+        "BORUM: \"Get Li to Bajor. Four of us will stay behind and hold them off\"",
+        "KIRA: \"Not yet. Some of the others still might make it.\"",
+        "O'BRIEN: \"I'm picking up two Galor class warships entering orbit.\"",
+        "O'BRIEN: \"If we don't leave now, Major, we never will.\"",
+        "KIRA: \"Take us home, Chief.\"",
+        "O'BRIEN: \"Yes, sir.\""
+      ]
+    }
+  ]
+}

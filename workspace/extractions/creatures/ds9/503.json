@@ -1,0 +1,35 @@
+{
+  "episode_num": "503",
+  "episode_title": "Trials and",
+  "creatures": [
+    {
+      "name": "tribble",
+      "creature_type": "animal",
+      "context": "A tribble is introduced aboard the Defiant and later becomes the central plot device as its rapid reproduction leads to a station-wide infestation.",
+      "description": "A small, furry, seemingly harmless creature known for rapid reproduction (even described as 'born pregnant'), often emitting a trill.",
+      "lines": [
+        "WORF: A tribble.",
+        "ODO: From a man named Cyrano Jones. He told me tribbles like everyone, but this one doesn't seem to like you.",
+        "WORF: They are detestable creatures.",
+        "WORF: They were once considered mortal enemies of the Klingon Empire.",
+        "ODO: This? A mortal enemy of the Empire?",
+        "WORF: They were an ecological menace, a plague to be wiped out.",
+        "WORF: Hundreds of warriors were sent to track them down throughout the galaxy. An armada obliterated the Tribbles' homeworld. By the end of the twenty third century they had been eradicated.",
+        "ODO: Another glorious chapter of Klingon history. Tell me, do they still sing songs of the great tribble hunt?",
+        "MCCOY: Did you want to see me, Jim? Well, don't look at me. It's the tribbles who are breeding.",
+        "SISKO [OC]: After the bomb was detonated, history continued uninterrupted, and thanks to the tribbles Kirk was able to uncover the truth about Darvin."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Denebian slime devil",
+      "creature_type": "monster",
+      "context": "During a bar scene a Klingon Korax uses the Denebian slime devil as an insult to describe Kirk.",
+      "description": "A fictional monstrous creature named the Denebian slime devil referenced in dialogue as part of a joke.",
+      "lines": [
+        "KORAX: That's right. And if I think that Kirk is a Denebian slime devil, well that's my opinion too."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "135",
+  "episode_title": "The Measure Of A Man",
+  "creatures": [
+    {
+      "name": "pigeon",
+      "creature_type": "animal",
+      "context": "In the poker game scene, O'Brien quips 'Time to pluck a pigeon,' using a pigeon as a metaphor for an easy target among the players.",
+      "description": "A real earthly animal referenced figuratively as a mark in gambling.",
+      "lines": [
+        "O'BRIEN: Time to pluck a pigeon."
+      ],
+      "is_simile": false
+    }
+  ]
+}

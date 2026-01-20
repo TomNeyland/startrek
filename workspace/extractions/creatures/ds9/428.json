@@ -1,0 +1,16 @@
+{
+  "episode_num": "428",
+  "episode_title": "Necessary Evil",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Kira mentions the Ferengi hiring Bajoran workers for dog work, highlighting a demeaning form of labor in contrast to mining.",
+      "description": "Domestic dog; referenced in the expression 'dog work' to denote exploitative labor.",
+      "lines": [
+        "KIRA: I was at the bar. I heard the Ferengi are allowed to hire some Bajorans for dog work. It's better than the mines."
+      ],
+      "is_simile": false
+    }
+  ]
+}

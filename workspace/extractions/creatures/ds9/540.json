@@ -1,0 +1,46 @@
+{
+  "episode_num": "540",
+  "episode_title": "Change Of Heart",
+  "creatures": [
+    {
+      "name": "iguana",
+      "creature_type": "animal",
+      "context": "While traversing the jungle on the Shenandoah mission, Dax has an iguana cross her arms as they move.",
+      "description": "An iguana (a lizard) crosses Dax's arms.",
+      "lines": [
+        "(An iguana walks across her arms.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": "Worf recalls camping in the Ural mountains and mentions listening to wolves howl at night.",
+      "description": "Canid mammals known for their howling; referenced during a memory.",
+      "lines": [
+        "WORF: When I was a boy, my father used to take my brother and me on camping trips in the Ural mountains. Every night we would listen to the wolves howling in the distance."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "During the jungle trek, the crew travels through the jungle where birdsong is heard in the trees.",
+      "description": "Birds (unspecified species) producing birdsong while the crew camps in the jungle.",
+      "lines": [
+        "They make camp with birdsong in the trees."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "frog",
+      "creature_type": "animal",
+      "context": "In a jungle scene, evening falls and frogs are heard in the background.",
+      "description": "Amphibians mentioned as part of the ambient jungle sounds.",
+      "lines": [
+        "(Evening falls and the frogs call.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

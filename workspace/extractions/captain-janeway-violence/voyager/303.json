@@ -1,0 +1,33 @@
+{
+  "episode_num": "303",
+  "episode_title": "The Swarm",
+  "moments": [
+    {
+      "lines": [
+        "All right, that's enough. Tuvok, give them a phaser sweep with the forward array. Don't destroy any of them, just let them know we're not going to sit here like ducks."
+      ],
+      "context": "Captain Janeway orders a phaser sweep to deter the swarm without destroying them.",
+      "target": "Swarm of alien ships",
+      "reason": "To signal Voyager won't stand down and to deter further aggression without destroying ships.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Turn those pulses right back on them. Tuvok, lock phasers on their nearest ship. If we can destroy one of them, there's every chance the interferometric pulse that links them together will cause a chain reaction."
+      ],
+      "context": "Janeway directs phaser fire to disrupt the swarm's coordination by destroying a ship.",
+      "target": "Nearest swarm ship",
+      "reason": "To disrupt the swarm's coordinated attack via potential chain reaction if a ship is destroyed.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Arm all phaser banks."
+      ],
+      "context": "The crew is under threat; Voyager prepares to arm weapons.",
+      "target": "Swarm ships",
+      "reason": "Defensive readiness to counter the swarm threat.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

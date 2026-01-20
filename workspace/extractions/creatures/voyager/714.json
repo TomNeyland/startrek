@@ -1,0 +1,16 @@
+{
+  "episode_num": "714",
+  "episode_title": "Workforce",
+  "creatures": [
+    {
+      "name": "alien parasites",
+      "creature_type": "parasite",
+      "context": "Mentioned in a Delta Flyer memory during the away mission; Kim jokes that his stomach is crammed with alien parasites doing backflips after drinking Nar Shaddan nectar.",
+      "description": "Parasitic organisms described by Ensign Kim as being inside his stomach; used as a humorous aside.",
+      "lines": [
+        "KIM: And my stomach is crammed with alien parasites doing backflips."
+      ],
+      "is_simile": false
+    }
+  ]
+}

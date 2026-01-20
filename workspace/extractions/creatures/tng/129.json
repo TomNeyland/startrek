@@ -1,0 +1,57 @@
+{
+  "episode_num": "129",
+  "episode_title": "Elementary, Dear Data",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "A real-world dog is mentioned as part of the holodeck London street environment during the Moriarty Holmes sequence.",
+      "description": "A dog barking in the street scene.",
+      "lines": [
+        "(No hawkers, a barking dog, drunken sailors, and the man puts his top hat back on)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snake",
+      "creature_type": "animal",
+      "context": "In the Red-Headed League portion of the holodeck mystery, a rope is pulled to ring the bell and a snake falls to the ground, illustrating a trap.",
+      "description": "A snake falls to the ground when the bell is rung.",
+      "lines": [
+        "(He pulls the rope to ring the bell and a snake falls to the ground)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "goose",
+      "creature_type": "animal",
+      "context": "Pulaski describes Moriarty's misdirection using the idiom wild goose chase.",
+      "description": "Goose referenced in the idiom 'wild goose chase' as a metaphor for pursuit.",
+      "lines": [
+        "LAFORGE: She's going to lead you on a wild goose chase and then recount the story to everyone between here and Alpha Centauri."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "spider",
+      "creature_type": "animal",
+      "context": "Moriarty uses a simile comparing his influence to a spider web as part of his explanation.",
+      "description": "Spider used in a simile to describe being like a fly on a spider’s web.",
+      "lines": [
+        "MORIARTY: And, like the spider, I feel the strings vibrate whenever",
+        "anyone new chances into my web. Welcome,"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "worm",
+      "creature_type": "animal",
+      "context": "Moriarty uses a worm metaphor to liken Pulaski to bait in a plot to trap Picard.",
+      "description": "Fisherman/worm metaphor implying Pulaski as bait for the Captain.",
+      "lines": [
+        "MORIARTY: Frankly, now I want nothing more than what the fisherman expects of the worm. You, dear Doctor, will be the lure, and this will be the hook for your Captain, Jean Luc Picard."
+      ],
+      "is_simile": true
+    }
+  ]
+}

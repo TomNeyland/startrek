@@ -1,0 +1,23 @@
+{
+  "episode_num": "107",
+  "episode_title": "Ex Post Facto",
+  "creatures": [
+    {
+      "name": "Neeka",
+      "creature_type": "animal",
+      "context": "Neeka is a small hairy dog belonging to Lidell Ren. She appears in the Ren household scenes on the Banean homeworld and is repeatedly mentioned and interacted with during the dinner and memory sequences.",
+      "description": "A small hairy dog that yaps and interacts with the characters; owned by Lidell Ren, shown as a family pet in the Ren household.",
+      "lines": [
+        "PARIS: Shoes. Muddy shoes. (through a door) The dog.",
+        "(A small hairy dog is yapping.)",
+        "TOLEN: Come on now, Neeka, stop that racket. They're friends. That's better. That's better. What a good doggy. What a good doggy. Oh, dearest, are you dressed? We have guests. I should have called. I just don't think of the common courtesies. She's really wonderful about, er, tolerating my dreadful manners.",
+        "(The dog yaps.)",
+        "LIDELL: Stop it, Neeka! She just doesn't like strangers.",
+        "LIDELL: Neeka eats the food happily.",
+        "TUVOK: It appears that you are no stranger to Neeka, doctor.",
+        "(The doctor opens the door indicated by Tuvok, and Neeka enters, jumping on her hind legs around him.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

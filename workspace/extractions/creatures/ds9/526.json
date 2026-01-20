@@ -1,0 +1,26 @@
+{
+  "episode_num": "526",
+  "episode_title": "Sons And Daughters",
+  "creatures": [
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "In the Rotarran Mess hall, Martok references wanting a plate of fresh gagh.",
+      "description": "A live Klingon delicacy, a worm-like creature eaten as food.",
+      "lines": [
+        "Barely moving. I'd give my good eye for a plate of fresh gagh."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Norpin falcon",
+      "creature_type": "animal",
+      "context": "During the Rotarran Ready room briefing, Martok uses a Norpin falcon in a simile to describe reflexes.",
+      "description": "A bird-of-prey creature used in a simile to benchmark reflexes.",
+      "lines": [
+        "By the time we join the convoy, they will have the reflexes of a Norpin falcon."
+      ],
+      "is_simile": true
+    }
+  ]
+}

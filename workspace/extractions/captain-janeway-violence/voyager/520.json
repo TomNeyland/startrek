@@ -1,0 +1,24 @@
+{
+  "episode_num": "520",
+  "episode_title": "Juggernaut",
+  "moments": [
+    {
+      "lines": [
+        "You can either stay and help us or I'll send you back to your escape pod. Your choice."
+      ],
+      "context": "On the Malon freighter, Captain Janeway issues an ultimatum to FESEK and the crew to assist with containment or be returned to their escape pods.",
+      "target": "FESEK and the Malon crew aboard the freighter",
+      "reason": "To coerce the Malon crew into helping seal theta radiation containment and prevent the explosion.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "If we can't outrun your ship, maybe we can disable it."
+      ],
+      "context": "On the Voyager's bridge during pursuit of the Malon freighter; Janeway discusses options if they cannot outrun the ship, including disabling it.",
+      "target": "Malon freighter (FESEK's vessel)",
+      "reason": "To prevent the freighter from detonating its theta radiation by forcing Voyager to disable it.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

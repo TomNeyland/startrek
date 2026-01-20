@@ -1,0 +1,59 @@
+{
+  "episode_num": "500",
+  "episode_title": "The Ship",
+  "moments": [
+    {
+      "description": "Worf coldly insists the wounded Muniz is doomed and argues the humane response is to let him \"prepare for death,\" undermining hope and emotional support while the team is trapped under bombardment.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Inside the crashed Jem'Hadar ship, Muniz is bleeding out and O'Brien is trying to keep him fighting while they work to restore power and survive.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as facing \"the truth\" and treating death as something to be met directly (Klingon fatalism about dying with awareness).",
+      "lines": [
+        "WORF: No, he will not. He will not see tomorrow.",
+        "O'BRIEN: You keep that to yourself. I don't want him to hear that kind of talk.",
+        "WORF: It does no good to shield him from the truth. Let him prepare for death.",
+        "WORF: It was over the moment he was shot by the Jem'Hadar."
+      ]
+    },
+    {
+      "description": "Worf escalates from fatalism to endorsing mercy-killing as the \"honourable\" option for a dying friend, effectively advocating murder/euthanasia over comfort care—an extreme warrior-code response that models brutality and emotional detachment under stress.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Muniz is deteriorating; tensions rise among the trapped Starfleet team as bombardment continues and repairs stall.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Claims it's about giving Muniz an \"honourable death\" instead of a prolonged, undignified one—i.e., Klingon honor ethics overriding Federation medical/ethical norms.",
+      "lines": [
+        "WORF: That is no way for anyone to die.",
+        "O'BRIEN: I told you, he is not going to die.",
+        "WORF: It is only a matter of time.",
+        "O'BRIEN: So we might as well kill him, right?",
+        "WORF: If you truly are his friend, you would consider that option. It would be a more honourable death than the one he's enduring."
+      ]
+    },
+    {
+      "description": "Worf demeans O'Brien (and implicitly Federation values) as \"weak\" and \"afraid to face death\" during a crisis, provoking violence and showing poor emotional regulation and toxic warrior posturing—behavior that would be damaging for a child to witness as 'strength.'",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After Worf's mercy-killing suggestion, O'Brien snaps and swings at him; Sisko has to intervene to restore discipline.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Equates emotional resistance to killing/accepting death with weakness; frames Klingon stoicism as superior courage.",
+      "lines": [
+        "WORF: No. You're just another weak human afraid to face death.",
+        "(O'Brien takes a swing at Worf which is easily stopped)",
+        "SISKO: I said, that's enough! You're Starfleet officers. Now start acting like it!"
+      ]
+    },
+    {
+      "description": "Worf expresses a preference for leaving safety to fight the Jem'Hadar \"face-to-face on a field of battle,\" prioritizing warrior gratification over tactical survival—reckless, glory-seeking impulse that’s a poor role-model stance on responsibility.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "They are pinned down, outgunned, and trying to get ship systems online; Worf chafes at being trapped and unable to engage directly.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon battle ethos: direct combat is implicitly more honorable/satisfying than defensive survival tactics.",
+      "lines": [
+        "WORF: I have a game I would like to play with them. If only I could leave this prison and meet them face-to-face on a field of battle."
+      ]
+    }
+  ]
+}

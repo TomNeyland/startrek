@@ -1,0 +1,65 @@
+{
+  "episode_num": "228",
+  "episode_title": "Realm of Fear",
+  "moments": [
+    {
+      "description": "O'Brien is compelled to run a highly unstable ‘bridged’ transport into the plasma streamer’s interference, with the explicit warning that return transport may fail; he has to calmly minimize the danger while sending the away team one-by-one through a longer, rougher transport cycle.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Transporter Room 3: Riker’s away team must beam to the Yosemite despite heavy ionic interference; O’Brien must execute a risky transport plan with degraded safety margins.",
+      "inflicted_by": "Plasma streamer ionic interference; mission urgency/command orders",
+      "obrien_reaction": "Professional composure; warns about longer cycle/‘bumpy ride’ and proceeds carefully with interlocks and synchronization.",
+      "lines": [
+        "RIKER: \"Status, Mister O'Brien?\"",
+        "O'BRIEN: \"I'll have to send you over one at a time... and the transport cycle will take a little longer.\"",
+        "O'BRIEN: \"Four, five seconds. About twice the normal time. I'm afraid you're in for a bumpy ride, Commander.\"",
+        "O'BRIEN: \"There may be a small amount of static charge accumulation. You'll feel a bit of tingling. It's nothing to worry about.\""
+      ]
+    },
+    {
+      "description": "O'Brien is placed in a tense, ethically fraught position when Barclay—agitated and desperate—orders an unnecessary back-and-forth transport and demands O’Brien deliberately recreate an in-beam ionic fluctuation, increasing the risk of contamination/accident.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Late-night Transporter Room: Barclay pressures O’Brien to use him as a test subject and to manipulate the transport conditions mid-stream to confirm whether something is ‘in the beam.’",
+      "inflicted_by": "Barclay’s panic-driven insistence; the dangerous transporter conditions",
+      "obrien_reaction": "Questions the order, tries to propose safer alternatives, then complies while remaining steady and procedural.",
+      "lines": [
+        "O'BRIEN: \"Sir, begging your pardon, but couldn't this wait til the morning?\"",
+        "BARCLAY: \"I need you to transport me to the science ship and then directly back again. And while I'm in the beam, can you recreate one of those ionic fluctuations?\"",
+        "O'BRIEN: \"I guess so. But if you don't mind my asking, sir, what for?\"",
+        "BARCLAY: \"I'm giving you an order, Mister O'Brien.\"",
+        "O'BRIEN: \"Aye, sir.\""
+      ]
+    },
+    {
+      "description": "O'Brien has to hold Barclay ‘suspended’ in the transporter at degrading signal resolution—an explicitly life-threatening transport condition where pattern loss becomes possible—while senior staff push for more dispersion. He is the one watching the readouts hit critical thresholds and repeatedly warns they must rematerialize before Barclay is lost.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Transporter Room 3: Barclay is held in static mode mid-transport to capture the microbes’ pattern and reprogram the biofilter; the longer he remains, the more his pattern degrades.",
+      "inflicted_by": "Alien microbes/streamer contamination driving the procedure; La Forge’s demands to push dispersion; transporter physics limits",
+      "obrien_reaction": "Runs the hazardous procedure, monitors integrity, insists on safety limits (\"we need to bring him back\"), and continues only under orders.",
+      "lines": [
+        "O'BRIEN: \"After fifteen seconds or so in the beam, you may start to feel light-headed. Try to stay calm.\"",
+        "O'BRIEN: \"Initialising the back-up pattern buffer. Holding at stand by.\"",
+        "O'BRIEN: \"Molecular resolution at sixty percent. Engaging static mode. His pattern is locked and holding.\"",
+        "O'BRIEN: \"I'll try increasing molecular dispersion.\"",
+        "LAFORGE: \"His signal resolution's dropped to fifty five percent.\"",
+        "O'BRIEN: \"Don't worry. I can hold him together.\"",
+        "O'BRIEN: \"Commander, the signal resolution's down to fifty percent. We need to bring him back.\""
+      ]
+    },
+    {
+      "description": "During the suspended transport, O’Brien detects an alarming mass increase (‘something in the beam’) and has to respond in real time to a transporter-room emergency—force fields, security call, and a risky rematerialization—culminating in unexpected materialization of Barclay holding a lost Yosemite crewmember.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Transporter Room 3: The alien contamination and trapped patterns in the buffer cause an anomalous transport event while Barclay is in static mode.",
+      "inflicted_by": "Alien microbes and residual plasma-streamer energy affecting the transporter buffer",
+      "obrien_reaction": "Immediate crisis response: alerts others to critical readings, erects a force field, calls security, and manages the rematerialization safely enough to prevent further loss of life.",
+      "lines": [
+        "O'BRIEN: \"I'm reading a ninety two percent increase in mass!\"",
+        "LAFORGE: \"There's something in the beam with him. Security to Transporter room three.\"",
+        "O'BRIEN: \"I'm setting up a force field round the chamber.\""
+      ]
+    }
+  ]
+}

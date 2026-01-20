@@ -1,0 +1,27 @@
+{
+  "episode_num": "484",
+  "episode_title": "Paradise Lost",
+  "creatures": [
+    {
+      "name": "tube grub",
+      "creature_type": "animal",
+      "context": "In a scene at Sisko's restaurant, Joseph mentions 'tube grubs' as food, referring to a type of grub.",
+      "description": "Larval insects used as food.",
+      "lines": [
+        "JOSEPH: You two talk. I'll go chill some tube grubs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "vampire",
+      "creature_type": "mythological",
+      "context": "During the blood screenings at Starfleet HQ Brig, a security officer is teased as a 'vampire' by a colleague, invoking a mythological creature.",
+      "description": "A mythological blood-drinking creature referenced as a nickname/metaphor for a security procedure.",
+      "lines": [
+        "CHIEF: Well, if it isn't my favourite vampire.",
+        "SECURITY: Vampires come out at night. I've been pushing this cart all day."
+      ],
+      "is_simile": false
+    }
+  ]
+}

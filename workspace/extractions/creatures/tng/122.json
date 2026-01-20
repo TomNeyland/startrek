@@ -1,0 +1,70 @@
+{
+  "episode_num": "122",
+  "episode_title": "Skin of Evil",
+  "creatures": [
+    {
+      "name": "Armus",
+      "creature_type": "monster",
+      "context": "The away team encounters Armus on Vagra Two, a sentient oil-slick life form that drains energy and later reveals itself as Armus, a malevolent being that kills Lt. Yar and torments the crew.",
+      "description": "A dark, amorphous life form that can envelop beings and feed on energy; claims to be a ‘skin of evil’ left behind by Titans and capable of manipulating energy fields, speech, and physically attacking crew.",
+      "lines": [
+        "ARMUS: Very good, tin man.",
+        "ARMUS [OC]: Your friends have deserted you. They're not coming back.",
+        "ARMUS [OC]: I killed one of them.",
+        "ARMUS [OC]: How could you be in there and know that?",
+        "ARMUS [OC]: Do you want to know why I killed her?",
+        "ARMUS [OC]: Exactly. It had no meaning. I did it because I wanted to. It amused me.",
+        "ARMUS [OC]: Not yet.",
+        "ARMUS [OC]: And what is that?",
+        "ARMUS [OC]: I need nothing.",
+        "ARMUS [OC]: You have me. Let them go.",
+        "ARMUS [OC]: Not yet.",
+        "ARMUS [OC]: Ah, another has arrived.",
+        "ARMUS: You are the one in charge?",
+        "ARMUS: Answer, Tin Man.",
+        "ARMUS: Not even to protect your own existence?",
+        "ARMUS: Entertain me.",
+        "ARMUS: Then I will do it myself. You, Tin Man.",
+        "ARMUS: Now tell me, how would you feel if you were the instrument of death for your leader?",
+        "ARMUS: Perhaps killing the Doctor would engender more feeling?",
+        "ARMUS: And what about you, Doctor? Are you ready to die? Tell me you are not afraid.",
+        "ARMUS: Beg me to spare you.",
+        "ARMUS: One of you is going to die, and you, Doctor, get to choose.",
+        "ARMUS: No. You are going to live. One of them dies.",
+        "ARMUS: Maybe this one. Though I would not call it death, since he is only a device. Tell me, Tin Man, how does it feel to face your own extinction.",
+        "ARMUS: Curious. (the phaser drops) You are capable of great sadism and cruelty. Interesting. No redeeming qualities.",
+        "ARMUS: So what do you think?",
+        "ARMUS: Data. Armus, we're finished dealing with you.",
+        "ARMUS: I have your man in here, and the others in the shuttle.",
+        "ARMUS: It doesn't matter. We will no longer be a source of amusement.",
+        "ARMUS: I can kill them.",
+        "ARMUS: Yes. You can. But only I can command them. They follow my orders.",
+        "ARMUS: Have them amuse me.",
+        "ARMUS: They may leave.",
+        "ARMUS: I want to leave this place.",
+        "ARMUS: Will you give me what I want?",
+        "ARMUS: If you must.",
+        "ARMUS [OC]: He resists. If he would give himself over, the pain would diminish.",
+        "ARMUS [OC]: Should I let him go?",
+        "ARMUS [OC]: Perhaps.",
+        "ARMUS [OC]: Not possible.",
+        "ARMUS [OC]: Ah, another has arrived.",
+        "ARMUS [OC]: You are the one in charge?",
+        "ARMUS [OC]: Answer, Tin Man.",
+        "ARMUS [OC]: Not even to protect your own existence?",
+        "ARMUS [OC]: Entertain me."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Titans",
+      "creature_type": "mythological",
+      "context": "Armus claims to be a skin of evil left behind by Titans, indicating these mythological giants were involved in his creation and abandonment.",
+      "description": "A race of mythological Titans referenced by Armus as the beings who believed that ridding themselves of Armus would free them from destructiveness.",
+      "lines": [
+        "ARMUS: I am a skin of evil left here by a race of Titans who believed if they rid themselves of me, they would free the bonds of destructiveness."
+      ],
+      "is_simile": false
+    }
+  ]
+}

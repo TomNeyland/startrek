@@ -1,0 +1,23 @@
+{
+  "episode_num": "5",
+  "episode_title": "The Enemy Within",
+  "creatures": [
+    {
+      "name": "pink-horned animal",
+      "creature_type": "animal",
+      "context": "A pink horned animal is introduced as part of the transporter-induced duplicate Kirk experiment; it is logged as the animal being beamed up and later revealed in a specimen case, serving as the physical representation of the animal halves involved in the split. It is also referenced in dialogue as the 'animal' that is part of the duplicate situation.",
+      "description": "Pink animal with a horn; described as angry; used in the transporter test and referenced during the duplicate/animal-half storyline.",
+      "lines": [
+        "SULU: (holding pink animal with a horn) Temperature's starting to drop.",
+        "SCOTT: Transporter breakdown. Continue circuit testing. We beamed up this animal and, well, look for yourself. It's in this specimen case. (opens lid to reveal angry pink animal)",
+        "SCOTT: (opening box with angry animal in it) I'll grab him by the scruff of the neck and hold him as long as I can.",
+        "RAND: The animal part of me came to your cabin. He even scratched me to make us look more alike. I'd like the chance to explain it to you. You don't mind if I come to your cabin later?",
+        "KIRK: He's like an animal, a thoughtless, brutal animal, and yet it's me. Me.",
+        "SPOCK: It's painless and quick. The animal will be unconscious for only a few minutes. (sedates it)",
+        "MCCOY: Autopsy in-depth. Hurry. I don't know. Animal could have died of some kind of shock.",
+        "MCCOY: No autopsy is necessary to know that the animal was terrified, confused."
+      ],
+      "is_simile": true
+    }
+  ]
+}

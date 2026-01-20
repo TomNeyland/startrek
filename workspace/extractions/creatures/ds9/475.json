@@ -1,0 +1,26 @@
+{
+  "episode_num": "475",
+  "episode_title": "Hippocratic Oath",
+  "creatures": [
+    {
+      "name": "Rakonian swamp rat",
+      "creature_type": "animal",
+      "context": "Kira insults Quark by comparing him to a Rakonian swamp rat.",
+      "description": "A swamp-dwelling rodent from the Rakonian homeworld; referenced in a simile.",
+      "lines": [
+        "KIRA: You have more in common with a Rakonian swamp rat, Quark."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Blakes 7 mutoid soldiers",
+      "creature_type": "monster",
+      "context": "Goran'Agar compares the Jem'Hadar's drug-induced state to mutoid soldiers from the TV show Blakes 7.",
+      "description": "Mutant soldiers featured in the show Blakes 7; used to describe the appearance of the Jem'Hadar bound by the drug.",
+      "lines": [
+        "It reminds me of Blakes 7 mutoid soldiers."
+      ],
+      "is_simile": true
+    }
+  ]
+}

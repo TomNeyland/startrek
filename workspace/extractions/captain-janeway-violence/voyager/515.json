@@ -1,0 +1,15 @@
+{
+  "episode_num": "515",
+  "episode_title": "Bliss",
+  "moments": [
+    {
+      "lines": [
+        "I'm sending an EM surge to that station. Seven's going into stasis whether she likes it or not."
+      ],
+      "context": "On the bridge, Seven has taken control of Engineering, erecting a Borg-like forcefield and threatening the ship. Janeway orders a non-lethal EM surge to subdue Seven and place her in stasis.",
+      "target": "Seven of Nine",
+      "reason": "To forcibly stop Seven's actions in Engineering and restore control of the ship.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

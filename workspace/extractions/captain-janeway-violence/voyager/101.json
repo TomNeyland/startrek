@@ -1,0 +1,51 @@
+{
+  "episode_num": "101",
+  "episode_title": "Caretaker",
+  "moments": [
+    {
+      "lines": [
+        "Put down your weapons. You won't need those here. It's good to have you back, Mister Tuvok."
+      ],
+      "context": "Maquis infiltrate Voyager and have weapons; Janeway reasserts command and disarms them.",
+      "target": "Maquis infiltrators aboard Voyager (Chakotay, Tuvok, Ayala)",
+      "reason": "To de-escalate the situation and reestablish Voyager's authority.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Break out the compression phaser rifles. Meet us in Transporter Room two. We're going back. We'll divide into teams. Mister Tuvok, while Chakotay and I are looking for Torres and Kim, your job is to find out as much about this array. It brought us here. We have to assume it can send us home. Agreed?"
+      ],
+      "context": "Voyager's crew plans to return to the array; Janeway orders arms and teams to locate Torres and Kim and learn about the array.",
+      "target": "Maquis infiltrators aboard Voyager (Chakotay, Tuvok, Ayala)",
+      "reason": "Rescue missing crew; gather intelligence on the array to find a path home.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Fire phasers. Evasive pattern, delta four."
+      ],
+      "context": "Bridge battle as Voyager defends against Kazon attack near the array.",
+      "target": "Kazon ships",
+      "reason": "Self-defense and to ward off boarding.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I intend to destroy the Array."
+      ],
+      "context": "Confrontation with Jabin about the Ocampa; Voyager decides to destroy the array to ensure return home.",
+      "target": "Caretaker's Array",
+      "reason": "To prevent the Ocampa from being controlled by the array and secure a way home.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Fire."
+      ],
+      "context": "Deciding to use tricobalt devices to destroy the Array.",
+      "target": "Caretaker's Array",
+      "reason": "To ensure Voyager can return home by removing the array as a control.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

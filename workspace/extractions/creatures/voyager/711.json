@@ -1,0 +1,39 @@
+{
+  "episode_num": "711",
+  "episode_title": "Repentance",
+  "creatures": [
+    {
+      "name": "Paedos the warrior",
+      "creature_type": "mythological",
+      "context": "In a discussion about star constellations in Astrometrics, Iko names Paedos the warrior as one of the figures made out of stars alongside Gezid the beast.",
+      "description": "A named constellation described as a warrior; part of Iko's memory of star-patterns.",
+      "lines": [
+        "IKO: There was Paedos the warrior, and Gezid the beast.",
+        "IKO: No matter how hard he tried Paedos could never catch Gezid.",
+        "IKO: And there's Paedos, still watching over her."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Gezid the beast",
+      "creature_type": "mythological",
+      "context": "In the same Astrometrics memory, Iko mentions Gezid the beast as the other constellation in the Paedos/Gezid pairing.",
+      "description": "Gezid is the beast in the constellation pairing; part of Iko's childhood memory of star-figures.",
+      "lines": [
+        "IKO: There was Paedos the warrior, and Gezid the beast.",
+        "IKO: No matter how hard he tried Paedos could never catch Gezid."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Onella the Mother",
+      "creature_type": "mythological",
+      "context": "SEVEN refers to Onella the Mother during the Astrometrics segment as part of the star-constellation lore Iko shares.",
+      "description": "Onella the Mother is a constellation figure described as a mother with daughters.",
+      "lines": [
+        "SEVEN: Onella the Mother."
+      ],
+      "is_simile": false
+    }
+  ]
+}

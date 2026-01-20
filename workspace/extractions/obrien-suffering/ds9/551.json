@@ -1,0 +1,36 @@
+{
+  "episode_num": "551",
+  "episode_title": "Image In The Sand",
+  "moments": [
+    {
+      "description": "O'Brien signs on to accompany Dr. Bashir on what they openly acknowledge is likely a suicidal combat mission (to help Worf 'win a great battle' so Jadzia can enter Sto-vo-kor), knowingly putting his own life at risk purely out of loyalty and protectiveness toward his friend.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "After hearing Worf believes Jadzia is not in Sto-vo-kor and that only a great battle in her name can get her there, Bashir impulsively decides to join the dangerous mission. O'Brien objects, then realizes Bashir will go anyway and commits to going along to keep him alive.",
+      "inflicted_by": "Wartime conditions and Bashir's decision to join a high-risk Klingon mission; Worf's grief-driven belief system",
+      "obrien_reaction": "Tries to argue Bashir out of it, then resigns himself and volunteers, framing it as protecting a friend even though he thinks the cause is dubious.",
+      "lines": [
+        "BASHIR: \"I've never been more serious in my life. I'm going to help Jadzia get into Sto-vo-kor.\"",
+        "O'BRIEN: \"That's a good point. What if Jadzia would prefer to go to, you know, wherever it is that Trills go when their time is up.\"",
+        "BASHIR: \"Miles, you don't understand... I'm going to take it.\"",
+        "O'BRIEN: \"You know what this means, don't you?\"",
+        "BASHIR: \"Yes. That I'm risking my life for a very dubious cause.\"",
+        "O'BRIEN: \"No, it means I'm going to risk my life for a friend who's risking his life for a very dubious cause.\"",
+        "QUARK: \"You're going with him?\"",
+        "O'BRIEN: \"Well somebody has to make sure he comes back in one piece.\""
+      ]
+    },
+    {
+      "description": "O'Brien is left visibly wrecked (hangover/sickness) after trying to drink competitively with Worf as part of an intervention attempt—minor physical suffering used as the price of helping a traumatized friend.",
+      "suffering_type": "physical_injury",
+      "severity": "minor",
+      "context": "O'Brien goes to Worf's quarters with bloodwine to get him talking about Jadzia. The next morning at Quark's, he looks and sounds unwell while debriefing Bashir and Quark.",
+      "inflicted_by": "Alcohol overconsumption from trying to keep pace with a Klingon (self-inflicted during a support attempt)",
+      "obrien_reaction": "Groans through it, jokes, and still follows through on reporting what Worf revealed.",
+      "lines": [
+        "O'BRIEN: \"That you should never try to match drinks with a Klingon.\"",
+        "O'BRIEN: \"You know, this could be a little sweeter.\""
+      ]
+    }
+  ]
+}

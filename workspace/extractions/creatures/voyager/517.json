@@ -1,0 +1,28 @@
+{
+  "episode_num": "517",
+  "episode_title": "Dark Frontier",
+  "creatures": [
+    {
+      "name": "insect colony",
+      "creature_type": "animal",
+      "context": "Erin compares the Borg Queen to the queen of an insect colony, describing how she coordinates the drones.",
+      "description": "Metaphor describing organizational structure of the Borg as similar to an insect colony.",
+      "lines": [
+        "ERIN: We think she's more like the Queen of an insect colony. She helps coordinate all the other drones."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "nanoprobes",
+      "creature_type": "microorganism",
+      "context": "The Borg Queen asks Seven to program nanoprobes for a new mode of assimilation.",
+      "description": "Engineered nanoscale viruses (nanoprobes) designed to assimilate resistant lifeforms.",
+      "lines": [
+        "I have a task for you. We're planning to deploy a new mode of",
+        "assimilation designed for highly resistant species. I want you to",
+        "programme the nanoprobes."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "episode_num": "562",
+  "episode_title": "The Emperor's New Cloak",
+  "moments": [
+    {
+      "description": "Mirror-universe Regent Worf obsessively pursues a cloaking device to 'crush the rebellion once and for all,' framing mass violence as a goal and prioritizing conquest over lives.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On the Klingon bridge, Garak urges Worf to eliminate the Intendant; Worf instead focuses on acquiring the cloaking device to enable a decisive military crackdown.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Victory, consolidation of power, and the implied 'ends justify the means' warrior logic.",
+      "lines": [
+        "WORF: \"But first, I want that cloaking device!\"",
+        "WORF: \"Think of it. With a fleet of cloaked ships I will be able to crush the rebellion once and for all.\""
+      ]
+    },
+    {
+      "description": "Worf casually assaults a subordinate simply to test the fit of new gloves, modeling gratuitous violence and abuse of authority.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On the Klingon bridge, Worf orders a soldier to approach and strikes him; the soldier drops to the deck while Worf appraises his gloves.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Entitlement and domination as a ruler; treating subordinates as objects for intimidation.",
+      "lines": [
+        "WORF: \"You. Come here. Your Regent needs you.\"",
+        "(Worf hits the soldier. He falls flat on his back.)",
+        "WORF: \"Nice fit.\""
+      ]
+    },
+    {
+      "description": "Worf orders Quark and Rom disposed of after they are no longer useful, presenting ruthlessness and instrumental treatment of people.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After receiving the cloaking device and getting it working, Worf is asked about Quark, Zek, and Rom; he authorizes their elimination.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pragmatic tyranny: once usefulness ends, lives are expendable.",
+      "lines": [
+        "ROM: \"Now, what about my brother and the Nagus?\"",
+        "WORF: \"Do we have any further use for them?\"",
+        "GARAK: \"Not that I can think of.\"",
+        "WORF: \"Then get rid of them.\""
+      ]
+    },
+    {
+      "description": "Worf executes an ambush plan against the Defiant—'drop the cloak' then 'fire'—emphasizing deceit-and-strike tactics as a preferred method of victory.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "With the cloaking device operational, Worf positions behind the Defiant, uncloaks, and immediately orders an attack.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Military advantage and decisive victory over fair combat or restraint.",
+      "lines": [
+        "WORF: \"They have no idea that we are behind them.\"",
+        "WORF: \"It is time.\"",
+        "WORF: \"Drop the cloak.\"",
+        "WORF: \"Fire!\""
+      ]
+    },
+    {
+      "description": "When his plan collapses, Worf erupts into a violent tantrum—blaming betrayal and saying he should have killed the Ferengi immediately—then tears a chair out of the floor and hurls it, demonstrating volatile, destructive anger.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After sabotage disables his ship and the Defiant forces surrender, Worf lashes out physically on the bridge.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Retrospective 'should have killed them' logic framed as prudence; rage at loss of control and honor/authority.",
+      "lines": [
+        "WORF: \"I have been betrayed. I knew I should have killed those two Ferengi the moment they came aboard.\"",
+        "(Worf rips his chair out of the floor and throws it across the bridge.)"
+      ]
+    }
+  ]
+}

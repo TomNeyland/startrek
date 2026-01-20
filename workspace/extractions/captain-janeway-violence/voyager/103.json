@@ -1,0 +1,51 @@
+{
+  "episode_num": "103",
+  "episode_title": "Time and Again",
+  "moments": [
+    {
+      "lines": [
+        "You're not to warn these people. That's an order."
+      ],
+      "context": "On Kalto, outside the power plant, Makull and Terla plan to seize the facility. Janeway forbids informing the local population about the danger or their plans.",
+      "target": "Kalto inhabitants (local population)",
+      "reason": "To prevent triggering panic or altering the planet's course, in line with the Prime Directive.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Don't even think about it, Tom. The Prime Directive is clear. We cannot allow our presence to alter this planet's natural course of events."
+      ],
+      "context": "On the Kalto plaza, Paris questions the ethics of warning or revealing information. Janeway asserts control and warns against interference.",
+      "target": "Tom Paris",
+      "reason": "To enforce the Prime Directive and prevent interference with the planet's natural development.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Everybody on this planet has less than three minutes to live if you go through with this, Makull. Don't!"
+      ],
+      "context": "In the ruined corridor outside the power plant, Makull threatens the boy and plans to sabotage the plant. Janeway delivers a direct ultimatum to deter him.",
+      "target": "Makull",
+      "reason": "To prevent the sabotage and protect the planet's inhabitants.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "My weapon may be able to seal that hole. It's our only chance."
+      ],
+      "context": "In the corridor, Janeway contemplates using a phaser to seal the growing polaric wormhole/fracture to rescue themselves.",
+      "target": "polaric subspace fracture (wormhole)",
+      "reason": "To close the fracture and ensure the away team can be rescued.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "You have no idea what the consequences might be once you involve yourself."
+      ],
+      "context": "Earlier in the plaza, Paris questions potential consequences of their interference. Janeway warns about the broader consequences of meddling.",
+      "target": "Tom Paris",
+      "reason": "To deter involvement and emphasize the gravity of the Prime Directive consequences.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

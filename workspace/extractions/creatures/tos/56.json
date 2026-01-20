@@ -1,0 +1,46 @@
+{
+  "episode_num": "56",
+  "episode_title": "Spectre Of The Gun",
+  "creatures": [
+    {
+      "name": "Poisonous snakes",
+      "creature_type": "animal",
+      "context": "Chekhov mentions the limited fauna the western Cossacks had, specifically poisonous snakes, as part of a broader point about resources in the setting.",
+      "description": "Poisonous snakes referenced as the wildlife available to the Cossacks.",
+      "lines": [
+        "CHEKOV: All those western Cossacks had were poisonous snakes and cactus plants."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cattle",
+      "creature_type": "animal",
+      "context": "Sylvia accuses Billy Claiborne of being a cattle rustler, invoking cattle as part of frontier life.",
+      "description": "Cattle referenced as part of Billy Claiborne's criminal activity (cattle rustling).",
+      "lines": [
+        "SYLVIA: Do you think I don't know? Billy Claiborne, you are a cattle rustler and a horse thief and I don't care what else."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Horse",
+      "creature_type": "animal",
+      "context": "Sylvia accuses Billy Claiborne of being a horse thief, reinforcing frontier-era animal references.",
+      "description": "Horse referenced as part of Billy Claiborne's criminal activity (horse theft).",
+      "lines": [
+        "SYLVIA: Do you think I don't know? Billy Claiborne, you are a cattle rustler and a horse thief and I don't care what else."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Spectres",
+      "creature_type": "mythological",
+      "context": "During the mind-meld and gunfight sequence, Spock describes the illusory figures as spectres without bodies, highlighting their unreal nature.",
+      "description": "Illusory, ghost-like beings used to explain the perceived threats; described as spectres without body.",
+      "lines": [
+        "SPOCK: Unreal. Appearances only. They are shadows. Illusions. Nothing but ghosts of reality. They are lies. Falsehoods. Spectres without body. They are to be ignored."
+      ],
+      "is_simile": false
+    }
+  ]
+}

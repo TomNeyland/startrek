@@ -1,0 +1,115 @@
+{
+  "episode_num": "420",
+  "episode_title": "Living Witness",
+  "moments": [
+    {
+      "lines": [
+        "When diplomacy fails there's only one alternative. Violence. Force must be applied without apology. It's the Starfleet way."
+      ],
+      "context": "In the memory hologram, Daleth asks Janeway to intimidate the Kyrians; Janeway declares violence as the chosen path.",
+      "target": "Kyrians (leadership/people)",
+      "reason": "To push for a violent approach against the Kyrians as part of the requested plan.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Arm the assault probes. Fire at will. Hail them."
+      ],
+      "context": "Kyrian fighter ships approaching; Neelix reports as tactical data gathers.",
+      "target": "Kyrian warships/forces",
+      "reason": "To engage and overwhelm the approaching Kyrians.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "This is Captain Janeway of the warship Voyager. Break off your attack, or I'll destroy you."
+      ],
+      "context": "Bridge confrontation with Kyrian attackers who are not responding to calls to cease fire.",
+      "target": "Kyrian ships/forces",
+      "reason": "To deter attack with a direct threat of destruction.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Target the first city. And fire."
+      ],
+      "context": "Bio-agent weapon is ready; Janeway orders crucible attack on a Kyrian city.",
+      "target": "Kyrian city",
+      "reason": "To deploy the biogenic weapon and inflict mass casualties.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Double the yield,"
+      ],
+      "context": "Escalation of the bio-weapon attack as casualties rise.",
+      "target": "Kyrians",
+      "reason": "To increase the scale of violence and casualties.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Ensign, confine this gentleman to the brig."
+      ],
+      "context": "Daleth is being restrained after their confrontation.",
+      "target": "Ambassador Daleth",
+      "reason": "To physically detain him.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [
+        "This is no time for half-measures. You wanted victory. You're going to get it."
+      ],
+      "context": "Confrontation with Ambassador Daleth, pushing for victory through violence.",
+      "target": "Ambassador Daleth",
+      "reason": "To intimidate and compel continued violent action.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Chakotay, you and Tuvok take an assault team and find Tedran. Make sure he's escorted safely to Voyager."
+      ],
+      "context": "Janeway commands to deploy assault team to capture Tedran.",
+      "target": "Tedran",
+      "reason": "To capture Tedran and bring him to Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Tell your forces to stand down, and I'll call off my attack."
+      ],
+      "context": "Chamber 19 negotiation with Tedran; an ultimatum is set to stand down or attack continues.",
+      "target": "Tedran's Kyrian forces",
+      "reason": "Ultimatum to end the attack in exchange for not continuing the assault.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "The Kyrians are in the mess hall. We're going in."
+      ],
+      "context": "Engagement plan as Kyrians are located in the mess hall; Janeway authorizes entry.",
+      "target": "Kyrians in the mess hall",
+      "reason": "To engage/neutralize the Kyrians.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Gentlemen. Gentlemen!",
+        "Save it for the holodeck. We've got a war to fight. We've only been attacking the Kyrian military installations. A mistake. We should target the general population."
+      ],
+      "context": "Return to the holodeck briefing; Janeway argues for escalating violence to civilians.",
+      "target": "Kyrians (civilian population)",
+      "reason": "Advocating mass violence against civilians as a strategy.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Don't look so shocked, Ambassador. This is what you wanted, isn't it?"
+      ],
+      "context": "After Tedran's death; Janeway taunts the Ambassador about the violence committed.",
+      "target": "Ambassador Daleth",
+      "reason": "Taunt and intimidate in response to the ambassador's stance.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

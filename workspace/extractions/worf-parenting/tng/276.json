@@ -1,0 +1,63 @@
+{
+  "episode_num": "276",
+  "episode_title": "Preemptive Strike",
+  "moments": [
+    {
+      "description": "Worf immediately frames the Maquis as treaty-violating targets and executes a tactical torpedo detonation to break up their attack, reinforcing his default solution-set of escalation/force first (\"arm phasers and photon torpedoes\"; \"Do it\") rather than de-escalation or empathy toward Federation colonists.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, the Enterprise encounters a Cardassian ship under attack by Maquis vessels (which Data identifies as Federation ships). Picard orders Worf to arm weapons and then to detonate a torpedo spread between the Maquis and the Cardassians, forcing the Maquis to withdraw.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Following orders/duty; tactical necessity.",
+      "lines": [
+        "PICARD: Mister Worf, are we in firing range?",
+        "WORF: Not yet, sir.",
+        "PICARD: Arm phasers and photon torpedoes and stand by.",
+        "WORF: Sir, we are within weapons range.",
+        "PICARD: Mister Worf, can you detonate a torpedo spread between the Maquis ships and the Cardassians?",
+        "WORF: Yes, sir.",
+        "PICARD: Do it.",
+        "WORF: The Maquis are breaking formation. They are withdrawing."
+      ]
+    },
+    {
+      "description": "Worf threatens collective punishment against civilians by implying the bar will be 'closed down' if they don't cooperate—an intimidation tactic that models coercion and bullying to achieve compliance.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Worf and Data search an alien bar for Ro as part of the undercover operation cover story. Worf pressures the bartender (Santos) for information and threatens the establishment.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Law-and-order enforcement; mission urgency.",
+      "lines": [
+        "WORF: We are looking for a Bajoran woman, dark hair.",
+        "DATA: She is responsible for the death of a Cardassian soldier.",
+        "WORF: If we learn that she has been here, this establishment will be closed down."
+      ]
+    },
+    {
+      "description": "Worf pushes rapid decoding of a garbled transmission (Ro's piggyback message) under pressure, highlighting his rigid, urgency-driven command style—competent, but emotionally blunt and purely mission-focused as a 'model' behavior.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In the protostar-interference region, Worf reports a piggyback communication on a distress signal. Picard orders decoding; Worf proceeds under time pressure.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/mission imperative.",
+      "lines": [
+        "WORF: Captain, the computer has detected a piggyback communication on the last distress signal.",
+        "PICARD: Can you decode it?",
+        "WORF: It will take a few moments.",
+        "PICARD: Do it.",
+        "WORF: The message is difficult to decode. Interference has garbled much of the transmission, but it seems to be from Lieutenant Ro."
+      ]
+    },
+    {
+      "description": "Worf proactively coordinates targeting safety for Ro/Riker by relaying their warp signature to the attack force—showing tactical responsibility, but also normalizing a mindset of managing friendly-fire within an imminent Federation-on-Federation engagement (warrior logistics rather than moral concern).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Enterprise is hidden in the Hugora Nebula waiting to ambush Maquis ships. Worf reports he has relayed Ro/Riker's ship warp signature to avoid them being fired upon once combat begins.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Operational necessity; minimizing casualties during combat.",
+      "lines": [
+        "WORF: Captain, in order to ensure that the ship Commander Riker and Lieutenant Ro are piloting does not come under fire, I have relayed their warp signature to the rest of the attack force."
+      ]
+    }
+  ]
+}

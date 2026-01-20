@@ -1,0 +1,17 @@
+{
+  "episode_num": "137",
+  "episode_title": "Contagion",
+  "creatures": [
+    {
+      "name": "Demons of Air and Darkness",
+      "creature_type": "mythological",
+      "context": "Mentioned during a discussion about Iconian legends in the ready room, where ancient texts are said to reference the Iconians as demons of air and darkness.",
+      "description": "Mythological beings referenced in ancient texts in connection with the Iconians; used to convey the legendary danger or mystery surrounding Iconia.",
+      "lines": [
+        "PICARD: Perhaps. Ancient texts did speak of 'Demons of Air and Darkness'.",
+        "PICARD: Demons of Air and Darkness, indeed."
+      ],
+      "is_simile": false
+    }
+  ]
+}

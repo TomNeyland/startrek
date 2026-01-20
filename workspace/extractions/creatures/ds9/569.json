@@ -1,0 +1,51 @@
+{
+  "episode_num": "569",
+  "episode_title": "Strange Bedfellows",
+  "creatures": [
+    {
+      "name": "animal (generic)",
+      "creature_type": "animal",
+      "context": "Worf laments being treated as prisoners, saying they are caged up like animals.",
+      "description": "A generic Earth animal reference used in a simile.",
+      "lines": [
+        "WORF: This is intolerable! They have us caged up like animals!"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "Martok recalls his war and mentions his pet targ, including a later remark about not trading Sirella for all the targs on Kronos.",
+      "description": "Klingon wild beast; Martok's pet targ described as a filthy, mangy beast.",
+      "lines": [
+        "MARTOK: Then war has broken out, whether you know it or not. A long, gruelling, intoxicating war. I remember the day my beloved Sirella moved into my home. I had a pet targ. Had him since I was a boy. A filthy, mangy beast, but in his bony breast beat the heart of a warrior. Of course, Sirella loathed him. Well, to make a long story short, while she was supervising the unloading of her bags, Sirella accidently left the front door open, and my faithful targ, ever ready to follow the call of the wild, tottered outside on his frail legs and disappeared into the forest. I never laid eyes on him again.",
+        "MARTOK: You see my point. Don't get me wrong, I would not trade Sirella for all the targs on Kronos."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dax symbiont",
+      "creature_type": "microorganism",
+      "context": "Ezri mentions the Dax symbiont during discussion of the Dax legacy.",
+      "description": "The Dax symbiont, a long-lived trill symbiont within a joined Trill.",
+      "lines": [
+        "EZRI: The Dax symbiont has lived for over three hundred years. Experienced eight lifetimes. And now it's all going to end with an execution on Cardassia. Ezri Tigan's contribution to the Dax legacy will be to end it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pah wraiths",
+      "creature_type": "mythological",
+      "context": "Pah wraiths are invoked as Bajoran mythological beings guiding Winn and others; appear in visions and affect the plot.",
+      "description": "Non-corporeal Bajoran mythological beings associated with the Prophets and the Shadowed path ahead for Winn.",
+      "lines": [
+        "SISKO: Feel our love. The love of the Pah wraiths.",
+        "WINN: They have forsaken me because I have been in communion with the evil ones.",
+        "WINN: The Pah wraiths. They led me to you.",
+        "WINN: I'm ready to walk the path the Pah wraiths have laid out for me.",
+        "DUKAT: They're not evil. They care about Bajor."
+      ],
+      "is_simile": false
+    }
+  ]
+}

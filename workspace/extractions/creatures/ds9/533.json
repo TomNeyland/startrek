@@ -1,0 +1,26 @@
+{
+  "episode_num": "533",
+  "episode_title": "Statistical",
+  "creatures": [
+    {
+      "name": "mole",
+      "creature_type": "animal",
+      "context": "During a moment in the cargo bay, Jack tells Bashir that they’re not mole people, invoking the animal mole as a metaphor.",
+      "description": "Earth mammal, a small burrowing animal; used here as a figure of speech.",
+      "lines": [
+        "We're not mole people, you know."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "protozoids",
+      "creature_type": "microorganism",
+      "context": "In discussion about Kabrel system life forms, Lauren notes primitive life on the first planet.",
+      "description": "Simple microscopic organisms (protozoa) found on the first planet of Kabrel.",
+      "lines": [
+        "Nothing on the first planet but some simple protozoids and trinucleic fungi."
+      ],
+      "is_simile": false
+    }
+  ]
+}

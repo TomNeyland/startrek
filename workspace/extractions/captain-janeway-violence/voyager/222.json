@@ -1,0 +1,51 @@
+{
+  "episode_num": "222",
+  "episode_title": "Basics",
+  "moments": [
+    {
+      "lines": [
+        "Battle stations. Time to intercept."
+      ],
+      "context": "Voyager faces a Kazon threat; Janeway orders the ship to prepare for combat and intercept the attackers.",
+      "target": "Kazon vessels (attackers)",
+      "reason": "Defend Voyager against the incoming Kazon fleet.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "Fire photon number one. Full starboard roll, evasive manoeuvres lambda sequence. Fire."
+      ],
+      "context": "In space combat, Voyager engages a Kazon vessel with photon torpedoes.",
+      "target": "Kazon ship (fourth in formation)",
+      "reason": "To disable or destroy the attacking Kazon ship and protect Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Give him as much cover fire as you can, Tuvok."
+      ],
+      "context": "Paris is attempting a shuttle maneuver or a recovery operation under fire; Janeway directs supporting fire.",
+      "target": "Kazon ships attacking the shuttle/evading Paris",
+      "reason": "To protect Paris and enable the shuttle to reach Voyager safely.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Initiate self-destruct sequence. Authorisation, Janeway pi one one zero. Set at ten minutes."
+      ],
+      "context": "The Voyager is overwhelmed during the assault and Janeway authorizes a last-resort self-destruct to prevent capture.",
+      "target": "the Kazon attackers (and Voyager as a last resort)",
+      "reason": "To prevent the Kazon from capturing Voyager and to safeguard the crew by sacrificing the ship if necessary.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Kes, see to it that everyone knows the tunnels are off-limits. I want clear safety protocols established. Mister Tuvok, we need weapons."
+      ],
+      "context": "On the planet, Janeway orders proactive safety measures and arming of the crew in response to the threats from the natives and Kazon remnants.",
+      "target": "Kazon attackers (and potential threats on the planet)",
+      "reason": "To fortify defense and prepare for continued danger while the crew survives.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

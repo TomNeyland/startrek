@@ -1,0 +1,56 @@
+{
+  "episode_num": "48",
+  "episode_title": "The Immunity Syndrome",
+  "creatures": [
+    {
+      "name": "amoeba",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, the life form image in a lab is identified by McCoy as an amoeba, described as a giant single-celled organism.",
+      "description": "A giant single-celled organism capable of basic life processes; described as a very simple life form.",
+      "lines": [
+        "That is an amoeba."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "abalone",
+      "creature_type": "animal",
+      "context": "The viewscreen image is described as multicoloured and compared to an abalone.",
+      "description": "Abalone is a marine mollusk; used here as a comparative reference for the image.",
+      "lines": [
+        "The viewscreen is no longer black. It contains a multicoloured image rather like an abalone."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "Spock uses a virus as a simile to describe the unknown life form invading the galaxy.",
+      "description": "Unknown life form described as invading the galaxy like a virus; energy-draining threat.",
+      "lines": [
+        "Energy itself, perhaps, drained from us. I would speculate that this unknown life form is invading our galaxy like a virus."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "germ",
+      "creature_type": "microorganism",
+      "context": "Kirk notes antibodies are attacking an invading germ, reflecting on the nature of the organism.",
+      "description": "Invading germ or pathogen; used metaphorically to discuss the organism.",
+      "lines": [
+        "Now, isn't that a thought? Here we are, antibodies of our own galaxy, attacking an invading germ. It would be ironic indeed if that were our sole destiny, wouldn't it?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beastie",
+      "creature_type": "monster",
+      "context": "Scotty refers to the energy-draining organism as a 'beastie' pulling on the ship.",
+      "description": "Nickname for the energy-draining organism; used as a monster-like descriptor.",
+      "lines": [
+        "We're slipping a bit against the pull that beastie's putting on us."
+      ],
+      "is_simile": false
+    }
+  ]
+}

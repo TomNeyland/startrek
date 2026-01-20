@@ -1,0 +1,26 @@
+{
+  "episode_num": "558",
+  "episode_title": "Siege of AR-558",
+  "creatures": [
+    {
+      "name": "rabbit",
+      "creature_type": "animal",
+      "context": "EZRI uses the phrase 'pull a rabbit out of our hat' to describe pulling a clever plan out of nowhere while discussing how to disarm the mines.",
+      "description": "A rabbit is used as a metaphor for a clever solution; no actual rabbit is seen.",
+      "lines": [
+        "EZRI: Now we get to pull a rabbit out of our hat."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Vargas complains about being stuck and says he wants to get out of this 'vole hole', using a vole's burrow as a metaphor for his predicament.",
+      "description": "A vole's hole is referenced to describe a cramped, uncomfortable position.",
+      "lines": [
+        "VARGAS: Take it easy? I would love to take it easy. Get me out of this vole hole and I promise you for the rest of my life all I'll do is take easy!"
+      ],
+      "is_simile": false
+    }
+  ]
+}

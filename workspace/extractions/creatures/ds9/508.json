@@ -1,0 +1,18 @@
+{
+  "episode_num": "508",
+  "episode_title": "Rapture",
+  "creatures": [
+    {
+      "name": "Locusts",
+      "creature_type": "animal",
+      "context": "Sisko’s vision in which a swarm of locusts devastates Bajor and is linked to the fate of Bajor joining the Federation; the locusts are discussed as a symbolic omen.",
+      "description": "A swarm of locusts, billions of them, that hovered over the city, accompanied by a deafening noise, later interpreted as a symbolic omen related to Bajor and Cardassia.",
+      "lines": [
+        "SISKO: Locusts. They'll destroy Bajor unless it stands alone.",
+        "SISKO: I was on Bajor. B'hala had been rebuilt. The people were in the streets, celebrating. But then a shadow covered the sun. We looked up and saw a cloud filling the sky. It was a swarm of locusts, billions of them. They hovered over the city, the noise was deafening, but just as quickly as they came, they moved on. Now I know where they were going. Cardassia.",
+        "SISKO: But what do these locusts represent? And why Cardassia?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

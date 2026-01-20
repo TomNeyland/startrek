@@ -1,0 +1,593 @@
+{
+  "total_creatures": 43,
+  "unique_names": 39,
+  "by_type": {
+    "animal": 21,
+    "microorganism": 9,
+    "mythological": 5,
+    "monster": 4,
+    "other": 3,
+    "parasite": 1
+  },
+  "by_series": {
+    "voyager": {
+      "episodes": 15,
+      "creatures": 43
+    }
+  },
+  "most_common": {
+    "demon": 2,
+    "phage": 2,
+    "bear": 2,
+    "dog": 2,
+    "Morn": 1,
+    "Dog": 1,
+    "Owls": 1,
+    "Palomino pony": 1,
+    "Sporocystian life signs": 1,
+    "tiger": 1,
+    "chipmunk": 1,
+    "Drakian forest dwellers": 1,
+    "Rectillian vulture": 1,
+    "lizard": 1,
+    "Jonah and the whale": 1,
+    "nebula life form": 1,
+    "nebula microscopic life forms": 1,
+    "Neeka": 1,
+    "bird": 1,
+    "vakol fish": 1,
+    "bloodworms": 1,
+    "Orkett's disease": 1,
+    "Prophets": 1,
+    "Grendel": 1,
+    "elk": 1,
+    "photonic beings": 1,
+    "Paronisti measles": 1,
+    "endoplasmic virus": 1,
+    "Coyote": 1,
+    "Antelope Women": 1,
+    "Komar": 1,
+    "Vidiian leeches": 1,
+    "rodent": 1,
+    "tik'kah cats": 1,
+    "two-tailed talchok": 1,
+    "Kraylinnian eel": 1,
+    "Rinax survivors (monsters)": 1,
+    "bacteria": 1,
+    "virus": 1
+  },
+  "creatures": [
+    {
+      "name": "Morn",
+      "type": "other",
+      "series": "voyager",
+      "episode": "101",
+      "context": "Mentioned by Quark while describing the origin of the Lobi crystals; he says the crystals came from ",
+      "is_simile": false,
+      "lines": [
+        "I do carry a select line of unique artefacts and gem stones indigenous to this region. Why, quite recently, I acquired these Lobi crystals from a very strange creature called a Morn."
+      ]
+    },
+    {
+      "name": "Dog",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "101",
+      "context": "Appears in the farm holographic sequence when the crew explores the area; a dog is depicted followin",
+      "is_simile": false,
+      "lines": [
+        "A dog follows them.",
+        "The girl blocks their way and the dog snarls at them."
+      ]
+    },
+    {
+      "name": "Owls",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "101",
+      "context": "Ambient wildlife on the barn set; owls are described as part of the nocturnal soundscape.",
+      "is_simile": false,
+      "lines": [
+        "Owls hoot and dogs bark."
+      ]
+    },
+    {
+      "name": "Palomino pony",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "101",
+      "context": "Descriptive detail in the Ocampa farm hologram showing livestock.",
+      "is_simile": false,
+      "lines": [
+        "Palomino ponies graze."
+      ]
+    },
+    {
+      "name": "Sporocystian life signs",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "101",
+      "context": "Kim identifies life signs as Sporocystian when examining the barn hologram.",
+      "is_simile": false,
+      "lines": [
+        "KIM: Sporocystian life signs. What's in the barn?"
+      ]
+    },
+    {
+      "name": "tiger",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "102",
+      "context": "Torres is pacing in her quarters, described with the simile \u201clike a caged tiger\u201d to show her agitati",
+      "is_simile": true,
+      "lines": [
+        "B'Elanna is pacing like a caged tiger."
+      ]
+    },
+    {
+      "name": "chipmunk",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "102",
+      "context": "The Emergency Medical Hologram's voice is described as sounding like a Chipmunk while in Sickbay/Bri",
+      "is_simile": true,
+      "lines": [
+        "He also sounds rather like a Chipmunk."
+      ]
+    },
+    {
+      "name": "demon",
+      "type": "mythological",
+      "series": "voyager",
+      "episode": "103",
+      "context": "Latika describes seeing demons; later Paris claims being demons, while a guard denies their existenc",
+      "is_simile": false,
+      "lines": [
+        "LATIKA: I saw them. They appeared out of thin air! They're some kind of demons. I saw them with my own eyes.",
+        "GUARD: Shh. Now, calm down. You've been reading too many of those Dark Storm tales, young fellow. There's no such thing as demons.",
+        "PARIS: We ate him, because we are demons and we eat children and I haven't had my supper yet."
+      ]
+    },
+    {
+      "name": "Drakian forest dwellers",
+      "type": "other",
+      "series": "voyager",
+      "episode": "103",
+      "context": "Kes mentions telepathic visions and Neelix adds that Drakian forest dwellers are a tribe with parano",
+      "is_simile": true,
+      "lines": [
+        "KES: Telepathy is a message, words, a voice. What you're describing, why, its almost like the visions of Drakian forest dwellers.",
+        "NEELIX: A tribe with para-normal abilities. They can walk into an empty room"
+      ]
+    },
+    {
+      "name": "Rectillian vulture",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "104",
+      "context": "Neelix uses a simile comparing Paris's intervention to a Rectillian vulture after Neelix loses his l",
+      "is_simile": true,
+      "lines": [
+        "NEELIX: Oh, fine. I have a little accident, I lose a pair of lungs, and the next thing I know Paris is swooping in like a Rectillian vulture."
+      ]
+    },
+    {
+      "name": "phage",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "104",
+      "context": "The phage is the alien disease attacking the Vidiians; the crew discusses it as a virus and its biol",
+      "is_simile": false,
+      "lines": [
+        "MOTURA: We are gathering replacement organs and suitable bio-matter. It is the only way we have to fight the phage.",
+        "JANEWAY: A virus? Some kind of disease?",
+        "MOTURA: Yes, it attacked our people over two millennia ago. It consumes our bodies, destroys our genetic codes and cellular structures.",
+        "MOTURA: Our immuno-technology cannot keep up. The phage adapts. It resists all attempts to destroy it.",
+        "MOTURA: Before the phage began, we were known as educators and explorers, a people whose greatest achievements were artistic."
+      ]
+    },
+    {
+      "name": "bear",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "105",
+      "context": "In a discussion about animal guides, Janeway and Chakotay speculate about each other's guides; Janew",
+      "is_simile": false,
+      "lines": [
+        "JANEWAY: Let me guess. Yours is a bear.",
+        "JANEWAY: You strike me as the bear type.",
+        "CHAKOTAY: The bear is a very powerful animal. It has great pokattah."
+      ]
+    },
+    {
+      "name": "lizard",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "105",
+      "context": "During Chakotay's vision sequence, he explains how to find one's animal guide; a lizard is seen on a",
+      "is_simile": false,
+      "lines": [
+        "CHAKOTAY [OC]: There is a lizard on a sandy log."
+      ]
+    },
+    {
+      "name": "dog",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "105",
+      "context": "Several dog-related references occur during the episode, including metaphors and personal anecdotes ",
+      "is_simile": true,
+      "lines": [
+        "PARIS: That's sort of like asking a hurt dog not to bite you while you tend to its wounds.",
+        "JANEWAY: You like dogs, Mister Paris?",
+        "PARIS: Yes, ma'am. I always had a dog.",
+        "JANEWAY: I like dogs, too. When I had to clean out a cut on my dog's leg, I needed to create a little diversion first to take her mind off it."
+      ]
+    },
+    {
+      "name": "Jonah and the whale",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "105",
+      "context": "Janeway uses a biblical reference to a whale to encourage Neelix to go into the nebula mission; it i",
+      "is_simile": true,
+      "lines": [
+        "JANEWAY: All our crews are busy preparing for this mission. I'm not pulling them off their duties to prepare your ship for launch. And I'm not going drop you off on the side of the road every time we hit a bump. When we finished, if you want to leave that's your business, but for the moment, find yourself a seat with a good view, because just like Jonah and the whale, you're going in."
+      ]
+    },
+    {
+      "name": "nebula life form",
+      "type": "monster",
+      "series": "voyager",
+      "episode": "105",
+      "context": "The nebula is discovered to be a life form rather than a simple cloud; the crew discuss harming it a",
+      "is_simile": false,
+      "lines": [
+        "NEELIX: Captain, I understand that this nebula we've discovered is some kind of monster?",
+        "JANEWAY: Not a monster.",
+        "NEELIX: Excuse me if I sound crazy, because someone may have been playing a joke on me, but you aren't planning to take us back into the belly of this beast, are you?",
+        "JANEWAY: Not a monster.",
+        "JANEWAY: So it seems very clear that we've severely hurt an innocent life form. How do we repair the harm we've done?",
+        "EMH [on viewscreen]: I believe a slight alteration of your treatment plan is necessary. As inspiration, I've drawn on an ancient medical technique known as a suture.",
+        "EMH [on viewscreen]: Then it is very likely that this vessel could serve the life form's needs in much the same manner as a suture. By allowing the ship to serve as an energy conduit across the wound, the life form should be able to regenerate itself more rapidly.",
+        "TORRES: If the life form has a nucleogenic structure, nucleonic radiation ought to assist its healing process. A nucleonic beam along the edges of the breach should theoretically promote regeneration.",
+        "EMH [on viewscreen]: Bravo."
+      ]
+    },
+    {
+      "name": "nebula microscopic life forms",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "105",
+      "context": "During the analysis of what lies within the life form, microscopic life forms are observed as part o",
+      "is_simile": false,
+      "lines": [
+        "JANEWAY: The samples are clearly organic elements of a much larger life form.",
+        "TORRES: These things are sticking to the hull. And I'm showing a drain on our energy reserves."
+      ]
+    },
+    {
+      "name": "dog",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "106",
+      "context": "During a post-teleportation moment on the bridge, Janeway glances at a photograph that includes a ma",
+      "is_simile": false,
+      "lines": [
+        "(Torres picks up a photograph of a man and a dog, and gazes longingly at it.)"
+      ]
+    },
+    {
+      "name": "Neeka",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "107",
+      "context": "Neeka is a small hairy dog belonging to Lidell Ren. She appears in the Ren household scenes on the B",
+      "is_simile": false,
+      "lines": [
+        "PARIS: Shoes. Muddy shoes. (through a door) The dog.",
+        "(A small hairy dog is yapping.)",
+        "TOLEN: Come on now, Neeka, stop that racket. They're friends. That's better. That's better. What a good doggy. What a good doggy. Oh, dearest, are you dressed? We have guests. I should have called. I just don't think of the common courtesies. She's really wonderful about, er, tolerating my dreadful manners.",
+        "(The dog yaps.)",
+        "LIDELL: Stop it, Neeka! She just doesn't like strangers.",
+        "LIDELL: Neeka eats the food happily.",
+        "TUVOK: It appears that you are no stranger to Neeka, doctor.",
+        "(The doctor opens the door indicated by Tuvok, and Neeka enters, jumping on her hind legs around him.)"
+      ]
+    },
+    {
+      "name": "bird",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "109",
+      "context": "In the Sikarian plaza scene, the transcript notes that birds are singing, indicating the presence of",
+      "is_simile": false,
+      "lines": [
+        "Birds are singing."
+      ]
+    },
+    {
+      "name": "vakol fish",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "110",
+      "context": "Neelix warns about the planet's edible fruit and uses a simile referencing a vakol fish to describe ",
+      "is_simile": true,
+      "lines": [
+        "NEELIX: Kaylos. Ah. Aren't they gorgeous? One bite'll kill you. Puff you up like a vakol fish."
+      ]
+    },
+    {
+      "name": "bloodworms",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "110",
+      "context": "Chakotay notes that the life signs on the planet surface are 'bloodworms' and mentions Neelix wantin",
+      "is_simile": false,
+      "lines": [
+        "CHAKOTAY: Nothing but bloodworms. Neelix wants to bring some back for a tartar"
+      ]
+    },
+    {
+      "name": "Orkett's disease",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "110",
+      "context": "In Sickbay and related scenes, Orkett's disease is cited as a possible cause of Seska's blood anomal",
+      "is_simile": false,
+      "lines": [
+        "SESKA: It\u00127s a side effect of Orkett's disease. Ask your doctor.",
+        "CHAKOTAY: Before you even mentioned Orkett's disease to me, the Doctor had already discounted that as a possible explanation for your blood anomalies.",
+        "EMH: And may I say a doctor less informed about Bajoran medicine might have been fooled, but my programme includes the complete Bajoran medical text on Orkett's disease."
+      ]
+    },
+    {
+      "name": "Prophets",
+      "type": "mythological",
+      "series": "voyager",
+      "episode": "110",
+      "context": "Seska says 'Oh, thank the Prophets' during a moment in the cave scene.",
+      "is_simile": false,
+      "lines": [
+        "SESKA: Oh, thank the Prophets."
+      ]
+    },
+    {
+      "name": "Grendel",
+      "type": "monster",
+      "series": "voyager",
+      "episode": "111",
+      "context": "Grendel is the Beowulf central monster in the holodeck Beowulf narrative; Chakotay and others discus",
+      "is_simile": false,
+      "lines": [
+        "CHAKOTAY: That's the monster who's been attacking you.",
+        "HROTHGAR: Repelled by light and laughter, the beast waits until we slumber. Then bereft of remorse, Grendel comes in murderous rage to my hall to take my people, and there is nothing anyone can do to stop it.",
+        "FREYA: The body of Beowulf is gone, dragged down to Grendel's foul lair, no doubt. The beast leaves no traces.",
+        "CHAKOTAY: Then I think we'd like to see this Grendel for ourselves.",
+        "CHAKOTAY: I think Grendel may be paying us a visit.",
+        "TUVOK: Captain, the holo-characters told us Kim was killed by Grendel."
+      ]
+    },
+    {
+      "name": "elk",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "111",
+      "context": "During the Beowulf holodeck sequence, Hrothgar lists elk as game and describes its scarcity in the c",
+      "is_simile": false,
+      "lines": [
+        "HROTHGAR: Elk. When I built this hall, the forest ran thick with them. But today, game's more scarce. Enjoy it, Lord Schweitzer. It is a great delicacy in our land."
+      ]
+    },
+    {
+      "name": "bear",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "111",
+      "context": "Freya explains Atuta broth before battle; she mentions using a bear spirit as part of their strength",
+      "is_simile": false,
+      "lines": [
+        "FREYA: We brew the Atuta into a broth which we drink before battle. It brings on the spirit of the bear and gives us strength to swing our swords."
+      ]
+    },
+    {
+      "name": "photonic beings",
+      "type": "other",
+      "series": "voyager",
+      "episode": "111",
+      "context": "The crew discovers photonic beings living in the protostar; they are intelligent life forms; they ca",
+      "is_simile": false,
+      "lines": [
+        "JANEWAY: We have good evidence now that there are photonic beings that live in that protostar. Life forms that have intelligence.",
+        "JANEWAY: These beings can manifest themselves on the holodeck in the matrix of a holo-character. That's how they were able to take our crew members hostage.",
+        "JANEWAY: If I took the life form onto the holodeck and released it to Grendel, maybe they'll understand and release our people."
+      ]
+    },
+    {
+      "name": "Paronisti measles",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "111",
+      "context": "Beowulf holodeck tale; the doctor mentions stopping its spread as part of his story.",
+      "is_simile": false,
+      "lines": [
+        "UNFERTH: Well, there was the time I managed to stop the spread of Paronisti measles before it became epidemic. For a while, things were touch-and-go. Six people came down with it. Fortunately, I was able to isolate the endoplasmic virus and replicate it in order to form an antibody. Even then, it wasn't altogether clear I could create an effective vaccine, but I worked at it for seventy four hours straight and managed to create an inoculation that successfully protected the crew."
+      ]
+    },
+    {
+      "name": "endoplasmic virus",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "111",
+      "context": "As part of the Paronisti measles story, the virus is isolated and used to form an antibody; included",
+      "is_simile": false,
+      "lines": [
+        "UNFERTH: Well, there was the time I managed to stop the spread of Paronisti measles before it became epidemic. For a while, things were touch-and-go. Six people came down with it. Fortunately, I was able to isolate the endoplasmic virus and replicate it in order to form an antibody. Even then, it wasn't altogether clear I could create an effective vaccine, but I worked at it for seventy four hours straight and managed to create an inoculation that successfully protected the crew."
+      ]
+    },
+    {
+      "name": "demon",
+      "type": "mythological",
+      "series": "voyager",
+      "episode": "111",
+      "context": "Unferth calls Schweitzer a demon during the Beowulf sequence on the holodeck; a metaphorical threat.",
+      "is_simile": false,
+      "lines": [
+        "UNFERTH: Prepare to die, demon."
+      ]
+    },
+    {
+      "name": "Coyote",
+      "type": "mythological",
+      "series": "voyager",
+      "episode": "112",
+      "context": "In Sickbay, the EMH discusses Chakotay's medicine wheel and references the Coyote Stone as part of h",
+      "is_simile": false,
+      "lines": [
+        "You've placed the Coyote Stone at the crossroads of the fifth and sixth realms, which would divert Commander Chakotay's soul, that is his consciousness, into the Mountains of the Antelope Women. According to his tradition, an extremely attractive locale."
+      ]
+    },
+    {
+      "name": "Antelope Women",
+      "type": "mythological",
+      "series": "voyager",
+      "episode": "112",
+      "context": "The Mountains of the Antelope Women are invoked as part of Chakotay's tradition when discussing the ",
+      "is_simile": false,
+      "lines": [
+        "You've placed the Coyote Stone at the crossroads of the fifth and sixth realms, which would divert Commander Chakotay's soul, that is his consciousness, into the Mountains of the Antelope Women. According to his tradition, an extremely attractive locale."
+      ]
+    },
+    {
+      "name": "Komar",
+      "type": "monster",
+      "series": "voyager",
+      "episode": "112",
+      "context": "The ship is attacked by an unknown alien presence that can possess crew members; the Komar are later",
+      "is_simile": false,
+      "lines": [
+        "TUVOK: We are the Komar. This is our domain.",
+        "KIM: Captain, we're being bombarded by the energy beings.",
+        "PARIS: The magneton scan identified the entity before it left the ship. It was a trianic-based energy being.",
+        "JANEWAY: Those beings out there, are they your people?",
+        "KIM: The energy beings are heading this way.",
+        "DURST: The thing is watching from above.",
+        "EMH: One possible explanation, and the only one I can think of at the moment, is that an unknown alien entity momentarily took control of their minds."
+      ]
+    },
+    {
+      "name": "phage",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "113",
+      "context": "The Vidiians\u2019 disease phage is discussed during the encounter; B'Elanna asks whether Klingons are im",
+      "is_simile": false,
+      "lines": [
+        "And you think Klingons are immune to this phage?",
+        "One of the symptoms of the early stages of the phage is excruciating joint pain.",
+        "Your body's successfully fighting off the phage."
+      ]
+    },
+    {
+      "name": "Vidiian leeches",
+      "type": "parasite",
+      "series": "voyager",
+      "episode": "113",
+      "context": "A Talaxian describes Vidiians as leeches who can yank out a heart, illustrating their predatory natu",
+      "is_simile": false,
+      "lines": [
+        "Nobody ever escapes from this place. Those Vidiiian leeches can yank the beating heart out of you in a heartbeat. Heart out of you in a heartbeat. Now that's funny."
+      ]
+    },
+    {
+      "name": "rodent",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "113",
+      "context": "In the cave/barracks sequence, B'Elanna mentions having killed a rodent while cooking for nourishmen",
+      "is_simile": false,
+      "lines": [
+        "B'ELANNA: Some rodent I killed."
+      ]
+    },
+    {
+      "name": "tik'kah cats",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "113",
+      "context": "B'Elanna uses a simile, comparing their fear to frightened tik'kah cats doing nothing.",
+      "is_simile": true,
+      "lines": [
+        "Maybe not. Maybe we'll die in the attempt. But that's better than sitting here like frightened tik'kah cats doing nothing."
+      ]
+    },
+    {
+      "name": "two-tailed talchok",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "114",
+      "context": "Neelix recounts his boyhood encounter with Rinax's two-tailed talchoks and a trap he built.",
+      "is_simile": false,
+      "lines": [
+        "NEELIX: Did I ever tell you about the notorious two-tailed talchoks of Rinax?",
+        "NEELIX: Nasty little vermin. Sharp claws, dripping fangs. Ugh. It was quite a nuisance.",
+        "NEELIX: So one summer when I was a boy, I decided to do something about them.",
+        "NEELIX: I spent weeks tinkering, creating a fool-proof talchok trap.",
+        "NEELIX: Once I'd perfected it I set it in the garden.",
+        "NEELIX: And the next day I found one of those beasts pinned at the neck.",
+        "NEELIX: But it wasn't dead, it was squirming, squealing in agony.",
+        "NEELIX: And suddenly it didn't look so fiendish any more.",
+        "NEELIX: It looked like a poor innocent animal."
+      ]
+    },
+    {
+      "name": "Kraylinnian eel",
+      "type": "animal",
+      "series": "voyager",
+      "episode": "114",
+      "context": "Neelix expresses fear of Jetrel and would rather undergo death than be examined, mentioning Kraylinn",
+      "is_simile": false,
+      "lines": [
+        "NEELIX: Er, Captain, please tell Doctor Jetrel that I am touched by his tender concern for my state of health, but that I'd rather be immersed in a pit of Kraylinnian eels than examined by him."
+      ]
+    },
+    {
+      "name": "Rinax survivors (monsters)",
+      "type": "monster",
+      "series": "voyager",
+      "episode": "114",
+      "context": "In a memory/dream sequence, Neelix describes Rinax survivors as monsters after the Cascade.",
+      "is_simile": false,
+      "lines": [
+        "NEELIX: They're monsters, their flesh horribly charred, the colour of shale."
+      ]
+    },
+    {
+      "name": "bacteria",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "115",
+      "context": "Bacteria are described as the source of infection in the bio-neural gel packs and are discussed in r",
+      "is_simile": false,
+      "lines": [
+        "The cheese is full of volatile bacterial spores. It has to stay isolated in this portable containment field.",
+        "Have you found any traces of the bacteria?",
+        "The spores must have travelled through that intake and then into the ventilation system.",
+        "Bacterial levels are dropping, Captain."
+      ]
+    },
+    {
+      "name": "virus",
+      "type": "microorganism",
+      "series": "voyager",
+      "episode": "115",
+      "context": "A virus is discussed as the agent that could be hosted by bacteria; antiviral considerations are exp",
+      "is_simile": false,
+      "lines": [
+        "Haven't I read that viruses can live inside bacteria?",
+        "The bacteria could be hosts to the infectious virus.",
+        "There are thousands of viruses so small they would have escaped detection."
+      ]
+    }
+  ]
+}

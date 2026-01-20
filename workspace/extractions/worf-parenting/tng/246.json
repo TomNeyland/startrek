@@ -1,0 +1,20 @@
+{
+  "episode_num": "246",
+  "episode_title": "The Chase",
+  "moments": [
+    {
+      "description": "On the Bridge, Worf carries out Picard’s order to return phaser fire and disable the Yridian destroyer, but the shot results in the enemy ship exploding, killing the attackers and ensuring any information they had dies with them. This is framed as Worf either misjudging or losing control of the engagement—violent escalation and poor tactical outcome.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Enterprise attempts to rescue Professor Galen from a shuttle being boarded by Yridians. Picard orders Worf to return fire and disable; the Yridian ship is destroyed unexpectedly. Riker and Picard react immediately to the outcome.",
+      "alexander_reaction": "not present",
+      "worf_justification": "He offers confusion rather than accountability, implying the weapon discharge should not have been sufficient to destroy the ship (suggesting it was an accident or miscalculation).",
+      "lines": [
+        "PICARD: Return phaser fire. Disable their offensive systems.",
+        "(but instead, the big ship goes KaBOOM!)",
+        "RIKER: Worf!",
+        "WORF: I don't understand, Commander. The phaser blast was not powerful enough to destroy the ship."
+      ]
+    }
+  ]
+}

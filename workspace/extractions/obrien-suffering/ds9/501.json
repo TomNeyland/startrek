@@ -1,0 +1,87 @@
+{
+  "episode_num": "501",
+  "episode_title": "Looking for Par'Mach",
+  "moments": [
+    {
+      "description": "Domestic/relationship strain: Keiko and Miles are loudly arguing at home (enough that Bashir and Quark can hear it in the corridor), with the dispute framed as Keiko feeling Miles is controlling and Miles feeling she’s overreacting. Even though it’s later revealed the argument is actually between Miles and Kira (about her pregnancy risks), the episode explicitly presents the O’Brien household as tense and conflict-filled.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Bashir hears raised voices from the O’Briens’ quarters; Quark explains the fight dynamics and that it sounds like “life and death.”",
+      "inflicted_by": "Keiko O'Brien / domestic conflict (triggered by pregnancy-related stress and boundaries)",
+      "obrien_reaction": "Off-screen during the initial shouting; later in the episode he is visibly anxious/avoidant about situations that could worsen tensions with Keiko (especially anything that could look romantic with Kira).",
+      "lines": [
+        "QUARK: Let me guess. Eavesdropping on the battling O'Briens?",
+        "QUARK: He's done something. She's outraged. He thinks she's overreacting. She thinks he's trying to run her life.",
+        "QUARK: Not Miles and Keiko. The other O'Briens, Miles and Kira."
+      ]
+    },
+    {
+      "description": "Awkward boundary stress and marital jeopardy vibes: Miles is placed in intimate caretaker situations with Kira (helping her out of the bathtub; managing pregnancy symptoms/medications), then has to justify it to Bashir while knowing how it could look to Keiko. This is an ongoing stressor that puts him in a no-win social/relationship position.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In Bashir’s infirmary, Miles discusses Kira’s pregnancy care in detail; Bashir needles him about whether he “looked” and about Keiko’s feelings, underscoring the humiliating/tense situation.",
+      "inflicted_by": "Kira’s pregnancy circumstances + Bashir’s needling + the situation itself",
+      "obrien_reaction": "Defensive and insistent that everyone is being mature; tries to present it as normal and controlled, but is clearly flustered by the implication.",
+      "lines": [
+        "O'BRIEN: Well, I noticed it yesterday when I was helping her out of the bathtub",
+        "BASHIR: Helping her out of the tub?",
+        "O'BRIEN: She's living in my house. She's having my baby.",
+        "BASHIR: How does Keiko feel about you helping Kira out of the tub?",
+        "O'BRIEN: Keiko feels fine about it. You see, we are adults. We've developed a close, mature relationship.",
+        "BASHIR: I'm sure that Keiko and Kira have. But you?",
+        "BASHIR: I bet you looked."
+      ]
+    },
+    {
+      "description": "Emotional/relationship discomfort: While massaging Kira, Miles and Kira slip into a moment of romantic-seeming intimacy (talking about daydreaming of home, taking leave together to Ireland), which abruptly becomes embarrassing when Keiko walks in on the vibe shift. Miles is caught in a situation where genuine warmth can be misread as emotional infidelity.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Kira’s room; Miles gives pregnancy massages, conversation turns personal and wistful, then Keiko enters and the mood snaps to awkwardness.",
+      "inflicted_by": "The intimate caretaker setup + Keiko’s sudden entrance + unspoken feelings/chemistry",
+      "obrien_reaction": "He stops massaging; becomes embarrassed and quickly resumes as if nothing happened; tries to act normal.",
+      "lines": [
+        "KIRA: You miss Ireland?",
+        "O'BRIEN: ...lately... I've been daydreaming about home.",
+        "KIRA: Take me along. I can think of worse things than spending three weeks in Ireland with you.",
+        "O'BRIEN: Me too.",
+        "(The massaging stops. Keiko enters again and now they're embarrassed.)",
+        "KEIKO: Don't stop on my account.",
+        "O'BRIEN: Oh. Right."
+      ]
+    },
+    {
+      "description": "Coerced into a compromising escort role: Keiko pressures Miles into accompanying Kira alone to Bajor ‘just in case’ she goes into labour, despite both Miles and Kira clearly not wanting this. This forces Miles into a high-risk, perception-damaging situation (alone trip with another woman who is pregnant with his child), amplifying anxiety about marital trust and boundaries.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In O’Brien’s quarters, Kira mentions a trip; Keiko insists Miles go with her, overriding both their objections.",
+      "inflicted_by": "Keiko’s insistence / pregnancy duty expectations",
+      "obrien_reaction": "Panic-stricken; tries to protest but gets steamrolled; later he and Kira attempt to avoid the trip entirely.",
+      "lines": [
+        "KEIKO: Wait a minute. You can't go alone. What if you go into labour?",
+        "KEIKO: Miles, maybe you should go with her.",
+        "O'BRIEN: What?",
+        "KIRA: I don't think that's such a good idea.",
+        "O'BRIEN: Me neither.",
+        "KEIKO: Miles Edward O'Brien, are you going to let the woman carrying your unborn child go on a trip all by herself?",
+        "(Kira and O'Brien look panic-stricken.)"
+      ]
+    },
+    {
+      "description": "No-win romantic/ethical trap and near-affair avoidance: On the runabout, Miles realizes the Bajoran cottage is an isolated, explicitly romantic setting and panics; he and Kira agree they must not go because it risks crossing a line and damaging Keiko’s marriage. The scene underscores Miles’ emotional distress and fear of acting wrongly despite having done nothing overtly wrong.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Runabout en route; Kira describes a remote cottage with romantic river views; Miles immediately tries to back out and proposes lying to Keiko; they share a bittersweet ‘in another life’ moment.",
+      "inflicted_by": "Circumstances of Kira carrying his child + Keiko’s push + romantic isolation setup",
+      "obrien_reaction": "Anxious, avoidant, proposes deception to escape; then emotionally honest for a beat (“It would’ve been nice”) and shuts it down.",
+      "lines": [
+        "KIRA: ...quiet, remote. No distractions.",
+        "KIRA: It's twenty kilometres to the nearest neighbour... At night... it may be one of the most romantic spots in all of Bajor.",
+        "O'BRIEN: That's it. I'm not going. I don't care what Keiko says, I'm not going.",
+        "O'BRIEN: ...I'll tell her that you left without me... The important thing is that we don't go anywhere near that place together.",
+        "O'BRIEN: It would've been nice.",
+        "KIRA: In another life.",
+        "O'BRIEN: Let's not even think about it."
+      ]
+    }
+  ]
+}

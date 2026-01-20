@@ -1,0 +1,16 @@
+{
+  "episode_num": "7",
+  "episode_title": "The Naked Time",
+  "creatures": [
+    {
+      "name": "beast",
+      "creature_type": "monster",
+      "context": "In the sickbay scene, Dr. McCoy asks Kirk if he can keep Riley’s condition under control, referring to Riley as a dangerous, animalistic 'beast' when describing his out-of-control state after the disease takes hold.",
+      "description": "A metaphorical use of the word 'beast' to describe Riley's feral, unrestrained behavior due to the infection/disease.",
+      "lines": [
+        "Look, can you keep this beast level? I've got Sulu tranquilized and we're running tests on him."
+      ],
+      "is_simile": false
+    }
+  ]
+}

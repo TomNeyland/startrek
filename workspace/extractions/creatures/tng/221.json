@@ -1,0 +1,45 @@
+{
+  "episode_num": "221",
+  "episode_title": "The Perfect Mate",
+  "creatures": [
+    {
+      "name": "dolphins",
+      "creature_type": "animal",
+      "context": "La Forge asks Ambassador Briam if they've had a chance to see the dolphins yet.",
+      "description": "Earth marine mammals known for intelligence; referenced as a potential sighting on the Enterprise.",
+      "lines": [
+        "LAFORGE: Listen, have you had a chance to see the dolphins yet?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Targhee Moonbeasts",
+      "creature_type": "monster",
+      "context": "Kamala mentions braying Targhee Moonbeasts as the sound of Valtese horns.",
+      "description": "A braying horned beast referenced in Valtese culture; used as a simile for horn sounds.",
+      "lines": [
+        "KAMALA: Plus a few Valtese horns that sound like braying Targhee Moonbeasts. They are said to soothe the nerves of Valtese men."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Kamala",
+      "creature_type": "other",
+      "context": "Kamala is introduced as an empathic metamorph and central life form in this peace-keeping plot.",
+      "description": "An empathic metamorph with the ability to sense what a potential mate wants and to become that for him; can imprint and bond with a mate.",
+      "lines": [
+        "KAMALA: A metamorph?",
+        "KAMALA: A mutant. A biological curiosity, if you will. With the ability to sense what a potential mate wants, what he needs, what gives him the greatest pleasure and then to become that for him.",
+        "KAMALA: Until I reach the stage of bonding, when I must imprint upon myself the requirements of one man, to serve as his perfect partner in life.",
+        "KAMALA: Do you find me unattractive?",
+        "KAMALA: When a metamorph finds you interesting, do not take it lightly.",
+        "KAMALA: For a metamorph there's no greater pleasure and no greater wish than to bond with that kind of mate at the end of the Finiis'ral, as I've bonded with you.",
+        "KAMALA: I am for you, Alrik of Valt.",
+        "KAMALA: It no longer matters. I wish I could convey to you what it's like to be a metamorph.",
+        "KAMALA: To feel the inner strength of someone. To realise that being with him is opening your mind and heart to endless new possibilities.",
+        "KAMALA: To hear yourself say, I like myself when I'm with him."
+      ],
+      "is_simile": false
+    }
+  ]
+}

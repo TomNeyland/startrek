@@ -1,0 +1,45 @@
+{
+  "episode_num": "496",
+  "episode_title": "To The Death",
+  "moments": [
+    {
+      "description": "O'Brien is reminded of the constant threat of death on missions and records yet another 'goodbye message' for Keiko and Molly, terrified that this will be the one they finally have to watch/listen to. It underscores ongoing anxiety about dying and leaving his family behind.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "On the Defiant, O'Brien privately prepares an isolinear chip message before the away mission, talking with Dax about why he does it and how scared it makes him.",
+      "inflicted_by": "The war/missions against the Dominion; repeated life-threatening deployments",
+      "obrien_reaction": "Dark humor at first, then candidly admits fear and fatalistic dread; still records the message 'just in case.'",
+      "lines": [
+        "DAX: For Keiko?",
+        "O'BRIEN: It's my eleventh goodbye message since we've been married. I average almost two a year.",
+        "O'BRIEN: ...it scares the hell out of me. Every time I record one of these I think, this is it. This is the one they're going to end up hearing.",
+        "O'BRIEN: I'd like to."
+      ]
+    },
+    {
+      "description": "During combat planning/training with Jem'Hadar, O'Brien is directly confronted with their suicidal doctrine and contempt for Federation soldiers. He is pressured toward a 'blow it up while you're still in it' mindset and openly faces the idea of dying to accomplish the mission.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "After a drill in the Defiant engine room, Omet'iklan reveals there was no third guard and criticizes Starfleet for not arming explosives immediately, implying they should accept dying in the blast to guarantee success.",
+      "inflicted_by": "Omet'iklan/Jem'Hadar doctrine and the mission’s lethal stakes",
+      "obrien_reaction": "Blunt alarm and disbelief at the implied suicide requirement.",
+      "lines": [
+        "O'BRIEN: We're dead.",
+        "O'BRIEN: You want us to blow the place up while we're still in it?"
+      ]
+    },
+    {
+      "description": "On Vandros IV, O'Brien's weapon abruptly fails along with the rest of the team's rifles, leaving him effectively defenseless just as renegade Jem'Hadar attack with blades. The sudden loss of ranged weapons creates immediate life-or-death peril.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "The joint team beams down; Omet'iklan accuses Starfleet of betrayal when rifles won't fire. O'Brien confirms his is dead too, then the team is attacked moments later by blade-armed Jem'Hadar.",
+      "inflicted_by": "The Iconian Gateway's dampening field (environmental/tech interference) and incoming renegade Jem'Hadar attack",
+      "obrien_reaction": "Protests/tries to diagnose; confirms failure and pivots to improvisation under threat.",
+      "lines": [
+        "OMET'IKLAN: Our rifles have been sabotaged.",
+        "O'BRIEN: Hold on. Mine's dead too.",
+        "DAX: The Gateway. It's probably generating some kind of dampening field."
+      ]
+    }
+  ]
+}

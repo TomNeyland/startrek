@@ -1,0 +1,54 @@
+{
+  "episode_num": "117",
+  "episode_title": "Elogium",
+  "creatures": [
+    {
+      "name": "spawn beetle",
+      "creature_type": "animal",
+      "context": "Kes identifies a spawn beetle while handling Oblissian cabbage in the Airponics/kitchen area and later is shown handling beetles and accidentally eating them.",
+      "description": "A small beetle used to cross-pollinate Oblissian cabbage; Kes comments on its striations and beauty.",
+      "lines": [
+        "KES: A spawn beetle. Oh, they cross-pollinate the Oblissian cabbage. Have you ever seen such fascinating striations? Oh, isn't it beautiful?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "space-dwelling life forms swarm",
+      "creature_type": "microorganism",
+      "context": "A swarm of space-dwelling life forms is detected and studied near Voyager; the crew discusses their propulsion, metabolism, and potential threat.",
+      "description": "A swarm of space-dwelling life forms capable of metabolising inorganic matter; they propel themselves, have a porous outer covering, and lack a digestive system.",
+      "lines": [
+        "CHAKOTAY: Space dwelling life forms.",
+        "CHAKOTAY: Take a look at this. See the way they propel themselves?",
+        "JANEWAY: Incredible. A space-dwelling life form capable of metabolising inorganic matter.",
+        "CHAKOTAY: Feeding at three thousand kilometres per second. Not exactly leisurely dining, is it?",
+        "CHAKOTAY: Their internal anatomy's also very unusual. They don't appear to have a digestive system of any kind, but they have an extremely porous outer covering. My guess would be that they absorb nutrients directly from space.",
+        "CHAKOTAY: But let's not get too close. We wouldn't want to disturb their natural behaviour.",
+        "KIM: Their internal energy patterns appear to be consistent with discrete organic processes.",
+        "CHAKOTAY: They seem to flagellate, almost like protozoa."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "Torres suggests using a strategy involving targ-like devices to disperse a potential threat; references Klingon usage of targ in ground warfare.",
+      "description": "A Klingon beast used in lore/technology to disperse herds; referenced as a method to disperse targ herds.",
+      "lines": [
+        "TORRES: Klingons put them on the front of ground assault vehicles. They emit a high frequency tone that disperses targ herds in their path. I can modify the"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "space whale",
+      "creature_type": "animal",
+      "context": "A massive space-dwelling creature attacks Voyager, swiping its tail and prompting retreat and defensive maneuvers.",
+      "description": "A large space-dwelling creature that interacts violently with Voyager, swiping its tail and forcing evasive action.",
+      "lines": [
+        "(Bang! Voyager gets swiped by the space whale's tail.)",
+        "TUVOK: The larger creature is moving with us."
+      ],
+      "is_simile": false
+    }
+  ]
+}

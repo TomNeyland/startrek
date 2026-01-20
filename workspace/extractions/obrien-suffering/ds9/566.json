@@ -1,0 +1,39 @@
+{
+  "episode_num": "566",
+  "episode_title": "Badda-Bing, Badda-Bang",
+  "moments": [
+    {
+      "description": "O'Brien discovers the holosuite is malfunctioning in a way he can't override: his attempts to delete Frankie Eyes/Cicci and freeze the program fail, leaving him unable to protect Vic or control the environment without wiping Vic's memory (effectively killing Vic as a person). He’s forced to choose between 'fixing' the system and preserving Vic’s continuity.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In the holosuite as Frankie Eyes takes over Vic’s program; O’Brien tries standard holosuite control commands and considers a manual reset that would erase Vic’s memories.",
+      "inflicted_by": "Felix’s hidden 'jack-in-the-box' code / holosuite malfunction constraints",
+      "obrien_reaction": "Tries technical overrides (delete characters, freeze program), diagnoses it as an algorithm issue, and grimly explains the stakes of a reset.",
+      "lines": [
+        "O'BRIEN: Let me handle this. Computer. Delete characters Frankie Eyes and I'm sorry, I didn't catch your name.",
+        "BASHIR: They're still here, Chief.",
+        "O'BRIEN: Computer, freeze programme. There must be a little problem in the character deletion algorithm.",
+        "O'BRIEN: Well, we could shut it down manually and reset it. But that would wipe Vic's memory. He'd forget everything that's happened since we first activated him."
+      ]
+    },
+    {
+      "description": "During the casino heist distraction, O'Brien is made the fall guy in a staged accusation and is hauled off for a humiliating 'security' procedure: he’s taken away to be strip-searched.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "As the heist goes sideways, Kasidy accuses O’Brien of stealing chips to keep the guard away from the countroom; the guard calls another officer to take O’Brien to security and orders a strip search.",
+      "inflicted_by": "The holosuite casino security response (triggered by the crew’s plan)",
+      "obrien_reaction": "Protests innocence, tries to de-escalate, then reacts with disbelief at the strip-search order; afterward refuses to discuss what happened.",
+      "lines": [
+        "KASIDY: You have to help me. That man. That man right there. He stole a stack of my chips.",
+        "GUARD: The lady says you stole her chips.",
+        "O'BRIEN: I did no such thing.",
+        "KASIDY: Liar! I'm telling you, he took them. You're a thief!",
+        "GUARD: Charlie, over here. Take this gentleman to security.",
+        "GUARD: Charlie, strip search.",
+        "O'BRIEN: Strip search?",
+        "BASHIR: Where've you been?",
+        "O'BRIEN: I don't want to talk about it."
+      ]
+    }
+  ]
+}

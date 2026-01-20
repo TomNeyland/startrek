@@ -1,0 +1,16 @@
+{
+  "episode_num": "459",
+  "episode_title": "Life Support",
+  "creatures": [
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "Leanne mentions Klingon dining with Jake and Orak, recalling that Jake ordered the gagh at a Klingon restaurant.",
+      "description": "Mentioned as a dish at a Klingon restaurant; no other details about the creature are provided in the dialogue.",
+      "lines": [
+        "And you ordered the gagh."
+      ],
+      "is_simile": false
+    }
+  ]
+}

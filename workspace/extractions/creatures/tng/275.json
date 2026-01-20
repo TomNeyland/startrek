@@ -1,0 +1,19 @@
+{
+  "episode_num": "275",
+  "episode_title": "Emergence",
+  "creatures": [
+    {
+      "name": "emergent intelligence life form",
+      "creature_type": "other",
+      "context": "A holodeck-linked event forms an emergent life form aboard the Enterprise from vertion particles, with the crew debating its nature and how to treat it as a non-human life form.",
+      "description": "An emergent intelligence life form formed from the ship’s processing/vertión particle interactions; grows by absorbing vertion particles, is described as a life form and an emergent intelligence, and ultimately leaves the ship in a bright form.",
+      "lines": [
+        "PICARD: Then the purpose of the ship's intelligence was simply to bring this life form into being.",
+        "DATA: I believe a self-determining intelligence is emerging.",
+        "TROI: It's as though this emergent intelligence is like an infant acting on impulse, trying to figure itself out as it goes.",
+        "PICARD: If the ship is truly an emerging intelligence, then we have a responsibility to treat it with the same respect as any other being."
+      ],
+      "is_simile": true
+    }
+  ]
+}

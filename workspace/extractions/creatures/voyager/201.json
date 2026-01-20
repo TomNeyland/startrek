@@ -1,0 +1,26 @@
+{
+  "episode_num": "201",
+  "episode_title": "Initiations",
+  "creatures": [
+    {
+      "name": "buzzard",
+      "creature_type": "animal",
+      "context": "During the Tarok sequence, a buzzard circles the bodies of Chakotay and Kar on a rocky outcrop, underscoring the grim aftermath of the explosion.",
+      "description": "A buzzard cirles the bodies of Chakotay and Kar on Tarok moon; depicts a desolate landscape.",
+      "lines": [
+        "[Tarok] (A buzzard cirles the bodies of Chakotay and Kar, lying on a rocky outcrop. They wake. Chakotay is holding a gun.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Calogan dog",
+      "creature_type": "animal",
+      "context": "Haliz uses Calogan dog as a simile to insult Chakotay during their confrontation with the Kazon.",
+      "description": "Calogan dog—an earth-like canine referenced in a comparison; used to insult Chakotay.",
+      "lines": [
+        "HALIZ: He'd rather die than run like a Calogan dog with you, Federation."
+      ],
+      "is_simile": true
+    }
+  ]
+}

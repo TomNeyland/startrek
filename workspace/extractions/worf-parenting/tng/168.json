@@ -1,0 +1,58 @@
+{
+  "episode_num": "168",
+  "episode_title": "Tin Man",
+  "moments": [
+    {
+      "description": "Worf reports and confirms a mysterious object tracking the Enterprise, asserting it is not a sensor malfunction and pushing the bridge toward a hostile-readiness posture.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, Wesley detects an unusual sensor echo. Data lays out possibilities; Worf asserts certainty that it's real, reinforcing a suspicious/combative framing.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Tactical vigilance; treating unknown contact as a threat until proven otherwise.",
+      "lines": [
+        "WORF: Something is out there, sir, tracking us, matching our speed and heading. Something which does not fully register on our instruments.",
+        "DATA: ...there are but two possibilities. Either it is a sensor malfunction, another ship is following us covertly.",
+        "WORF: It is not a sensor malfunction.",
+        "DATA: Agreed."
+      ]
+    },
+    {
+      "description": "Worf announces the Romulan warbird is arming disruptors, contributing to escalation toward combat conditions.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "As the Romulan ship closes, Worf provides weapons-status updates that move the bridge into Red Alert and torpedo readiness.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty as tactical officer; preparing defenses against an armed attacker.",
+      "lines": [
+        "WORF: Romulan warbird closing. They are arming main disruptors, Captain.",
+        "RIKER: Arm photon torpedoes and stand by, Mister Worf.",
+        "WORF: Aye, sir."
+      ]
+    },
+    {
+      "description": "After the Romulan attack, Worf reports casualties and catastrophic shield loss in a way that underscores how quickly the ship is placed in lethal jeopardy during Worf’s typical combat posture.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "The warbird fires, the Enterprise is hit, and the bridge scrambles for damage control while Worf delivers the grim tactical status.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Matter-of-fact tactical reporting under fire.",
+      "lines": [
+        "WORF: The Romulan has passed us.",
+        "PICARD: Damage report.",
+        "WORF: Casualties reported. Seventy percent loss to the shields."
+      ]
+    },
+    {
+      "description": "Worf participates in another weapons escalation by arming photon torpedoes as Picard decides to defend Tin Man against the Romulans.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After Tam and Data beam to Gomtuu and the Romulans power up weapons, Picard orders pursuit and defensive readiness; Worf executes torpedo arming.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Defending a life form and the Enterprise; Klingon-leaning comfort with armed solutions.",
+      "lines": [
+        "PICARD: Follow them in, Mister Crusher. Red Alert. Mister Worf, arm photon torpedoes.",
+        "WORF: Aye, sir."
+      ]
+    }
+  ]
+}

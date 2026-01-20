@@ -1,0 +1,45 @@
+{
+  "episode_num": "401",
+  "episode_title": "Emissary",
+  "moments": [
+    {
+      "description": "O'Brien is trying to relocate Deep Space Nine using an improvised low-level subspace field to reduce the station’s inertial mass; the field is unstable and he openly fears the station will tear itself apart. The computer refuses a lifesaving power transfer due to safety protocols, forcing him to override and reroute power manually with seconds left before field collapse.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In Ops, DS9 must reach the wormhole before the Cardassians can claim it; O'Brien and crew attempt a dangerous engineering hack to ‘lighten’ the station so a handful of thrusters can move it.",
+      "inflicted_by": "Crisis conditions (race against Cardassians), failing/unstable station systems, and the computer’s safety lockouts",
+      "obrien_reaction": "Barks orders under extreme time pressure, argues with the computer, curses, then takes manual control and pulls it off just in time; vents frustration afterward.",
+      "lines": [
+        "O'BRIEN: \"This whole station could break apart like an egg if it doesn't work.\"",
+        "COMPUTER: \"Warning. Subspace field collapse in sixty seconds.\"",
+        "O'BRIEN: \"We've got to close that gap in the field or we'll tear ourselves into a million pieces.\"",
+        "O'BRIEN: \"Computer, transfer energy from the inertial dampers to reinforce the subspace field.\"",
+        "COMPUTER: \"Unable to comply. Level one safety protocols have cancelled request.\"",
+        "O'BRIEN: \"Cancelled?\"",
+        "O'BRIEN: \"I'm going to transfer it manually. On my mark, redirect the flow to the deflectors. Keep the power balanced.\"",
+        "COMPUTER: \"Field collapse in fifteen seconds.\"",
+        "O'BRIEN: \"Now.\"",
+        "O'BRIEN: \"Computer, you and I have to have a little talk.\""
+      ]
+    },
+    {
+      "description": "During the Cardassian standoff, DS9 comes under fire; O'Brien has to jury-rig ‘partial shields’ (with major vulnerabilities), watches shields collapsing, and then faces a secondary crisis when a fuel conduit ruptures on the Promenade—forcing him to shut down primary power flow to prevent an explosion while the station is still being attacked.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Gul Jasad demands DS9’s surrender; Kira bluffs with fake armaments while O'Brien tries to keep the station functional and people alive under active bombardment.",
+      "inflicted_by": "Cardassian attack; DS9’s stripped/underpowered defenses; cascading system failures",
+      "obrien_reaction": "Matter-of-factly prioritizes survival engineering; grim anger at Cardassians; makes hard calls (power shutdown) to stop the Promenade from ‘going up.’",
+      "lines": [
+        "O'BRIEN: \"I can transfer all available power to establish partial shields around critical areas, but if they hit the docking ring we'll sustain heavy damage.\"",
+        "KIRA: \"Red alert. Shields up.\"",
+        "O'BRIEN: \"What shields?\"",
+        "DAX: \"Shields down to twenty-seven percent.\"",
+        "DAX: \"A fuel conduit has ruptured on the Promenade.\"",
+        "KIRA: \"Can you divert the main power flow?\"",
+        "O'BRIEN: \"Controls are locked.\"",
+        "O'BRIEN: \"I'm going to have to shut down the primary power flow or the whole Promenade will go up. Bloody Cardassians! I just got the damned thing fixed.\"",
+        "DAX: \"Shields are at eighteen percent and falling.\""
+      ]
+    }
+  ]
+}

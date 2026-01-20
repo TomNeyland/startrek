@@ -1,0 +1,57 @@
+{
+  "episode_num": "12",
+  "episode_title": "Miri",
+  "creatures": [
+    {
+      "name": "mouse",
+      "creature_type": "animal",
+      "context": "Spock notes that the children know the area too well, comparing them to mice.",
+      "description": "A common Earth animal used in a simile to describe the children’s familiarity with the surroundings.",
+      "lines": [
+        "SPOCK: Impossible. They know the area too well, like mice."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "creature",
+      "creature_type": "monster",
+      "context": "Mccoy references an unnamed attacker the landing party encountered, noting it was not a child.",
+      "description": "An unnamed aggressive entity that attacked the party; later discussed in the context of the disease affecting the children.",
+      "lines": [
+        "MCCOY: That creature which attacked us was certainly no child. Perhaps it died of the disease the girl's talking about."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "The crew discusses a disease outbreak caused by a virus and the possibility of isolating it to create a vaccine.",
+      "description": "The infectious agent responsible for the disease that affected the adults and drives the life-prolongation experiments.",
+      "lines": [
+        "KIRK: You two will have to recreate their thinking. If you can isolate that virus, we'll be able to develop a vaccine.",
+        "SPOCK: Exactly, Yeoman. Evidently through some miscalculation, this virus annihilated the entire adult population in a very short period, leaving only the children."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "McCoy mentions the lab contains a wide variety of bacteria.",
+      "description": "A collection of bacteria studied in the lab as part of diagnosing the disease.",
+      "lines": [
+        "MCCOY: A veritable zoo of bacteria."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wild animal",
+      "creature_type": "animal",
+      "context": "Rand speculates whether Miri could be a wild animal from childhood to explain her presence.",
+      "description": "A metaphorical reference to Miri as a wild animal, used to question her apparent attachment to the crew.",
+      "lines": [
+        "RAND: One thing, Captain. If she were a wild animal ever since she's been a little girl, how do you explain that she wants to stay with us?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

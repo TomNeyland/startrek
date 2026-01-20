@@ -1,0 +1,27 @@
+{
+  "episode_num": "717",
+  "episode_title": "Author, Author",
+  "creatures": [
+    {
+      "name": "Targ",
+      "creature_type": "monster",
+      "context": "The holodeck storyline within the episode references a targ as a character in a children's-holonovel by Broht, mentioning a fictional Toby the Targ.",
+      "description": "A large, boar-like predator creature from Klingon-adjacent lore; the episode does not provide a physical description of the targ itself.",
+      "lines": [
+        "BROHT [on screen]: Our most successful children's title is a programme written by Toby the Targ. Fortunately Toby hasn't tried to stop me from distributing any of his work."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Virus",
+      "creature_type": "microorganism",
+      "context": "During a discussion about potential pathogens in the quadrant, KYMBLE mentions viruses as something potentially encountered.",
+      "description": "Microscopic infectious agents; mentioned as a group that could be encountered in the quadrant.",
+      "lines": [
+        "KYMBLE: There must be millions of viruses in this quadrant that no one's ever encountered before.",
+        "KYMBLE: With my luck, I'll probably end up catching half of them."
+      ],
+      "is_simile": false
+    }
+  ]
+}

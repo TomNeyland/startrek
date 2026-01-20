@@ -1,0 +1,36 @@
+{
+  "episode_num": "119",
+  "episode_title": "Coming Of Age",
+  "creatures": [
+    {
+      "name": "Bulgallian sludge rat",
+      "creature_type": "animal",
+      "context": "During a confrontation in Relva 7 Corridor, Rondon insults Wesley by calling him a Bulgallian sludge rat.",
+      "description": "A Bulgallian rodent-like creature referenced as an insult; no physical description given in the line.",
+      "lines": [
+        "RONDON: You blocked my path. you Bulgallian sludge rat!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Melanoid slimeworm",
+      "creature_type": "animal",
+      "context": "Rondon insults another person by calling him a Melanoid slimeworm in the Relva 7 Corridor.",
+      "description": "A slimeworm described as 'Melanoid slimeworm'—likely a worm-like alien creature; used as an insult.",
+      "lines": [
+        "RONDON: How dare you! I am Rondon, you despicable Melanoid slimeworm!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bulgallian rat",
+      "creature_type": "animal",
+      "context": "Wesley mentions Bulgallian rats as a potential fear during a psych test, in the holodeck/environment.",
+      "description": "A fear invoked by Wesley; referenced as a Bulgallian rat (likely a pest from Bulgallia).",
+      "lines": [
+        "WESLEY: Bulgallian rats? Lightning storms?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

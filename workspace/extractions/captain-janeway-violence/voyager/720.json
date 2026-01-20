@@ -1,0 +1,15 @@
+{
+  "episode_num": "720",
+  "episode_title": "Homestead",
+  "moments": [
+    {
+      "lines": [
+        "This is an official ship function, Commander. Don't make me order you to dance."
+      ],
+      "context": "During a ship's First Contact Day celebration, Janeway admonishes Tuvok when he resists dancing, asserting the function's formal nature and implying she may compel participation.",
+      "target": "Commander Tuvok",
+      "reason": "To enforce decorum at an official ship function and prevent disruption from Tuvok's reluctance to dance.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

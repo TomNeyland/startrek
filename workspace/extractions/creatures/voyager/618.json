@@ -1,0 +1,60 @@
+{
+  "episode_num": "618",
+  "episode_title": "Child's Play",
+  "creatures": [
+    {
+      "name": "Teirenian ant colony",
+      "creature_type": "animal",
+      "context": "Mezoti explains it's a Teirenian ant colony as her science fair project; she infused the soil with blue ion dye to reveal the insects.",
+      "description": "A Teirenian ant colony with luminescent ants; drones produce a fluorescent enzyme activated by the Queen.",
+      "lines": [
+        "MEZOTI: It's a Teirenian ant colony. I infused the soil with a blue ion dye so it'd be easier to see the insects.",
+        "JANEWAY: They're luminescent.",
+        "MEZOTI: The drones produce a fluorescent enzyme that's activated by the Queen."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bugs",
+      "creature_type": "animal",
+      "context": "Mezoti expresses liking for insects during the science fair scene.",
+      "description": "General insects mentioned during the science fair.",
+      "lines": [
+        "MEZOTI: I like bugs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "butterflies",
+      "creature_type": "animal",
+      "context": "The EMH uses 'butterflies in there' to describe Icheb's nervousness about meeting his parents; later, 'The butterflies will go away.'",
+      "description": "Butterflies; used as a metaphor for anxiety about meeting long-lost parents.",
+      "lines": [
+        "EMH: Oh, I should have known. You've got butterflies in there.",
+        "EMH: The butterflies will go away."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bees",
+      "creature_type": "animal",
+      "context": "Beekeeping mentioned as a potential future hobby after Mezoti's project.",
+      "description": "Bees; insects referenced in context of beekeeping.",
+      "lines": [
+        "JANEWAY: Well done. Let me know before you take up beekeeping."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pathogen",
+      "creature_type": "microorganism",
+      "context": "The Borg Cube that captured Icheb was infected by a deadly pathogen; later, Icheb was described as carrier of pathogen.",
+      "description": "A deadly microorganism that infected Borg Cube and was involved in Icheb's assimilation narrative; used to disable Cube; Icheb as carrier.",
+      "lines": [
+        "JANEWAY: That Cube was disabled by a deadly pathogen. It suffered extensive damage. Isn't it possible these records were corrupted?",
+        "JANEWAY: Icheb's not bait. He's a weapon. The first Cube that captured him was infected by a pathogen. Icheb was the carrier, wasn't he?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "episode_num": "486",
+  "episode_title": "Return To Grace",
+  "creatures": [
+    {
+      "name": "Klingon bird of prey",
+      "creature_type": "animal",
+      "context": "Mentioned during conversations about Klingon ships and battles, used to identify and discuss the Klingon warship encountered near DS9.",
+      "description": "A Klingon warship class, nicknamed a 'bird of prey'. In dialogue, DS9 discusses this vessel as both a threat and a prize after capture.",
+      "lines": [
+        "DAX: Captain, a Klingon bird of prey just decloaked off the station.",
+        "KIRA: You can't go up against a bird of prey!",
+        "DUKAT: Well, Major, quite a prize we've taken. The first Klingon bird of prey ever to be captured by Cardassia."
+      ],
+      "is_simile": false
+    }
+  ]
+}

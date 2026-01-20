@@ -1,0 +1,36 @@
+{
+  "episode_num": "473",
+  "episode_title": "The Way of the Warrior",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "In the guest quarters, a chair cover morphs into a bird and flies off down the corridor, illustrating a changeling's shape-shifting ability.",
+      "description": "A real Earth bird (as a form taken by a chair cover).",
+      "lines": [
+        "(a chair cover morphs into a bird and flies off down the corridor.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "skull-headed monsters",
+      "creature_type": "monster",
+      "context": "In the Holosuite - cave, Worf is exercising by fighting skull-headed monsters during a training scenario.",
+      "description": "Holographic monsters used for combat in the holosuite simulation.",
+      "lines": [
+        "[Holosuite - cave] (Worf is exercising by fighting skull-headed monsters. Dax enters and he is distracted for the moment. The monster gets some good blows in.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "grishnar cat",
+      "creature_type": "mythological",
+      "context": "Gowron uses a simile comparing Sisko to a toothless old grishnar cat during a confrontation on the Klingon Bridge.",
+      "description": "A mythological Klingon creature referenced in a simile.",
+      "lines": [
+        "GOWRON [on viewscreen]: You are like a toothless old grishnar cat, trying to frighten us with your roar."
+      ],
+      "is_simile": true
+    }
+  ]
+}

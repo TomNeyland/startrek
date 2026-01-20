@@ -1,0 +1,26 @@
+{
+  "episode_num": "212",
+  "episode_title": "Violations",
+  "creatures": [
+    {
+      "name": "Circassian cat",
+      "creature_type": "animal",
+      "context": "During a memory sequence in which Geordi La Forge recalls his first pet.",
+      "description": "La Forge remembers a Circassian cat, noting how funny-looking he was and his excitement at getting the pet.",
+      "lines": [
+        "LAFORGE: Deck two. On the other hand, I remember everything about the time I got my first pet. A Circassian cat. I was eight. I remember how funny-looking he was. I remember how excited I was. It's as if it happened last week."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "parasites",
+      "creature_type": "parasite",
+      "context": "During a discussion of potential causes for the crew's comas, a memory retrieval and diagnosis segment.",
+      "description": "Generic mention of parasites as a possible non-medical agent; no specific parasite named.",
+      "lines": [
+        "We have performed physical examinations, and neurological scans. We have conducted a ship-wide diagnostic, looking for viruses, parasites, infestations."
+      ],
+      "is_simile": false
+    }
+  ]
+}

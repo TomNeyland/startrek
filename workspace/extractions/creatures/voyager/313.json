@@ -1,0 +1,16 @@
+{
+  "episode_num": "313",
+  "episode_title": "Rise",
+  "creatures": [
+    {
+      "name": "arctic spiders",
+      "creature_type": "animal",
+      "context": "Neelix recalls a memory of his sister taking him hunting for arctic spiders during adventures.—a brief recollection mentioned while describing his sister.",
+      "description": "Earth spiders; referenced by Neelix but no further biological detail provided.",
+      "lines": [
+        "Once she even took me hunting for arctic spiders."
+      ],
+      "is_simile": false
+    }
+  ]
+}

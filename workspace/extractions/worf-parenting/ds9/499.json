@@ -1,0 +1,85 @@
+{
+  "episode_num": "499",
+  "episode_title": "Apocalypse Rising",
+  "moments": [
+    {
+      "description": "In the mission planning meeting, Worf’s first solution to the Gowron problem is summary execution (“We could kill him”), escalating immediately to lethal violence rather than the stated goal of exposure. It models a hair-trigger, blood-first mindset as ‘problem solving.’",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Wardroom briefing on how to prove Gowron is a changeling; discussion of blood tests, infiltrating Ty’Gokor, and Starfleet’s polaron emitters.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied Klingon pragmatism/honor-through-combat logic: killing will reveal changeling goo and solve the problem decisively.",
+      "lines": [
+        "WORF: There is another option. We could kill him.",
+        "O'BRIEN: Dead changelings do revert to their gelatinous state.",
+        "SISKO: Our orders are to expose Gowron, not assassinate him."
+      ]
+    },
+    {
+      "description": "While coaching the disguised team to ‘act Klingon,’ Worf uses intimidation, contempt, and demeaning insults (“dung beetle”), demanding a ritualized aggressive response. This is Worf’s default ‘Klingon masculinity’ performance: humiliation + dominance as motivation—exactly the kind of emotional style that would be toxic for a child to experience from a parent.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "On Dukat’s ship en route to Ty’Gokor, Worf drills Sisko, O’Brien, and Odo on Klingon behavior so they won’t blow their cover.",
+      "alexander_reaction": "not present",
+      "worf_justification": "“It is not enough to look like a Klingon. One must act like one.” He frames aggression and confrontation as mandatory cultural authenticity.",
+      "lines": [
+        "WORF: I am not interested in excuses. Are you a Klingon warrior or an Alverian dung beetle?",
+        "WORF: Do not look away from me. I called you a dung beetle.",
+        "WORF: This is not going to work. It is not enough to look like a Klingon. One must act like one.",
+        "WORF: Look at you. You stand so far away from me. You speak so softly. Are you afraid of me or just disgusted by my presence?",
+        "SISKO: Klingon warriors speak to each other proudly. They do not whisper or keep their distance.",
+        "WORF: Keep practising."
+      ]
+    },
+    {
+      "description": "Worf treats the mission as an honor/legacy opportunity (“songs sung in our honour”), foregrounding glory-talk in a situation where the priority is preventing interstellar catastrophe. It’s a subtle but consistent value signal: honor/renown first, consequences second.",
+      "fail_type": "prioritizing_honor",
+      "severity": "mild",
+      "context": "Briefing on the near-impossible infiltration plan into Ty’Gokor and the Order of the Bat’leth ceremony as their access point.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor culture—successful violence/heroism earns songs and status.",
+      "lines": [
+        "WORF: If we succeed, there will be many songs sung in our honour."
+      ]
+    },
+    {
+      "description": "During the Hall of Warriors celebration, Worf participates in and normalizes a culture of gore-bragging and lethal ‘valor’ stories as entertainment—an environment he reveres (“You can smell the blood of history”), reinforcing his warrior-obsession as admirable rather than something to critically examine. As role modeling, it’s basically ‘glory in bloodshed’ presented as spiritual nourishment.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Inside Ty’Gokor’s Hall of Warriors during the all-night initiation feast; Klingons boast about beheadings and battlefield kills while everyone drinks bloodwine.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Reverence for Klingon tradition/history; frames violence as honorable heritage.",
+      "lines": [
+        "WORF: You can smell the blood of history in these stones. Come, we must celebrate."
+      ]
+    },
+    {
+      "description": "Worf casually performs ‘fatherhood’ as a prop in a lie: he claims the polaron emitter is a child’s toy and tells Odo to “Give this to your son,” leaning on the idea that a ‘toy for children’ is plausible Klingon cover. It’s not Alexander-specific, but it shows Worf’s reflex to reduce parenting/children to warrior-adjacent objects and status talk rather than tenderness.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "A Klingon (Kodrak) finds Odo’s dropped emitter; Worf improvises a cover story by labeling it a “Vulcan toy for children.”",
+      "alexander_reaction": "not present",
+      "worf_justification": "Operational necessity; also a cultural jab (Vulcan toy) to make the lie feel Klingon-authentic.",
+      "lines": [
+        "WORF: It's a tinghamut.",
+        "KLINGON: A what?",
+        "WORF: A Vulcan toy for children.",
+        "WORF: Give this to your son.",
+        "ODO: I'll make sure he gets it."
+      ]
+    },
+    {
+      "description": "Worf pushes the ‘honorable combat’ framework even when the plan has shifted toward assassination, proposing a formal challenge (“You could challenge him to honourable combat”). This again prioritizes Klingon ritual/honor logic as the ‘right’ way to proceed, even when stealth, evidence, and minimizing deaths are more appropriate.",
+      "fail_type": "prioritizing_honor",
+      "severity": "mild",
+      "context": "In the cell with Martok, after learning the polaron emitters were destroyed and Martok proposes killing Gowron to expose him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon code: killing should be done via honorable, formal combat rather than covert murder.",
+      "lines": [
+        "MARTOK: There is only one certain way to expose Gowron... Gowron must die.",
+        "WORF: You could challenge him to honourable combat.",
+        "MARTOK: There will be no honourable combat, no formal challenges."
+      ]
+    }
+  ]
+}

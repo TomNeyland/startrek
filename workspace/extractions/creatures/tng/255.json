@@ -1,0 +1,28 @@
+{
+  "episode_num": "255",
+  "episode_title": "Interface",
+  "creatures": [
+    {
+      "name": "lower atmosphere lifeforms",
+      "creature_type": "other",
+      "context": "The Raman gets close to the planet and accidentally picks up lifeforms that live in the lower atmosphere.",
+      "description": "Lifeforms living in the lower atmosphere of the planet; no further details are provided.",
+      "lines": [
+        "LAFORGE: As I understand it, when the Raman got close to the planet it accidentally picked up some lifeforms that live in the lower atmosphere."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "subspace beings",
+      "creature_type": "other",
+      "context": "During the investigation, Geordi encounters intelligent subspace beings that can communicate through the probe interface, sometimes taking the form of his mother.",
+      "description": "Intelligent beings from subspace; they can read Geordi's thoughts through the probe interface and can manifest as a human image to influence him.",
+      "lines": [
+        "LAFORGE: Subspace beings of some kind. Intelligent.",
+        "LAFORGE: One of them can communicate with me.",
+        "LAFORGE: It must have read my thoughts through the probe interface and took the form of my mother to try to talk me into taking the ship closer to the surface."
+      ],
+      "is_simile": false
+    }
+  ]
+}

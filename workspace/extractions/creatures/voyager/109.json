@@ -1,0 +1,16 @@
+{
+  "episode_num": "109",
+  "episode_title": "Prime Factors",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "In the Sikarian plaza scene, the transcript notes that birds are singing, indicating the presence of local fauna around the stalls.",
+      "description": "Birds singing; no further details about species.",
+      "lines": [
+        "Birds are singing."
+      ],
+      "is_simile": false
+    }
+  ]
+}

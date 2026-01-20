@@ -1,0 +1,59 @@
+{
+  "episode_num": "423",
+  "episode_title": "The Siege",
+  "creatures": [
+    {
+      "name": "Palukoo",
+      "creature_type": "animal",
+      "context": "In the Lunar Cavern sequence, Kira and Dax discuss Bajoran fauna. Kira mentions Palukoo as endemic to Bajor’s moons, and the dialogue reveals they were kept as pets and also eaten.",
+      "description": "Palukoo are fauna on Bajor’s moons; referenced as both pets and food by Bajoran characters.",
+      "lines": [
+        "KIRA: Palukoo. The Bajoran moons are full of them.",
+        "DAX: I suppose you used to make them your pets and sing songs about them around the campfire.",
+        "KIRA: No, we used to eat them. There it is.",
+        "DAX: Yep. I have no intention of getting stuck here eating palukoos."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "spider",
+      "creature_type": "animal",
+      "context": "Dax questions identity of a creature in the Palukoo conversation, asking if it is a spider or a dog.",
+      "description": "An arachnid; the line indicates uncertainty about what the creature is.",
+      "lines": [
+        "DAX: Oh! Whoa! What's that? Is that a spider or a dog?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Part of the same line where Dax questions whether the creature is a spider or a dog.",
+      "description": "A mammal; mentioned together with spider as possible identities of the unseen creature.",
+      "lines": [
+        "DAX: Oh! Whoa! What's that? Is that a spider or a dog?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "Dax references a general category of animals while discussing Trill allergies.",
+      "description": "General term for insects, an arthropod group.",
+      "lines": [
+        "DAX: Have I mentioned how allergic Trills are to insect bites?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cardassian voles",
+      "creature_type": "animal",
+      "context": "Li Nalas uses a simile comparing the flight from Bajor to fleeing like frightened Cardassian voles.",
+      "description": "Voles, a small rodent; used in a simile to illustrate cowardice/fear in the scene.",
+      "lines": [
+        "LI: How can you abandon it like frightened Cardassian voles?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

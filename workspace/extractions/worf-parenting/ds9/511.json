@@ -1,0 +1,51 @@
+{
+  "episode_num": "511",
+  "episode_title": "For The Uniform",
+  "moments": [
+    {
+      "description": "Worf participates in aggressive pursuit/engagement posture against the Maquis, quickly moving to weapons use when ordered, embodying a hyper-militarized, solutions-by-force default that would be a troubling model for a child (especially given Worf’s history of prioritizing warrior responses over emotional nuance).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Defiant’s bridge during the chase, Sisko orders Worf to fire; Worf carries out tactical/weapons steps without moral commentary while the situation escalates.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/obedience to the captain; tactical necessity.",
+      "lines": [
+        "SISKO: \"Mister Worf, fire phasers.\"",
+        "WORF: \"Understood.\"",
+        "WORF: \"Phaser banks charged.\"",
+        "WORF: \"Locked.\""
+      ]
+    },
+    {
+      "description": "Worf offers a technically correct but morally detached objection to Sisko’s trilithium-loaded torpedoes only on efficiency grounds (torpedo effectiveness), not on the ethical atrocity of rendering a human planet uninhabitable—modeling warped priorities (combat effectiveness over humanitarian principle).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Sisko orders cargo pods of trilithium attached to quantum torpedoes for use on a Maquis colony’s atmosphere; Worf questions the plan purely as a weapons/tactical concern.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Tactical pragmatism (weapon performance against small, manoeuvrable raiders).",
+      "lines": [
+        "SISKO: \"prepare two quantum torpedoes... attach a cargo pod with two hundred kilograms of trilithium\"",
+        "WORF: \"Yes, sir, but\"",
+        "WORF: \"The extra mass of the cargo pods will make the torpedo less effective. Maquis Raiders are small and manoeuvrable.\"",
+        "SISKO: \"I'm not planning to fire at any ships, Mister Worf.\""
+      ]
+    },
+    {
+      "description": "Worf actively enables Sisko’s escalation to collective punishment by executing launch procedures (“detach safeties,” “launch torpedoes”) that poison a planet’s biosphere—violent, consequential conduct that, if witnessed by a child, would normalize “ends justify the means” brutality under the banner of duty.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "At Solosos Three, Sisko orders the launch of trilithium torpedoes to make the planet uninhabitable for human life; Worf performs the firing sequence and later continues prepping additional torpedoes as Sisko threatens more colonies.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Obedience to command; Starfleet mission execution despite ethically extreme orders.",
+      "lines": [
+        "SISKO: \"Commander Worf, prepare to fire torpedoes on my mark.\"",
+        "WORF: \"Detach safeties on torpedoes one and two.\"",
+        "SISKO: \"Commander, launch torpedoes.\"",
+        "SISKO: \"Commander, I said launch torpedoes!\"",
+        "WORF: \"Aye, sir.\"",
+        "WORF: \"Unlock safeties on torpedoes three and four.\"",
+        "SISKO: \"Commander Worf, prepare to launch torpedoes!\""
+      ]
+    }
+  ]
+}

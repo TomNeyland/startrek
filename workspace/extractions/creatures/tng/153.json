@@ -1,0 +1,16 @@
+{
+  "episode_num": "153",
+  "episode_title": "The Next Generation Transcripts -The Bonding",
+  "creatures": [
+    {
+      "name": "kitten",
+      "creature_type": "animal",
+      "context": "Appears during the Aster home memory sequence where Marla conjures a comforting Earthly home for Jeremy; a kitten appears on the blanket.",
+      "description": "A small domestic cat (kitten) appears on the blanket and is seen washing itself.",
+      "lines": [
+        "(suddenly there is a kitten on the blanket, washing itself)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

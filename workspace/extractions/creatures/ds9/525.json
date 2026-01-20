@@ -1,0 +1,16 @@
+{
+  "episode_num": "525",
+  "episode_title": "A Time To Stand",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "Worf mentions the ritual sacrifice of the targ to occur after the wedding feast, referencing Klingon wedding customs.",
+      "description": "A Klingon beast used in ritual sacrifice; referenced in the context of their wedding ceremony.",
+      "lines": [
+        "WORF: You have scheduled the ritual sacrifice of the targ to occur after the wedding feast has been served."
+      ],
+      "is_simile": false
+    }
+  ]
+}

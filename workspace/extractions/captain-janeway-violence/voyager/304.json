@@ -1,0 +1,25 @@
+{
+  "episode_num": "304",
+  "episode_title": "Future's End",
+  "moments": [
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "During the exchange of fire with Braxton’s timeship Aeon, Voyager’s weapons are losing power and Braxton attacks; Janeway orders a counterattack.",
+      "target": "Braxton’s timeship Aeon (attacking vessel)",
+      "reason": "To defend Voyager from Braxton’s assault and prevent further damage to the ship and crew.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "If you don't give us that ship, we'll take it by force.",
+        "Not for long. I've got a starship in orbit that can vaporise this entire building in the blink of an eye."
+      ],
+      "context": "In Chronowerx, Janeway confronts Henry Starling and demands the timeship, using the threat of Voyager’s orbital weapons to coerce compliance.",
+      "target": "Henry Starling / Chronowerx building",
+      "reason": "To stop Starling from launching the timeship and causing a temporal catastrophe in the twenty-ninth century.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

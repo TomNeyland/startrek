@@ -1,0 +1,23 @@
+{
+  "episode_num": "131",
+  "episode_title": "The Schizoid Man",
+  "series": "tng",
+  "similes": [
+    {
+      "line": "Ridiculous! I'm as healthy as a Rigelian ox!",
+      "speaker": "GRAVES",
+      "adjective": "healthy",
+      "referent": "Rigelian ox",
+      "referent_type": "fauna",
+      "is_scifi": true
+    },
+    {
+      "line": "That is ridiculous. I am as healthy as a Rigelian ox.",
+      "speaker": "DATA",
+      "adjective": "healthy",
+      "referent": "Rigelian ox",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

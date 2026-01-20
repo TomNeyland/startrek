@@ -1,0 +1,16 @@
+{
+  "episode_num": "470",
+  "episode_title": "Shakaar",
+  "creatures": [
+    {
+      "name": "serpent",
+      "creature_type": "animal",
+      "context": "Kira mentions taking Serpent's Ridge as a route to Ratosha Pass while planning an escape from the Dahkur Province resistance.",
+      "description": "A snake; no specific details about the creature are provided in this episode. The phrase Serpent's Ridge is a geographic feature named after a serpent.",
+      "lines": [
+        "KIRA: We could take Serpent's Ridge up to Ratosha Pass, head for Lonar Province."
+      ],
+      "is_simile": false
+    }
+  ]
+}

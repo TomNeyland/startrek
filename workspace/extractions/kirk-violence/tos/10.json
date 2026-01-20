@@ -1,0 +1,34 @@
+{
+  "episode_num": "10",
+  "episode_title": "What Are Little Girls Made",
+  "moments": [
+    {
+      "lines": [
+        "KIRK: What are you doing?",
+        "KIRK: Drop it!"
+      ],
+      "context": "In Korby's study, Andrea reaches for Kirk's phaser. Kirk grabs Andrea to use as a shield, aims at Brown the android, and orders Andrea to drop the weapon while firing at Brown.",
+      "target": "Brown (android)",
+      "reason": "To neutralize the immediate threat from Brown and protect Chapel.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [
+        "KIRK: Stand back, Ruk! I'll kill him!"
+      ],
+      "context": "In Korby's study, Kirk confronts Korby as Ruk attacks and threatens to shoot/kill Korby.",
+      "target": "Doctor Roger Korby",
+      "reason": "To stop Korby from harming them and prevent his plan from succeeding.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [
+        "KIRK: You were a man with respect for all things alive. How can I explain the change in you? If I was to tell Earth I was in your hands, to tell them what has become"
+      ],
+      "context": "In Korby's study, Kirk confronts Korby about his transformation; he then bolts into action with a sudden physical struggle, jumping and trapping Korby's arm in a door.",
+      "target": "Doctor Roger Korby",
+      "reason": "To disrupt Korby's control and stop his android program from proceeding.",
+      "violence_type": "physical"
+    }
+  ]
+}

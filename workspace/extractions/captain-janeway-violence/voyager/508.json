@@ -1,0 +1,61 @@
+{
+  "episode_num": "508",
+  "episode_title": "Thirty Days",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Lieutenant Thomas Eugene Paris. I hereby reduce you to the rank of Ensign, and I sentence you to thirty days solitary confinement. Take Ensign Paris to the brig."
+      ],
+      "context": "Captain Janeway sentences Paris for insubordination and disobedience, sending him to the brig.",
+      "target": "Ensign Thomas Eugene Paris (the prisoner in the brig)",
+      "reason": "Disobedience and endangering crew by attempting to engage in unauthorised activities; a punishment",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "JANEWAY: Target the lead ship and take out their weapons."
+      ],
+      "context": "Facing a potential threat from the Monean vessels, Janeway orders a preemptive strike to disable their weapons.",
+      "target": "Lead Monean ship",
+      "reason": "To deter aggression and protect Voyager and civilians until a diplomatic solution can be pursued",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Stand down, Mister Paris.",
+        "JANEWAY: Or I will open fire."
+      ],
+      "context": "Paris attempts to proceed with the Delta Flyer despite orders; Janeway issues a final warning and threatens to fire.",
+      "target": "Mister Paris (Delta Flyer crew)",
+      "reason": "To compel Paris to cease unauthorized actions and prevent escalation with the Moneans",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "JANEWAY: Do it."
+      ],
+      "context": "Chakotay suggests arming a defensive torpedo to detonate near the Delta Flyer; Janeway approves.",
+      "target": "Delta Flyer",
+      "reason": "To disable or deter the pursuing Delta Flyer and prevent it from interfering with the mission",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Fire."
+      ],
+      "context": "The torpedo attack is executed against the Delta Flyer after the order to detonate was given.",
+      "target": "Delta Flyer (Paris and crew on board)",
+      "reason": "To neutralize the threat posed by the Delta Flyer and force its crew to comply",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: You nearly caused an armed conflict with the Moneans. And frankly, you're lucky to be standing here right now. I would have destroyed your shuttle if necessary."
+      ],
+      "context": "After Paris's debrief, Janeway harshly reminds him of the consequences of his actions and asserts she would have destroyed his shuttle if necessary.",
+      "target": "Delta Flyer (and Paris)",
+      "reason": "To discipline Paris for putting the crew and mission at risk and to deter similar behavior",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

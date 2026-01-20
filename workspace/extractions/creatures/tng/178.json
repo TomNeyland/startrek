@@ -1,0 +1,17 @@
+{
+  "episode_num": "178",
+  "episode_title": "Family",
+  "creatures": [
+    {
+      "name": "Holodeck monsters",
+      "creature_type": "monster",
+      "context": "Sergey Rozhenko jokes about Worf's holodeck training while visiting the Enterprise, mentioning 'Holodeck monsters' as part of the family visit.",
+      "description": "A generic reference to creatures used in holodeck simulations; no specific species or creature is named.",
+      "lines": [
+        "SERGEY: Sure you have. Looks good on you. Still working out with those",
+        "Holodeck monsters, I bet."
+      ],
+      "is_simile": false
+    }
+  ]
+}

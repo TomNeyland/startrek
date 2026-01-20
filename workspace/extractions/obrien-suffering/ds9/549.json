@@ -1,0 +1,86 @@
+{
+  "episode_num": "549",
+  "episode_title": "The Sound Of Her Voice",
+  "moments": [
+    {
+      "description": "O'Brien absorbs and internalizes Lisa Cusak’s repeated distress calls for days, listening to her fear of dying alone while he cannot answer her—creating helplessness and obsessive guilt as he fails to establish two-way communications.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "In the Defiant’s engine room, O’Brien keeps her one-way transmissions running constantly while he struggles with the rotating subspace frequency and can’t get a message back to her.",
+      "inflicted_by": "Technical limitations/rotating subspace frequency; Lisa’s ongoing pleas; the situation of a stranded officer",
+      "obrien_reaction": "He keeps listening anyway, empathizes with her, and pushes himself to solve the comm problem despite Bashir warning him he’s ‘driving yourself crazy.’",
+      "lines": [
+        "O'BRIEN: \"Slow. For some reason, she's transmitting on a rotating subspace frequency. I'm having a problem finding a way to send a return signal.\"",
+        "BASHIR: \"She doesn't know you're listening, Miles... driving yourself crazy.\"",
+        "LISA [OC]: \"So just answer me. Tell me you're on your way. Tell me I'm going to be rescued. Tell me I'm not going to die alone.\""
+      ]
+    },
+    {
+      "description": "Combat-stress and emotional isolation: O’Brien confides he feels detached from everyone, fearing people won’t be there tomorrow, and admits he can’t talk to friends or his wife about it—an explicit war-related mental health crisis.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "In O’Brien’s quarters during his scheduled comm-watch, he opens up to Lisa about how the Dominion War has changed him and left him feeling isolated.",
+      "inflicted_by": "The Dominion War; prolonged combat exposure; fear of loss",
+      "obrien_reaction": "He verbalizes his anxiety and guilt, apologizes for burdening Lisa, and reluctantly acknowledges he may need real support (even a counselor).",
+      "lines": [
+        "O'BRIEN: \"this war's different. Maybe I'm different. I have this growing sense of isolation.\"",
+        "O'BRIEN: \"part of me is always saying they may not be here tomorrow. Don't get too close.\"",
+        "LISA [OC]: \"Where are your friends, Miles? Why aren't they helping you through this?\"",
+        "O'BRIEN: \"Well, we, er, I haven't spoken to them about any of this.\"",
+        "LISA [OC]: \"Well, if you can't talk to your friends and you can't talk to your wife, you know who that leaves?\"",
+        "O'BRIEN + LISA [OC]: \"A ship's counsellor.\""
+      ]
+    },
+    {
+      "description": "No-win rescue scenario: O’Brien proposes pushing Defiant past safe limits (bleeding power from phaser reserves) to save Lisa, knowingly risking the ship ‘tearing herself apart’ and leaving them vulnerable—stakes-laden responsibility and moral pressure.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After learning Lisa’s condition is rapidly worsening, O’Brien presents the only way to gain speed: divert critical power from defenses and overstress the ship at > warp 9.",
+      "inflicted_by": "Time pressure of Lisa’s dying window; Defiant’s structural limits; wartime threat environment",
+      "obrien_reaction": "He offers the dangerous solution plainly, supports Sisko’s decision, and executes it with visible urgency and relief when approved.",
+      "lines": [
+        "O'BRIEN: \"I could increase the warp plasma... That would increase our velocity to warp nine point five...\"",
+        "WORF: \"The problem... is how to maintain structural integrity when we go above warp nine.\"",
+        "O'BRIEN: \"At those kinds of speed the ship literally starts tearing herself apart.\"",
+        "O'BRIEN: \"Not without bleeding power from some other source.\"",
+        "O'BRIEN: \"The phaser reserves.\"",
+        "SISKO: \"Use the phaser reserve, Chief. Give us all the speed you can.\"",
+        "O'BRIEN: \"Aye, sir. Thank you, sir.\""
+      ]
+    },
+    {
+      "description": "High-risk barrier penetration and potential crash: O’Brien is on the shuttle as it’s violently damaged entering the metrion radiation barrier (shield failure, power grid offline, navigation compromised), facing a real possibility of dying like the Olympia crew.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "Sisko takes a shuttle (with O’Brien and Bashir) through the barrier that destroyed the Olympia; systems fail mid-transit and the craft is battered.",
+      "inflicted_by": "Metrion radiation barrier/gravimetric stresses; mission necessity",
+      "obrien_reaction": "He calls out degrading shields and damage status, keeps functioning under pressure, and reports hull buckling after they barely make it through.",
+      "lines": [
+        "O'BRIEN: \"Shields down to seventy three percent.\"",
+        "SISKO: \"Primary power grid offline. Switching to backups.\"",
+        "O'BRIEN: \"Shields at fifty percent.\"",
+        "SISKO: \"We're losing the navigational computer.\"",
+        "O'BRIEN: \"We're coming out of it.\"",
+        "O'BRIEN: \"Some buckling in the starboard hull plating but otherwise, we're fine.\""
+      ]
+    },
+    {
+      "description": "Crushing reveal and grief: After days of bonding and trying to save Lisa, O’Brien learns she’s been dead for over three years—meaning his efforts couldn’t possibly succeed. He must process the surreal time-shift tragedy and mourn a friend he never met in person.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "In the cave at the crash site, they find Lisa Cusak’s skeleton; O’Brien deduces the barrier time-shifted her signal, making their conversations a cross-time exchange with someone already dead.",
+      "inflicted_by": "Metrion radiation barrier causing time-shifted subspace signals; fate/time paradox",
+      "obrien_reaction": "He rationalizes the phenomenon (time-shift mechanics), then participates in honoring her; later he openly grieves and uses it as a catalyst to confront his wartime isolation and reconnect with his living friends.",
+      "lines": [
+        "BASHIR: \"It was a human female... Cause of death, carbon dioxide poisoning.\"",
+        "SISKO: \"It can't be Lisa. That woman's been dead for years.\"",
+        "BASHIR: \"Three years and two months.\"",
+        "O'BRIEN: \"It must have something to do with the energy barrier... the signal somehow time shifted into the future.\"",
+        "O'BRIEN: \"We should bury her.\"",
+        "O'BRIEN: \"I never shook her hand and I never saw her face, but she made me laugh and she made me weep.\"",
+        "O'BRIEN: \"She was all by herself and I was surrounded by my friends, yet I felt more alone than she did.\"",
+        "O'BRIEN: \"someday we're going to wake up and we're going to find that someone is missing from this circle... and we shouldn't have to mourn alone.\""
+      ]
+    }
+  ]
+}

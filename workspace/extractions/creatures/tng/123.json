@@ -1,0 +1,17 @@
+{
+  "episode_num": "123",
+  "episode_title": "Symbiosis",
+  "creatures": [
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, Dr. Crusher notes that the Ornarans show symptoms of disease but there is no sign of infection; she states there is no dangerous virus or bacteria.",
+      "description": "A generic microorganism (virus) is discussed in relation to the Ornarans' illness; later it is revealed the plague is actually an addiction to felicium, not an infectious disease.",
+      "lines": [
+        "Your physiology is somewhat different than I've ever encountered, but I detect no dangerous virus or",
+        "bacteria."
+      ],
+      "is_simile": false
+    }
+  ]
+}

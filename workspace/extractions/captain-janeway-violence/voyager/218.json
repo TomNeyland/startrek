@@ -1,0 +1,15 @@
+{
+  "episode_num": "218",
+  "episode_title": "Innocence",
+  "moments": [
+    {
+      "lines": [
+        "Raise shields to maximum and stand ready to power the weapons."
+      ],
+      "context": "During the shuttle sequence, Voyager is being pursued by a Drayan shuttle as they attempt to navigate the ionized turbulence and plan a surface rescue. Janeway orders defensive readiness as the Drayans close in.",
+      "target": "Drayan shuttle/Drayan crew",
+      "reason": "To deter the approaching Drayan ship from attacking Voyager and to ensure the safety of the mission while negotiating or escaping.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

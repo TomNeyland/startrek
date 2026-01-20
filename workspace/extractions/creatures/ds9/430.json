@@ -1,0 +1,36 @@
+{
+  "episode_num": "430",
+  "episode_title": "Sanctuary",
+  "creatures": [
+    {
+      "name": "toad",
+      "creature_type": "animal",
+      "context": "Kira uses the term toad to insult Quark during a discussion about Quark's business; it is spoken in a moment of frustration.",
+      "description": "A common amphibian; no actual creature details are provided in the scene.",
+      "lines": [
+        "KIRA: That little toad is this far from doing a three sixty out an airlock."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "troll",
+      "creature_type": "mythological",
+      "context": "Jake uses the term troll to describe Tumak in a bemused street-level line on the Promenade.",
+      "description": "A mythical creature used as insult; no real details about a creature are provided.",
+      "lines": [
+        "JAKE: Is that big-eared troll really your friend?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Reegrunion",
+      "creature_type": "animal",
+      "context": "Nog mentions a Reegrunion in a security office exchange; Odo confirms the creature type.",
+      "description": "An alien life form referenced as a Reegrunion; no further description given.",
+      "lines": [
+        "ODO: I believe he's a Reegrunion."
+      ],
+      "is_simile": false
+    }
+  ]
+}

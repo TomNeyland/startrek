@@ -1,0 +1,16 @@
+{
+  "episode_num": "487",
+  "episode_title": "The Sons of Mogh",
+  "creatures": [
+    {
+      "name": "quail",
+      "creature_type": "animal",
+      "context": "On the Defiant's bridge, O'Brien uses a simile comparing the ships' sudden decloaks and course changes to flushing a quail.",
+      "description": "A real Earth bird; a ground-dwelling game bird, used here as a metaphor for a rapid, startled flight.",
+      "lines": [
+        "O'BRIEN: Just like flushing quail. They're setting course three two seven mark two one five."
+      ],
+      "is_simile": true
+    }
+  ]
+}

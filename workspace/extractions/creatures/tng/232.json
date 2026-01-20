@@ -1,0 +1,38 @@
+{
+  "episode_num": "232",
+  "episode_title": "True-Q",
+  "creatures": [
+    {
+      "name": "Amanda's dogs",
+      "creature_type": "animal",
+      "context": "Amanda Rogers references her pets during a scene in her quarters, describing her plans and how many dogs she has back home.",
+      "description": "Amanda mentions having multiple pet dogs as part of her home life, referring to them as her 'zoo.'",
+      "lines": [
+        "I could've brought my zoo.",
+        "That's just what my parents call it. Three dogs isn't that many, is it?",
+        "I could have a dozen. Mother said enough is enough. I'm sure going to miss 'em."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "red setter dog",
+      "creature_type": "animal",
+      "context": "During a confrontation, Beverly Crusher is temporarily transformed into a red setter dog by Q as part of testing Amanda's powers.",
+      "description": "Beverly Crusher is turned into a red setter dog and later restored to human.",
+      "lines": [
+        "Beverly is suddenly turned into a red setter dog."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "live vaccine bacilli",
+      "creature_type": "microorganism",
+      "context": "Amanda discusses performing an experiment delivering live vaccine bacilli to Tagra and determining nutrient solutions to keep them viable in stasis.",
+      "description": "Bacilli used as a vaccine; kept alive in a stasis field for delivery to Tagra.",
+      "lines": [
+        "We're delivering live vaccine bacilli to Tagra. I'm supposed to find the best nutrient solution so we can keep them living while they're in stasis."
+      ],
+      "is_simile": false
+    }
+  ]
+}

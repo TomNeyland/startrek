@@ -1,0 +1,36 @@
+{
+  "episode_num": "488",
+  "episode_title": "Bar Association",
+  "creatures": [
+    {
+      "name": "Klingon birds of prey",
+      "creature_type": "animal",
+      "context": "Mentioned in a security briefing as past incidents, noting that Ferengi privateers boarded the Enterprise using two salvaged Klingon ships described as 'birds of prey.'",
+      "description": "Birds of prey are Klingon starships; in this context, they're referenced as the ships used in a past boarding of the Enterprise.",
+      "lines": [
+        "Stardate 46235.7, Ferengi privateers led by DaiMon Lurin boarded and seized control of the Enterprise using two salvaged Klingon birds of prey."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snail",
+      "creature_type": "animal",
+      "context": "Rom orders a drink called 'snail juice' at Quark's, indicating the use of snails as an ingredient.",
+      "description": "Gastropod; referenced as the source of a beverage called 'snail juice.'",
+      "lines": [
+        "ROM: I'll have a large snail juice, please. Straight up."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gree-worms",
+      "creature_type": "animal",
+      "context": "Brunt describes a threat where spattered remains would be sold as feed mulch for gree-worms in a display of Ferengi brutality.",
+      "description": "Feed mulch for gree-worms (alien worms used as feed).",
+      "lines": [
+        "Small children would bet on where you would land, and your spattered remains would be sold as feed mulch for gree-worms."
+      ],
+      "is_simile": false
+    }
+  ]
+}

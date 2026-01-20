@@ -1,0 +1,26 @@
+{
+  "episode_num": "208",
+  "episode_title": "Unification Part 1",
+  "creatures": [
+    {
+      "name": "Caldorian eel",
+      "creature_type": "animal",
+      "context": "Dokachin mentions a Caldorian eel as an example of unusual items found at the surplus depot, illustrating the kinds of cargo handled.",
+      "description": "A fourteen-foot eel from Caldoria that Dokachin found on a freighter.",
+      "lines": [
+        "I once found a fourteen foot Caldorian eel on board a freighter, in someone's locker."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "Picard mentions looking forward to gagh as a Klingon dish during meals on the Klingon ship, highlighting Klingon culture.",
+      "description": "Gagh is a live worm dish favored by Klingons; Picard notes it as being very fresh.",
+      "lines": [
+        "I've been looking forward gagh. Haven't had it for quite a while. Very fresh."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "401",
+  "episode_title": "The Gift",
+  "moments": [
+    {
+      "lines": [
+        "Disable the transmitter."
+      ],
+      "context": "Bridge scene where Kes attempts to contact the Borg via Voyager's subspace transmitter. After Chakotay notes the transmitter is being accessed, Janeway orders the crew to disable it to prevent Borg contact.",
+      "target": "Subspace transmitter / Borg contact",
+      "reason": "To prevent Kes from establishing contact with the Borg and risking assimilation or pursuit.",
+      "violence_type": "other"
+    }
+  ]
+}

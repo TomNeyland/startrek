@@ -1,0 +1,33 @@
+{
+  "episode_num": "509",
+  "episode_title": "Infinite Regress",
+  "moments": [
+    {
+      "lines": [
+        "Lock onto the damn thing. Beam it into space."
+      ],
+      "context": "In Sickbay, Voyager debates what to do with the Borg Vinculum. Janeway orders a forceful action to detach/relocate the device if it becomes a threat.",
+      "target": "Vinculum (Borg processing device)",
+      "reason": "To prevent the Vinculum from posing a threat to Voyager and crew while negotiating with the alien vessel.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "You could undoubtedly do significant damage to Voyager, and to the Vinculum. Is that what you want?"
+      ],
+      "context": "On the viewscreen, Ven of species 6339 warns Voyager; Janeway responds with a warning to deter aggression and protect her crew.",
+      "target": "Ven (alien commander)",
+      "reason": "To deter hostile action and protect Voyager from retaliation or harm.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "The moment it poses a threat, send it back into space."
+      ],
+      "context": "During the plan to handle the Vinculum, Janeway instructs the crew to eject the Borg device if it becomes dangerous.",
+      "target": "Vinculum (Borg processing device)",
+      "reason": "To ensure Voyager won't be endangered by the Borg Vinculum if it proves threatening.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

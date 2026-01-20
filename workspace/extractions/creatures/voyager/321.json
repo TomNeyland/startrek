@@ -1,0 +1,125 @@
+{
+  "episode_num": "321",
+  "episode_title": "Scorpion",
+  "creatures": [
+    {
+      "name": "starling",
+      "creature_type": "animal",
+      "context": "In Da Vinci's Workshop, Janeway and Da Vinci discuss imagery and Da Vinci mentions a flock of starlings.",
+      "description": "A bird species referenced as imagery in Da Vinci's imagination.",
+      "lines": [
+        "A flock of starlings, the leaves of an oak, a horse's tail, a thief with a noose around his neck."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "In Da Vinci's Workshop, Da Vinci mentions a horse's tail as part of the same imagery.",
+      "description": "A horse is referenced as part of the imagery.",
+      "lines": [
+        "A flock of starlings, the leaves of an oak, a horse's tail, a thief with a noose around his neck."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "scorpion",
+      "creature_type": "animal",
+      "context": "Chakotay recounts a parable about a scorpion and a fox to discuss trust and nature.",
+      "description": "A scorpion is the subject of a traditional fable about nature and betrayal.",
+      "lines": [
+        "A scorpion was walking along the bank of a river, wondering how to get to the other side. Suddenly he saw a fox. He asked the fox to take him on his back across the river. The fox said no. If I do that you'll sting me, and I'll drown. The scorpion assured him. If I did that, we'd both drown. So the fox thought about it and finally agreed. So the scorpion climbed up on his back, and the fox began to swim. But halfway across the river, the scorpion stung him. As the poison filled his veins, the fox turned to the scorpion and said why did you do that? Now you'll drown too. I couldn't help it, said the scorpion. It's my nature."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "fox",
+      "creature_type": "animal",
+      "context": "Chakotay's parable features a fox as the other animal involved.",
+      "description": "A fox is the other animal in the parable with the scorpion.",
+      "lines": [
+        "A scorpion was walking along the bank of a river, wondering how to get to the other side. Suddenly he saw a fox. He asked the fox to take him on his back across the river. The fox said no. If I do that you'll sting me, and I'll drown. The scorpion assured him. If I did that, we'd both drown. So the fox thought about it and finally agreed. So the scorpion climbed up on his back, and the fox began to swim. But halfway across the river, the scorpion stung him. As the poison filled his veins, the fox turned to the scorpion and said why did you do that? Now you'll drown too. I couldn't help it, said the scorpion. It's my nature."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "hawk",
+      "creature_type": "animal",
+      "context": "Da Vinci discusses basing his flying machine on a hawk as an alternative to a bat or sparrow.",
+      "description": "A hawk described as a creature that glides through the air.",
+      "lines": [
+        "JANEWAY: So what if you based it on the hawk, instead?",
+        "DA VINCI: The hawk. A creature that glides through the air."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bat",
+      "creature_type": "animal",
+      "context": "The flying machine concept references a bat as an animal to mimic.",
+      "description": "A bat mentioned as one of the animals whose flight could inspire Da Vinci's design.",
+      "lines": [
+        "JANEWAY: This looks like a flying machine.",
+        "DA VINCI: I though that because my imagination took flight so easily, my body could do the same. I was wrong.",
+        "JANEWAY: It's this flapping approach. You designed your machine to mimic the way a bat or a sparrow flies."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sparrow",
+      "creature_type": "animal",
+      "context": "The flight design references a sparrow as an animal to mimic.",
+      "description": "A sparrow mentioned as one of the animals whose flight could inspire Da Vinci's design.",
+      "lines": [
+        "JANEWAY: This looks like a flying machine.",
+        "DA VINCI: I though that because my imagination took flight so easily, my body could do the same. I was wrong.",
+        "JANEWAY: It's this flapping approach. You designed your machine to mimic the way a bat or a sparrow flies."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Devil",
+      "creature_type": "mythological",
+      "context": "Janeway contemplates alternatives to religious solutions and mentions appealing to the Devil.",
+      "description": "A mythological figure referenced as a possible, albeit controversial, alternative to prayer.",
+      "lines": [
+        "JANEWAY: Somehow I don't think that's going to work for me. But there is an alternative I haven't considered. What if I made an appeal to the Devil?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien cells",
+      "creature_type": "microorganism",
+      "context": "The Doctor describes the alien cells invading Ensign Kim and discusses their properties.",
+      "description": "Alien cells that invade and consume the host's body, densely coded and difficult to decipher.",
+      "lines": [
+        "EMH: Not exactly. The alien cells are consuming his body from the inside out. In essence, Mister Kim is being eaten alive.",
+        "EMH: I tried giving him a sedative, but it was rejected immediately. In fact, every treatment I've tried has been neutralised within seconds. These are alien cells. Each one contains more than a hundred times the DNA of a human cell. It's the most densely coded life form I've ever seen. Even I would need years to decipher it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "space-dwelling organism",
+      "creature_type": "monster",
+      "context": "Chakotay speculates about an unknown organism on board the alien bioship.",
+      "description": "A hypothetical space-dwelling organism or biological weapon encountered in the alien bioship.",
+      "lines": [
+        "CHAKOTAY: This could be a space-dwelling organism or a biological weapon."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien bioship",
+      "creature_type": "monster",
+      "context": "The away team investigates an organic, living bioship inside the Borg cube.",
+      "description": "An organic, living bioship encountered in the Borg cube; described as organic conduits with an apparent computer core.",
+      "lines": [
+        "CHAKOTAY: They seem to be organic conduits. They're carrying electrodynamic fluid.",
+        "CHAKOTAY: This looks like a binary matrix, but it's laced with neuropeptides. Could be their version of a computer core.",
+        "KIM: It's definitely organic, but our sensors can't penetrate its surface.",
+        "PARIS: The bioship is powering up, like it's charging some kind of weapon."
+      ],
+      "is_simile": true
+    }
+  ]
+}

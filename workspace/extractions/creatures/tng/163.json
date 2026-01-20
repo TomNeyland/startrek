@@ -1,0 +1,16 @@
+{
+  "episode_num": "163",
+  "episode_title": "Yesterday's Enterprise",
+  "creatures": [
+    {
+      "name": "cetacean",
+      "creature_type": "animal",
+      "context": "Doctor Joshua Campbell is directed to report to Cetacean Ops, a department presumably dealing with cetaceans (whales/dolphins).",
+      "description": "No specific cetacean is described; Cetacean Ops is a department name.",
+      "lines": [
+        "Doctor Joshua Campbell, report to Cetacean Ops."
+      ],
+      "is_simile": false
+    }
+  ]
+}

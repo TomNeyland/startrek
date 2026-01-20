@@ -1,0 +1,114 @@
+{
+  "episode_num": "481",
+  "episode_title": "The Sword of Kahless",
+  "moments": [
+    {
+      "description": "Worf immediately frames the quest in terms of dying for Klingon glory/honor and historic renown (“children will sing our names”), prioritizing legacy and ideological honor over grounded judgment.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "At Quark's, Kor reveals the quest for the Sword of Kahless; Worf volunteers and escalates the stakes into a life-for-honor vow.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor; duty to \"our people\"; belief the Sword will restore imperial glory and unity.",
+      "lines": [
+        "WORF: \"If you know where it is, we must bring it back to the Emperor.\"",
+        "WORF: \"It would be an honour to accompany you, if you will have me.\"",
+        "WORF: \"To return the Sword to our people. I would give my life for that chance.\"",
+        "KOR: \"Children will sing our names for a thousand years. They'll erect statues of us in the Hall of Heroes.\""
+      ]
+    },
+    {
+      "description": "Worf’s poor judgment and lack of restraint contribute to operational risk: he participates in a hard-drinking binge with Kor, during which Kor later drunkenly talks about the quest in public—setting up the ambush. Even if Kor is primarily at fault, Worf is complicit and models self-destructive warrior revelry over discipline.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Dax learns Kor and Worf were out drinking until Quark threw them out; they continued in Worf’s quarters with saved liquor. This precedes Toral learning of the plan in a tavern.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit hero-worship and Klingon camaraderie; treating it as a “special occasion.”",
+      "lines": [
+        "DAX: \"Worf looked a little bleary-eyed in Ops this morning. How late did you keep him up?\"",
+        "KOR: \"Until that toad-faced Ferengi threw us out of his bar.\"",
+        "KOR: \"Worf's quarters, I think. ... He had a bottle of Yridian brandy he was saving for a special occasion.\""
+      ]
+    },
+    {
+      "description": "Worf lashes out with accusatory, absolutist criticism (“you should have been more discreet”), escalating conflict rather than focusing on safe extraction—modeling harsh, rigid interpersonal behavior under stress.",
+      "fail_type": "harsh_criticism",
+      "severity": "mild",
+      "context": "After Toral’s group attacks and they are being pursued, Kor probes Worf about sparing Toral; the argument turns into mutual blame while they are still in danger.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Operational security; warrior pragmatism; anger at Kor’s carelessness.",
+      "lines": [
+        "WORF: \"And if you had not been drunk and told a tavernfull of people what you were planning, Toral would not have followed us here in the first place.\"",
+        "WORF: \"You should have been more discreet.\""
+      ]
+    },
+    {
+      "description": "Worf displays moral rigidity that turns into lethal pragmatism: he prioritizes possessing the Sword over Kor’s life in the chasm incident, pressing Kor to drop (“let go!”) while explicitly refusing to risk the Sword. This is a stark ‘goal over people’ mindset a child should not learn.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Crossing a narrow ledge above a chasm, Kor slips and dangles while holding the Sword; Worf refuses to let go of the Sword and insists Kor drop to a “ledge.” Later Dax calls Worf out that he knew the ledge wouldn’t hold Kor.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty to Klingon future; belief the Sword must not be lost; frames Kor’s potential fall as Kor’s fault (old/clumsy).",
+      "lines": [
+        "WORF: \"No! We cannot risk losing the Sword. Let go!\"",
+        "KOR: \"Then you let go.\"",
+        "WORF: \"No! ... Let go!\"",
+        "DAX: \"He was right about one thing. You wanted him to fall. That ledge would have never supported him and you knew it.\"",
+        "WORF: \"I did not force him off that cliff. He is old and clumsy. If he'd have fallen, it would have been his own fault.\""
+      ]
+    },
+    {
+      "description": "Worf exhibits emotional coldness and contempt in-group conflict: “Sleep or do not sleep. It makes no difference to me,” reinforcing an emotionally unavailable, intimidation-adjacent presence rather than cooperation.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "In a cave rest stop, tensions are high; Kor taunts Worf about watch duty and fear of theft; Worf responds with flat, dismissive affect.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Stoicism/warrior posture; distrust; focus on mission.",
+      "lines": [
+        "KOR: \"How generous of you. And we'll just curl up like trusting children under your vigilant gaze.\"",
+        "WORF: \"Sleep or do not sleep. It makes no difference to me.\""
+      ]
+    },
+    {
+      "description": "Worf verbally shuts Dax down (“You stay out of this!”) and immediately moves to settle conflict through violence, modeling toxic warrior escalation and poor emotional regulation.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Kor and Worf refuse to sleep and continue provoking each other; when Dax tries to intervene, Worf dismisses her and the Klingons prepare to fight.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon code—conflict “settled in our own way”; personal honor.",
+      "lines": [
+        "DAX: \"I'm not going to stand here and watch\"",
+        "WORF: \"You stay out of this!\"",
+        "KOR: \"This is between us. We'll settle it in our own way.\""
+      ]
+    },
+    {
+      "description": "Worf’s obsession with destiny and leadership (“He wants me to have it… lead his people!”) mirrors Kor’s intoxicated grandiosity, showing impaired judgment and susceptibility to mythic validation—dangerous role-model behavior for a child raised around his ideology.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "While wounded and trapped, Worf reinterprets his lifelong outsider status and a past vision into a mandate to claim the Sword and lead the Klingons.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Religious/mystical destiny (Kahless’ will); sense of identity resolution as an outsider.",
+      "lines": [
+        "WORF: \"I had no doubt. I felt as if my life was finally coming into focus.\"",
+        "WORF: \"Kahless appeared to me in a vision and told me I would do something no other Klingon had ever done.\"",
+        "WORF: \"When I held the Sword in my hands, I felt the spirit of Kahless himself had guided me to it.\"",
+        "WORF: \"Don't you see? He wants me to have it. He wants me to lead his people!\"",
+        "DAX: \"You sound like Kor.\""
+      ]
+    },
+    {
+      "description": "Worf participates in a violent melee driven by possession of a symbol, culminating in a personal brawl with Kor over ownership (“It’s mine!”), illustrating how Klingon ‘honor objects’ fuel brutality and infighting—an especially corrosive example for any child (including Alexander).",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After Klingons ambush them in the caves, Kor attacks with the Sword; Worf joins; once enemies are down, Kor and Worf turn on each other and grapple until Dax phasers them to stop it.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Combat necessity initially, then honor/entitlement to the Sword and destiny claims.",
+      "lines": [
+        "KOR: \"MaH HIv DaH!\"",
+        "WORF: \"No, no. He has the Sword. HIv DaH!\"",
+        "KOR: \"It's mine!\"",
+        "DAX: \"Kor! Commander! Worf! Stop!\""
+      ]
+    }
+  ]
+}

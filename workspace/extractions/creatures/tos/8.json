@@ -1,0 +1,49 @@
+{
+  "episode_num": "8",
+  "episode_title": "Charlie X",
+  "creatures": [
+    {
+      "name": "Tyger",
+      "creature_type": "animal",
+      "context": "Spock references the Tyger while interpreting Charlie's unusual behavior, quoting a line from a poem and invoking a fierce image.",
+      "description": "A tiger; used as a literary image to symbolize power and danger.",
+      "lines": [
+        "SPOCK: Yes, sir. There's a Tyger, tyger, burning bright in the forest of the night."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Iguana",
+      "creature_type": "animal",
+      "context": "During a confrontation, Charlie demonstrates his psionic power by turning Yeoman Tina into an iguana.",
+      "description": "A reptile; Tina is transformed into an iguana by Charlie's abilities.",
+      "lines": [
+        "TINA: Charlie, what's wrong? (he turns her into an iguana)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Turkey",
+      "creature_type": "animal",
+      "context": "Galley Chef mentions real Thanksgiving turkeys as meat being prepared.",
+      "description": "A real Earth fowl used in Thanksgiving meals.",
+      "lines": [
+        "CHEF [OC]: Sir, I put meat loaf in the ovens. There's turkeys in there now. Real turkeys."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Thasian",
+      "creature_type": "other",
+      "context": "The Thasian life form appears, communicates, and ultimately reveals plans regarding Charlie and their own departure.",
+      "description": "Alien life form from Thasus; can take form and communicate with and influence humans.",
+      "lines": [
+        "THASIAN: I have taken my form from centuries ago, so that I may communicate with you. We did not realise until too late that the boy had gone, and we are saddened that his escape cost the lives of the first ship. We could not help them, but we have returned your people and your ship to you. Everything is as it was.",
+        "THASIAN: That would be impossible.",
+        "THASIAN: We gave him the power so he could live. He will use it, always, and he would destroy you and your kind, or you would be forced to destroy him to save yourselves.",
+        "THASIAN: We offer him life, and we will take care of him. Come, Charles."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "episode_num": "623",
+  "episode_title": "Muse",
+  "creatures": [
+    {
+      "name": "insect colonies",
+      "creature_type": "animal",
+      "context": "Kelis compares the Borg to insect colonies, using a simile to describe their hive-like organization.",
+      "description": "A general reference to insects forming colonies; used to illustrate Borg ships and their hive-like organization.",
+      "lines": [
+        "KELIS: Like insect colonies."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "viper",
+      "creature_type": "animal",
+      "context": "Layna uses the phrase \"the viper in her nest\" to describe a dangerous person during the confrontation in the Open Air Theatre scene.",
+      "description": "A venomous snake; used metaphorically to describe danger within the nest or among Layna's collaborators.",
+      "lines": [
+        "LAYNA: Her eyes and her ears. And the viper in her nest."
+      ],
+      "is_simile": true
+    }
+  ]
+}

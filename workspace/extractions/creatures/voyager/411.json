@@ -1,0 +1,26 @@
+{
+  "episode_num": "411",
+  "episode_title": "Message in a Bottle",
+  "creatures": [
+    {
+      "name": "Torothka virus",
+      "creature_type": "microorganism",
+      "context": "The EMH notes that one crew member has been exposed to a nasty strain of the Torothka virus while investigating blood work in Prometheus Sickbay.",
+      "description": "A virus identified as the Torothka virus; described as a nasty strain and implied to be a biological threat.",
+      "lines": [
+        "EMH: I found something disturbing in his blood work. It seems that he's been exposed to a nasty strain of the Torothka virus. And if he was, you may all have been. I've come to run some scans."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "chicken",
+      "creature_type": "animal",
+      "context": "Paris quips about ordering the chicken salad in Sickbay.",
+      "description": "Domestic fowl; mentioned as the ingredient in a dish (chicken salad).",
+      "lines": [
+        "PARIS: Next time, order the chicken salad."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "412",
+  "episode_title": "Waking Moments",
+  "creatures": [
+    {
+      "name": "deer",
+      "creature_type": "animal",
+      "context": "Chakotay's lucid dream sequence in which he imagines being in a forest with his father and hunting deer.",
+      "description": "A deer appears in Chakotay's dream; it crosses in front of him and is later shown in the mess hall, and it ultimately morphs into the alien in the dream.",
+      "lines": [
+        "CHAKOTAY: I was in the forest with my father. We were hunting deer, which was odd because that was something I always refused to do. We cornered the animal."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "episode_num": "116",
+  "episode_title": "Projections",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Doctor, I am ordering you to take care of these wounded crewmembers."
+      ],
+      "context": "Captain Janeway orders the Emergency Medical Hologram to provide medical care for wounded crew members during the holodeck/engineering sequence.",
+      "target": "Emergency Medical Hologram (Doctor)",
+      "reason": "There are wounded crewmembers needing medical attention.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "JANEWAY: Enough! I don't know what this is all about, but clearly you're involved. Take them to the brig. I'll question them later.",
+        "JANEWAY: Jarvis, Parsons, put these men under arrest."
+      ],
+      "context": "Janeway asserts control over Barclay and Kim in the holodeck scene, ordering their detention for questioning.",
+      "target": "Barclay and Kim (holographic representations)",
+      "reason": "They are involved in the situation and must be detained for questioning.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "episode_num": "555",
+  "episode_title": "Chrysalis",
+  "moments": [
+    {
+      "description": "Bashir blows off O'Brien’s planned Thursday holosuite/drinks hangout (O’Brien has been waiting all night), leaving O’Brien sitting alone for hours and feeling deprioritized despite trying to be supportive.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After Bashir excitedly talks about Sarina’s sudden improvement, O’Brien reveals he’s been waiting all night for their long-planned meetup; Bashir forgot.",
+      "inflicted_by": "Bashir’s distraction/forgetfulness due to Sarina and his own emotional investment",
+      "obrien_reaction": "Plays it off with weary humor and resignation, claims it’s fine, then leaves to get up early—still quietly hurt but supportive.",
+      "lines": [
+        "O'BRIEN: \"How could I? I've been sitting here all night.\"",
+        "BASHIR: \"Is it Thursday?\"",
+        "O'BRIEN: \"Why else would I be sitting here all night?\"",
+        "BASHIR: \"Oh, I'm sorry. I forgot.\"",
+        "O'BRIEN: \"It's all right. Morn caught me up on how his seventeen brothers and sisters are doing.\"",
+        "BASHIR: \"I'm sorry about the mix-up, Miles.\"",
+        "O'BRIEN: \"It's all right. I'm happy for her. I'm happy for both of you.\""
+      ]
+    }
+  ]
+}

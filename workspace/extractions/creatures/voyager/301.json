@@ -1,0 +1,36 @@
+{
+  "episode_num": "301",
+  "episode_title": "The Chute",
+  "creatures": [
+    {
+      "name": "shrimp",
+      "creature_type": "animal",
+      "context": "Kim mentions shrimp as part of a dinner menu while trapped in the Akritirian prison.",
+      "description": "A real Earth crustacean; used here as a food item in a fantasy meal.",
+      "lines": [
+        "KIM: Or how about shrimp with fettran sauce, flambé noodles and fudge ripple pudding."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "fire ants",
+      "creature_type": "animal",
+      "context": "Zio uses fire ants as a mental image to describe the inner struggle against the clamp.",
+      "description": "Fire ants are described as sounding vicious and used as a metaphor for internal aggression.",
+      "lines": [
+        "ZIO: Fire ants sound vicious. Imagine them as your army moving in a vast wave to conquer your enemy. There's a massive struggle going on inside you, a battle to the death between you and the clamp. You have to use whatever force you can to defeat it."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "animal",
+      "creature_type": "animal",
+      "context": "Zio's manifesto describes the prisoners as being studied like animals.",
+      "description": "A general reference to animals used to illustrate how the clamp's captors treat inmates.",
+      "lines": [
+        "ZIO: It's all right here in my manifesto. My insights, my reasoning, my evidence. It's an experiment. They're studying us like animals. Pitting us against each other to find out what happens. You can see that, can't you?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

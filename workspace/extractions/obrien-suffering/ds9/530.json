@@ -1,0 +1,62 @@
+{
+  "episode_num": "530",
+  "episode_title": "Sacrifice of Angels",
+  "moments": [
+    {
+      "description": "O'Brien is on the Defiant during a massively outnumbered fleet engagement where Starfleet ships are destroyed around them and the Defiant is repeatedly battered, leaving them effectively alone and racing against the clock to stop the minefield detonation.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "On the Defiant bridge, the Federation fleet tries to punch through Dominion/Cardassian lines to reach DS9 before the minefield is detonated. Ships are lost and the Defiant is under constant fire.",
+      "inflicted_by": "Dominion/Cardassian fleet superiority and the battle conditions",
+      "obrien_reaction": "Keeps working calmly under pressure, provides tactical/status updates, uses grim humor/stoicism to cope.",
+      "lines": [
+        "O'BRIEN: It's a large Dominion fleet. Twelve hundred and fifty four ships.",
+        "BASHIR: They outnumber us two to one.",
+        "O'BRIEN: I have a feeling we're going to miss having them.",
+        "DAX: Sir, we've just lost the Sitak and the Majestic. We're on our own, Ben."
+      ]
+    },
+    {
+      "description": "Communications are jammed mid-battle, isolating the Defiant from coordination with allied squadrons at a critical moment, increasing the odds of catastrophic loss.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Sisko attempts to redirect fighter squadrons during the trap/opening in the Dominion lines, but the Defiant can't reach anyone.",
+      "inflicted_by": "Enemy electronic warfare (rotating EM pulse jamming)",
+      "obrien_reaction": "Immediately diagnoses the cause and attempts to clear it under combat conditions.",
+      "lines": [
+        "NOG: Sir, I can't get through to anybody. Communications are down.",
+        "O'BRIEN: They're jamming our signals by generating a rotating EM pulse.",
+        "SISKO: Can you clear it?",
+        "O'BRIEN: I'm trying."
+      ]
+    },
+    {
+      "description": "The Defiant loses key defensive/offensive capabilities under fire: aft shields fail, forward shields drop dangerously low, and the cloaking device is destroyed—leaving O'Brien and crew exposed in a losing fight.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "As the Defiant tries to break through enemy ships, it takes sustained bombardment and systems fail while they are still surrounded.",
+      "inflicted_by": "Sustained enemy fire damaging ship systems",
+      "obrien_reaction": "Reports systems status bluntly; continues supporting Sisko's decisions despite worsening odds.",
+      "lines": [
+        "BASHIR: We've lost aft shields. Forward shields are down to fifteen percent.",
+        "GARAK: Wouldn't this be a good time to cloak?",
+        "O'BRIEN: The cloaking system's fried."
+      ]
+    },
+    {
+      "description": "O'Brien faces an apparent suicide run: after the minefield detonates and Dominion reinforcements are expected, Sisko orders the Defiant into the wormhole anyway—meaning O'Brien is preparing weapons for a hopeless one-ship-versus-thousands engagement.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "On the Defiant bridge, they believe a massive Dominion fleet is about to emerge. Sisko chooses to charge into the wormhole rather than retreat.",
+      "inflicted_by": "Strategic desperation and imminent Dominion reinforcement threat",
+      "obrien_reaction": "Expresses incredulity and dark humor, then snaps back into professional mode—charging weapons and locking targets.",
+      "lines": [
+        "SISKO: Take us into the wormhole.",
+        "O'BRIEN: What the hell. We're only going to meet a couple of thousand Dominion ships.",
+        "SISKO: Full stop. Chief, divert all power to forward shields and weapons.",
+        "O'BRIEN: Phaser banks fully charged.",
+        "O'BRIEN: Torpedoes ready. Targets locked."
+      ]
+    }
+  ]
+}

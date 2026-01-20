@@ -1,0 +1,16 @@
+{
+  "episode_num": "120",
+  "episode_title": "Heart Of Glory",
+  "creatures": [
+    {
+      "name": "hunter",
+      "creature_type": "animal",
+      "context": "Korris uses a simile to compare Worf's instinctive drive for combat to that of a hunter, illustrating the Klingon warrior's bloodlust and upbringing.",
+      "description": "A metaphorical reference to a predator animal used to describe Worf's inheriting warrior instincts; not a named species.",
+      "lines": [
+        "KORRIS: So, when the night was still and quiet, and the sound of the blood rushing through your veins filled your ears, the only way to silence it was to slip out into the night and, like the hunter that spawned you, join in the struggle of life and death. You were unable"
+      ],
+      "is_simile": true
+    }
+  ]
+}

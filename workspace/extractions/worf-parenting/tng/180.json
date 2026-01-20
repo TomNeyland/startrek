@@ -1,0 +1,71 @@
+{
+  "episode_num": "180",
+  "episode_title": "Legacy",
+  "moments": [
+    {
+      "description": "Worf pushes back on Dr. Crusher joining the away team with a graphic warning about Turkana Four’s lawlessness (\"rape gangs\"), and continues to challenge her judgment even after she dismisses his concern. While arguably tactical, it models a grim, fear-forward, socially blunt way of handling danger and conflict rather than balanced leadership.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Pre-mission briefing in the transporter room; Worf argues the colony is violent and suggests Crusher should stay behind.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security-first caution; emphasis on the colony being \"completely lawless\" and anticipating violence.",
+      "lines": [
+        "WORF: Sir, we can anticipate a violent response to our presence. Perhaps the Doctor should wait here until we signal.",
+        "CRUSHER: I appreciate your concern. I think it's exaggerated.",
+        "WORF: The colony is completely lawless. Lieutenant Yar spoke of rape gangs and",
+        "CRUSHER: Mister Worf, I can handle myself."
+      ]
+    },
+    {
+      "description": "Worf treats the colony’s ongoing factional violence as something akin to a structured sparring match (\"A battle exercise\"), implicitly normalizing habitual skirmishing as purposeful rather than morally degraded. This is the kind of warrior-romantic framing that would be a damaging model for a child like Alexander.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Bridge discussion after the away team reports the Coalition/Alliance dynamic; Picard condemns it as thuggery.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Reframing constant violence as training rather than criminality.",
+      "lines": [
+        "RIKER: According to Hayne, the Coalition and the Alliance raid each other for supplies, much of it non-essential.",
+        "PICARD: Why?",
+        "WORF: A battle exercise."
+      ]
+    },
+    {
+      "description": "Worf exhibits rigid, combat-oriented strategic thinking (\"We will need a diversion\") and helps plan a plan involving explosions and baiting alarms—again reinforcing a mindset where escalation and tactical deception are default tools. Not a parenting moment, but consistent with the militarized, emotionally narrow approach that undermines his role-model quality.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Engineering planning session; they discuss how to create time for La Forge to rig the scanner by distracting Alliance forces.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Mission necessity; tactical requirements for extracting hostages.",
+      "lines": [
+        "WORF: We will need a diversion."
+      ]
+    },
+    {
+      "description": "During the rescue, Worf doubts Ishara’s navigation and presses her with suspicion and repeated challenge (\"Are you certain?\") in a tense moment. This shows Worf’s characteristic distrust/coldness under stress—useful in combat, but a poor relational model (and reminiscent of how he often interacts with Alexander: skeptical, demanding certainty, low emotional cushioning).",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Underground near Alliance headquarters; Ishara is trying to remember routes, and Worf repeatedly questions her confidence.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Combat caution; enemy territory requires certainty and discipline.",
+      "lines": [
+        "WORF: Caution is indicated.",
+        "ISHARA: We're near the heart of the Alliance. Security is minimal here. They aren't expecting anybody this far in.",
+        "WORF: Are you certain?",
+        "ISHARA: No, I'm not. I'm trying to remember."
+      ]
+    },
+    {
+      "description": "Worf expresses recruitment-style approval—bordering on idealization—of Ishara’s desire to join Starfleet (\"it is we who will be lucky\"), despite having known her briefly and despite ongoing concerns about manipulation. This models Worf’s tendency to valorize warrior/service identity and to rush to honor-coded affirmation rather than nuanced emotional assessment.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "Enterprise corridor shortly before the final mission insertion; Worf speaks with Ishara about her aspiration to join Starfleet.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Service/honor framing; Starfleet as a valued martial-adjacent calling.",
+      "lines": [
+        "WORF: I understand you wish to join Starfleet.",
+        "ISHARA: Some day. If I'm lucky.",
+        "WORF: On that day, it is we who will be lucky."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "603",
+  "episode_title": "Tinker, Tenor, Doctor, Spy",
+  "creatures": [
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "The line appears in the EMH's Earth-themed daydream, as he narrates Mantua and a man singing of an unfaithful beloved. The phrase 'And even the fish begin to weep' is part of the lyric.",
+      "description": "Generic Earth fish; no species or other details provided.",
+      "lines": [
+        "And even the fish begin to weep."
+      ],
+      "is_simile": false
+    }
+  ]
+}

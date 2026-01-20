@@ -1,0 +1,99 @@
+{
+  "episode_num": "445",
+  "episode_title": "Tribunal",
+  "moments": [
+    {
+      "description": "Arrested by Cardassians in Federation space during a runabout trip with Keiko, forcibly separated from her, and extradited to Cardassia to face unknown charges.",
+      "suffering_type": "false_accusation",
+      "severity": "severe",
+      "context": "A Cardassian patrol ship stops the O'Briens’ runabout, jams communications, boards, and arrests Miles without explaining the crime; Keiko is left behind screaming as he’s taken.",
+      "inflicted_by": "Gul Evek and Cardassian security / Cardassian state power",
+      "obrien_reaction": "Demands his rights and an explanation; refuses to go; is stunned and helpless as he’s taken.",
+      "lines": [
+        "GUL EVEK: I have orders to arrest you, Mister O'Brien.",
+        "O'BRIEN: What are the charges?",
+        "O'BRIEN: I demand to know what I'm being accused of.",
+        "GUL EVEK: ...You will be taken to Central prison on Cardassia Prime to await trial.",
+        "O'BRIEN: I'm not going anywhere with you.",
+        "KEIKO: Miles! Miles! No!"
+      ]
+    },
+    {
+      "description": "Dehumanizing prison “processing” involving forced stripping, violence, drugging/restraint, invasive biometric extraction (tooth and hair), and irradiation while he repeatedly asserts his identity and citizenship.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "On Cardassia, guards force compliance under a spotlight; his clothes are cut off, he’s slammed/held down, scanned, drugged, and samples are taken as part of intake.",
+      "inflicted_by": "Cardassian prison guards / Bureau of Identification procedures",
+      "obrien_reaction": "Tries to hold onto identity and dignity by repeating his name/rank; resists physically (strikes a guard) before being overpowered.",
+      "lines": [
+        "CARDASSIAN: Remove your clothes.",
+        "O'BRIEN: My name is Miles O'Brien. My rank, Chief of Operations, Starfleet. I'm a Federation citizen.",
+        "(He is thrown against a wall and a guard cuts his clothes off.)",
+        "(He is held down while a laser is shone into his eye...)",
+        "(A lock of hair and a tooth are taken from him during this, then he is irradiated.)"
+      ]
+    },
+    {
+      "description": "Held in a legal system where guilt is predetermined; denied charges and due process; assigned a “lawyer” whose job is to coach him into confessing for propaganda; informed execution is already scheduled.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "Makbar schedules the trial immediately; Kovat explains the court exists to validate the state, not determine truth; DS9 is told the verdict is already decided and execution set for next week.",
+      "inflicted_by": "Cardassian judiciary (Makbar, Kovat) / totalitarian legal system",
+      "obrien_reaction": "Outraged and contemptuous; refuses to play along; calls the process insane.",
+      "lines": [
+        "MAKBAR: ...Your husband's verdict has already been determined. He is guilty.",
+        "MAKBAR: His execution is scheduled for next week.",
+        "O'BRIEN: I've been told that I've already been charged, indicted, convicted and sentenced.",
+        "KOVAT: I'm here to help you concede the wisdom of the state... Confession is good for the soul.",
+        "O'BRIEN: This is insane.",
+        "O'BRIEN: Only that I am not guilty of any crime, and that I hold this whole procedure with nothing but contempt."
+      ]
+    },
+    {
+      "description": "Psychological anguish over Keiko being forced to watch his trial/execution for public spectacle; fear of humiliation and of his family’s suffering being used as propaganda.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "Odo explains Cardassians invite families to trials/executions so the public can watch them weep; Miles begs that Keiko not be there and later pleads with her not to give them that satisfaction.",
+      "inflicted_by": "Cardassian court spectacle / intimidation tactics",
+      "obrien_reaction": "Protective and distressed; tries to push Keiko away from the courtroom experience even though he needs her support.",
+      "lines": [
+        "ODO: ...The Cardassians always invite families to trials and executions so that the public can see them weep.",
+        "O'BRIEN: No, I don't want her there. I don't want her to see me like this.",
+        "O'BRIEN: Keiko, I don't want you to be there next week.",
+        "O'BRIEN: Don't give them the satisfaction."
+      ]
+    },
+    {
+      "description": "Framed as a Maquis arms smuggler and traitor: evidence planted, voice impersonated, and his Starfleet loyalty publicly questioned—an identity/character assassination with real execution stakes.",
+      "suffering_type": "false_accusation",
+      "severity": "extreme",
+      "context": "DS9 discovers warheads missing and logs implicate him; on Cardassia, warheads are presented as seized from his ship; he is portrayed as a Federation-backed terrorist collaborator.",
+      "inflicted_by": "Cardassian plot (via Boone and Cardassian intelligence) and Cardassian prosecutors",
+      "obrien_reaction": "Horrified and indignant; gives an emotional defense of his integrity and duty; insists on innocence even when it worsens his position.",
+      "lines": [
+        "ODO: ...twenty four photon warheads are missing from the station. We believe they may have been in your runabout's cargo bay intended for the Maquis.",
+        "O'BRIEN: No one in my entire life has ever had cause to ask, Miles O'Brien, are you a criminal?",
+        "O'BRIEN: I took an oath to defend the Federation... I don't steal from them. I don't lie to them.",
+        "GUL EVEK: ...these weapons we confiscated from O'Brien's ship."
+      ]
+    },
+    {
+      "description": "Public trial humiliation and coercion: compelled to testify under a rigged process, baited with questions meant to pathologize him (abuse, spousal stress), and forced into inflammatory admissions about killing Cardassians and hating “Cardies,” all to justify his execution.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "In court, Makbar and Kovat shape a narrative of criminality; O’Brien is legally compelled to answer, his wartime past is weaponized, and refusal to cooperate is punished rhetorically and procedurally.",
+      "inflicted_by": "Makbar and Kovat / Cardassian courtroom coercion",
+      "obrien_reaction": "Tries to refuse; is forced to answer; maintains defiance and rejects confession even at the end.",
+      "lines": [
+        "MAKBAR: Under Cardassian law, you are compelled to testify. Step forward.",
+        "KOVAT: Were you abused as a child?",
+        "KOVAT: Spousal abuse, perhaps? Was your wife causing you severe psychological stress?",
+        "MAKBAR: Including the war, how many Cardassians have you killed?",
+        "MAKBAR: ...have you not... stated... 'the bloody Cardies can't be trusted'?",
+        "O'BRIEN: I decline to answer.",
+        "O'BRIEN: It is.",
+        "O'BRIEN: I am not guilty. I have committed no crime, and I do not concede to this court or the Cardassian Empire."
+      ]
+    }
+  ]
+}

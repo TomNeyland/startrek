@@ -1,0 +1,60 @@
+{
+  "episode_num": "501",
+  "episode_title": "Night",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Tuvok, target the ship off our port bow. Fire a few warning shots."
+      ],
+      "context": "Voyager is under attack by three alien vessels after a power disruption; Janeway orders a warning volley to deter the attackers.",
+      "target": "Alien vessel off Voyager's port bow (one of the attacking ships)",
+      "reason": "To deter the attacking ships and test their response.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Return fire. Hit them with everything we've got."
+      ],
+      "context": "The aliens continue the assault; Voyager responds to defend itself.",
+      "target": "Attacking alien vessels",
+      "reason": "To defend Voyager and retaliate against the attackers.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Open a channel. This is Voyager. Stand down your weapons and fall back. (Whumph!) I'll take that as a no."
+      ],
+      "context": "Chakotay tries to negotiate; Voyager attempts to pause the aggression, then signals that she will escalate if opposed.",
+      "target": "Alien vessels under attack",
+      "reason": "To test willingness to stand down and threaten escalation if refused.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Target their cargo hold. Time to take out the garbage."
+      ],
+      "context": "In the midst of the battle, Voyager decides to disable the Malon freighter by targeting its cargo hold.",
+      "target": "Malon freighter's cargo hold",
+      "reason": "To disable the vessel and clear the path through the vortex.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Your orders are to proceed to the vortex. Use whatever means necessary to fight your way past the Malon freighter. I'll stay behind in a shuttlecraft and destroy the vortex. Tuvok, I'll need a class two shuttle armed with photon torpedoes. Tom, set a course for..."
+      ],
+      "context": "Mission planning to navigate the vortex and force a path through the Malon freighter; Janeway outlines aggressive action including destroying the vortex.",
+      "target": "Malon freighter and the vortex",
+      "reason": "To force a passage through the region and secure an exit.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: You realise you could all be hanged for mutiny. Looks like we need another option."
+      ],
+      "context": "On the bridge, the crew contemplates mutiny; Janeway asserts authority and warns of consequences.",
+      "target": "Bridge crew",
+      "reason": "To deter mutiny and uphold command integrity.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

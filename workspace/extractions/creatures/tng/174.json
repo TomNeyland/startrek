@@ -1,0 +1,36 @@
+{
+  "episode_num": "174",
+  "episode_title": "The Best of Both",
+  "creatures": [
+    {
+      "name": "avifaunal lifeforms",
+      "creature_type": "animal",
+      "context": "Data remarks on Shelby's claim regarding life on Jouret Four, noting there is no evidence of avifaunal lifeforms on Jouret Four.",
+      "description": "Bird lifeforms detectable on Jouret Four; none observed in the field.",
+      "lines": [
+        "DATA: Early bird? I believe Commander Shelby erred. There is no evidence of avifaunal or crawling vermicular lifeforms on Jouret Four."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "vermicular lifeforms",
+      "creature_type": "animal",
+      "context": "Data counters Shelby's claim by noting there is no evidence of crawling vermicular lifeforms (worms) on Jouret Four.",
+      "description": "Crawling worm-like lifeforms; worm-like organisms observed to be absent.",
+      "lines": [
+        "DATA: Early bird? I believe Commander Shelby erred. There is no evidence of avifaunal or crawling vermicular lifeforms on Jouret Four."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "mosquito",
+      "creature_type": "animal",
+      "context": "Crusher suggests evaluating the Borg encounter from the perspective of a mosquito to illustrate a different viewpoint.",
+      "description": "A mosquito; used as a metaphor to describe vantage point and approach to the Borg ship.",
+      "lines": [
+        "CRUSHER: What if we look at this from a mosquito's point of view."
+      ],
+      "is_simile": true
+    }
+  ]
+}

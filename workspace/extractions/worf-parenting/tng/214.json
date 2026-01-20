@@ -1,0 +1,49 @@
+{
+  "episode_num": "214",
+  "episode_title": "Conundrum",
+  "moments": [
+    {
+      "description": "With everyone suffering amnesia, Worf repeatedly pushes an aggressive, battle-first posture (assuming they may have been in combat, advocating combat-readiness over figuring out who they are, and urging adherence to radio silence and the attack plan). This models the same rigid warrior-first priorities he later applies to parenting: defaulting to violence/duty over reflection or moral context.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Early post-amnesia command confusion: the crew is trying to determine identity/mission and restore systems. Worf frames situations in terms of battle and readiness, and later supports proceeding with the apparently wartime mission based on incomplete/possibly corrupted data.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Combat readiness and duty are the 'highest priority'; belief their mission is clear and that war requires decisive action; avoiding detection (radio silence).",
+      "lines": [
+        "WORF: Perhaps we were engaged in battle.",
+        "WORF: As soon as the ship is operational, we must make it combat ready.",
+        "PICARD: ...access the ship's logs...",
+        "WORF: I disagree. We must first make ourselves ready for battle. That is the highest priority.",
+        "WORF: If we use subspace radio we will be detected.",
+        "WORF: He's right, Captain. Our choice is clear."
+      ]
+    },
+    {
+      "description": "Worf assumes authority and occupies the captain’s chair during the crisis, treating leadership as something earned by being 'decorated' and tactically focused rather than by consensus or careful moral judgment—an authoritarian posture that reads as a poor role model (especially for a child watching him equate worth with rank/warrior status).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Immediately after the amnesia event, the bridge crew debates who is in charge. Worf positions himself as a potential leader based on decorations/warrior competence, before later apologizing once the manifest confirms Picard as captain.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied belief that command should follow strength/credentials; later acknowledges it was unwarranted.",
+      "lines": [
+        "RIKER: Looks like you're the leader.",
+        "WORF: Perhaps we should not jump to conclusions. I am decorated as well.",
+        "WORF: Captain. I regret my recent behaviour. I assumed an attitude of authority that was unwarranted."
+      ]
+    },
+    {
+      "description": "Worf is approached by MacDuff (the infiltrator) and readily embraces the framing that they are 'born for battle' and that diplomacy is weakness—showing how easily Worf can be pulled toward militant, us-vs-them thinking and away from restraint. This is the kind of ideology that would be harmful for a child to absorb.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "MacDuff privately recruits Worf by appealing to warrior identity and distrust of Picard’s diplomacy, setting up a potential split-second mutiny/overthrow in the name of victory.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Shared warrior identity; belief that decisive action is required and hesitation could doom the mission and others.",
+      "lines": [
+        "MACDUFF: ...it seems clear that both you and I were born for battle. More so than the others.",
+        "WORF: I thought this as well.",
+        "MACDUFF: There are times for diplomacy. This is not one of them.",
+        "MACDUFF: ...The success of our mission may hang on a split-second decision. A hesitation would kill us all..."
+      ]
+    }
+  ]
+}

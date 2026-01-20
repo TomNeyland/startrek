@@ -1,0 +1,16 @@
+{
+  "episode_num": "223",
+  "episode_title": "I, Borg",
+  "creatures": [
+    {
+      "name": "rat",
+      "creature_type": "animal",
+      "context": "In the Science lab, Laforge discusses studying Hugh and uses the metaphor 'Like a rat in a cage' to describe his confinement during the invasive procedure.",
+      "description": "A metaphorical reference to a real Earth animal used to illustrate Hugh's confinement during the Borg-related experimentation.",
+      "lines": [
+        "Like a rat in a cage."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "427",
+  "episode_title": "Rules of Acquisition",
+  "creatures": [
+    {
+      "name": "blood fleas",
+      "creature_type": "parasite",
+      "context": "Mentioned during a Ferengi dinner, where the food is described and debated during negotiations. The line occurs while discussing the meal options with Zek and Quark.",
+      "description": "Parasitic insects served as a dish; described as surprisingly succulent in a casual, bragging tone during the negotiation.",
+      "lines": [
+        "ZEK: These flaked blood fleas are surprisingly succulent."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tube grubs",
+      "creature_type": "animal",
+      "context": "Part of the dinner negotiation scene aboard the ship/café, where fresh grub dishes are discussed as part of the food-centric banter.",
+      "description": "Larval insects (grubs) served as a food item; quoted as being crunched during the meal.",
+      "lines": [
+        "ZEK: Then bring me some fresh tube grubs. These are losing their crunch."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beetle",
+      "creature_type": "animal",
+      "context": "During a negotiation, Zek offers a product made from beetles as a sample of Ferengi hospitality or commerce.",
+      "description": "Beetles used to make Hupyrian beetle snuff, a consumable product mentioned in dialogue.",
+      "lines": [
+        "ZEK: Can I interest you in some Hupyrian beetle snuff?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

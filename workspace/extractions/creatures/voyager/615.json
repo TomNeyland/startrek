@@ -1,0 +1,36 @@
+{
+  "episode_num": "615",
+  "episode_title": "Memorial",
+  "creatures": [
+    {
+      "name": "Daffy Duck",
+      "creature_type": "animal",
+      "context": "Mentioned when Paris comments that he switched back to the old cartoon, Daffy Duck and the Dinosaur.",
+      "description": "Daffy Duck is a cartoon duck character from the Looney Tunes series.",
+      "lines": [
+        "PARIS: I switched back to the old cartoon, Daffy Duck and the Dinosaur."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "insects indigenous to the Delta Quadrant",
+      "creature_type": "animal",
+      "context": "Reference to a Doctors' lecture about insects during a scene in Paris’ quarters.",
+      "description": "Indigenous insects of the Delta Quadrant; no specific species named.",
+      "lines": [
+        "TORRES: You didn't miss much while you were away. The Doctor gave a lecture on insects indigenous to the Delta Quadrant."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "In Tarakis meadow, a bird call is heard that startles Chakotay during exploration.",
+      "description": "Unspecified bird; only its call is noted.",
+      "lines": [
+        "(They split up into two groups. A bird call makes Chakotay jump.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

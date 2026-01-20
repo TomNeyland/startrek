@@ -1,0 +1,26 @@
+{
+  "episode_num": "214",
+  "episode_title": "Conundrum",
+  "creatures": [
+    {
+      "name": "bartender",
+      "creature_type": "other",
+      "context": "During Ten Forward, Commander Troi notes two unusual things about the ship's social environment; one is that the bartender is an artificial lifeform.",
+      "description": "An artificial lifeform serving as the Ten Forward bartender; its existence is cited to illustrate unusual characteristics of the crew's surroundings.",
+      "lines": [
+        "Not specifically, but there are two things that seem unusual. The bartender is an artificial lifeform."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "one lifeform aboard",
+      "creature_type": "other",
+      "context": "When the Enterprise encounters an unidentified vessel, Worfs says there is a lifeform aboard with no discernable armament.",
+      "description": "The ship detects a single lifeform aboard the unidentified vessel; no further details are given about this lifeform.",
+      "lines": [
+        "WORF: No discernable armament. Reading one lifeform aboard."
+      ],
+      "is_simile": false
+    }
+  ]
+}

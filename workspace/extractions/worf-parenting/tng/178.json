@@ -1,0 +1,43 @@
+{
+  "episode_num": "178",
+  "episode_title": "Family",
+  "moments": [
+    {
+      "description": "Worf tries to keep his adoptive parents at emotional distance and treats their visit as an inconvenience, framing normal family contact as 'inappropriate' and something to be gotten over with quickly.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "Riker mentions the Rozhenkos are coming aboard; Worf reacts with discomfort and attempts to minimize contact/time with them, emphasizing duty over family connection.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Says it is inappropriate for a Klingon to receive family while on duty; implies humans (including his parents) won't understand Klingon concepts of honor/dishonor.",
+      "lines": [
+        "WORF: No, sir. It is inappropriate for a Klingon to receive family while on duty. As humans, my parents do not understand.",
+        "WORF: I am not looking forward to this. I wish they would come so it would begin and end sooner.",
+        "WORF: No, sir. That will not be necessary."
+      ]
+    },
+    {
+      "description": "Worf frames his discommendation as something he must carry alone, rejecting support and modeling emotional isolation as 'honorable'—a toxic template for any child (including Alexander) about how to handle shame and pain.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After Riker offers flexibility and later when his parents comfort him in his quarters, Worf insists humans can't understand and that he must bear dishonor alone.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/shame culture: he insists dishonor must be borne alone and implies outsiders (humans) cannot comprehend it.",
+      "lines": [
+        "WORF: I do not believe any human can truly understand my dishonour.",
+        "WORF: I must bear my dishonour alone."
+      ]
+    },
+    {
+      "description": "Worf attempts to police his parents' behavior on the ship, asking them to be 'more reserved'—prioritizing his image/professional composure over their warmth and excitement, and treating affection as an embarrassment/ liability.",
+      "fail_type": "embarrassment",
+      "severity": "mild",
+      "context": "In Ten Forward, after his parents enthusiastically praise him and mingle with the crew, Worf admonishes them to tone it down before leaving to duty.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly duty/propriety: he wants them to behave in a way that won't reflect on him while he's serving.",
+      "lines": [
+        "WORF: Mother, Father, I wish you would be a little more reserved while you are on board.",
+        "HELENA: I know. We go too far, sometimes."
+      ]
+    }
+  ]
+}

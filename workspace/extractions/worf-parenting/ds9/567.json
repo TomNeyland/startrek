@@ -1,0 +1,24 @@
+{
+  "episode_num": "567",
+  "episode_title": "Penumbra",
+  "moments": [
+    {
+      "description": "When Ezri tries to discuss Alexander, Worf is dismissive and defensive, shutting down any conversation about his son and refusing outside input about his parenting. He also implicitly undercuts Alexander’s merit by saying his promotion happened only because the ship was understaffed.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "On the runabout after Ezri rescues Worf, she asks about Alexander and mentions Alexander has become Weapons Officer of the Ya'Vang. Worf responds coldly, minimizes Alexander’s achievement, and declares the relationship is none of her concern.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Boundary/avoidance (\"not your concern\"), with a habitual tendency to frame Alexander’s standing in terms of harsh assessment rather than support.",
+      "lines": [
+        "EZRI: \"What about Alexander?\"",
+        "WORF: \"What about him?\"",
+        "EZRI: \"Is it all right if I ask about the son of Worf? I hear he's been made Weapons Officer of the Ya'Vang.\"",
+        "WORF: \"They were shorthanded.\"",
+        "EZRI: \"You make it sound like he didn't deserve it.\"",
+        "WORF: \"That was not my intention.\"",
+        "EZRI: \"Are you ever going to ease up on him?\"",
+        "WORF: \"My relationship with Alexander is not your concern.\""
+      ]
+    }
+  ]
+}

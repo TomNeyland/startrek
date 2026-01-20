@@ -1,0 +1,46 @@
+{
+  "episode_num": "485",
+  "episode_title": "Crossfire",
+  "creatures": [
+    {
+      "name": "Takaran wildebeest",
+      "creature_type": "animal",
+      "context": "Quark complains about Odo's shape-shifting, saying it sounded like a Takaran wildebeest tromping around, used as an example of the noise.",
+      "description": "A Takaran wildebeest; mentioned by Quark as a comparison for the sound of shapeshifting.",
+      "lines": [
+        "QUARK: Last night, it sounded like a Takaran wildebeest was tromping around up there."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Klingon targ",
+      "creature_type": "monster",
+      "context": "Quark lists possible animal forms Odo might assume, including a Klingon targ (and a Trellan crocodile).",
+      "description": "A Klingon targ; a fierce beast mentioned as a possible shapeshift form.",
+      "lines": [
+        "QUARK: What was it? A Klingon targ, a Trellan crocodile?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Trellan crocodile",
+      "creature_type": "animal",
+      "context": "Quark lists possible animal forms Odo might assume, including a Trellan crocodile.",
+      "description": "A Trellan crocodile; an animal mentioned as a possible shapeshift form.",
+      "lines": [
+        "QUARK: What was it? A Klingon targ, a Trellan crocodile?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Rafalian mouse",
+      "creature_type": "animal",
+      "context": "Quark states he took the form of a Rafalian mouse when Odo complained.",
+      "description": "A Rafalian mouse; Odo's shapeshifting form mentioned by Quark.",
+      "lines": [
+        "QUARK: Once you complained, I took the form of a Rafalian mouse."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "episode_num": "226",
+  "episode_title": "Time's Arrow, part 1",
+  "creatures": [
+    {
+      "name": "ophidian",
+      "creature_type": "animal",
+      "context": "The away team encounters a snake-like alien lifeform in the Devidia cavern and notes it is restricted by a forcefield during their temporal mission.",
+      "description": "A snake-like alien life form observed within a forcefield; later described as involved in a larger, non-Earth lifeform context (triolic waves, time-space distortion).",
+      "lines": [
+        "DATA [OC]: Another lifeform. An ophidian. It seems to be restricted by a forcefield.",
+        "DATA [OC]: I am reading a temporal distortion of massive proportions. The ophidian is cap (fritz) time-space continuum.",
+        "DATA [OC]: Two of the silver-grey entities are approaching it. They have released the forcefield."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "LB one zero four four five",
+      "creature_type": "microorganism",
+      "context": "Laforge identifies a microscopic lifeform found as a cellular fossil in Devidia Two; it is described in detail as LB10445.",
+      "description": "A microscopic ciliated lifeform not unlike other single-celled organisms; designated LB one zero four four five and known to exist only at Devidia Two.",
+      "lines": [
+        "LAFORGE: A microscopic ciliated lifeform. Not unlike a thousand other single-celled lifeforms you'd find on any planet surface, except this particular one is LB one zero four four five. And LB one zero four four five is only known to exist on one place. Devidia Two, in the Marrab sector."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Data awakens in 19th-century San Francisco and observes a horse-drawn carriage passing by in the street.",
+      "description": "Real Earth animal referenced during Data's temporal relocation to 1893 San Francisco.",
+      "lines": [
+        "Data wakes up on a cobbled street in front of the No 5 Fire House. A horse-drawn carriage goes by."
+      ],
+      "is_simile": false
+    }
+  ]
+}

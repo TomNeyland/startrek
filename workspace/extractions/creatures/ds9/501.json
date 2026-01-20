@@ -1,0 +1,36 @@
+{
+  "episode_num": "501",
+  "episode_title": "Looking for Par'Mach",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "monster",
+      "context": "Quark uses the targ as a simile to describe how a Klingon might react when faced with danger, implying the opponent would slink away if humiliated.",
+      "description": "A Klingon wild boar-like beast; referenced as a threat and used in a humorous simile about displaying cowardice.",
+      "lines": [
+        "QUARK: What if I just do what I did the last time a Klingon wanted to kill me? I throw my sword away, kneel down in front of him and dare him to execute me. Yeah. He'll be humiliated and slink away like a scalded targ."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "lingta",
+      "creature_type": "animal",
+      "context": "Worf explains Klingon courtship customs, noting that a man must bring a leg of a lingta to the first courtship dinner.",
+      "description": "A Klingon beast whose leg is presented as a courtship gift; the leg should be fresh, as if freshly killed.",
+      "lines": [
+        "WORF: Grilka is from the Mekro'vak region. It is customary among her people that the man to bring a leg of a lingta to the first courtship dinner. Make sure it's fresh, as if you had just killed it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "During Klingon mating discussions, QUARK uses a simile comparing lovers to two 'crazed voles'.",
+      "description": "An Earth rodent used in a humorous simile about Klingon mating rituals.",
+      "lines": [
+        "QUARK: So what does a Klingon woman expect from a man? Are there any secret Klingon phrases I should know, or do we just leap on each other like a pair of crazed voles?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

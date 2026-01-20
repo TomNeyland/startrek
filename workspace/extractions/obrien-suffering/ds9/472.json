@@ -1,0 +1,96 @@
+{
+  "episode_num": "472",
+  "episode_title": "The Adversary",
+  "moments": [
+    {
+      "description": "O'Brien is physically injured when an unknown sabotaging device throws up a forcefield and zaps him as he and Dax try to remove it, signaling the ship is being actively booby-trapped around him.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "In a Jefferies tube investigating strange, growing cable-like infiltrations in the transceiver assembly, they attempt removal and trigger a defensive field.",
+      "inflicted_by": "Dominion changeling sabotage device/forcefield",
+      "obrien_reaction": "Cries out in pain, immediately pivots into emergency problem-solving and urges Dax to check other critical systems, worried about wider sabotage.",
+      "lines": [
+        "DAX: It's spreading through the system like some kind of parasite.",
+        "O'BRIEN: It seems to be linked to key points within the transceiver assembly. We'd better get it out of there.",
+        "(Zap!)",
+        "O'BRIEN: Argh!",
+        "DAX: A forcefield.",
+        "O'BRIEN: Come on."
+      ]
+    },
+    {
+      "description": "O'Brien becomes a prime suspect for sabotage when the crew scans for tetryon particles and he (and Dax) test positive due to their investigation—putting his reputation and freedom at risk in a high-stakes paranoia situation.",
+      "suffering_type": "false_accusation",
+      "severity": "moderate",
+      "context": "Dax proposes scanning the senior staff for tetryon residue from a sabotaged warp plasma conduit; O'Brien acknowledges the implication if only he and Dax test positive.",
+      "inflicted_by": "Circumstantial evidence created by changeling sabotage; internal security response",
+      "obrien_reaction": "Matter-of-fact but grim acceptance that they’ll be suspected, then pushes forward with the scan anyway.",
+      "lines": [
+        "DAX: We found one of the devices planted in the warp plasma conduit. Which means whoever put it there would've been exposed to trace amounts of tetryon particles.",
+        "O'BRIEN: Yes, but not for much longer. They dissipate quickly.",
+        "DAX: O'Brien and I already scanned positive, since we opened up the warp core controls during our investigation.",
+        "EDDINGTON: You realise, of course, that if no one else tests positive",
+        "O'BRIEN: We'll be the prime suspects. Yes, we know that."
+      ]
+    },
+    {
+      "description": "O'Brien discovers Dax unconscious in Engineering after a changeling attack while he was briefly away, forcing him into crisis triage and adding guilt/pressure as the ship spirals out of control.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "O'Brien calls for security; Bashir diagnoses Dax with a severe concussion. With Dax incapacitated, O'Brien is left as the key engineer who must regain control of sabotaged systems under time pressure.",
+      "inflicted_by": "Dominion changeling (physical attack on Dax; broader sabotage)",
+      "obrien_reaction": "Urgently calls security and damage control; helps Bashir move Dax; continues trying to recover ship control despite the setback.",
+      "lines": [
+        "O'BRIEN [OC]: This is O'Brien. I need a security team in the engine room immediately.",
+        "O'BRIEN: It must've been the changeling. I went down the hall to get an interphasic compensator. I heard a noise and when I came back",
+        "BASHIR: She's got a severe concussion. Give me a hand. We've got to get her back to the medical bay immediately.",
+        "SISKO: Then Chief O'Brien is going to have to regain control of the ship without her.",
+        "KIRA: The changeling's very clever. Taking out Dax makes O'Brien's job a lot harder."
+      ]
+    },
+    {
+      "description": "O'Brien is forced into a no-win engineering race against the clock: the Defiant is on an automated attack run, evacuation is impossible, and Sisko prepares to destroy the ship if O'Brien can’t regain control in time—placing the lives of everyone aboard on his success or failure.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "The ship is hijacked by changeling sabotage; it heads into Tzenkethi space toward a settlement. Sisko arms auto-destruct with a ~10-minute countdown; O'Brien must drop the changeling forcefields and restore control before detonation or border catastrophe.",
+      "inflicted_by": "Dominion changeling sabotage; Sisko’s forced contingency (auto-destruct)",
+      "obrien_reaction": "Stays focused and pragmatic; acknowledges the deadline and keeps working under escalating alarms.",
+      "lines": [
+        "SISKO: If O'Brien can't regain control before we cross the border I'll have no choice but to destroy the Defiant.",
+        "SISKO: I could use some good news right now, Chief.",
+        "O'BRIEN [OC]: I think I may be able to shut down the changeling's forcefields and gain access to the sabotaged systems. The only problem is we may lose our",
+        "O'BRIEN [OC]: Forcefields too.",
+        "SISKO [OC]: Just tell me how long it will take.",
+        "O'BRIEN: Well, I guess it'll have to be less than seven minutes, won't it.",
+        "KIRA: The shuttlebay doors are sealed. The evacuation pods are locked down. We have no way out."
+      ]
+    },
+    {
+      "description": "O'Brien faces lethal engineering hazards (warp core field breach/radiation risk) as he deliberately triggers a device that could drop the warp core’s protective field, potentially cooking and irradiating everyone in Engineering, because it's the only way to break the changeling's control.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In Engineering during the armed auto-destruct countdown, O'Brien explains that setting off his fix may remove warp core containment/field protection, then proceeds anyway.",
+      "inflicted_by": "Ship systems compromised by changeling sabotage; warp core exposure risk",
+      "obrien_reaction": "Warns his team clinically, orders them to keep distance from the core, and proceeds with the plan under countdown pressure.",
+      "lines": [
+        "O'BRIEN: Look, when we set off this device there's a possibility we may lose the protective field around the warp core.",
+        "O'BRIEN: If that happens, this room is going to heat up real fast so give the warp core a wide berth or you'll get a dose of radiation poisoning even Bashir can't cure."
+      ]
+    },
+    {
+      "description": "O'Brien is physically assaulted and knocked unconscious by the Founder during the Engineering lockdown, at the worst possible moment (blast doors dropping, auto-destruct counting down), risking mission failure and everyone’s death.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "With forcefields dropping and Engineering sealing, the Founder reveals itself, attacks O'Brien’s team, and knocks O'Brien out as blast doors close. Odo has to physically protect him while fighting the Founder.",
+      "inflicted_by": "Dominion Founder (changeling infiltrator)",
+      "obrien_reaction": "Gets taken out mid-task; later, dazed but resumes duty and restores helm control once able.",
+      "lines": [
+        "COMPUTER: Warning. Warp core field breach. Engine room will be sealed in ten seconds. Evacuate immediately.",
+        "O'BRIEN: Shut down the main power grid.",
+        "(The Founder knocks out O'Brien as the blast doors come down.)",
+        "ODO: (to dazed O'Brien) You have to regain control of the ship.",
+        "O'BRIEN: Control to the helm. She's all yours Captain."
+      ]
+    }
+  ]
+}

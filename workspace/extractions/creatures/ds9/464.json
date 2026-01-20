@@ -1,0 +1,36 @@
+{
+  "episode_num": "464",
+  "episode_title": "Distant Voices",
+  "creatures": [
+    {
+      "name": "Altovar's reptilian associate",
+      "creature_type": "animal",
+      "context": "In Quark's bar, Altovar is accompanied by a large reptilian with red eyes and horns or teeth sticking out of his face.",
+      "description": "A large reptilian creature with red eyes and horns or teeth protruding from its face.",
+      "lines": [
+        "(accompanied by a large reptilian with red eyes and horns or teeth sticking out of his face.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "anaphasic parasite",
+      "creature_type": "parasite",
+      "context": "Mentioned by O'Brien as a possible cause of Bashir's telepathic damage and coma.",
+      "description": "A parasite named 'anaphasic parasite' referenced as a possible cause of telepathic damage.",
+      "lines": [
+        "O'BRIEN: A neural inversion field, an anaphasic parasite."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "Garak mentions a rampant virus as one of the possible explanations for the station's problems.",
+      "description": "A virus mentioned as a potential cause of the telepathic damage and mysterious events.",
+      "lines": [
+        "GARAK: Maybe. Or maybe they've fallen victim to some kind of rampant virus, or space anomaly, or Dominion plot."
+      ],
+      "is_simile": false
+    }
+  ]
+}

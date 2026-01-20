@@ -1,0 +1,26 @@
+{
+  "episode_num": "186",
+  "episode_title": "The Wounded",
+  "creatures": [
+    {
+      "name": "puppy",
+      "creature_type": "animal",
+      "context": "In a dialogue about a fellow who hung around O'Brien, Maxwell asks, 'What was the name of the fellow who always hung around you like a puppy?' referring to the nickname Stompie for Kayden.",
+      "description": "A young dog; used in a simile to compare a human companion's closeness or behavior.",
+      "lines": [
+        "What was the name of the fellow who always hung around you like a puppy?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "mosquito",
+      "creature_type": "animal",
+      "context": "O'Brien recalls his youth and mentions swatting a mosquito during a Ten Forward anecdote.",
+      "description": "A common bloodsucking insect; referenced as a childhood worry.",
+      "lines": [
+        "When I was a kid, I'd worry about swatting a mosquito."
+      ],
+      "is_simile": false
+    }
+  ]
+}

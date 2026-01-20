@@ -1,0 +1,67 @@
+{
+  "episode_num": "518",
+  "episode_title": "Ferengi Love Songs",
+  "creatures": [
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Voles are mentioned during a discussion of a vole nest on DS9. Dax notes that O'Brien trapped the last vole, and later O'Brien says there is no sign of a single vole, suggesting the infestation has been cleared but re-emerged.",
+      "description": "A small rodent; used to illustrate vermin on the station.",
+      "lines": [
+        "DAX: I thought Chief O'Brien trapped the last vole on the station months ago.",
+        "O'BRIEN: No sign of a single vole. I think we got them all."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tribble",
+      "creature_type": "animal",
+      "context": "Quark uses tribbles as a simile to describe the rapid breeding of the voles.",
+      "description": "Tribbles; small furry alien creatures famous for rapid reproduction.",
+      "lines": [
+        "QUARK: Well, obviously he missed a couple. A married couple. They breed like tribbles."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "slug",
+      "creature_type": "animal",
+      "context": "Ishka suggests feeding Quark slug steaks for dinner.",
+      "description": "Slug; gastropod; referenced as food.",
+      "lines": [
+        "ISHKA: What do you say to some nice slug steaks?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tube grub",
+      "creature_type": "animal",
+      "context": "Ishka mentions tube grubs as part of Quark's comfort food.",
+      "description": "Tube grub; larvae used as food.",
+      "lines": [
+        "ISHKA: What you need is some of your mother's cooking. Some nice, juicy tube grubs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gree worm",
+      "creature_type": "animal",
+      "context": "Ishka mentions jellying gree worms in a discussion about Quark's conscience.",
+      "description": "Gree worm; worm-like creature used as food (jellying).",
+      "lines": [
+        "ISHKA: You spent all morning jellying gree worms, which tells me that your conscience is bothering you."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hupyrian beetles",
+      "creature_type": "animal",
+      "context": "Zek discusses allocating funds for research on a new breed of Hupyrian beetles, implying beetles are exploited for Ferengi beetle snuff industry.",
+      "description": "Beetle species; used in Ferengi snuff industry.",
+      "lines": [
+        "ZEK: Arcybite ore futures are continuing to increase, and the Bolians have finally agreed to allow the Ferengi Gaming Commission to take over their gambling emporiums, and er, er, oh, I have decided to allocate extra funds for research on a new breed of Hupyrian beetles. Those little fellows are going to revolutionise the entire beetle snuff industry."
+      ],
+      "is_simile": false
+    }
+  ]
+}

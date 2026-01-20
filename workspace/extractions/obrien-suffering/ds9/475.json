@@ -1,0 +1,106 @@
+{
+  "episode_num": "475",
+  "episode_title": "Hippocratic Oath",
+  "moments": [
+    {
+      "description": "Runabout is attacked by a plasma field; O'Brien loses main power, can't break free, and crash-lands through treetops, narrowly getting them down alive.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "En route back to DS9, O'Brien investigates a magneton pulse that suggests a distressed ship. The Rubicon is suddenly hit, power drains, comms jam, and they are forced into an emergency landing.",
+      "inflicted_by": "Plasma field/unknown hostile energy phenomenon in the Bopak system",
+      "obrien_reaction": "Immediately goes into crisis-engineering mode: tries to regain control/power, orders a distress call, and focuses on getting them down safely.",
+      "lines": [
+        "O'BRIEN: \"We've been hit by a plasma field. We're losing main power.\"",
+        "O'BRIEN: \"The field's draining our power. I can't break free.\"",
+        "BASHIR: \"We're losing altitude.\"",
+        "O'BRIEN: \"Send out a distress call. I'll try and get us down in one piece.\"",
+        "BASHIR: \"And the comm. system's jammed.\"",
+        "O'BRIEN: \"I'm reading a clearing up ahead. I think we can make it. Hold on.\""
+      ]
+    },
+    {
+      "description": "Captured by Jem'Hadar; singled out as a 'priority target' and explicitly told he will be killed first.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "Immediately after the crash, six Jem'Hadar appear, take them prisoner, assess their ranks, and decide who to execute first based on usefulness/threat.",
+      "inflicted_by": "Goran'Agar and his Jem'Hadar unit",
+      "obrien_reaction": "Stays outwardly controlled and matter-of-fact, confirming his rank while absorbing the threat.",
+      "lines": [
+        "GORAN'AGAR: \"You are prisoners of the Jem'Hadar.\"",
+        "GORAN'AGAR: \"Human. Gold uniform indicates specialty in Security or Engineering. Rank, chief petty officer.\"",
+        "O'BRIEN: \"That's right.\"",
+        "GORAN'AGAR: \"That makes you a priority target. We will kill you first.\""
+      ]
+    },
+    {
+      "description": "Escape attempt is discovered; O'Brien is violently assaulted—grabbed by the throat and thrown onto a table—while Bashir is held at gunpoint.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "O'Brien rigs a close-range plasma charge to drop a guard and steal a weapon. Arak'Taral tests it, a Jem'Hadar goes down, and Arak'Taral attacks O'Brien; Goran'Agar threatens Bashir to freeze him in place.",
+      "inflicted_by": "Arak'Taral (Jem'Hadar) during escape-plan discovery",
+      "obrien_reaction": "Endures the assault; after de-escalation, he’s examined and then dragged back to confinement.",
+      "lines": [
+        "(Arak'Taral flips the switch. A burst of energy hits Meso'Clan.)",
+        "(Arak'Taral grabs O'Brien by the throat and throws him onto a table.)",
+        "(Goran'Agar puts his weapon to Bashir's head.)",
+        "GORAN'AGAR: \"Stay where you are.\"",
+        "BASHIR: \"You have a bruised trachea but there's no permanent damage.\"",
+        "GORAN'AGAR: \"Return him to the holding cell.\""
+      ]
+    },
+    {
+      "description": "Internal conflict and breakdown of trust with Bashir: O'Brien is ordered to assist the Jem'Hadar against his judgment; he feels forced to comply and later admits he chose disobedience to save Bashir, resulting in a bitter rupture of their friendship.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Bashir decides to help Goran'Agar cure Jem'Hadar addiction; O'Brien argues this could unleash danger on the galaxy. Bashir pulls rank ('I am the senior officer') and orders him. At the end, Bashir explicitly condemns O'Brien’s choice, and their normal camaraderie (weekly darts) is broken.",
+      "inflicted_by": "Bashir's command decision; the coercive hostage situation surrounding them",
+      "obrien_reaction": "Angry, blunt refusal turns into reluctant compliance; later he’s remorseful but firm that he acted to save Bashir’s life, leaving them both emotionally cold and distant.",
+      "lines": [
+        "O'BRIEN: \"If that's true, Julian, don't help them. Anything that weakens them increases our chances of getting out of here.\"",
+        "O'BRIEN: \"Stop being so naive, Julian... They're killers.\"",
+        "O'BRIEN: \"So we do not help them and that's the end of it!\"",
+        "BASHIR: \"I am the senior officer here and I have decided what we're going to do.\"",
+        "BASHIR: \"I'm ordering you to do it. Now is that clear?\"",
+        "O'BRIEN: \"Yes, sir.\"",
+        "BASHIR: \"You had a choice and you chose to disobey orders, override my judgment, and condemn those men to death.\"",
+        "O'BRIEN: \"Yes, I did, because I thought it was the only way to save your life.\"",
+        "BASHIR: \"Tonight's supposed to be our weekly dart game.\"",
+        "O'BRIEN: \"Don't worry. I don't feel much like playing either.\""
+      ]
+    },
+    {
+      "description": "O'Brien escapes alone via the runabout transporter, triggering a manhunt by Jem'Hadar who may no longer obey orders to keep him alive—effectively making his capture/execution likely if found.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "While removing a component from the Rubicon under guard, O'Brien uses a transporter power indicator and an improvised sabotage move to beam out, then flees into the jungle as search teams deploy. Goran'Agar admits he can’t control his men anymore.",
+      "inflicted_by": "Jem'Hadar pursuit and collapsing command discipline within their unit",
+      "obrien_reaction": "Executes a daring escape and immediately goes into survival mode: runs, uses a tricorder trick/booby-trap to disrupt tracking, hides from searchers.",
+      "lines": [
+        "ARAK'TARAL: \"Your escape plan was flawed.\"",
+        "(O'Brien jams a power cable into the cylinder's former connection. Bang!)",
+        "(Arak'Taral turns round and O'Brien beams out.)",
+        "ARAK'TARAL: \"He's escaped.\"",
+        "GORAN'AGAR: \"Find O'Brien and return him to the holding area alive.\"",
+        "ARAK'TARAL: \"Alive?\"",
+        "GORAN'AGAR: \"There is nothing we can do for him. My men will no longer obey me.\"",
+        "(O'Brien does something clever with his tricorder... then covers it with leaves and hides from the search party.)"
+      ]
+    },
+    {
+      "description": "O'Brien is physically knocked down by Goran'Agar during the confrontation at the lab after O'Brien destroys the research equipment, reinforcing his helplessness as a captive even while trying to force an escape.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "O'Brien returns to extract Bashir, finds Bashir refusing to leave, and smashes the lab gear to remove the temptation to stay. Goran'Agar appears and floors him, then marches both men to the runabout.",
+      "inflicted_by": "Goran'Agar (Jem'Hadar)",
+      "obrien_reaction": "Defiant and blunt—owns his actions—then complies under force.",
+      "lines": [
+        "O'BRIEN: \"All right. I will. But you're coming with me.\"",
+        "(O'Brien destroys the equipment.)",
+        "(Goran'Agar shimmers in and knocks O'Brien down.)",
+        "GORAN'AGAR: \"You did this?\"",
+        "O'BRIEN: \"Yes, I did.\"",
+        "GORAN'AGAR: \"Move. Both of you.\""
+      ]
+    }
+  ]
+}

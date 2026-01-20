@@ -1,0 +1,26 @@
+{
+  "episode_num": "572",
+  "episode_title": "Tacking Into The Wind",
+  "creatures": [
+    {
+      "name": "crab",
+      "creature_type": "animal",
+      "context": "Mentioned as the food Keiko prepared for O'Brien; referenced in the infirmary scene when O'Brien offers crab rolls.",
+      "description": "Crab is a crustacean; used here as a food item (crab rolls).",
+      "lines": [
+        "O'BRIEN: Keiko whipped you up some crab rolls. She, we thought you might be hungry."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "shape-shifter virus",
+      "creature_type": "microorganism",
+      "context": "Discussed by Bashir and O'Brien as the cause of Odo's changing forms and the challenge of finding a cure.",
+      "description": "A virus capable of changing its form, responsible for Odo's shapeshifting disease; engineered by an unknown party.",
+      "lines": [
+        "BASHIR: Back on square one. Whoever engineered this shape-shifter virus certainly did a good job of covering their tracks."
+      ],
+      "is_simile": false
+    }
+  ]
+}

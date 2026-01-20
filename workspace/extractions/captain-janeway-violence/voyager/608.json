@@ -1,0 +1,24 @@
+{
+  "episode_num": "608",
+  "episode_title": "The Voyager Conspiracy",
+  "moments": [
+    {
+      "lines": [
+        "Turn this ship around. That's an order."
+      ],
+      "context": "Janeway has just boarded the Delta Flyer to confront Seven, who is at the controls behind a forcefield. Seven taunts her, and Janeway asserts command over the ship.",
+      "target": "Seven of Nine (Delta Flyer)",
+      "reason": "To regain control of the Delta Flyer and stop Seven from pursuing her plan.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Target her propulsion and weapons. Fire."
+      ],
+      "context": "On the Bridge, Voyager pursues Seven as she attempts to escape. Janeway orders the ship to fire at Seven's vessel to stop her.",
+      "target": "Seven of Nine (Delta Flyer)",
+      "reason": "To stop Seven from escaping and to retake control of the vessel.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

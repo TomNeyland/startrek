@@ -1,0 +1,15 @@
+{
+  "episode_num": "410",
+  "episode_title": "Mortal Coil",
+  "moments": [
+    {
+      "lines": [
+        "Neelix, I order you to disengage transport."
+      ],
+      "context": "In the transporter room, Neelix attempts an unauthorized site-to-site transport to beam into the nebula. Captain Janeway intervenes and issues a direct order to stop him from proceeding.",
+      "target": "Neelix",
+      "reason": "To prevent Neelix from proceeding with a dangerous transport into the nebula and potentially harming himself.",
+      "violence_type": "other"
+    }
+  ]
+}

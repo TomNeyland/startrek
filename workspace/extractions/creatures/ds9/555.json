@@ -1,0 +1,36 @@
+{
+  "episode_num": "555",
+  "episode_title": "Chrysalis",
+  "creatures": [
+    {
+      "name": "Cheeky virus",
+      "creature_type": "microorganism",
+      "context": "In Bashir's bedroom, he mutters about a 'Cheeky virus' that has mutated on him, referring to the experimental virus used to treat Sarina.",
+      "description": "An experimental virus Bashir mentions as mutated during treatment development for Sarina.",
+      "lines": [
+        "BASHIR: Cheeky virus. You've gone and mutated on me. Well, you can run, but you can't hide."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "angel",
+      "creature_type": "mythological",
+      "context": "Cargo Bay scene where Jack boasts about the device's precision using a metaphor involving an angel.",
+      "description": "Mythological being used in a simile to describe the precision of the imaging diodes.",
+      "lines": [
+        "JACK: We recalibrated the imaging diodes. It is so accurate that you could clip the wings of an angel dancing on the head of a pin. If you wanted to."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Atlas",
+      "creature_type": "mythological",
+      "context": "Promenade - upper level where Sarina says she could replace Atlas and hold up the world, referencing Miles.",
+      "description": "Mythological figure (Titan) who holds up the world; used metaphorically to compare someone to Atlas.",
+      "lines": [
+        "SARINA: I liked your friends. All of them. If I had to find someone to replace Atlas and hold up the world, it'd be Miles. He'd do it with a smile, too. And Kira, she never doubts herself, which is what Odo finds so fascinating because he doubts everything but her."
+      ],
+      "is_simile": true
+    }
+  ]
+}

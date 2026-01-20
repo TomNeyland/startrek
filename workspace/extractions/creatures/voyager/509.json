@@ -1,0 +1,39 @@
+{
+  "episode_num": "509",
+  "episode_title": "Infinite Regress",
+  "creatures": [
+    {
+      "name": "Kelaran wildebeest",
+      "creature_type": "animal",
+      "context": "Mentioned in the Mess hall during the Midnight Snacker incident; Neelix had prepared a leg of Kelaran wildebeest for Ensign Ryson's birthday.",
+      "description": "A leg of meat from a Kelaran wildebeest, a large herbivorous mammal.",
+      "lines": [
+        "NEELIX: A leg of Kelaran wildebeest I'd prepared for Ensign Ryson's birthday."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Vinculum virus",
+      "creature_type": "microorganism",
+      "context": "Detected inside the Vinculum by Seven as an organism within the Borg device; later described as a synthetic pathogen.",
+      "description": "A viral agent inside the Vinculum, later described as a synthetic pathogen that mutates and attacks the Vinculum's programs.",
+      "lines": [
+        "SEVEN: Curious. I'm detecting an organism within the Vinculum. It appears to be a viral agent.",
+        "EMH: Let's see it. It's a synthetic pathogen. The virus was originally a biological agent but it's mutated. It's attacking the Vinculum's programmes as it would living cells.",
+        "JANEWAY: So you created a virus to infect their technology.",
+        "VEN: Thirteen of my people were injected with the virus. They allowed themselves to be assimilated so that the virus would spread to this Vinculum. Once another Borg ship had retrieved it they would be infected as well. Then another Cube, and another. We had the opportunity to infect dozens, even hundreds of Borg vessels until you interfered."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ankaran flu",
+      "creature_type": "microorganism",
+      "context": "Seven mentions contracting a nasty strain of the Ankaran flu in Sickbay; EMH discusses treatment.",
+      "description": "A disease (flu) caused by a microorganism; described as a nasty strain.",
+      "lines": [
+        "EMH: I'm afraid you've contracted a nasty strain of the Ankaran flu."
+      ],
+      "is_simile": false
+    }
+  ]
+}

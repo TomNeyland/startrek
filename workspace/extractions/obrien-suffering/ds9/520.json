@@ -1,0 +1,53 @@
+{
+  "episode_num": "520",
+  "episode_title": "Children of Time",
+  "moments": [
+    {
+      "description": "Learns that in the ‘original’ timeline he’s stranded on Gaia for the rest of his life, never sees Keiko and his children again, and eventually gives up and remarries (Rita Tannenbaum), with an entire bloodline descending from him (including multiple ‘Molly’ descendants).",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "On the planet, the colonists explain they are descendants of the Defiant crew thrown 200 years into the past; Yedrin and Miranda reveal O’Brien’s future on Gaia and that he remarries there.",
+      "inflicted_by": "Temporal anomaly/energy barrier; the apparent ‘fixed’ timeline of the Defiant crash",
+      "obrien_reaction": "Visibly recoils at the idea; refuses to engage with talk of remarrying and insists he has a wife and kids back home.",
+      "lines": [
+        "YEDRIN: \"You were trapped here, Miles, two hundred years in the past. There was no going home. There was no chance of ever seeing your family again.\"",
+        "BASHIR: \"So, you and Rita Tannenbaum.\"",
+        "O'BRIEN: \"I don't want to hear about it, Julian. I have a wife and kids back home.\""
+      ]
+    },
+    {
+      "description": "Forced into a moral no-win scenario: go home to his real family or allow 8,000 colonists (including O’Brien descendants) to be erased; he angrily defends his right to return to Keiko and his kids, escalating into a personal fight with Worf.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Mess hall debate over whether to deliberately recreate the accident and maroon the crew so the Gaia settlement continues to exist.",
+      "inflicted_by": "Temporal paradox created by the colony’s existence; pressure from Kira/Worf and the stakes of erasing lives",
+      "obrien_reaction": "Explodes in frustration; prioritizes his family; rejects faith-based assurances; argues bitterly with Worf.",
+      "lines": [
+        "DAX: \"But if we go home, eight thousand people are going to cease to exist.\"",
+        "O'BRIEN: \"I don't know those people. But I have a wife and kids back home who need me.\"",
+        "KIRA: \"Your family will be fine, Miles. The Prophets will take care of them.\"",
+        "O'BRIEN: \"No offence, but I don't believe in your Prophets.\"",
+        "WORF: \"And you are afraid to face your destiny.\"",
+        "O'BRIEN: \"We can sit here arguing destiny until we're blue in the face, but the bottom line is, nobody has the right to tell me I can't go home to my family.\""
+      ]
+    },
+    {
+      "description": "Confronted face-to-face with ‘Molly’ descendants and the imminent erasure of their entire community; the personal contact breaks him and he reverses his stance, admitting they can’t let the colonists die.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "During planting day, a young ‘Molly’ (from the O’Brien line) speaks with him; the settlement prepares for what they believe is their last day before nonexistence.",
+      "inflicted_by": "The impending timeline collapse/nonexistence; emotional impact of meeting his descendants",
+      "obrien_reaction": "Softens, becomes openly conflicted, then goes to Sisko and says they can’t allow this outcome.",
+      "lines": [
+        "MOLLY: \"Aren't you going to help?\"",
+        "O'BRIEN: \"I'm busy.\"",
+        "O'BRIEN: \"Ah, great. You know, I have a little girl named Molly, too.\"",
+        "MOLLY: \"Really? Can I meet her?\"",
+        "O'BRIEN: \"We'll see.\"",
+        "O'BRIEN: \"We can't do it.\"",
+        "SISKO: \"What?\"",
+        "O'BRIEN: \"We can't let these people die.\""
+      ]
+    }
+  ]
+}

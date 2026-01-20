@@ -1,0 +1,33 @@
+{
+  "episode_num": "473",
+  "episode_title": "The Way of the Warrior",
+  "moments": [
+    {
+      "description": "O'Brien is in the middle of the station-wide Klingon assault; during the close-quarters boarding action he’s overwhelmed/downed in Ops and only survives because Worf intervenes.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "Klingons board DS9 after Gowron/Martok demand the Cardassian council members. Fighting erupts across Ops and the Promenade; personnel are issued weapons and defend key areas.",
+      "inflicted_by": "Klingon boarding party during the attack on Ops",
+      "obrien_reaction": "Keeps fighting/holding position; ends up down and vulnerable until rescued; immediately returns to duty once the immediate threat passes.",
+      "lines": [
+        "(More fighting. ... Worf saves O'Brien when he is down.)",
+        "SISKO: Mister O'Brien?",
+        "O'BRIEN: Yeah.",
+        "SISKO: Get those shields back online."
+      ]
+    },
+    {
+      "description": "Under extreme pressure during the battle, O'Brien struggles to keep DS9’s shields operational and openly indicates he doesn’t know how long they’ll hold, reflecting imminent risk of station loss and mass casualties.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After multiple explosions in Ops and damage to shield generators, Klingon ships continue to attack while more enemy vessels approach; the crew is trying to avoid being overrun before Starfleet reinforcements arrive.",
+      "inflicted_by": "Sustained Klingon fleet attack causing system failures and imminent collapse of defenses",
+      "obrien_reaction": "Repairs/re-routes power fast enough to get shields back up, but warns command about fragility; continues troubleshooting while the battle continues.",
+      "lines": [
+        "DAX: They've disabled two of our shield generators.",
+        "WORF: There is another wave of Klingon ships coming in.",
+        "O'BRIEN: I've got the shields back up, but I don't know how long they'll hold."
+      ]
+    }
+  ]
+}

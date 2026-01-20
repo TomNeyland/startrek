@@ -1,0 +1,60 @@
+{
+  "episode_num": "619",
+  "episode_title": "Good Shepherd",
+  "moments": [
+    {
+      "lines": [
+        "I'm firing a photon torpedo. There's enough antimatter in the detonation chamber to draw that proto-comet, if that's what it is."
+      ],
+      "context": "Delta Flyer confronts a dark-matter proto-comet; Janeway decides to fire a photon torpedo to draw it away using antimatter.",
+      "target": "dark-matter lifeform / proto-comet",
+      "reason": "To lure/draw the lifeform away from the Flyer and antimatter so the crew can continue their mission and protect the ship.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Hold your fire!"
+      ],
+      "context": "Harren has just used a phaser against the unknown alien inside Telfer; Janeway orders the crew to cease firing.",
+      "target": "alien lifeform inhabiting Telfer / Harren's actions",
+      "reason": "To prevent the killing of the alien and to preserve possible first contact or more information.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "I'm going to fire a phaser volley and hopefully set off a chain reaction of the radiogenic particles."
+      ],
+      "context": "Delta Flyer cockpit; Janeway decides to fire at the radiogenic ring to disrupt the pursuers.",
+      "target": "pursuers (unknown alien lifeforms)",
+      "reason": "To disable or drive off the attackers by triggering a chain reaction in radiogenic particles.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Charge phaser banks. Stand by to divert all power to thrusters."
+      ],
+      "context": "Delta Flyer preparing for engagement and escape from pursuers.",
+      "target": "pursuers",
+      "reason": "Prepare to use weapons and power to defend and escape.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Stand by to fire."
+      ],
+      "context": "Delta Flyer is in pursuit and about to engage; Janeway orders readiness to fire.",
+      "target": "pursuers",
+      "reason": "Defense and to prevent pursuit.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Fire."
+      ],
+      "context": "After Harren's escape pod and the ring fragments; Janeway orders a phaser volley to ignite the radiogenic ring.",
+      "target": "ring fragments / pursuing attackers",
+      "reason": "To ignite the radiogenic ring and create a shock wave to disable pursuers.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

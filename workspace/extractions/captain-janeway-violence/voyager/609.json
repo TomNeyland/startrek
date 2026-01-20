@@ -1,0 +1,24 @@
+{
+  "episode_num": "609",
+  "episode_title": "Pathfinder",
+  "moments": [
+    {
+      "lines": [
+        "Harry, get down to Engineering. Seal that breach."
+      ],
+      "context": "Warp core breach imminent; Janeway orders Kim to engineering to seal the breach to prevent a catastrophic reactor failure.",
+      "target": "Lieutenant Harry Kim",
+      "reason": "To seal the warp core breach and prevent a catastrophic failure.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "Captain to all hands. Abandon ship."
+      ],
+      "context": "Warp core breach imminent; Janeway orders the crew to evacuate Voyager to save lives.",
+      "target": "Crew of Voyager (all hands)",
+      "reason": "To evacuate the ship to prevent loss of life during imminent destruction.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

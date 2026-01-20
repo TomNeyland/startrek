@@ -1,0 +1,16 @@
+{
+  "episode_num": "449",
+  "episode_title": "The House of Quark",
+  "creatures": [
+    {
+      "name": "Slug",
+      "creature_type": "animal",
+      "context": "The term slug is used by Kozak to insult Quark during a confrontation at Quark's.",
+      "description": "A literal Earth animal term used as an insult; no description of the creature itself.",
+      "lines": [
+        "KOZAK: Where's my wine, you cowering little Ferengi slug?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

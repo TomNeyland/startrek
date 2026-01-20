@@ -1,0 +1,16 @@
+{
+  "episode_num": "410",
+  "episode_title": "Move Along Home",
+  "creatures": [
+    {
+      "name": "laboratory rodent",
+      "creature_type": "animal",
+      "context": "Dax uses a laboratory rodent as an analogy to describe the crew's situation during a discussion about being tested.",
+      "description": "A laboratory rodent used as an analogy for a behavioural test; it must work its way out of a maze.",
+      "lines": [
+        "DAX: Perhaps we're being given some sort of behavioural test, like a laboratory rodent who must work his way out of a maze."
+      ],
+      "is_simile": true
+    }
+  ]
+}

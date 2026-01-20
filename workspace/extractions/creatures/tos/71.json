@@ -1,0 +1,26 @@
+{
+  "episode_num": "71",
+  "episode_title": "Whom Gods Destroy",
+  "creatures": [
+    {
+      "name": "Poisonous serpent",
+      "creature_type": "animal",
+      "context": "Garth describes Marta as deadly as a poisonous serpent during the control-room confrontation, using it as a simile.",
+      "description": "A venomous snake; used as a metaphor for Marta's danger.",
+      "lines": [
+        "GARTH: Now, it is true that she is deadly as a poisonous serpent, but she is also a beautiful woman, and you have held her in your arms, Captain."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "ant",
+      "creature_type": "animal",
+      "context": "Garth uses ants as a simile to illustrate how the Federation would be subjugated, describing them as ants in an anthill.",
+      "description": "Insect used in a simile to compare humans to ants; indicates massed, diminutive power.",
+      "lines": [
+        "GARTH: Galaxies surround us, limitless vistas. And yet the Federation would have us grub away like some ants on some somewhat larger than usual anthill."
+      ],
+      "is_simile": true
+    }
+  ]
+}

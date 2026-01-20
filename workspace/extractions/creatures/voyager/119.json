@@ -1,0 +1,16 @@
+{
+  "episode_num": "119",
+  "episode_title": "The 37's",
+  "creatures": [
+    {
+      "name": "Horse",
+      "creature_type": "animal",
+      "context": "While inspecting the 1936 Ford recovered in the cargo bay, Janeway notes the presence of manure and alfalfa seedlings, implying the vehicle belonged to a farmer in a rural area and used a horse-drawn/agricultural lifestyle.",
+      "description": "Domestic horse; evidence of agriculture, indicated by horse manure on the vehicle.",
+      "lines": [
+        "I think you'll find that's manure. Horse manure, if I'm not mistaken."
+      ],
+      "is_simile": false
+    }
+  ]
+}

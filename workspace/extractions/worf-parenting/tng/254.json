@@ -1,0 +1,50 @@
+{
+  "episode_num": "254",
+  "episode_title": "Liaisons",
+  "moments": [
+    {
+      "description": "Worf shows intense violent impulse and lack of emotional regulation, explicitly fantasizing about killing Ambassador Byleth (“rip out his oesophagus”) rather than handling conflict professionally—behavior that would be a toxic model for a child observing how to manage anger and disrespect.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "In the observation lounge, Worf vents to Riker and Troi about Byleth’s antagonistic behavior and asks to be reassigned, escalating into explicit threats of lethal violence.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames his reaction as mission failure and incompatibility with diplomacy; implies reassignment is best “for the sake of the ship and the Federation,” but does not own the disproportionate rage response.",
+      "lines": [
+        "WORF: I am going to kill him! With my bare hands, I will take him by the throat and I will rip out his oesophagus",
+        "WORF: I have failed in my mission, Commander. I am clearly a bad diplomat. For the sake of the ship and the Federation, I request reassignment."
+      ]
+    },
+    {
+      "description": "Worf’s inability/unwillingness to set boundaries or use measured authority with a rude VIP leads to simmering resentment and escalation; he vacillates between submission (“happy to bring more food”) and violent threats, modeling either passivity or explosive aggression rather than assertive control.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "During the reception and subsequent interactions, Byleth repeatedly humiliates Worf and others; Worf responds by over-accommodating, then later exploding.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats deference as required by protocol/duty to an ambassador until he reaches a breaking point.",
+      "lines": [
+        "BYLETH: Bring me new food.",
+        "CRUSHER: It's the custom usually in a situation like this, for us to serve ourselves.",
+        "WORF: Doctor, it is all right. I am happy to bring more food.",
+        "WORF: You are an insulting, pompous fool, and if you were not an Ambassador, I would disembowel you right here!"
+      ]
+    },
+    {
+      "description": "Worf engages in a physical fight with Ambassador Byleth during a ‘friendly’ poker game, escalating to throwing and head-butting—again modeling violence as a conflict-resolution tool once provoked.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "In Riker’s quarters during a poker game intended to ease tensions, Byleth cheats and insults Worf; Worf reacts with threats and then physical assault, requiring Riker to order him to stop.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Justifies escalation as response to cheating, theft, and personal insult; also leans on Klingon honor/physical dominance norms when provoked.",
+      "lines": [
+        "WORF: I saw you take two chips from my pile.",
+        "BYLETH: You would dare to accuse me of stealing?",
+        "WORF: Yes.",
+        "WORF: I am losing because you've been cheating all along!",
+        "WORF: You are an insulting, pompous fool, and if you were not an Ambassador, I would disembowel you right here!",
+        "(Byleth prods Worf in the chest, so Worf grabs his arm and throws him across the room)",
+        "(Worf head-butts Byleth and Riker grabs him)",
+        "RIKER: Stop, Mister Worf! That is an order!"
+      ]
+    }
+  ]
+}

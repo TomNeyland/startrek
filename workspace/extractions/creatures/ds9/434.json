@@ -1,0 +1,26 @@
+{
+  "episode_num": "434",
+  "episode_title": "Whispers",
+  "creatures": [
+    {
+      "name": "protozoic species",
+      "creature_type": "microorganism",
+      "context": "Dr. Dax mentions discovering a new lifeform and tentatively classifying it as a protozoic species in a log fragment, indicating the discovery of a previously unreported lifeform.",
+      "description": "Protozoan lifeform; an early-stage single-celled organism.",
+      "lines": [
+        "DAX [OC]: discovered a new lifeform previously unreported. We have tentatively classified it as a protozoic species but still have to"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "unknown microorganisms",
+      "creature_type": "microorganism",
+      "context": "O'Brien's log/scans search for evidence of unknown microorganisms aboard DS9; the computer reports no unknown microorganisms detected.",
+      "description": "Unknown microorganisms; part of the on-board bioscan checks.",
+      "lines": [
+        "COMPUTER: Scan complete. No unknown microorganisms detected."
+      ],
+      "is_simile": false
+    }
+  ]
+}

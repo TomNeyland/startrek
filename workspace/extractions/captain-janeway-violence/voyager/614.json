@@ -1,0 +1,51 @@
+{
+  "episode_num": "614",
+  "episode_title": "Collective",
+  "moments": [
+    {
+      "lines": [
+        "Return fire. Aim for their weapons array."
+      ],
+      "context": "Voyager engages a Borg cube that attacks; Janeway orders the ship to fire on the cube's weapons array to cripple its offensive capability.",
+      "target": "Borg cube (weapons array)",
+      "reason": "To disable the Borg's weapons and improve Voyager's chances in the engagement.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Not today, and not by you. Agree, or I'll resume firing."
+      ],
+      "context": "During a confrontation with the Borg Leader aboard the cube, Janeway threatens to resume firing unless an agreement is reached.",
+      "target": "Borg Leader",
+      "reason": "To pressure the Borg to concede or risk renewed attack.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I want that pathogen as an option, Doctor, but I won't consider using it until I've seen these drones for myself. Think you can arrange that? Then you're with me."
+      ],
+      "context": "In Sickbay, Janeway discusses using a pathogen against the Borg and insists on firsthand evaluation of the drones before using it.",
+      "target": "Borg drones",
+      "reason": "To assess the drones and verify a potential weapon before committing to its use.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "If I have to. Let's just hope your brothers and sisters don't force my hand."
+      ],
+      "context": "Still in Sickbay, Janeway reiterates the possibility of deploying the pathogen if necessary to neutralize the Borg threat.",
+      "target": "Borg (drones/collective)",
+      "reason": "To indicate readiness to use the pathogen to protect Voyager and its crew.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "If you destroy it, you won't have to make the trip back."
+      ],
+      "context": "On the Delta Flyer, Janeway urges Ensign Kim to destroy the Borg shield generator, promising an easier return if he succeeds.",
+      "target": "Ensign Harry Kim",
+      "reason": "To compel action against the shield generator to aid the mission.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

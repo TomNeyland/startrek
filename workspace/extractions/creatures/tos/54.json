@@ -1,0 +1,46 @@
+{
+  "episode_num": "54",
+  "episode_title": "The Omega Glory",
+  "creatures": [
+    {
+      "name": "spores",
+      "creature_type": "microorganism",
+      "context": "Discussion about the planet's infection source; spores in the air may be responsible.",
+      "description": "Possible fungal spores in air; part of immunising agents; considered as a potential cause of the infection.",
+      "lines": [
+        "MCCOY: The problem is, it could be anything Some spores or pollen in the air, some chemical."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "As part of the infection; they discuss a viral agent being involved in the outbreak.",
+      "description": "A virus is present in the planet's inhabitants; the virus is said to still exist.",
+      "lines": [
+        "MCCOY: The virus still exists."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "Reference to Earth's bacteriological warfare experiments as a source of the infection.",
+      "description": "Mentions bacteria in the context of bacteriological warfare and immunising agents.",
+      "lines": [
+        "MCCOY: The infection resembles one developed by Earth during their bacteriological warfare experiments in the 1990s."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Animals (general reference)",
+      "creature_type": "animal",
+      "context": "Cloud William’s remark in the jail that humans are “Animals who happen to look like us.” used to dehumanize the others.",
+      "description": "General reference to animals; used as a pejorative comparison to humans.",
+      "lines": [
+        "TRACEY: Animals who happen to look like us. You still think the Prime Directive's for this planet?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

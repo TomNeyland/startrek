@@ -1,0 +1,44 @@
+{
+  "episode_num": "503",
+  "episode_title": "Trials and",
+  "moments": [
+    {
+      "description": "Worf reacts with intense disgust and agitation toward Odo’s tribble, calling tribbles “detestable creatures” and describing them only as mindless eaters/breeders, framing them as worthy of extermination rather than showing restraint or empathy.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On K-7 in the bar, Odo has obtained a tribble and tries to treat it as a harmless, soothing pet. Worf becomes visibly upset by its presence and argues against keeping/feeding it.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats his response as practical and culturally justified, emphasizing tribbles as pests that rapidly multiply and must be dealt with harshly.",
+      "lines": [
+        "WORF: The feeling's! The feeling's mutual. They are detestable creatures.",
+        "WORF: They do nothing but consume food and breed. If you feed that thing more than the smallest morsel, in a few hours you'll have ten tribbles then a hundred then a thousand."
+      ]
+    },
+    {
+      "description": "Worf proudly recounts Klingon genocide/extermination of the tribbles as a ‘glorious’ historical act—normalizing mass violence and collective punishment, the kind of militaristic, bloodless moral framing that would be damaging modeling for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Same K-7 bar scene. Odo questions Worf about Klingon history with tribbles; Worf describes the Empire’s response in celebratory, absolute terms.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Invokes Klingon history and wartime necessity—tribbles as “mortal enemies,” an “ecological menace” that had to be “wiped out.”",
+      "lines": [
+        "WORF: They were once considered mortal enemies of the Klingon Empire.",
+        "WORF: They were an ecological menace, a plague to be wiped out.",
+        "WORF: Hundreds of warriors were sent to track them down throughout the galaxy. An armada obliterated the Tribbles' homeworld. By the end of the twenty third century they had been eradicated."
+      ]
+    },
+    {
+      "description": "Worf refuses to discuss the Klingons’ altered appearance with ‘outsiders,’ leaning into secrecy and rigid in-group/out-group thinking rather than healthy transparency—another example of the emotionally closed, honor-coded behavior he models.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "In the K-7 bar, O’Brien and Bashir notice the Klingons look human (TOS-era style) and ask Worf about it; Worf shuts it down.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames the silence as a Klingon cultural rule: it’s not discussed with outsiders.",
+      "lines": [
+        "O'BRIEN: What happened? Some kind genetic engineering?",
+        "BASHIR: A viral mutation?",
+        "WORF: We do not discuss it with outsiders."
+      ]
+    }
+  ]
+}

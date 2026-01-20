@@ -1,0 +1,77 @@
+{
+  "episode_num": "10",
+  "episode_title": "What Are Little Girls Made",
+  "creatures": [
+    {
+      "name": "insect",
+      "creature_type": "animal",
+      "context": "Chapel recalls Korby's earlier life and his respect for life, noting he wouldn't harm an insect; life sacred.",
+      "description": "A reference to a small creature used to illustrate Korby's reverence for living things.",
+      "lines": [
+        "CHAPEL: When I sat in your class, you wouldn't even dream of harming an insect or an animal. Their life was sacred to you then."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Brown",
+      "creature_type": "other",
+      "context": "Brown is Doctor Korby's android assistant encountered in the Exo 3 cavern expedition; early contact reveals him as a non-human life form.",
+      "description": "A humanoid android built by Doctor Korby, introduced as his assistant; appears as a distinct life form later revealed as an android.",
+      "lines": [
+        "CHAPEL: Brownie, what is it?",
+        "BROWN: Be careful.",
+        "BROWN: There’s no hope, Captain. It’s bottomless. He must have slipped.",
+        "BROWN: Explain.",
+        "BROWN: Doctor Korby has discovered that as their sun dimmed, the inhabitants of this planet moved underground from an open environment to this dark world. When you were a student of his, Christine, you must have often heard Doctor Korby remark how freedom of movement and choice produced the human spirit. The culture of Exo 3 proved his theory.",
+        "CHAPEL: Given a mechanical Doctor Brown, a mechanical geisha would be no more difficult.",
+        "KIRK: He’s an android like Brown?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Andrea",
+      "creature_type": "other",
+      "context": "Andrea is Doctor Korby's android fiancée; introduced as an android; a central figure in Korby's plan to create android duplicates.",
+      "description": "A female android created by Korby; claims to be Andrea and participates in social interactions with Kirk and Chapel.",
+      "lines": [
+        "ANDREA: I’m like Doctor Brown, an android. Didn’t you know?",
+        "ANDREA: I am now programmed to please you also. Is the food appealing?",
+        "ANDREA: Please sit, Captain.",
+        "ANDREA: No. Not programmed for you.",
+        "ANDREA [OC]: Yes, Doctor.",
+        "ANDREA: I will find Ruk.",
+        "ANDREA: I am not programmed for alarms. I listened to your instructions. They were mis-stated.",
+        "ANDREA: To love you. To, to kiss you.",
+        "ANDREA: I will kiss you."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ruk",
+      "creature_type": "other",
+      "context": "Ruk is Korby’s android guardian; his dialogue reveals him as a programmed machine; acts as foil to Korby.",
+      "description": "An android/robot created by Korby; serves as a guard and is engaged in dialogue about the old ones and the dangers of Korby's experiments.",
+      "lines": [
+        "RUK [Kirk's voice]: We’ll return to the ship within forty eight hours. Doctor Korby’s records and specimens will require careful packing.",
+        "RUK [Kirk's voice]: You must be Captain Kirk of the Starship Enterprise. [Korby’s voice] Christine, it’s all right now.",
+        "RUK: So long ago.",
+        "RUK: You brought him among us. You brought the inferior ones. We had cleansed ourselves of them. Now you bring the evil back!",
+        "RUK: I was programmed by Korby. I cannot harm him.",
+        "RUK: You cannot harm him.",
+        "RUK: That was the equation! (seizes Kirk) Existence! Survival must cancel out programming.",
+        "RUK: Yes. Yes, it had been so long ago, I had forgotten. The old ones here. The ones who made us, yes. Yes, it is still in my memory banks."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Androids (generic)",
+      "creature_type": "other",
+      "context": "A line referencing androids in general, indicating their existence and the term android is used.",
+      "description": "A generic reference to androids as a category of life forms in this episode.",
+      "lines": [
+        "KIRK2: Androids don’t eat, Miss Chapel."
+      ],
+      "is_simile": false
+    }
+  ]
+}

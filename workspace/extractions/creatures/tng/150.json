@@ -1,0 +1,53 @@
+{
+  "episode_num": "150",
+  "episode_title": "Evolution",
+  "creatures": [
+    {
+      "name": "mosquito",
+      "creature_type": "animal",
+      "context": "Used as a rhetorical example by Doctor Stubbs to illustrate how pests are dealt with, in the discussion about dealing with the nanites and their potential threat.",
+      "description": "A small blood-sucking insect.",
+      "lines": [
+        "STUBBS: Why does a mosquito bite your ear? and who cares? The answer is simple. Call an exterminator."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Leutscher virus",
+      "creature_type": "microorganism",
+      "context": "Referenced by Doctor Stubbs to argue that some lifeforms (like a virus) are genuine lifeforms, in contrast to the nanites they’re studying.",
+      "description": "A strain of a virus used as an example of a bona fide lifeform; Stubbs invokes it to compare with nanites.",
+      "lines": [
+        "STUBBS: It's no more mysterious than watching a strain of the Leutscher virus reproduce itself. And that at least is a bona fide lifeform. How many disease germs and viruses have you destroyed in your time, Doctor Crusher?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "nanites",
+      "creature_type": "other",
+      "context": "Data addresses the nanites as \"creatures\" after they enter his hand and become a focal point of the crisis; they evolve and spread through the ship.",
+      "description": "Tiny robots designed to enter living cells and conduct repairs; they evolve and form a collective intelligence, eventually spreading and causing computer/system problems.",
+      "lines": [
+        "CRUSHER: Nanites. Tiny machines built from the atom up. Designed to have exposure only to the inside of nucleii during cellular surgeries. Until then, they are kept tightly confined in a non-functioning state.",
+        "WESLEY: Two of them, that's all. I just wanted to see how they would interact and function in tandem. You see, in my experiment, I had proposed a theory that by working together they could combine their skills and increase their usefulness. It was working.",
+        "WESLEY: I am responsible for this. I allowed two of the nanites to interact for a school project. I wanted to increase their capabilities. And they escaped.",
+        "DATA: You are very strange looking creatures.",
+        "CRUSHER: That's what they were designed for.",
+        "RIKER: It's like candy to them.",
+        "DATA: They could penetrate the molecular fabric of my hand-covering into my nerve circuitry, and interface with my verbal programs.",
+        "GUINAN: Are you saying there are nanites loose?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Lilliputians",
+      "creature_type": "mythological",
+      "context": "Picard references Gulliver's Travels in Ready Room to metaphorically frame the situation with the nanites as being overwhelmed by smaller forces.",
+      "description": "Tiny people from Gulliver's Travels, used here as a literary allusion.",
+      "lines": [
+        "PICARD: I can't get the story of Gulliver out of my head. Overpowered by Lilliputians. How long do we have to wait?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

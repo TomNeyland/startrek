@@ -1,0 +1,72 @@
+{
+  "episode_num": "42",
+  "episode_title": "The Trouble With Tribbles",
+  "creatures": [
+    {
+      "name": "tribble",
+      "creature_type": "animal",
+      "context": "The tribble is introduced on Space Station K7 and becomes the central fauna of the episode, multiplying rapidly and infesting the Enterprise.",
+      "description": "Small, fluffy, purring alien mammal-like creature; extremely prolific and non-threatening on its own but causes mass infestation.",
+      "lines": [
+        "JONES: What is it? Why, lovely lady, it's a tribble.",
+        "UHURA: A tribble?",
+        "SPOCK: (stroking a tribble) A most curious creature, Captain. Its trilling seems to have a tranquillising effect on the human nervous system.",
+        "UHURA: Oh, it's adorable. What is it?",
+        "JONES: Sir, transporting harmful animals from one planet to another is against regulations, or weren't you aware of that? Besides, tribbles have no teeth.",
+        "KIRK: I think you could learn to like tribbles.",
+        "UHURA: They give us love. Well, Cyrano Jones says a tribble is the only love that money can buy.",
+        "KIRK: And get these tribbles off the bridge.",
+        "KIRK: Pick up every tribble on the space station. If you do that, I'll speak to Mister Lurry about returning your spaceship.",
+        "SCOTT: I gave them to the Klingons, sir.",
+        "SCOTT: Before they went into warp, I transported the whole kit and caboodle into their engine room, where they'll be no tribble at all.",
+        "KIRK: Where are the tribbles?",
+        "KIRK: You gave them to the Klingons?",
+        "SCOTT: I gave them to the Klingons, sir.",
+        "SCOTT: Before they went into warp, I transported the whole kit and caboodle into their engine room, where they'll be no tribble at all."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Regulan blood worm",
+      "creature_type": "parasite",
+      "context": "During bar conversations, Klingon and Denebian insults compare humans to Regulan blood worms.",
+      "description": "A type of worm known as Regulan blood worm; used here as a taunt comparing humans to a soft, shapeless worm.",
+      "lines": [
+        "KLINGON: Frankly, I never liked Earthers. They remind me of Regulan blood worms.",
+        "KORAX: No. I just remembered. There is one Earthman who doesn't remind me of a Regulan blood worm. That's Kirk. A Regulan blood worm is soft and shapeless, but Kirk isn't soft."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Denebian slime devil",
+      "creature_type": "monster",
+      "context": "Klingons insult Kirk by comparing him to a Denebian slime devil while debating his character.",
+      "description": "A hostile alien life form known as a Denebian slime devil; used here as a metaphorical insult.",
+      "lines": [
+        "SCOTT: They also compared you with a Denebian slime devil.",
+        "SCOTT: That's right, and if I think that Kirk is a Denebian slime devil, well that's my opinion too."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ermine",
+      "creature_type": "animal",
+      "context": "Spock uses a metaphor involving an ermine to illustrate a point about usefulness of a fancy item.",
+      "description": "Ermine, a small mammal (stoat in winter fur); referenced as a hypothetical instrument (ermine violin).",
+      "lines": [
+        "SPOCK: So would an ermine violin, but I see no advantage in having one."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "chicken",
+      "creature_type": "animal",
+      "context": "Kirk mentions his meal, highlighting Earth food rather than the tribbles.",
+      "description": "Chicken, an Earth bird; referenced as part of Kirk's order.",
+      "lines": [
+        "KIRK: My chicken sandwich and coffee. This is my chicken sandwich and coffee."
+      ],
+      "is_simile": false
+    }
+  ]
+}

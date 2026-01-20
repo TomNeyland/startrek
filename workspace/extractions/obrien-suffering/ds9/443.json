@@ -1,0 +1,59 @@
+{
+  "episode_num": "443",
+  "episode_title": "Crossover",
+  "moments": [
+    {
+      "description": "Mirror-universe O'Brien ('Smiley') is a Terran slave/worker in ore processing under Alliance rule, trapped in a brutal system with no freedom and constant threat of punishment or death.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In ore processing, Smiley argues about unsafe equipment but has no real agency; he’s treated as expendable labor in an occupation-like regime.",
+      "inflicted_by": "Klingon/Cardassian Alliance oppression; enforced by Mirror Odo and station security",
+      "obrien_reaction": "Bitterly accepts his lot, keeps working, and shows grim awareness that his mirror counterpart 'got the lucky draw.'",
+      "lines": [
+        "O'BRIEN: I'm telling you. If you don't upgrade the thorium containment cells, there's going to be an accident and I'm not going to be responsible for the consequences.",
+        "O'BRIEN: Sounds like he got the lucky draw between me and him."
+      ]
+    },
+    {
+      "description": "Smiley is forcibly demeaned and coerced by Mirror Sisko, who calls him 'Smiley' (rejecting his name), threatens/pressures him, and overrides his urgent safety work to serve Sisko’s private needs.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "Sisko summons Smiley from ore processing, mocks his name, and orders him to fix an impulse driver coil, dismissing Smiley’s warning about a serious ore-processing problem.",
+      "inflicted_by": "Mirror Sisko’s abuse of authority",
+      "obrien_reaction": "Resentful but compliant; tries to object based on the danger in ore processing and is shut down.",
+      "lines": [
+        "SISKO: Hello, Smiley, how are you?",
+        "O'BRIEN: It's Miles, Mister Sisko.",
+        "SISKO: I don't like Miles. That's why I named you Smiley.",
+        "O'BRIEN: I've got a serious problem in ore processing that's got to be fixed or",
+        "SISKO: I don't care what's going on in ore processing. Fix my engine."
+      ]
+    },
+    {
+      "description": "Smiley faces a direct life-or-death moral trap: helping Bashir escape would get Smiley killed. He’s terrified, trapped, and forced to choose between survival under tyranny and a chance at freedom.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "In an access tunnel during the station emergency, Bashir begs Smiley for directions/help; Smiley refuses out of fear of execution, then breaks down and asks if there’s 'room' for him on the other side.",
+      "inflicted_by": "Alliance terror/punitive system; immediate threat of execution by station authorities",
+      "obrien_reaction": "Panicked self-preservation, then desperation and hope; finally decides to run anyway.",
+      "lines": [
+        "O'BRIEN: I am a decent man. I just, I just. You don't understand. I can't help you. I can't. They'll kill me.",
+        "O'BRIEN: That's not the right way. Just tell me one thing. Is there any room over there on your side for me?"
+      ]
+    },
+    {
+      "description": "Smiley attempts to escape with Bashir, is captured, publicly shamed, and effectively sentenced: the Intendant orders Bashir to be made an example and implies Smiley will be taken to a fate worse than he expected (punitive transport/execution).",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After capture, Telok reports Smiley 'tried to help him escape.' The Intendant berates Smiley and orders brutal punishment, making clear there will be no mercy.",
+      "inflicted_by": "The Intendant (Mirror Kira) and her regime; Garak as executioner/interrogator",
+      "obrien_reaction": "Defiant honesty—explains he was inspired by the idea life could be different; openly admits he wanted to leave because there must be something better.",
+      "lines": [
+        "TELOK: ...O'Brien tried to help him escape.",
+        "INTENDANT: ...And you, O'Brien, you tinkerer and putterer and fixer of broken things, you've been a perfect theta for years. What could have possibly gotten into you. What were you thinking?",
+        "O'BRIEN: ...it made me start thinking how each of us might have turned out if history had been just a little different. I wanted him to take me with him because whatever it's like where he's from, it's got to be better than this. There's got to be something better than this.",
+        "INTENDANT: Not for you, Mister O'Brien. Oh, he's going to be taking you with him. Just not exactly where you thought he would be taking you."
+      ]
+    }
+  ]
+}

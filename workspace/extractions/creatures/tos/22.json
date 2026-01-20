@@ -1,0 +1,19 @@
+{
+  "episode_num": "22",
+  "episode_title": "The Return of The Archons",
+  "creatures": [
+    {
+      "name": "Landru",
+      "creature_type": "monster",
+      "context": "Landru is introduced as the mysterious ‘creature’ ruling the planet and manipulating the inhabitants; the shore party is said to have been taken by Landru, and later a projection of Landru appears to converse with the crew.",
+      "description": "A humanoid-appearing, godlike machine that uses projection and psychic absorption to enforce order and happiness in a isolated colony. He presents as a tall, robed figure and is central to the town’s worship and the Lawgivers’ authority.",
+      "lines": [
+        "SCOTT [OC]: The shore party has been taken by the creature called Landru.",
+        "LANDRU: I am Landru.",
+        "LANDRU: The good is the harmonious continuation of the Body. The good is peace, tranquillity. The good of the Body is the directive.",
+        "LANDRU: Obliteration is necessary. The infection is strong. For the good of the Body, you must die. It is a great sorrow."
+      ],
+      "is_simile": false
+    }
+  ]
+}

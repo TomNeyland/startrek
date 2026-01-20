@@ -1,0 +1,31 @@
+{
+  "episode_num": "115",
+  "episode_title": "Learning Curve",
+  "creatures": [
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "Bacteria are described as the source of infection in the bio-neural gel packs and are discussed in relation to cheese spores, driving quarantine and repair decisions on Voyager.",
+      "description": "Volatile bacterial spores found in cheese; responsible for infection in the bio-neural gel packs and implicated in the ship-wide contamination.",
+      "lines": [
+        "The cheese is full of volatile bacterial spores. It has to stay isolated in this portable containment field.",
+        "Have you found any traces of the bacteria?",
+        "The spores must have travelled through that intake and then into the ventilation system.",
+        "Bacterial levels are dropping, Captain."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "A virus is discussed as the agent that could be hosted by bacteria; antiviral considerations are explored as the crew tries to contain and treat the infection.",
+      "description": "Infectious virus that could be hosted by bacteria; part of the infection along with the bacteria; discussed in the context of potential antiviral treatment.",
+      "lines": [
+        "Haven't I read that viruses can live inside bacteria?",
+        "The bacteria could be hosts to the infectious virus.",
+        "There are thousands of viruses so small they would have escaped detection."
+      ],
+      "is_simile": false
+    }
+  ]
+}

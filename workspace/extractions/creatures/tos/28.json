@@ -1,0 +1,42 @@
+{
+  "episode_num": "28",
+  "episode_title": "The City on the Edge of Forever",
+  "creatures": [
+    {
+      "name": "tiger",
+      "creature_type": "animal",
+      "context": "Edith Keeler warns McCoy not to face danger, saying he may be asked to face 'tigers'.",
+      "description": "Metaphorical reference to danger; Edith uses 'tigers' to describe threats.",
+      "lines": [
+        "EDITH: Hey, now, come on. You're not ready to take on any tigers just yet. Lie down."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Spock mentions bearskins while discussing mnemonic memory circuits in the 21st Street Mission era.",
+      "description": "Bear fur skins used as material for a mnemonic memory circuit; implies bears.",
+      "lines": [
+        "SPOCK: I am endeavouring, ma'am, to construct a mnemonic memory circuit using stone knives and bearskins."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "camel",
+      "creature_type": "animal",
+      "context": "Guardian imagery includes a camel train passing a pyramid as part of the time-portal visuals.",
+      "description": "An image of a camel train appears in the doughnut-shaped time portal.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Past war imagery includes cavalry, depicted as part of the time-portal visuals.",
+      "description": "Past war imagery includes cavalry and horses as part of the time portal's depictions.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

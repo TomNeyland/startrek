@@ -1,0 +1,16 @@
+{
+  "episode_num": "207",
+  "episode_title": "Unification Part 2",
+  "creatures": [
+    {
+      "name": "Bardakian pronghorn moose",
+      "creature_type": "animal",
+      "context": "In the piano bar scene, Omag describes the noise, saying it sounds like a Bardakian pronghorn moose.",
+      "description": "No detailed description of the creature is provided; it is only referenced as a simile.",
+      "lines": [
+        "What is that dreadful noise? It sounds like a Bardakian pronghorn moose."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "episode_num": "524",
+  "episode_title": "Call To Arms",
+  "moments": [
+    {
+      "description": "Keiko and the children have been evacuated to Earth for safety, leaving O'Brien separated from his family and emotionally distressed (missing them after only two days) amid an escalating war threat.",
+      "suffering_type": "family_endangered",
+      "severity": "moderate",
+      "context": "On the Promenade, O'Brien tells Sisko that sending Keiko and the kids away is safer but painful, underscoring the growing danger around DS9 as Dominion forces build up.",
+      "inflicted_by": "The looming Dominion threat/impending war conditions forcing evacuation",
+      "obrien_reaction": "Accepts the necessity but openly admits how much he misses them and feels the strain of separation.",
+      "lines": [
+        "O'BRIEN: Keiko and the kids will be a lot safer on Earth than they are here. They've only been gone two days and I miss them already."
+      ]
+    },
+    {
+      "description": "O'Brien works under immediate life-or-death pressure aboard the Defiant while deploying the wormhole minefield, with enemy ships closing in and no ability to safely take evasive action without risking catastrophic premature detonation of the mines.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "During the Dominion attack, Dax needs to manoeuvre to survive, but O'Brien warns that evasive manoeuvres could set off the mines still on the Defiant, creating a no-win scenario: stay on course and risk destruction, or manoeuvre and potentially blow up the ship.",
+      "inflicted_by": "Dominion attack combined with the minefield deployment constraints",
+      "obrien_reaction": "Stays focused and bluntly prioritizes the technical reality over comfort, effectively forcing a high-risk commitment to the deployment plan.",
+      "lines": [
+        "DAX: Chief, I'm going to have to take evasive",
+        "DAX [OC]: Manoeuvres.",
+        "O'BRIEN: If you do, you risk setting off every mine on this ship.",
+        "DAX: And if I don't, we may not have a ship left."
+      ]
+    }
+  ]
+}

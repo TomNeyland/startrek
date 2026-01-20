@@ -1,0 +1,26 @@
+{
+  "episode_num": "719",
+  "episode_title": "Natural Law",
+  "creatures": [
+    {
+      "name": "Birds",
+      "creature_type": "animal",
+      "context": "In the jungle sequence, the crew notices birds in the environment on the planet.",
+      "description": "Birds mentioned as part of the local fauna; no specific species described.",
+      "lines": [
+        "Seven wakes. The sky is clear and the birds are singing."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Indigenous wildlife",
+      "creature_type": "animal",
+      "context": "Seven notes the presence of wildlife on the planet as Chakotay and Seven explore the jungle.",
+      "description": "Generic indigenous wildlife; not species-specific.",
+      "lines": [
+        "SEVEN: Indigenous wildlife, perhaps."
+      ],
+      "is_simile": false
+    }
+  ]
+}

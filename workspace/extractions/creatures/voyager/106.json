@@ -1,0 +1,16 @@
+{
+  "episode_num": "106",
+  "episode_title": "Eye of the Needle",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "During a post-teleportation moment on the bridge, Janeway glances at a photograph that includes a man and his dog, indicating a personal longing for home.",
+      "description": "Domestic canine; pictured in a photograph with a man, shown as a personal memento.",
+      "lines": [
+        "(Torres picks up a photograph of a man and a dog, and gazes longingly at it.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

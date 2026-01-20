@@ -1,0 +1,86 @@
+{
+  "episode_num": "516",
+  "episode_title": "Business as Usual",
+  "moments": [
+    {
+      "description": "Single-parent sleep deprivation and exhaustion while Keiko is away: Kirayoshi cries constantly unless O'Brien is holding him, leaving O'Brien looking terrible and unable to rest; he ultimately feels forced to bring the baby to work because he has no childcare.",
+      "suffering_type": "family_endangered",
+      "severity": "moderate",
+      "context": "Keiko is away on Bajor handling an agricultural blight and the babysitter cancels. Jake offers to babysit, but the baby only calms in O'Brien’s arms, leading O'Brien to take Kirayoshi with him.",
+      "inflicted_by": "Circumstances (Keiko’s absence, lack of babysitter) and Kirayoshi’s extreme separation distress",
+      "obrien_reaction": "Tries to cope and minimize it as a phase, accepts help, then urgently reverts to holding the baby and decides he has no choice but to take Kirayoshi to work.",
+      "lines": [
+        "JAKE: You look terrible.",
+        "O'BRIEN: I didn't get much sleep. He woke up every hour or two.",
+        "O'BRIEN: Every time I tried to put him back in his crib he started crying again. He misses his mother.",
+        "O'BRIEN: Annel had some kind of family emergency, so I'm stuck without a babysitter.",
+        "O'BRIEN: Give him to me. Shh... (Yoshi goes quiet.)",
+        "O'BRIEN: Give me the bag. I'm taking him with me.",
+        "JAKE: To work?",
+        "O'BRIEN: What choice do I have?"
+      ]
+    },
+    {
+      "description": "Physical strain from nonstop carrying the baby: O'Brien admits he hasn’t put Kirayoshi down for a week and is warned he already has a bad shoulder, implying worsening chronic pain/overuse while still being unable to set the baby down without triggering screaming.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "At Quark's during a darts game with Bashir, O'Brien is still cradling Kirayoshi because the baby cries immediately when put down.",
+      "inflicted_by": "Overuse/strain from constant carrying; baby’s inability to self-soothe",
+      "obrien_reaction": "Pushes through it stubbornly; demonstrates the problem by putting the baby down (immediate crying) and picking him back up (instant calm).",
+      "lines": [
+        "BASHIR: Chief, don't you think you should put the baby down?",
+        "O'BRIEN: I haven't put Yoshi down for a week. If I can carry him at work, I can carry him here.",
+        "BASHIR: But you can't hold him forever. You've already got one bad shoulder.",
+        "O'BRIEN: Okay. You want me to put the baby down? Fine. I'll put the baby down.",
+        "(He puts Yoshi down and he starts crying.)",
+        "O'BRIEN: No, this is amazing. (picks Yoshi up; he stops.)"
+      ]
+    },
+    {
+      "description": "Medical complaint from caregiving: O'Brien presents to Bashir with neck pain from the ongoing strain of carrying/holding Kirayoshi constantly, requiring medical attention (neural modulator).",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "In the infirmary, Bashir confirms there’s nothing medically wrong with the baby; O'Brien then reveals his own physical issue—his neck.",
+      "inflicted_by": "Physical overstrain from prolonged holding/sleep deprivation stress",
+      "obrien_reaction": "Endures until he finally asks Bashir for help; redirects attention from the baby to his own injury.",
+      "lines": [
+        "BASHIR: There's nothing I can do for you, Chief.",
+        "O'BRIEN: Yes, there is.",
+        "BASHIR: What's wrong?",
+        "O'BRIEN: My neck.",
+        "BASHIR: Hold on, I'll get a neural modulator."
+      ]
+    },
+    {
+      "description": "Humiliating, desperate workaround at work: O'Brien puts his sleeping baby in the Ops ‘pit’ (work area below the main level) because the environmental hum/lights keep Kirayoshi asleep—drawing the crew’s attention and Sisko’s reprimand and forcing O'Brien to confront how untenable his situation has become.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Ops personnel are gathered whispering over a carry cot placed in the pit; Sisko orders O'Brien to stop using the pit as a childcare solution and to take leave or find another arrangement.",
+      "inflicted_by": "No-win childcare situation created by Kirayoshi’s constant crying and lack of support/resources",
+      "obrien_reaction": "Explains awkwardly, resists taking leave, then pleads to delay moving the baby until he wakes because he’s desperate for any stretch of quiet.",
+      "lines": [
+        "SISKO: Chief, why is the baby in the pit?",
+        "O'BRIEN: It's kind of hard to explain, sir.",
+        "O'BRIEN: ...the point is, he's not crying.",
+        "SISKO: ...keeping Kirayoshi in the pit is not an acceptable solution. Find another one.",
+        "O'BRIEN: Could we wait till he wakes up before we move him? He only just dropped off."
+      ]
+    },
+    {
+      "description": "Acute exhaustion crash: After finally getting a brief calm moment (Worf holding Kirayoshi without triggering crying), O'Brien realizes the baby is quiet and immediately falls asleep mid-conversation—showing severe fatigue from days of broken sleep and constant caregiving.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Worf arrives to ask about scheduled Defiant work; O'Brien is on leave caring for Kirayoshi. When the baby doesn’t cry in Worf’s arms, O'Brien is stunned—and then passes out.",
+      "inflicted_by": "Sleep deprivation and sustained stress from solo parenting and constant crying",
+      "obrien_reaction": "Momentary amazement/relief, then instant shutdown (falls asleep).",
+      "lines": [
+        "WORF: ...your schedule shows you were supposed to begin modifying the deflector array aboard the Defiant today.",
+        "O'BRIEN: ...The Captain thought I could use a few days leave...",
+        "O'BRIEN: ...He may cry for a bit...",
+        "O'BRIEN: The baby. He's not crying. He's not crying!",
+        "WORF: ...You are a fortunate man. Chief. Chief?",
+        "(O'Brien is asleep.)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "episode_num": "562",
+  "episode_title": "The Emperor's New Cloak",
+  "creatures": [
+    {
+      "name": "tube grubs",
+      "creature_type": "animal",
+      "context": "In the Ferengi ship sequence, Brunt is described as a good engineer and cook; Rom comments that the fried tube grubs are delicious.",
+      "description": "Fried edible grubs prepared by Brunt; used to illustrate Brunt's cooking.",
+      "lines": [
+        "ROM: He's also a very good cook. These fried tube grubs are delicious.",
+        "QUARK: Better hope he didn't poison them.",
+        "ROM: Maybe in our universe he'd do something like that, but not over here. Over here, everything's alternate. So he's a nice guy. Which means the tube grubs here should be poisonous, because they're not poisonous on our side. But if Brunt gave us poisonous tube grubs it would mean he wasn't as nice as we think he is. But he has to be nice because our Brunt isn't.",
+        "BRUNT: More tube grubs?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beetle",
+      "creature_type": "animal",
+      "context": "On the Klingon Bridge, Worf references beetle snuff, implying it is derived from beetles.",
+      "description": "Beetle referenced as the source of snuff used by Ferengi; no additional details about beetles themselves.",
+      "lines": [
+        "WORF: My sinuses are clear for the first time in years. See if this Ferengi has any more of this beetle snuff."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ulcartic virus",
+      "creature_type": "microorganism",
+      "context": "Garak reveals he has ten cc's of concentrated Ulcartic virus to threaten the prisoners.",
+      "description": "Concentrated virus that is described as very deadly and painful, heating the body’s internal organs.",
+      "lines": [
+        "GARAK: What we have here, gentlemen, is ten cc's of concentrated Ulcartic virus. It's very deadly and quite painful. It elevates the temperature of your body, heating your internal organs until they literally boil. I was hoping to use this on the Intendant, but I suppose I'll have to settle for the four of you. Now, who would like to go first? I'm waiting."
+      ],
+      "is_simile": false
+    }
+  ]
+}

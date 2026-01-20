@@ -1,0 +1,63 @@
+{
+  "episode_num": "512",
+  "episode_title": "In Purgatory's Shadow",
+  "moments": [
+    {
+      "description": "Worf commits to an extremely dangerous Gamma Quadrant reconnaissance/possible rescue mission with Garak and withholds it from Dax until Sisko tells her, leaning on Klingon warrior ideology to avoid emotional accountability.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In Worf's quarters, Dax confronts him for agreeing to go with Garak and for not telling her directly. Worf frames it as a warrior not needing to explain himself, prioritizing stoic duty over honest communication with his partner.",
+      "alexander_reaction": "not present",
+      "worf_justification": "\"A Klingon warrior does not have to explain why he chooses to face danger\"; warrior culture/stoicism.",
+      "lines": [
+        "DAX: I don't know what makes me angrier, That you agreed to go into the Gamma Quadrant with Garak or that I had to hear it from Sisko.",
+        "WORF: I was going to tell you.",
+        "DAX: When? On your way out the airlock?",
+        "WORF: A Klingon warrior does not have to explain why he chooses to face danger, not even to his par'machkai."
+      ]
+    },
+    {
+      "description": "Worf indicates he avoided telling Dax because he feared an emotional reaction that would 'embarrass' him, reflecting discomfort with vulnerability and emotional expression—modeling the kind of emotional repression that would be toxic for a child to internalize.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Still in Worf's quarters, Dax calls out that Worf didn't tell her because he anticipated she'd make a scene or cry, and he reacts with cold acceptance rather than reassurance.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied need to maintain composure/avoid embarrassment; Klingon emotional stoicism.",
+      "lines": [
+        "DAX: So in other words, you were afraid I'd make a scene, that I'd embarrass you. Maybe even cry.",
+        "WORF: You are capable of anything.",
+        "DAX: Don't worry, Worf. I won't be shedding any tears over you."
+      ]
+    },
+    {
+      "description": "Worf casually threatens to kill Garak at the 'first sign of betrayal,' even joking about returning the body intact—gratuitous, normalized lethal aggression that would make him a terrible role model if Alexander witnessed it.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the corridor pre-mission briefing, Sisko instructs Worf to keep an eye on Garak. Worf escalates immediately to killing as the default solution, treating violence as routine.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security paranoia; Klingon warrior ethos; implied 'justice' via lethal force.",
+      "lines": [
+        "SISKO: I don't suppose I have to tell you to keep a close eye on him.",
+        "WORF: At the first sign of betrayal, I will kill him. But I promise to return the body intact.",
+        "SISKO: I assume that's a joke.",
+        "WORF: We'll see."
+      ]
+    },
+    {
+      "description": "Worf is goaded into disobeying/overriding cautious orders and pushing deeper into Dominion space because Garak reframes it as 'honourable' and 'courage'—showing impulsive judgment and susceptibility to honor-baiting rather than disciplined responsibility.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "On the runabout, Worf initially insists they must turn back due to Starfleet orders to avoid unnecessary risk. Garak manipulates him by questioning what is 'un-Klingon' and calling it the 'honourable thing to do,' and Worf reverses course into a nebula with useless shields.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/courage framing; letting Klingon identity override prudent command decision-making.",
+      "lines": [
+        "WORF: We can go no further.",
+        "WORF: I have strict orders to avoid unnecessary risk. We must turn back.",
+        "GARAK: ...To turn around without an answer it seems so un-Klingon.",
+        "GARAK: ...We owe it to them... It's the honourable thing to do.",
+        "WORF: You use that word, but you have no idea what it means.",
+        "WORF: Setting course for the nebula."
+      ]
+    }
+  ]
+}

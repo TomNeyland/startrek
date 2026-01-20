@@ -1,0 +1,67 @@
+{
+  "episode_num": "231",
+  "episode_title": "Schisms",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "In Ten Forward, Data reads a poem dedicated to his cat Spot; the poem identifies Spot and describes him scientifically as Felis catus.",
+      "description": "Domestic cat; Data's pet; described with feline traits and behaviors; data includes physical and sensory attributes and tail usage.",
+      "lines": [
+        "DATA: Ode to Spot.",
+        "Felis catus is your taxonomic nomenclature.",
+        "An endothermic quadruped, carnivorous by nature.",
+        "Your visual, olfactory, and auditory senses",
+        "Contribute to your hunting skill and natural defences.",
+        "I find myself intrigued by your subvocal oscillations.",
+        "A singular development of cat communications",
+        "That obviates your basic hedonistic predilection,",
+        "For a rhythmic stroking of your fur to demonstrate affection.",
+        "A tail is quite essential for your acrobatic talents.",
+        "You would not be so agile if you lacked its counterbalance.",
+        "And when not being utilised to aid in locomotion",
+        "It often serves to illustrate the state of your emotions.",
+        "(Riker snores, Deanna pokes him awake and he starts clapping)",
+        "DATA: Commander, you have anticipated my denouement. However, the sentiment is appreciated. I will continue.",
+        "Oh, Spot, the complex levels of behaviour you display",
+        "Connote a fairly well developed cognitive array.",
+        "And though you are not sentient, Spot, and do not comprehend",
+        "I nonetheless consider you a true and valued friend."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "In the Observation Lounge, Commander Riker uses a simile: 'Like putting a fish in a bucket of water' to illustrate the containment of abductees in a pocket universe.",
+      "description": "A fish is used in a simile; no specific species described.",
+      "lines": [
+        "RIKER: Like putting a fish in a bucket of water."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "alien life forms",
+      "creature_type": "other",
+      "context": "In the Observation Lounge, Data notes the alien life forms abducting crew; LAFORGE and Data discuss their solanogen-based biology and pocket universe.",
+      "description": "Alien life forms with solanogen-based molecular structure; created a pocket of their universe to keep abducted crew alive.",
+      "lines": [
+        "DATA: Based on the information gathered by Commander Riker's tricorder, we have determined that the molecular structure of the alien life forms is solanogen-based.",
+        "LAFORGE: We think that's why they couldn't come through into our space, as easily as they could take us into theirs. They needed to learn how to remodulate their cellular energy states in order to survive in our universe.",
+        "DATA: The tricorder readings indicate they created a small pocket of our universe in their laboratory to keep those they abducted alive."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, Doctor Crusher notes a bacterial infection around Geordi's neural inputs; strains are unidentified.",
+      "description": "Bacterial infection around the neural inputs; not matching any known bacterial strains; infection to be sterilised.",
+      "lines": [
+        "CRUSHER: This is curious. There's a slight bacterial infection around your neural inputs. It was probably interrupting the data stream.",
+        "CRUSHER: It doesn't match any bacterial strains on record. I'm going to have to sterilise the area."
+      ],
+      "is_simile": false
+    }
+  ]
+}

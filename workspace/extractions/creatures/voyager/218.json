@@ -1,0 +1,41 @@
+{
+  "episode_num": "218",
+  "episode_title": "Innocence",
+  "creatures": [
+    {
+      "name": "Morrok",
+      "creature_type": "monster",
+      "context": "The Morrok is introduced as a feared creature on the Drayan moon, depicted as something that takes children; it is discussed both as a real threat by the characters and as a potential myth by the Drayan host culture.",
+      "description": "A large, dangerous creature believed to prey on people in the cave; described as something that takes people when they die, and later claimed by the Drayans to exist only in stories.",
+      "lines": [
+        "CORIN: That's when the Morrok comes.",
+        "CORIN: They bring children here for the final ritual. Then the Morrok takes them away.",
+        "TRESSA: The Morrok took them.",
+        "TRESSA: It was the Morrok. Why don't you believe me?",
+        "ALCIA: He was right about the Morrok. It only exists in stories."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "fire beast of Sullus",
+      "creature_type": "mythological",
+      "context": "Corin requests a bedtime story about a mythical creature, the fire beast of Sullus, used to illustrate describing ferocious creatures to lull children to sleep.",
+      "description": "A ferocious creature referenced in a Vulcan bedtime story; no detailed description is given beyond its existence as a mythical beast in storytelling.",
+      "lines": [
+        "CORIN: I'd like to hear a story. Tell us one about the fire beast of Sullus.",
+        "TUVOK: I never understood the practice in some cultures of describing ferocious creatures in an attempt to lull children to sleep."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tardeth",
+      "creature_type": "monster",
+      "context": "Corin mentions a hypothetical big hairy tardeth as a fearsome creature that could come after you, used to illustrate fear.",
+      "description": "A hypothetical large, hairy predator used by a child to express fear; not detailed in the episode beyond its mention as a possible threat.",
+      "lines": [
+        "CORIN: But what if there was this big hairy tardeth coming after you?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

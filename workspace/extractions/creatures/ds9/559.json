@@ -1,0 +1,26 @@
+{
+  "episode_num": "559",
+  "episode_title": "Covenant",
+  "creatures": [
+    {
+      "name": "Pah wraiths",
+      "creature_type": "parasite",
+      "context": "Non-corporeal alien life-forms that inhabit hosts (notably Dukat) and are worshipped as gods by the Pah wraith cult on Empok Nor. They influence and control the events surrounding the cult and the pregnancy in Mika.",
+      "description": "Malevolent non-physical beings that can possess individuals and communicate through visions; they seek to reclaim the Celestial Temple and exert influence over Bajor and its people.",
+      "lines": [
+        "DUKAT: The Pah wraiths are not what you think, Nerys, and neither am I.",
+        "DUKAT: The Pah wraiths are determined to reclaim their place in heaven.",
+        "DUKAT: They speak to me in visions. I am their Emissary.",
+        "DUKAT: I have touched by the hand of a god. I'm a changed man. Oh, I admit that when I first allowed myself to become a vessel for the Pah wraith, it was purely out of self-serving reasons.",
+        "DUKAT: The Pah wraiths are calling me home. You should be happy.",
+        "DUKAT: Tonight, as I prayed, the Pah wraiths sent me a vision. They told me it would be the last I'd ever receive from them.",
+        "DUKAT: My children, the Pah wraiths have asked us to join them.",
+        "DUKAT: The Pah wraiths have forgiven my sins. They've given me their absolution.",
+        "DUKAT: Our corporeal bodies are not suitable for the task, so we must leave them behind. In a few hours, at the beginning of a new day, we will gather together here for the last time. We will shed the flesh that ties us to this world and deliver ourselves into the waiting arms of the Pah wraiths.",
+        "DUKAT: The Pah wraiths want me to continue bringing others into their light.",
+        "DUKAT: There can no longer be any doubt that the Pah wraiths are smiling upon us."
+      ],
+      "is_simile": false
+    }
+  ]
+}

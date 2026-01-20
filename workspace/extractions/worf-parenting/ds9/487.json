@@ -1,0 +1,77 @@
+{
+  "episode_num": "487",
+  "episode_title": "The Sons of Mogh",
+  "moments": [
+    {
+      "description": "Attempts to carry out the Klingon Mauk-to'Vor ritual by stabbing his brother Kurn (a sanctioned killing), requiring intervention by Dax/Odo and a medical transport to prevent a death.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Kurn, disgraced and suicidal, asks Worf to kill him to restore his honor; Worf performs the ritual in his quarters until Dax and Odo interrupt and beam Kurn to the infirmary.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as an honorable Klingon ritual and a private family matter; duty to restore a family member’s honor.",
+      "lines": [
+        "KURN: \"I have come for Mauk-to'Vor.\"",
+        "WORF: \"May this blade speed you on your journey.\"",
+        "WORF: \"Goodbye, my brother.\"",
+        "(Worf plunges the dagger into Kurn.)",
+        "WORF: \"This is not your concern! It is a private matter!\"",
+        "SISKO: \"You tried to commit premeditated murder.\""
+      ]
+    },
+    {
+      "description": "Shows poor judgment and extreme cultural-warrior obsession: accepts Kurn’s death-wish framing and initially fails to offer emotional support or non-lethal alternatives, defaulting to ritualized violence as ‘the solution.’",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Kurn is devastated by loss of House of Mogh status and begs for an “honourable death”; Worf engages the ritual rather than redirecting Kurn toward recovery or purpose.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats honor as the primary need to be “given back,” implying death is a legitimate means to resolve disgrace.",
+      "lines": [
+        "KURN: \"But you can give that back to me.\"",
+        "WORF: \"By killing you?\"",
+        "KURN: \"Is an honourable death too much to ask from my brother?\""
+      ]
+    },
+    {
+      "description": "Participates in covert espionage against the Klingon Empire that leads to an on-screen killing, reinforcing a violent, ends-justify-means worldview and normalizing lethal solutions in tense interpersonal encounters.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Worf and Kurn infiltrate a Klingon ship to steal minefield deployment data; a Klingon officer confronts them, and Kurn kills the officer during the operation.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames mission as necessary to prevent a disastrous war and to stop dishonorable Klingon tactics; accepts high-risk violent action as the practical path.",
+      "lines": [
+        "WORF: \"Secretly mining star systems is not the act of warriors. They behave like, like Romulan cowards.\"",
+        "WORF: \"That is why you must join me on this mission.\"",
+        "KURN: \"He was going to kill you.\"",
+        "WORF: \"We must hurry. The disruptor blast will alert the security sensors.\""
+      ]
+    },
+    {
+      "description": "Chooses a psychologically extreme ‘solution’ to family crisis by arranging to have Kurn’s memory erased and identity rewritten, effectively erasing Kurn as a person rather than supporting him through trauma—then emotionally cuts him off afterward.",
+      "fail_type": "emotional_neglect",
+      "severity": "devastating",
+      "context": "After Kurn’s repeated suicidal behavior and inability to adapt, Worf agrees with Dax/Bashir to wipe Kurn’s memory and surgically alter him; Kurn is given a new name and family (Noggra).",
+      "alexander_reaction": "not present",
+      "worf_justification": "Calls it “the only way” to restore Kurn’s chance at an honorable life; treats identity destruction as acceptable sacrifice for “honor” and functionality.",
+      "lines": [
+        "DAX: \"What if there was a way for you to kill your brother without killing him?\"",
+        "BASHIR: \"Once I've erase his memory engrams it'll be almost impossible to restore them.\"",
+        "WORF: \"It is the only way. You may begin.\"",
+        "BASHIR: \"He won't remember you or anything about his real life.\""
+      ]
+    },
+    {
+      "description": "After Kurn’s memory wipe, Worf coldly denies any family connection (“I have no family”), modeling emotional abandonment and detachment as a coping mechanism.",
+      "fail_type": "abandonment",
+      "severity": "severe",
+      "context": "Kurn—now ‘Rodek’—meets Worf and asks if Worf is part of his family; Worf rejects him and walks away alone.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied belief that severing the bond is required to make the new identity ‘stick’ and to give Kurn a clean start; also consistent with Worf’s tendency toward stoic self-denial.",
+      "lines": [
+        "KURN: \"Who are you?\"",
+        "WORF: \"I am Worf.\"",
+        "KURN: \"Are you part of my family?\"",
+        "WORF: \"I have no family.\""
+      ]
+    }
+  ]
+}

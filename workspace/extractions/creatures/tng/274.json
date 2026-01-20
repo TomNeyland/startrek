@@ -1,0 +1,26 @@
+{
+  "episode_num": "274",
+  "episode_title": "Bloodlines",
+  "creatures": [
+    {
+      "name": "stray cat",
+      "creature_type": "animal",
+      "context": "Jason uses Miranda Vigo’s habit of helping others to illustrate her character, saying, \"See a stray cat, take it in.\"",
+      "description": "A stray domestic cat; cited as an example of Miranda Vigo's compassion.",
+      "lines": [
+        "JASON: Well, you know how she was. See a stray cat, take it in. See somebody cold, give them your coat."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Saurian",
+      "creature_type": "animal",
+      "context": "Picard mentions trading a bottle of Saurian brandy in exchange for the Gorlan prayer stick, illustrating its value.",
+      "description": "Saurians are an alien reptilian species; 'Saurian brandy' is a beverage named after them.",
+      "lines": [
+        "PICARD: Not really. Only to students of archaeology such as myself. Though I did have to hand over a bottle of very old Saurian brandy for it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

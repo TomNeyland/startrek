@@ -1,0 +1,53 @@
+{
+  "episode_num": "437",
+  "episode_title": "Playing God",
+  "creatures": [
+    {
+      "name": "Cardassian vole",
+      "creature_type": "animal",
+      "context": "Cardassian voles are introduced as pests on the DS9 station during repairs; the crew discusses their presence and behavior.",
+      "description": "Voles described as large rodents with gargoyle-like faces and tufts of hair; stage directions note them as about half a metre long excluding the tail.",
+      "lines": [
+        "O'BRIEN: They weren't bothering us until we started moving into areas of the station that they've been hiding in. Now they're spreading out all over the place.",
+        "DAX: Really? I've never seen a Cardassian vole.",
+        "KIRA: Be my guest.",
+        "SISKO: Chasing Cardassian voles.",
+        "CARDASSIAN [on viewscreen]: You've got the station, you've got the voles. By the way, their mating season begins in about six weeks.",
+        "(A vole breaches the forcefield and the blue thingy escapes in bright light. Later...)",
+        "O'BRIEN: Voles have eaten through the security field energy lines."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ants",
+      "creature_type": "animal",
+      "context": "Kira uses a simile comparing destroying a civilization to stepping on ants.",
+      "description": "Earth ants are mentioned only as part of a simile; no further description of ants is given in the episode.",
+      "lines": [
+        "KIRA: It's like stepping on ants, Odo."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "proto-universe",
+      "creature_type": "monster",
+      "context": "DAX identifies a proto-universe forming in the wormhole; the energy mass is expanding and threatening to destroy the system.",
+      "description": "A proto-universe at its earliest stages of formation, with high plasma concentrations and rapidly expanding mass; expansion could obliterate the host universe.",
+      "lines": [
+        "DAX: What we have here, Benjamin, is a proto-universe in its earliest stages of formation. Unfortunately, as it grows, it's displacing our own universe.",
+        "DAX: The energy buildup is already straining the containment chamber. On top of that, the mass periodically undergoes phased expansions, and grows in spurts. It's a very specific growth pattern that the computer recognised."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Single-cell microbe",
+      "creature_type": "microorganism",
+      "context": "Kira notes microbes are lifeforms too during discussion of the proto-universe; Bashir has a hypospray to kill them.",
+      "description": "Reference to single-cell microbes as lifeforms; no detailed description.",
+      "lines": [
+        "KIRA: Now wait a minute. Single cell microbes are lifeforms too, but Doctor Bashir has a hypospray that will kill them, to say nothing of the voles."
+      ],
+      "is_simile": false
+    }
+  ]
+}

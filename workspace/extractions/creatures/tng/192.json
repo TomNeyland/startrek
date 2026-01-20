@@ -1,0 +1,56 @@
+{
+  "episode_num": "192",
+  "episode_title": "Identity Crisis",
+  "creatures": [
+    {
+      "name": "Tarchannen Three life form",
+      "creature_type": "monster",
+      "context": "Described when Crusher notes that the people from Tarchannen Three disappeared and were transformed into another species, implying a new alien life form.",
+      "description": "Transformed life form resulting from parasite-induced metamorphosis; originally human but altered into a non-human species.",
+      "lines": [
+        "CRUSHER: Jean-Luc, I think the people from Tarchannen Three who disappeared weren't abducted. I think they were transformed into another species.",
+        "LAFORGE: Yeah, but they're not human.",
+        "SUSANNA: Forget Crusher and forget your logs. Tarchannen's down there, Geordi. It's waiting for us. That's where we should go.",
+        "SUSANNA: Mendez and Brevelle are alive. You saw the footprints?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Tarchannen parasite",
+      "creature_type": "parasite",
+      "context": "Described as the parasite within Susanna's thymus that drives metamorphosis and spreads via the host.",
+      "description": "Alien parasite that uses the host's immune system to spread genetic instructions and transform the host DNA to match its own; reproduction described as a viral crèche.",
+      "lines": [
+        "CRUSHER: There, in the thymus. Some sort of parasite. It's using Susanna's immune system to spread genetic instructions.",
+        "SUSANNA: No, no, no. It's not a parasite, Doctor. It was their method of reproduction, to plant a DNA strand in a living host that causes metamorphosis.",
+        "OGAWA: A viral crèche.",
+        "CRUSHER: The skin develops mimetic capabilities. He may still be on board, but undetectable to our sensors.",
+        "SUSANNA: It's small enough to have entered through any of the mucous membranes."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien skin cells",
+      "creature_type": "microorganism",
+      "context": "Identified during microscopic examination of the torn uniform.",
+      "description": "Alien skin cells indicating an extraterrestrial origin; evidence of infection.",
+      "lines": [
+        "DATA: During microscopic examination of the torn uniform, I discovered these alien skin cells."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Blue-veined humanoids",
+      "creature_type": "monster",
+      "context": "Observed on the surface during the rescue/search mission; described as not human.",
+      "description": "Transformed humans from Tarchannen Three, appearing as blue-veined humanoids; non-human and part of the metamorphosis caused by the parasite.",
+      "lines": [
+        "SUSANNA: Mendez and Brevelle are alive. You saw the footprints?",
+        "LAFORGE: Yeah, but they're not human.",
+        "SUSANNA: They’re here. Just stand still and listen. You can feel it. They're here.",
+        "SUSANNA: Forget Crusher and forget your logs. Tarchannen's down there, Geordi. It's waiting for us. That's where we should go."
+      ],
+      "is_simile": false
+    }
+  ]
+}

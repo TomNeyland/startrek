@@ -1,0 +1,16 @@
+{
+  "episode_num": "224",
+  "episode_title": "The Next Phase",
+  "creatures": [
+    {
+      "name": "borhyas",
+      "creature_type": "mythological",
+      "context": "Ro references Bajoran beliefs about spirits to explain their noncorporeal, dead-like state after transporter malfunction.",
+      "description": "Bajoran term for spirits or souls of the dead; Ro uses it to describe Geordi and Ro's condition.",
+      "lines": [
+        "RO: Spirits, souls. My people used to call them borhyas. Whatever term you want to use, we're it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

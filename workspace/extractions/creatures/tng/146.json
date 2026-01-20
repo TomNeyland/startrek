@@ -1,0 +1,16 @@
+{
+  "episode_num": "146",
+  "episode_title": "The Emissary",
+  "creatures": [
+    {
+      "name": "monster",
+      "creature_type": "monster",
+      "context": "K'Ehleyr expresses concern about her temperament while discussing her Klingon side in a conversation that takes place in her quarters; she says she sometimes feels there's a monster inside of me fighting to get out.",
+      "description": "K'Ehleyr mentions an inner monster, indicating her fear of her own temper and aggression.",
+      "lines": [
+        "K'EHLEYR: Not like mine. Sometimes I feel there's a monster inside of me, fighting to get out."
+      ],
+      "is_simile": true
+    }
+  ]
+}

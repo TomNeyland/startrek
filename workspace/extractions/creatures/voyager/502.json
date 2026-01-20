@@ -1,0 +1,39 @@
+{
+  "episode_num": "502",
+  "episode_title": "Drone",
+  "creatures": [
+    {
+      "name": "Domestic cat",
+      "creature_type": "animal",
+      "context": "Neelix humorously compares himself to a domestic cat when describing how people react to him.",
+      "description": "Earth domestic cat; mentioned as a playful image to describe Neelix's appearance.",
+      "lines": [
+        "NEELIX: Well, you're new around here. An unfamiliar face takes some getting used to. I remember when I first came aboard Voyager. I provoked a few strange reactions myself. I still do from time to time. I mean, just look at me. Whiskers and spots."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Gagh",
+      "creature_type": "parasite",
+      "context": "The Doctor references gagh as Klingon breakfast, a Klingon delicacy, in a morning exchange.",
+      "description": "Klingon dish (worm-like life form) mentioned in dialogue; treated as a breakfast item.",
+      "lines": [
+        "EMH [on monitor]: Rise and shine, Lieutenant. It's oh six hundred hours. Early bird gets the gagh!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Nanoprobes",
+      "creature_type": "microorganism",
+      "context": "Nanoprobes are described as microscopic Borg life forms that infiltrate tissue and equipment, enabling assimilation and transformation.",
+      "description": "Microscopic Borg nanobots that can assimilate technology and tissue; they sample DNA and adapt to technology.",
+      "lines": [
+        "SEVEN: He was punctured by an extraction tubule. It removed a tissue sample. There are residual nanoprobes surrounding the wound. Their encoding sequences are identical to my own.",
+        "SEVEN: Nanoprobes are encoded to utilize any technology they encounter.",
+        "SEVEN: The nanoprobes must have extrapolated that technology. It could explain his unique design.",
+        "SEVEN: Once it assimilated the emitter, it began to transform this diagnostic station. When Ensign Mulchaey entered the room, they sampled his DNA."
+      ],
+      "is_simile": false
+    }
+  ]
+}

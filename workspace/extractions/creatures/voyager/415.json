@@ -1,0 +1,33 @@
+{
+  "episode_num": "415",
+  "episode_title": "Retrospect",
+  "creatures": [
+    {
+      "name": "animal",
+      "creature_type": "animal",
+      "context": "During Seven's confrontation in Sickbay, Kovin describes Seven's assault by using a simile: she came at him like an animal.",
+      "description": "A generic animal referenced in a simile; no specific species identified.",
+      "lines": [
+        "KOVIN: It was unprovoked. She came at me like an animal!"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "nanoprobes",
+      "creature_type": "microorganism",
+      "context": "Nanoprobes are Borg-derived microscopic particles discussed as evidence during Kovin's trial and used to trace trauma and Borg-related implants.",
+      "description": "Nanoprobes extracted from Seven's assimilation tubules and Borg implants; their regeneration/multiplication patterns are used as forensic indicators.",
+      "lines": [
+        "SEVEN [OC]: They extracted nanoprobes through my assimilation tubules.",
+        "SCHARN: The growth medium is activating the implants. The nanoprobes are multiplying.",
+        "TUVOK: Doctor, there are a number of Borg nanoprobes on the surface of this table.",
+        "JANEWAY: The strongest evidence so far is the batch of nanoprobes the Doctor found.",
+        "EMH: We've re-examined the evidence. Finding the nanoprobes led us to the wrong conclusion. We know now that your thoron rifle did overload.",
+        "EMH: The nanoprobes are regenerating in exactly the same pattern we saw in Kovin's laboratory. It appears to be a spontaneous response which could have been caused by the energy released from the thoron weapon.",
+        "EMH: These nanoprobes were recently regenerated. If this were nothing more than cellular residue from Seven's injury, the nanoprobes would be dormant. But these have been activated in a very specific pattern.",
+        "SEVEN [OC]: They extracted nanoprobes through my assimilation tubules."
+      ],
+      "is_simile": false
+    }
+  ]
+}

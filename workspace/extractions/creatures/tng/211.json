@@ -1,0 +1,16 @@
+{
+  "episode_num": "211",
+  "episode_title": "Hero Worship",
+  "creatures": [
+    {
+      "name": "Tamarin",
+      "creature_type": "animal",
+      "context": "Timothy orders a dessert called 'Tamarin frost' during a scene in Ten Forward, referencing an animal by name.",
+      "description": "A small New World monkey; no description of the animal is provided in the episode; the term appears only as a dessert name.",
+      "lines": [
+        "A Tamarin frost, please."
+      ],
+      "is_simile": false
+    }
+  ]
+}

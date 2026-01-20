@@ -1,0 +1,16 @@
+{
+  "episode_num": "514",
+  "episode_title": "The Fight",
+  "creatures": [
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Dr. McCoy's EMH mentions bear-baiting in a quip about a violent boxing match, using it as a cultural reference.",
+      "description": "A bear is alluded to by the phrase bear-baiting; no actual bear appears in the episode.",
+      "lines": [
+        "EMH: That's it! All over! The fight's been cancelled on medical grounds. Put them down, let's go. I hear there's some bear-baiting at the arena next door. Have fun."
+      ],
+      "is_simile": false
+    }
+  ]
+}

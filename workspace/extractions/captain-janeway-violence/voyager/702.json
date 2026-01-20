@@ -1,0 +1,15 @@
+{
+  "episode_num": "702",
+  "episode_title": "Drive",
+  "moments": [
+    {
+      "lines": [
+        "Mister Tuvok, fire."
+      ],
+      "context": "Captain Janeway orders a starting signal for the Antarian Trans-Stellar Rally, causing a low-yield photon torpedo to be fired to commence the race.",
+      "target": "Racers in the Antarian Trans-Stellar Rally (Delta Flyer and other competing ships).",
+      "reason": "To initiate the start of the race.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

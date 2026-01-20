@@ -1,0 +1,42 @@
+{
+  "episode_num": "77",
+  "episode_title": "The Savage Curtain",
+  "creatures": [
+    {
+      "name": "Arcturian dogbird",
+      "creature_type": "animal",
+      "context": "Dr. McCoy uses the Arcturian dogbird as a simile to describe Lincoln's behavior during the alien illusion sequence.",
+      "description": "An alien animal species known as the Arcturian dogbird; referenced only as a simile.",
+      "lines": [
+        "MCCOY: Mad. Loony as an Arcturian dogbird."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Rock (Excalbia rock creature)",
+      "creature_type": "monster",
+      "context": "The Excalbians project a living rock creature on Excalbia to challenge Kirk and Spock about good vs. evil; it later reveals itself as a rock-based life form capable of speech.",
+      "description": "A rock-based life form with fore-claws, produced as part of the Excalbian illusion to provoke a confrontation between philosophies.",
+      "lines": [
+        "SPOCK: Fascinating. For a moment, it appeared almost mineral. Like living rock with heavy fore claws. It's settling down now to completely human readings.",
+        "ROCK: You'll have an answer soon, Captain. Our world is called Excalbia. Countless who live on that planet are watching.",
+        "ROCK: You're intelligent life form, but I'm surprised you do not perceive the honour we do you. Have we not created in this place on our planet a stage identical to your own world?",
+        "ROCK: Your objection is well taken. We shall communicate with your vessel so your fellow life forms may also enjoy and profit from the play. Behold.",
+        "ROCK [on viewscreen]: To our solar system and to our spectacle.",
+        "ROCK: The confrontation of the two opposing philosophies you term good and evil. Since this is our first experiment with Earthlings, our theme is a simple one. Survival, life and death. Your philosophies are alien to us, and we wish to understand them and discover which is the stronger. We learn by observing such spectacles.",
+        "ROCK: Do you wish further clarification? Your choice of action is unlimited, as is your choice of weapons. Should you wish to use any, you may fabricate anything you desire out of what you can find around you. Captain?",
+        "ROCK: The word is explicit. If you and Spock survive, you return to your vessel. If you do not, your existence is ended.",
+        "ROCK: Your ship will blow itself to bits within four hours, Captain, unless you defeat the others before then.",
+        "ROCK: You may go in peace.",
+        "ROCK: And you may go in peace.",
+        "ROCK: You established the methods and the goals.",
+        "ROCK: What did you offer the others if they won?",
+        "ROCK: The same right that brought you here. The need to know new things.",
+        "ROCK: You offered me the lives of my crew.",
+        "ROCK: I perceive you have won their lives.",
+        "ROCK: How many others have you done this to? What gives you the right to hand out life and death?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

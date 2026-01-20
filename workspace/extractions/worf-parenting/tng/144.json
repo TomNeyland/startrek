@@ -1,0 +1,41 @@
+{
+  "episode_num": "144",
+  "episode_title": "Up The Long Ladder",
+  "moments": [
+    {
+      "description": "Worf’s rigid warrior pride leads him to deny/deflect a clear medical emergency after collapsing, framing illness as humiliation rather than something to address responsibly. This models toxic stoicism and denial of vulnerability.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "After Worf collapses on the Bridge, Pulaski diagnoses him with a Klingon childhood ailment and explains it was caused by his fasting ritual without reducing activity. Worf focuses on shame and warrior image instead of health/safety.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior pride—“Klingons do not faint” / “Klingons do not give in to illness”; humiliation concerns tied to honor and image.",
+      "lines": [
+        "WORF: I am fine.",
+        "PULASKI: You're not fine. You fainted.",
+        "WORF: I did not faint. Klingons do not faint.",
+        "WORF: Doctor, there is no need to insult me.",
+        "WORF: Klingons do not give in to illness.",
+        "WORF: But that is a childhood ailment!",
+        "WORF: How shall I live down the humiliation?",
+        "WORF: Still, for a warrior to find himself in such a situation.",
+        "PULASKI: Worf was just observing a Klingon ritual involving fasting, and he didn't take into account that you have to decrease your physical activity as you decrease your caloric intake."
+      ]
+    },
+    {
+      "description": "Worf is blunt to the Bringloidi leader about the lethal consequences of the ship’s automated fire system, showing zero empathy or de-escalation—an example of harsh, insensitive ‘security’ demeanor that would be a poor behavioral model for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "After a fire in Cargo Hold 7 caused by the refugees cooking, Danilo panics about the “death trap.” Worf responds clinically and grimly about how Danilo would have died, escalating fear rather than reassuring civilians.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Matter-of-fact security mindset; treats a frightened civilian’s questions as purely technical rather than emotional/safety reassurance.",
+      "lines": [
+        "DANILO: My God, Picard, the place is a bloody death trap! Lightning bolts falling from the ceiling!",
+        "DANILO: What if I had been under that thing?",
+        "WORF: You would have been standing in the fire.",
+        "DANILO: Well, leaving that aside for the moment, I mean, what would have happened to me?",
+        "WORF: You would have suffocated and died.",
+        "DANILO: Sweet mercy."
+      ]
+    }
+  ]
+}

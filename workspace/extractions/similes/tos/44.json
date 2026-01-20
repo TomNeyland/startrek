@@ -1,0 +1,15 @@
+{
+  "episode_num": "44",
+  "episode_title": "Journey to Babel",
+  "series": "tos",
+  "similes": [
+    {
+      "line": "the drug worked on the Vulcans as well as a Rigelian, which I'm",
+      "speaker": "Dr. McCoy",
+      "adjective": "well",
+      "referent": "Rigelian",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

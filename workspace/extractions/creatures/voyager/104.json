@@ -1,0 +1,30 @@
+{
+  "episode_num": "104",
+  "episode_title": "Phage",
+  "creatures": [
+    {
+      "name": "Rectillian vulture",
+      "creature_type": "animal",
+      "context": "Neelix uses a simile comparing Paris's intervention to a Rectillian vulture after Neelix loses his lungs.",
+      "description": "A bird-like alien scavenger referenced in a simile; no further description provided in this episode.",
+      "lines": [
+        "NEELIX: Oh, fine. I have a little accident, I lose a pair of lungs, and the next thing I know Paris is swooping in like a Rectillian vulture."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "phage",
+      "creature_type": "microorganism",
+      "context": "The phage is the alien disease attacking the Vidiians; the crew discusses it as a virus and its biology.",
+      "description": "A virus/microorganism that consumes bodies, destroys genetic codes and cellular structures; it adapts over time and drives the organ-harvesting crisis.",
+      "lines": [
+        "MOTURA: We are gathering replacement organs and suitable bio-matter. It is the only way we have to fight the phage.",
+        "JANEWAY: A virus? Some kind of disease?",
+        "MOTURA: Yes, it attacked our people over two millennia ago. It consumes our bodies, destroys our genetic codes and cellular structures.",
+        "MOTURA: Our immuno-technology cannot keep up. The phage adapts. It resists all attempts to destroy it.",
+        "MOTURA: Before the phage began, we were known as educators and explorers, a people whose greatest achievements were artistic."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "episode_num": "114",
+  "episode_title": "Jetrel",
+  "creatures": [
+    {
+      "name": "two-tailed talchok",
+      "creature_type": "animal",
+      "context": "Neelix recounts his boyhood encounter with Rinax's two-tailed talchoks and a trap he built.",
+      "description": "Nasty little vermin with sharp claws and dripping fangs; he describes them as a nuisance.",
+      "lines": [
+        "NEELIX: Did I ever tell you about the notorious two-tailed talchoks of Rinax?",
+        "NEELIX: Nasty little vermin. Sharp claws, dripping fangs. Ugh. It was quite a nuisance.",
+        "NEELIX: So one summer when I was a boy, I decided to do something about them.",
+        "NEELIX: I spent weeks tinkering, creating a fool-proof talchok trap.",
+        "NEELIX: Once I'd perfected it I set it in the garden.",
+        "NEELIX: And the next day I found one of those beasts pinned at the neck.",
+        "NEELIX: But it wasn't dead, it was squirming, squealing in agony.",
+        "NEELIX: And suddenly it didn't look so fiendish any more.",
+        "NEELIX: It looked like a poor innocent animal."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kraylinnian eel",
+      "creature_type": "animal",
+      "context": "Neelix expresses fear of Jetrel and would rather undergo death than be examined, mentioning Kraylinnian eels.",
+      "description": "Kraylinnian eels are referenced as a fear-inducing creature.",
+      "lines": [
+        "NEELIX: Er, Captain, please tell Doctor Jetrel that I am touched by his tender concern for my state of health, but that I'd rather be immersed in a pit of Kraylinnian eels than examined by him."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Rinax survivors (monsters)",
+      "creature_type": "monster",
+      "context": "In a memory/dream sequence, Neelix describes Rinax survivors as monsters after the Cascade.",
+      "description": "Survivors described as monsters with flesh horribly charred, the color of shale.",
+      "lines": [
+        "NEELIX: They're monsters, their flesh horribly charred, the colour of shale."
+      ],
+      "is_simile": false
+    }
+  ]
+}

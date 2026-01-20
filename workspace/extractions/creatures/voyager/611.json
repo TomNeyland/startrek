@@ -1,0 +1,36 @@
+{
+  "episode_num": "611",
+  "episode_title": "Tsunkatse",
+  "creatures": [
+    {
+      "name": "Toby the Targ",
+      "creature_type": "animal",
+      "context": "Mentioned during a discussion about B'Elanna overpacking; Paris notes that B'Elanna carries a stuffed animal with her, naming Toby the Targ as an example.",
+      "description": "A stuffed animal representing a targ, a large boar-like predator from Star Trek.",
+      "lines": [
+        "PARIS: Oh, I get it. You like to have your own things with you. B'Elanna's the same way. You know, she'd never admit it, but she still takes a stuffed animal with her whenever she's going to be away for more than a day. Toby the Targ."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Tarkanian field mouse",
+      "creature_type": "animal",
+      "context": "During the Tsunkatse arena, the Champion taunts Seven by comparing her to a Tarkanian field mouse.",
+      "description": "A small Earth rodent described as a Tarkanian field mouse; used as a disparaging comparison.",
+      "lines": [
+        "CHAMPION: You're no bigger than a Tarkanian field mouse. Penk's insulting me by putting you in the pit to face me."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "beetle larvae",
+      "creature_type": "animal",
+      "context": "EMH mentions a museum exhibit while inviting Neelix to join him at the Norcadian Museum of Entomology.",
+      "description": "Larval stage of beetles; exhibited at a museum.",
+      "lines": [
+        "EMH: There’s a fascinating exhibit of beetle larvae from the equatorial sub-continent. You're welcome to join me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

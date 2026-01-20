@@ -1,0 +1,23 @@
+{
+  "episode_num": "523",
+  "episode_title": "Relativity",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "you'll be impressed. Voyager may not be as big as a Galaxy class ship",
+      "speaker": "Unknown",
+      "adjective": "big",
+      "referent": "Galaxy class ship",
+      "referent_type": "object",
+      "is_scifi": true
+    },
+    {
+      "line": "think you'll be impressed. Voyager may not be as big as a Galaxy class",
+      "speaker": "Unknown",
+      "adjective": "big",
+      "referent": "Galaxy class ship",
+      "referent_type": "object",
+      "is_scifi": true
+    }
+  ]
+}

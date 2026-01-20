@@ -1,0 +1,37 @@
+{
+  "episode_num": "209",
+  "episode_title": "Prototype",
+  "moments": [
+    {
+      "lines": [
+        "Your abduction of our crewmember is a clear act of aggression.",
+        "If you do not return her immediately, we will be forced to retaliate.",
+        "Confirm that they've received the transmission, Mister Kim."
+      ],
+      "context": "On the bridge, Voyager confronts the Pralor vessel after Lieutenant Torres is abducted; Janeway warns of retaliation and demands Torres' return.",
+      "target": "Pralor vessel (Pralor automated units aboard the ship)",
+      "reason": "To secure the return of Torres and deter further aggression by the Pralor automated units.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Mister Kim, power the forward phaser banks.",
+        "Fire.",
+        "That's progress. Fire again."
+      ],
+      "context": "During the space battle with the Pralor vessel, Voyager intensifies the engagement to rescue Torres.",
+      "target": "Pralor vessel",
+      "reason": "To disable the Pralor vessel and rescue Torres.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Mister Tuvok, I don't want you to hit their ship, but I do want you to open a hole in their shielding wide enough to transport through."
+      ],
+      "context": "In the battle, Janeway directs a tactical maneuver to breach the Pralor shield to beam Torres back to Voyager.",
+      "target": "Pralor vessel",
+      "reason": "To facilitate beaming Torres aboard Voyager for rescue.",
+      "violence_type": "other"
+    }
+  ]
+}

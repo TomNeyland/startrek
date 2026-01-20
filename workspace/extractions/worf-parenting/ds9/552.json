@@ -1,0 +1,46 @@
+{
+  "episode_num": "552",
+  "episode_title": "Shadows And Symbols",
+  "moments": [
+    {
+      "description": "Worf coldly shuts Quark down and then delivers a contemptuous speech claiming the others are unworthy of Jadzia and should be grateful to him for 'allowing' them to honor her, displaying domineering, disdainful behavior and emotional aggression toward comrades.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On Martok's Bird-of-Prey en route to destroy the Monac shipyard as a blood-oath-style mission to get Jadzia into Sto-vo-kor, Quark asks Worf to show basic appreciation. Worf responds with hostility and superiority rather than grief processed in a healthy way.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as Klingon honor and exclusive right as Jadzia's husband; implies others' motives are selfish and that he is granting them the privilege of participating.",
+      "lines": [
+        "QUARK: \"The very least Worf could do is show us some appreciation. Is it so hard to say thank you?\"",
+        "WORF: \"Be quiet.\"",
+        "WORF: \"Why should I feel any gratitude toward you? I owe you nothing.\"",
+        "WORF: \"...none of you could ever hope to be worthy of her...\"",
+        "WORF: \"It is you who should be thanking me, Ferengi, for allowing you to come on this mission and pay honour to her memory.\""
+      ]
+    },
+    {
+      "description": "Worf prioritizes a 'glorious' death-driven mission and repeatedly romanticizes catastrophic destruction (“firestorm,” “illuminate the gates of Sto-vo-kor”), modeling bloodthirsty, fatalistic warrior ideology over measured judgment.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Klingon bridge, the plan involves provoking a solar plasma ejection capable of incinerating everything within 100 million km; Worf frames it primarily as a mythic, death-embracing tribute rather than a tactical necessity.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Presents it as the proper Klingon way to honor Jadzia and guarantee her welcome in Sto-vo-kor; valorizes death and spectacle.",
+      "lines": [
+        "WORF: \"We are going to fly toward the molten heart of the sun, so close that our ship will glow like a flaming comet.\"",
+        "WORF: \"It will be a glorious firestorm that will illuminate the gates of Sto-vo-kor itself and provide a fitting welcome for Jadzia.\""
+      ]
+    },
+    {
+      "description": "When the first attempt fails, Worf refuses to disengage and insists on continuing despite escalating danger, reinforcing reckless honor-over-safety decision-making.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "After firing on the sun fails to trigger the needed ejection and Jem'Hadar ships approach, Quark urges leaving; Worf rejects retreat and demands mission completion regardless of risk.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly treats withdrawal as dishonorable and the mission as an obligation to Jadzia’s afterlife honor.",
+      "lines": [
+        "MARTOK: \"It didn't work.\"",
+        "QUARK: \"Oh well, we tried. Time to go.\"",
+        "WORF: \"No. Not until we complete our mission.\""
+      ]
+    }
+  ]
+}

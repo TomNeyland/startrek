@@ -1,0 +1,55 @@
+{
+  "episode_num": "258",
+  "episode_title": "Phantasms",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "Data's dream and Sickbay scene focus on his pet cat Spot; Data asks Worf to take care of Spot and discusses Spot's care.",
+      "description": "Data's domestic cat; a feline companion referenced during Data's dream sequence and in Data's quarters.",
+      "lines": [
+        "DATA: Will you take care of Spot for me?",
+        "WORF: Of course. Spot, come here.",
+        "DATA: Unlike a canine, Spot does not respond to verbal commands. (hands him to Worf who holds him at arms length) Goodbye, Spot. He will need to be fed once a day.",
+        "DATA: And you must talk to him. Tell him he is a pretty cat, and a good cat.",
+        "DATA: Goodbye, Spot."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "mouse",
+      "creature_type": "animal",
+      "context": "Data notes in his dream description that Spot has never seen a mouse or any rodentia.",
+      "description": "Earth rodent; a mouse referenced in Data's dream description.",
+      "lines": [
+        "DATA: I have been watching Spot sleep. In the past fifteen minutes, he has had twelve muscles spasms, which indicates he was dreaming. I have often wondered what Spot dreams about. His twitching and his rapid breathing would seem to suggest anxiety, but Spot has never seen a mouse or any other form of rodentia. He has never encountered an insect, or been chased by a canine."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Terran leech",
+      "creature_type": "animal",
+      "context": "A simile is used to describe the feeding mechanism of the interphasic organisms by comparing them to Terran leeches.",
+      "description": "Terran leeches, Earth blood-feeding annelids, used as a metaphor for the interphasic organisms' feeding on cellular peptides.",
+      "lines": [
+        "CRUSHER: Yes, in a very particular way. They appear to be extracting our cellular peptides. It's roughly analogous to the way terran leeches consume haemoglobin. If they're not removed soon, our bodies are going to lose all their cellular cohesion. We'll collapse into nothing but a few pounds of chemicals."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "interphasic organisms",
+      "creature_type": "parasite",
+      "context": "Interphasic organisms infest the Enterprise, linked to Data's dream imagery; they are studied and ultimately eliminated with a high-frequency IP pulse.",
+      "description": "Interphasic parasites that attach to epidermal layers with osmotic tendrils, feeding on cellular peptides and spreading through crew members; exist in an interphasic state beyond normal perception.",
+      "lines": [
+        "CRUSHER: The organisms appear to be attached to our epidermal layers with osmotic tendrils. They're tapping directly into the bloodstream.",
+        "DATA: It is an interesting hypothesis. If I am being affected by these interphasic creatures on an unconscious level, it may also explain my waking dreams, and my subsequent anti-social behaviour.",
+        "DATA: My positronic subprocessor detected high frequency interphasic signatures from the organisms, which were symbolically represented in my dreams by a high shriek.",
+        "DATA: The workmen in my dreams represent the organisms which are trying to demolish the ship. The incessant ringing of the telephone, Freud's cautions at the other end, were warnings of the dangers around us.",
+        "PICARD: You mean the interphasic organisms.",
+        "DATA: You must adjust my positronic subprocessor to emit an interphasic pulse."
+      ],
+      "is_simile": false
+    }
+  ]
+}

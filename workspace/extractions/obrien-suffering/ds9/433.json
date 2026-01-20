@@ -1,0 +1,96 @@
+{
+  "episode_num": "433",
+  "episode_title": "Armageddon Game",
+  "moments": [
+    {
+      "description": "O'Brien survives a massacre aboard the lab ship when armed attackers gun down the scientists; during the struggle a harvester canister shatters and a drop contaminates O'Brien’s arm, setting up a lethal infection.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "In the lab, two armed men open fire, killing Nydrom and the other scientists. O'Brien tackles one attacker to save Bashir; a shot explodes the console and genetic bath, splashing O'Brien.",
+      "inflicted_by": "Kellerun/T'Lani assassins and the harvester bioweapon exposure caused by the firefight",
+      "obrien_reaction": "Immediately takes tactical control (locks down doors, attempts transport), prioritizes escape; later downplays the danger until symptoms hit.",
+      "lines": [
+        "(He gets shot. Everyone dives for cover as the gunfire continues. The scientists are massacred, O'Brien tackles the one about to shoot Bashir...)",
+        "(A shot blows up the console with the harvester cylinder in it. A drop of stuff lands on O'Brien's arm.)",
+        "O'BRIEN: We will be, too, if we don't get out of here."
+      ]
+    },
+    {
+      "description": "Stranded on a devastated planet while believed dead, O'Brien is hunted by the Kelleruns with no easy escape, forced into hiding and improvising survival plans while time runs out.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After communications are jammed and transport fails, O'Brien and Bashir beam to the surface, hide in a ruined building, and try to jury-rig a comm system while expecting pursuit.",
+      "inflicted_by": "Kellerun pursuit, communications jamming, and the political assassination cover-up",
+      "obrien_reaction": "Adopts a grim survival strategy (stay still, wait for Sisko), focuses on repairs, becomes irritable under pressure.",
+      "lines": [
+        "O'BRIEN: They must be jamming communications with the runabout.",
+        "O'BRIEN: We sure as hell can't stay here. We'll have to beam down to the surface.",
+        "O'BRIEN: ...we have only one chance to survive this thing that's to stay alive long enough for Commander Sisko to find us.",
+        "O'BRIEN: I said it was our only chance, I didn't say it was a good one."
+      ]
+    },
+    {
+      "description": "O'Brien develops a progressively worsening harvester infection: fever, hypotension, spreading lesion, blurred vision, numb legs, coughing, and apparent imminent death, leaving him physically failing while still trying to keep the comm device working.",
+      "suffering_type": "physical_injury",
+      "severity": "extreme",
+      "context": "While hiding, Bashir discovers the lesion from the earlier splash; symptoms rapidly progress as they work on the transmitter, and O'Brien repeatedly nears collapse.",
+      "inflicted_by": "Harvester nanobiogenic weapon contamination from the shattered genetic bath",
+      "obrien_reaction": "Denial and stubbornness (“I’m fine”), insists on working; then turns reflective, prepares for death, asks to relay messages to Keiko and Molly.",
+      "lines": [
+        "BASHIR: You're looking a little pale.",
+        "O'BRIEN: I'm fine.",
+        "(There's a nasty lesion on the skin)",
+        "BASHIR: You've been infected by the harvesters.",
+        "O'BRIEN: It's my eyes. They're getting fuzzy.",
+        "O'BRIEN: It's my legs. I can't feel them.",
+        "O'BRIEN: I'm not giving up, I'm dying. Listen to me, Julian. You must tell Keiko and Molly",
+        "O'BRIEN: In a box, maybe."
+      ]
+    },
+    {
+      "description": "O'Brien is falsely reported dead to DS9; Keiko is told he died in a radiation accident, mourns him, and the station begins replacement planning and a memorial—while O'Brien is actually alive and suffering planetside.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "The ambassadors present a fabricated sensor recording; Sisko informs Keiko of Miles’ “death,” and preparations begin for a memorial service and staffing replacements.",
+      "inflicted_by": "Ambassadors E'Tyshra and Sharat’s cover-up (altered records)",
+      "obrien_reaction": "Off-screen for the notification; the suffering impact is that his family is put through bereavement and the station treats him as dead.",
+      "lines": [
+        "SISKO: There was an accident. Both your husband and Doctor Bashir were involved.",
+        "KEIKO: They're dead.",
+        "SISKO: I'm sorry.",
+        "E'TYSHRA: Please extend our sympathies to their families.",
+        "DAX: ...we'll need a new medical officer and a new chief of operations.",
+        "KIRA: ...we'll be holding a memorial service tomorrow evening at eighteen hundred hours."
+      ]
+    },
+    {
+      "description": "O'Brien faces an execution attempt: after being tracked down, the ambassadors reveal they intend to kill him and Bashir as 'loose ends' to erase all knowledge of the harvesters; O'Brien asks to die standing.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "E'Tyshra and Sharat arrive with soldiers, confess the plot, and order Bashir and O'Brien killed; O'Brien is too weak to stand without help and believes death is imminent.",
+      "inflicted_by": "Ambassadors E'Tyshra and Sharat (state-sanctioned assassination)",
+      "obrien_reaction": "Stoic acceptance and dignity under threat; requests to stand, shares final words with Bashir.",
+      "lines": [
+        "E'TYSHRA: The only way to do that was to eliminate everyone who possessed such knowledge, including the two of you.",
+        "SHARAT: As long as the knowledge exists, there's a danger it may be used.",
+        "E'TYSHRA: ...at least you have the consolation of knowing your deaths will be for a noble cause.",
+        "O'BRIEN: Wait.",
+        "O'BRIEN: Help me up. I want to die on my feet.",
+        "O'BRIEN: You did your best. It's been an honour serving with you."
+      ]
+    },
+    {
+      "description": "Serious marital strain is foregrounded as O'Brien, believing he’s dying, delivers an emotional defense of his troubled marriage and acknowledges ongoing arguments with Keiko—turning his final moments into a painful reckoning about family and regret.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "While ill and waiting for rescue, O'Brien responds to Bashir’s comments about marriage by articulating love mixed with persistent conflict and the stress DS9 has placed on his relationship.",
+      "inflicted_by": "Chronic stress of dangerous Starfleet life and the DS9 assignment; amplified by imminent death",
+      "obrien_reaction": "Reflective, urgent, and sincere—tries to leave Bashir a message to pass on; reframes marriage as meaningful despite conflict.",
+      "lines": [
+        "BASHIR: It's no secret that your assignment to this station hasn't been conducive to your marriage.",
+        "O'BRIEN: ...Marriage is the greatest adventure of them all...",
+        "O'BRIEN: I know Keiko's been unhappy about us coming to the station. We still argue about it. But that's all right, because at the end of the day, we both know we love each other."
+      ]
+    }
+  ]
+}

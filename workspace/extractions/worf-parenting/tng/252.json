@@ -1,0 +1,65 @@
+{
+  "episode_num": "252",
+  "episode_title": "Descent part 1",
+  "moments": [
+    {
+      "description": "At Ohniaka Three Outpost, Worf clinically evaluates the massacre, emphasizing the brutality of the attack rather than any concern for survivors, then immediately moves into tactical action.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Away team discovers the outpost personnel dead/slumped at consoles; scene is framed around violence and combat-readiness.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/security assessment; treating violent death as operational information.",
+      "lines": [
+        "WORF: These wounds were caused by a forced plasma beam, similar to a Ferengi hand phaser.",
+        "RIKER: This seems brutal even for the Ferengi. Any sign of survivors?"
+      ]
+    },
+    {
+      "description": "In the firefight, Worf kills a Borg who has just killed the security officer Corelki; the moment is pure lethal force with no reflection beyond battle necessity.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Borg ambush and close-quarters combat in the outpost corridors; Worf responds with immediate lethal retaliation after a crewmate is killed.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Self-defense/combat necessity; typical warrior-response framing.",
+      "lines": [
+        "(A Borg kills Corelki, Worf kills him.)"
+      ]
+    },
+    {
+      "description": "Worf helps characterize the new Borg as more 'vicious' and individualistic; the comparison frames extreme violence as Klingon-like (normalizing that kind of ferocity as familiar).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Senior staff debrief in Observation Lounge about the Borg attack patterns.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Cultural pride/normalization of Klingon combativeness; not taking offense to being likened to vicious attackers.",
+      "lines": [
+        "RIKER: They were fast, aggressive, almost vicious. it was more like fighting Klingons than Borg. No offence.",
+        "WORF: None taken."
+      ]
+    },
+    {
+      "description": "Worf is ordered to escalate shipwide security (armed officers on every deck), reinforcing a militarized posture and readiness for force as the default response.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Picard responds to the threat by tightening security; Worf implements armed presence across the ship.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/ship security under Borg threat.",
+      "lines": [
+        "PICARD: ...maintain a level two security alert. Post armed officers on every deck.",
+        "WORF: Aye, sir."
+      ]
+    },
+    {
+      "description": "On the Bridge, Worf executes lethal force against two materialized Borg; one Borg is shot while its back is turned (a detail that can read as ruthless efficiency rather than 'honorable' face-to-face combat).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Borg drones beam onto the Enterprise bridge as a diversion; Worf responds instantly with phaser fire.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Immediate threat elimination; protecting the ship and crew.",
+      "lines": [
+        "(Franklin shoots at the Borg and misses, and gets shot himself. Worf shoots both Borg as one kept his back to him)",
+        "RIKER: Franklin's dead, sir."
+      ]
+    }
+  ]
+}

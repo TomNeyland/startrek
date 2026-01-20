@@ -1,0 +1,49 @@
+{
+  "episode_num": "37",
+  "episode_title": "The Changeling",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "In Sickbay, Uhura and Chapel are doing a reading exercise for Uhura, and the dialogue references a dog as part of the lesson.",
+      "description": "A domestic Earth animal mentioned in a reading exercise; used in sentences in the scene.",
+      "lines": [
+        "UHURA: See the dog. See the dog.",
+        "UHURA: The dog has a ball."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "changeling",
+      "creature_type": "mythological",
+      "context": "Kirk and Spock discuss Nomad's nature and compare it to the mythological concept of a changeling, an Earth legend about a fairy child swapped for a human infant.",
+      "description": "Changeling is an ancient Earth legend; used to describe Nomad’s impersonation and deception.",
+      "lines": [
+        "KIRK: A changeling.",
+        "KIRK: An ancient Earth legend, Mister Spock."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Nomad",
+      "creature_type": "monster",
+      "context": "Nomad, the alien probe encountered by the Enterprise, is the central antagonistic life form in the episode, ultimately destroyed.",
+      "description": "An artificial life-form/probe with a mission to sterilise what it deems imperfect; merges with another probe, and is destroyed in the end.",
+      "lines": [
+        "NOMAD [OC]: USS Enterprise, this is Nomad. My mission is non-hostile.",
+        "NOMAD: I contain no parasitical beings. I am Nomad.",
+        "NOMAD: This unit is different. It is well-ordered.",
+        "NOMAD: My function is to probe for biological infestations, to destroy that which is not perfect. I am Nomad.",
+        "NOMAD: The unit Scott is repaired.",
+        "NOMAD: It will function correctly if your information to me was correct.",
+        "NOMAD: It has changed since the point of origin. There was much taken from the other. I am perpetual now. I am Nomad.",
+        "NOMAD: The sterilisation procedure against your ship was unnecessary.",
+        "NOMAD: I am Nomad. I am perfect.",
+        "NOMAD: There are no exceptions.",
+        "NOMAD: It, too, is imperfect, but can be adjusted.",
+        "NOMAD: Sterilisation is correction."
+      ],
+      "is_simile": false
+    }
+  ]
+}

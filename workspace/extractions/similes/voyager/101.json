@@ -1,0 +1,15 @@
+{
+  "episode_num": "101",
+  "episode_title": "Caretaker",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "PARIS: (in uniform) Dazzling, aren't they? As bright as a Koladan",
+      "speaker": "PARIS",
+      "adjective": "bright",
+      "referent": "Koladan",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

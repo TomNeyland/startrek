@@ -1,0 +1,18 @@
+{
+  "episode_num": "518",
+  "episode_title": "Course: Oblivion",
+  "creatures": [
+    {
+      "name": "Cytaxian crickets",
+      "creature_type": "animal",
+      "context": "During the mess hall sequence about the honeymoon, Neelix mentions Cytaxian crickets as part of a mountain-resort honeymoon on Cytax's fifth moon.",
+      "description": "Cytaxian crickets. Their song is reputed to be an auditory aphrodisiac.",
+      "lines": [
+        "NEELIX: Here's a lovely programme modelled after a mountain resort on the fifth moon of Cytax. Just you, B'Elanna, and the crickets.",
+        "PARIS: Crickets?",
+        "NEELIX: Cytaxian crickets. Their song is reputed to be an auditory aphrodisiac."
+      ],
+      "is_simile": false
+    }
+  ]
+}

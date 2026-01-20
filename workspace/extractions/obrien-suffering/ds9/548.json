@@ -1,0 +1,143 @@
+{
+  "episode_num": "548",
+  "episode_title": "Time's Orphan",
+  "moments": [
+    {
+      "description": "O'Brien’s daughter Molly falls into an ancient time portal in front of him despite his attempt to grab her, instantly separating them and leaving her stranded ~300 years in the past.",
+      "suffering_type": "family_endangered",
+      "severity": "extreme",
+      "context": "During a family picnic on Golana, Molly slips into a concealed artificial shaft with a swirling temporal vortex at the bottom; O’Brien reaches her fingertips but she drops through the vortex and vanishes.",
+      "inflicted_by": "Ancient alien time portal/accident",
+      "obrien_reaction": "Panicked sprinting and desperate reassurance; tries to physically pull her up; continues shouting for her after she’s gone.",
+      "lines": [
+        "O'BRIEN: Molly! Molly!",
+        "MOLLY [OC]: Daddy, help!",
+        "O'BRIEN: Hold on, Molly. Hold on. Daddy's coming.",
+        "O'BRIEN: Take my hand. Come on, just take my hand."
+      ]
+    },
+    {
+      "description": "O'Brien endures prolonged helplessness and fear while obsessively trying to reactivate the unstable portal and retrieve Molly, under intense emotional strain with Keiko and a crying infant nearby.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In the portal chamber, the tech is unstable and unfamiliar; O’Brien works for hours/days under pressure as Keiko’s fear grows and the portal keeps failing.",
+      "inflicted_by": "Portal instability/unknown technology; crisis pressure",
+      "obrien_reaction": "Fixates on solving it; reassures Keiko; visible frustration when equipment fails.",
+      "lines": [
+        "O'BRIEN: Oh, bollocks!",
+        "KEIKO: Miles, I'm getting scared. You've been at it all day. Just tell me you're getting closer.",
+        "O'BRIEN: ...If it works, Molly'll be home in a few hours.",
+        "O'BRIEN: Dear, come on... We're going to get her back. Everything's going to be all right"
+      ]
+    },
+    {
+      "description": "Instead of rescuing child-Molly, O'Brien brings back an eighteen-year-old feral Molly—realizing he ‘missed’ ten years of her life—forcing him and Keiko to face a traumatized stranger who is still their daughter.",
+      "suffering_type": "psychological_trauma",
+      "severity": "extreme",
+      "context": "They successfully establish a DNA lock and transport Molly through, but the timeline is off; she arrives as a ragged young woman, terrified and violent from years alone.",
+      "inflicted_by": "Temporal displacement error caused by portal/field instability",
+      "obrien_reaction": "Tries to soothe her; then reels at the medical confirmation and the implication of lost years; torn by the temptation to ‘try again’ to get the child back.",
+      "lines": [
+        "KEIKO: Molly?",
+        "O'BRIEN: It's all right. There's no need to be afraid.",
+        "BASHIR: ...she's eighteen years old.",
+        "O'BRIEN: We pulled her out ten years too late.",
+        "KEIKO: Maybe if you tried again you could pull her out when she was still a little girl.",
+        "BASHIR: ...You'd be erasing her existence.",
+        "O'BRIEN: Yes, but we'll have our Molly back."
+      ]
+    },
+    {
+      "description": "O'Brien is physically injured when the feral Molly bites him during her panic response right after being brought back.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "In the portal chamber, Molly bolts; O’Brien tries to catch her and gets bitten before Bashir sedates her.",
+      "inflicted_by": "Traumatized Molly (fear response)",
+      "obrien_reaction": "Keeps trying to calm and help her despite being hurt.",
+      "lines": [
+        "O'BRIEN: It's all right. There's no need to be afraid."
+      ]
+    },
+    {
+      "description": "O'Brien watches Molly’s severe institutionalization risk unfold: she can’t tolerate confinement, repeatedly slams into the holding-cell forcefield in a frantic attempt to get ‘home,’ while he begs to stop it and fears she’ll die if kept caged.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "After Molly’s violent episode in Quark’s, she’s confined; her adrenalin spikes and she hurls herself at the forcefield until O’Brien orders it shut off.",
+      "inflicted_by": "Security confinement/forcefield; Molly’s trauma",
+      "obrien_reaction": "Desperate, shouting commands; protective panic; escalating resolve to take illegal action.",
+      "lines": [
+        "BASHIR: ...It might send her into shock.",
+        "MOLLY 2: Daddy, home.",
+        "O'BRIEN: Molly, don't.",
+        "O'BRIEN: No!",
+        "KEIKO: Miles!",
+        "O'BRIEN: Turn it off, damn it!"
+      ]
+    },
+    {
+      "description": "O'Brien experiences intense parental horror and guilt when Molly, overwhelmed, becomes violent in public—culminating in a stabbing—and the station treats her as a dangerous criminal; he faces the prospect of her being incarcerated and taken away to a long-term care facility.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "In Quark’s, Molly panics when the holosuite ‘home’ ends; she attacks patrons and stabs an alien with a broken bottle; charges are filed and Sisko says she’ll be sent to Dalvos Prime for evaluation/possible long-term placement.",
+      "inflicted_by": "Molly’s trauma; holosuite interruption; legal/medical system response",
+      "obrien_reaction": "Tries to reach her; argues she wasn’t malicious; pleads with Sisko not to take her away.",
+      "lines": [
+        "O'BRIEN: Molly!",
+        "ODO: On stun.",
+        "ODO: He's filed charges against her. Assault with a deadly weapon.",
+        "O'BRIEN: Incarcerated?",
+        "SISKO: ...a special care centre on Dalvos Prime for evaluation.",
+        "O'BRIEN: They're going to keep her there, aren't they?",
+        "O'BRIEN: Captain, please. Don't let them take her away."
+      ]
+    },
+    {
+      "description": "Major relationship strain and shared desperation: Keiko confronts O’Brien for secretly planning something; he admits a plan with ‘consequences,’ leading to the agonizing decision to send Molly back alone into the past and destroy the portal—accepting they will never see her again.",
+      "suffering_type": "relationship_strain",
+      "severity": "severe",
+      "context": "In their quarters, Keiko refuses to be excluded; O’Brien reveals the plan to steal a runabout, return to Golana, send Molly back through the portal, and destroy it to prevent anyone finding her.",
+      "inflicted_by": "Crisis pressure; no acceptable institutional options",
+      "obrien_reaction": "Initially tries to shoulder it alone; then confesses; grim acceptance of permanent loss as the ‘least bad’ option.",
+      "lines": [
+        "KEIKO: How can you just give up? You're planning something.",
+        "O'BRIEN: The less you know, the better.",
+        "O'BRIEN: Because there's going to be consequences.",
+        "O'BRIEN: We're going to steal a runabout and take Molly back to Golana.",
+        "KEIKO: Unless we send her back through the portal into the past.",
+        "O'BRIEN: ...Once she's through we can destroy it. That way no one will ever find her.",
+        "KEIKO: But we'll never see her again.",
+        "O'BRIEN: I wish there were some other way."
+      ]
+    },
+    {
+      "description": "O'Brien commits serious wrongdoing under duress—drugging (hypo-spraying) a deputy and attempting to steal a runabout while carrying his sedated daughter—putting his career, freedom, and identity at risk to save Molly from confinement.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "To break Molly out, O’Brien deceives Deputy Pinar about orders and then hypos him; he and Keiko are caught at the airlock while trying to escape with Molly.",
+      "inflicted_by": "Institutional constraints; imminent separation from Molly",
+      "obrien_reaction": "Cold, determined, and morally cornered; begs Odo to let them go when caught.",
+      "lines": [
+        "O'BRIEN: There are no holosuites available. Odo said we should move her back to the cargo bay.",
+        "(The Deputy turns his back and O'Brien hypos him.)",
+        "JONES: Chief. Jones to Security. I've found them.",
+        "O'BRIEN: Odo, please let us go."
+      ]
+    },
+    {
+      "description": "Heartbreaking parental sacrifice: O’Brien sends the older Molly back through the portal to the past—effectively choosing to lose her forever—while Keiko cries; he prepares to destroy the portal as she steps through, and she comforts them with ‘Molly loves you’ before erasing herself from existence.",
+      "suffering_type": "loss_and_grief",
+      "severity": "extreme",
+      "context": "At the portal, they give Molly survival items and guide her into the vortex; she recognizes their ‘starry’ home and expresses love; O’Brien raises a phaser to destroy the portal as the timeline resolves and older Molly ceases to exist once child-Molly returns.",
+      "inflicted_by": "Time paradox/portal; necessity of preventing her capture and confinement",
+      "obrien_reaction": "Controlled devastation; tender encouragement; follows through on the painful plan despite love and guilt.",
+      "lines": [
+        "O'BRIEN: You're going home now, Molly. Home is right through there.",
+        "KEIKO: Mommy loves you, sweetie.",
+        "O'BRIEN: I love you, too. Go on, honey. Home.",
+        "MOLLY 2: Stars. Your home.",
+        "O'BRIEN: ...When you look up at the stars, that's where we'll be, watching you.",
+        "MOLLY 2: Molly loves you."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "422",
+  "episode_title": "One",
+  "creatures": [
+    {
+      "name": "teddy bear",
+      "creature_type": "animal",
+      "context": "In the mess hall, Lt. Kim asks if they should replicate Seven a teddy bear as a comfort item during the stasis plan.",
+      "description": "A teddy bear is a stuffed animal used as a comforting toy; not a real living creature.",
+      "lines": [
+        "KIM: Should we replicate you a teddy bear?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

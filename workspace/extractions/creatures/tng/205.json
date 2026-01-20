@@ -1,0 +1,46 @@
+{
+  "episode_num": "205",
+  "episode_title": "Disaster",
+  "creatures": [
+    {
+      "name": "Dog",
+      "creature_type": "animal",
+      "context": "Marissa references a dog as the subject of a school song during the turbolift climb.",
+      "description": "Mentioned in the title of a song: 'The Laughing Vulcan and His Dog'.",
+      "lines": [
+        "MARISSA: The Laughing Vulcan and His Dog?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Swarming moths of Gonal Four",
+      "creature_type": "animal",
+      "context": "Jay Gordon presents a science project about the life span of the swarming moths of Gonal Four.",
+      "description": "A species of moths whose life span is described as twenty hours.",
+      "lines": [
+        "JAY GORDON: An analysis of the life span of the swarming moths of Gonal Four. They only live for twenty hours, then they all die."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Birds",
+      "creature_type": "animal",
+      "context": "Laforge uses the idiom 'kill two birds with one stone' while planning to depressurize the cargo bay to extinguish a plasma fire.",
+      "description": "General reference to birds as part of an idiom; no specific species is named.",
+      "lines": [
+        "LAFORGE: It's kind or wild, but we just might be able to kill two birds with one stone."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Seal",
+      "creature_type": "animal",
+      "context": "Stage direction describes Picard's movement as he hauls himself onto the deck 'like a seal hauling itself onto land'.",
+      "description": "Simile comparing Picard's movement to a seal.",
+      "lines": [
+        "[Corridor] (a turbolift door opens, and Picard hauls himself onto the deck like a seal hauling itself onto land, followed by the children. They sit panting)"
+      ],
+      "is_simile": true
+    }
+  ]
+}

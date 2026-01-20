@@ -1,0 +1,53 @@
+{
+  "episode_num": "625",
+  "episode_title": "Unimatrix Zero",
+  "creatures": [
+    {
+      "name": "Birds",
+      "creature_type": "animal",
+      "context": "Seven is strolling along a woodland path in Unimatrix Zero when birds are heard singing, setting a peaceful scene.",
+      "description": "A generic flock of birds is singing in the forest.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "nanovirus",
+      "creature_type": "microorganism",
+      "context": "In Unimatrix Zero, Axum explains they designed a nanovirus to mask the mutation and release it into the Collective; later deployed to defeat hive mind detection.",
+      "description": "A designed nanovirus intended to mask the biochemical signature of the mutation and disable cortical inhibitors; intended to allow memory retention of Unimatrix Zero.",
+      "lines": [
+        "AXUM: We've designed a nanovirus that should mask the biochemical",
+        "signature of the mutation, but we need someone to release it into the",
+        "Collective.",
+        "SEVEN: Several drones have reported that they retained their memories of",
+        "Unimatrix Zero after their regeneration ended. The virus has been",
+        "deployed."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Species 8472",
+      "creature_type": "other",
+      "context": "While discussing potential allies, Axum mentions contacting Species 8472 to help in the fight against the Borg.",
+      "description": "A reference to a powerful alien life form/species known as Species 8472.",
+      "lines": [
+        "AXUM: Me too. There are things I can do where I am. I'll try to contact",
+        "species 8472, see if I can persuade them to join the fight."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alien Child",
+      "creature_type": "other",
+      "context": "An Alien Child appears in Unimatrix Zero and interacts with Axum and Seven, asking for help and seeking their father.",
+      "description": "An alien child who interacts with the adults in Unimatrix Zero, expressing confusion and seeking help.",
+      "lines": [
+        "ALIEN CHILD: Is anyone here?",
+        "ALIEN CHILD: I think I'm lost.",
+        "ALIEN CHILD: My father's ship started shaking. Men came aboard. They",
+        "looked like machines. Will you help me find my father?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "143",
+  "episode_title": "Samaritan Snare",
+  "moments": [
+    {
+      "description": "Worf pushes for an aggressive, weapons-first response to the Pakled hostage situation, repeatedly advocating force despite the risk to Geordi, modeling a violent, escalation-oriented mindset.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After the Pakleds capture Geordi and raise unexpected shields, Riker weighs options while trying not to get Geordi killed. Worf repeatedly offers tactical violence as the solution.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security-first, tactical pragmatism; Klingon preference for decisive force.",
+      "lines": [
+        "WORF: Phasers ready, sir.",
+        "WORF: Commander, a photon torpedo may penetrate their shield.",
+        "WORF: Security team stands ready to take the initiative, sir.",
+        "WORF: Then force it must be."
+      ]
+    },
+    {
+      "description": "Worf frames compliance under duress as dishonor and threatens social/identity annihilation (“die without honour”) if Geordi shares information to survive—prioritizing Klingon honor ideology over a crewmate’s life and well-being, and modeling rigid, toxic expectations.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Riker’s team runs a risky bluff to make the Pakleds believe Geordi has weapons expertise, buying time to rescue him. Geordi indicates he may have 'no choice' but to talk. Worf responds with honor-based condemnation rather than support.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor code; viewing cooperation with captors as treason/dishonor even when coerced.",
+      "lines": [
+        "RIKER: And of course your knowledge of phaser and photon weaponry is unmatched.",
+        "LAFORGE: That's nice of you to say, sir, but really Lieutenant Worf",
+        "WORF: Any classified weapons knowledge you share with your captors will be considered treason.",
+        "LAFORGE: But I may have no choice.",
+        "WORF: You will die without honour.",
+        "LAFORGE: Thanks a lot, Worf."
+      ]
+    }
+  ]
+}

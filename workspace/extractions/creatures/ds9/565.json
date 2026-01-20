@@ -1,0 +1,64 @@
+{
+  "episode_num": "565",
+  "episode_title": "Inter Arma Enim Silent",
+  "creatures": [
+    {
+      "name": "set'leth",
+      "creature_type": "animal",
+      "context": "In a mission briefing about Romulan background, Bashir notes Neral's personal life, including his pet set'leth named Pensho.",
+      "description": "Romulan pet; species set'leth; named Pensho.",
+      "lines": [
+        "My favourite food is Delvan pudding and his pet set'leth's name is Pensho."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Quickening",
+      "creature_type": "microorganism",
+      "context": "Discussion of the biogenic weapon known as the Quickening during the Romulan conference; lines address replication and introduction into a population.",
+      "description": "Biogenic virus weapon; replication and potential use as a weapon; called the Quickening.",
+      "lines": [
+        "KOVAL: I understand you were the officer who first identified the biogenic weapon known as the Quickening.",
+        "KOVAL: And like most human expressions, completely devoid of meaning. Can the Dominion's Quickening virus be replicated?",
+        "BASHIR: We've had a little difficulty in recreating the exact RNA sequence of the virus, which why we've been unable to develop a vaccine.",
+        "KOVAL: Do you know how to introduce the Quickening into a population?",
+        "BASHIR: Basically.",
+        "BASHIR: I'd be happy to resume our discussion on the Quickening before this conference is adjourned."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Tuvan Syndrome",
+      "creature_type": "microorganism",
+      "context": "Sloan mentions a disease called Tuvan Syndrome; Bashir describes it and discusses prognosis.",
+      "description": "Neurological disease affecting Romulans, Vulcans and Rigelians; degenerative and incurable in present form.",
+      "lines": [
+        "SLOAN: Something called Tuvan Syndrome.",
+        "BASHIR: I'm familiar with it. It's a neurological disease which affects mainly Romulans, Vulcans and Rigelians. It's degenerative and incurable at present.",
+        "SLOAN: If Koval is ill, he'll try to hide it. It's a weakness, and one that could hamper his chances of being appointed to the Committee.",
+        "BASHIR: Is that what I'm here for? A diagnosis? What's the matter Sloan, doesn't Section Thirty one have its own doctors?",
+        "SLOAN: Our physicians weren't genetically enhanced. They need equipment to make a diagnosis. Equipment that the Romulans won't permit at this conference.",
+        "BASHIR: I'm incapable of making a diagnosis by simply looking at a man.",
+        "BASHIR: He may have Tuvan Syndrome, but if he does, it's in the very early stages.",
+        "SLOAN: How long does he have?",
+        "BASHIR: If his case fits the profile, he will start experiencing a loss of motor skills in ten to fifteen years, with a life expectancy in the twenty to twenty five year range.",
+        "SLOAN: Are there any instances in which the disease accelerates without warning?",
+        "BASHIR: It happens, but in less than five percent of the cases.",
+        "SLOAN: Is there anything that could trigger the acceleration?",
+        "BASHIR: You know, I don't know what you're asking me.",
+        "SLOAN: Never mind. Thank you, Doctor. You've been very helpful."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ducks",
+      "creature_type": "animal",
+      "context": "Ross remarks that Mister Greer has his ducks in a row during the briefing.",
+      "description": "Earth animal; used in the idiom ducks in a row to describe organization.",
+      "lines": [
+        "ROSS: Well, Mister Greer certainly has his ducks in a row. According to the Department of Cartography, he's been a low level bureaucrat for almost fifteen years."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "254",
+  "episode_title": "Liaisons",
+  "creatures": [
+    {
+      "name": "plodding animal",
+      "creature_type": "animal",
+      "context": "During a poker game in Riker's quarters, Ambassador Byleth uses a simile comparing Worf to a plodding animal.",
+      "description": "A generic animal used in a simile; no species identified.",
+      "lines": [
+        "BYLETH: (standing) Even if I were cheating, how would a plodding animal like you know it?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "dangerous animals",
+      "creature_type": "animal",
+      "context": "On the freighter, Anna warns Picard that there are dangerous animals on the planet.",
+      "description": "Generic, unspecified dangerous animals present on the planet.",
+      "lines": [
+        "ANNA: There are dangerous animals here. Come sit down. Look, I have the comm. panel."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wild animals",
+      "creature_type": "animal",
+      "context": "During the freighter sequence, Anna says there are wild animals outside; later Picard notes he hasn't seen any.",
+      "description": "Generic wild animals present outside the freighter; no specific species named.",
+      "lines": [
+        "ANNA: You say that there are wild animals out there but I haven't heard or seen a single one of them."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "75",
+  "episode_title": "The Way To Eden",
+  "creatures": [
+    {
+      "name": "Synthococcus novae",
+      "creature_type": "microorganism",
+      "context": "Mentioned in Sickbay by Dr. McCoy as a virulent microorganism that humanity has not fully learned to combat; Sevrin is identified as a carrier, prompting isolation to protect the crew.",
+      "description": "A nasty little bacillus strain described as deadly and immunisable, with Sevrin identified as a carrier who can spread the disease.",
+      "lines": [
+        "MCCOY: There's a nasty little bug evolved in the last",
+        "few years, Jim. Our aseptic, sterilised civilisations produced it.",
+        "Synthococcus novae. It's deadly. We can immunise against it, but",
+        "haven't learned to lick all the problems yet.",
+        "MCCOY: All the others are clear. He doesn't have it. He's a carrier.",
+        "Remember your ancient history? Typhoid Mary? He's immune, as she was,",
+        "but he carries the disease and spreads it to others.",
+        "SPOCK: That he is a carrier of a bacillus strain",
+        "known as Synthococcus novae."
+      ],
+      "is_simile": false
+    }
+  ]
+}

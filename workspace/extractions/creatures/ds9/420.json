@@ -1,0 +1,16 @@
+{
+  "episode_num": "420",
+  "episode_title": "In the Hands of the",
+  "creatures": [
+    {
+      "name": "stern old crow",
+      "creature_type": "animal",
+      "context": "Bareil recalls the first time a monk grabbed his ear, describing the monk as a stern old crow.",
+      "description": "A stern old crow who could virtually squeeze the pagh out of you with his thumb and forefinger; used by Bareil as a metaphor for a harsh, disciplinarian monk.",
+      "lines": [
+        "BAREIL: I was five the first time one of the monks grabbed my ear. He was a stern old crow who could virtually squeeze the pagh out of you with his thumb and forefinger, and as a chronic misbehaver I was his favourite victim. I swore one of my life's goals would be to do away with that archaic ritual."
+      ],
+      "is_simile": true
+    }
+  ]
+}

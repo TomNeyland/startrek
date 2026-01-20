@@ -1,0 +1,37 @@
+{
+  "episode_num": "499",
+  "episode_title": "Apocalypse Rising",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "monster",
+      "context": "During the infiltration to expose Gowron, Odo is asked to impersonate Gowron's pet targ.",
+      "description": "A Klingon beast used as a pet; referenced as a possible disguise for Odo.",
+      "lines": [
+        "ODO: What you need is someone who can turn into Gowron's pet targ. I can't do that anymore."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alverian dung beetle",
+      "creature_type": "animal",
+      "context": "Worf challenges Odo by asking if he is a Klingon warrior or an Alverian dung beetle during the undercover disguise.",
+      "description": "Dung beetle; insect referenced as a possible disguise alias for Odo.",
+      "lines": [
+        "WORF: I am not interested in excuses. Are you a Klingon warrior or an Alverian dung beetle?",
+        "WORF: Do not look away from me. I called you a dung beetle."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pig",
+      "creature_type": "animal",
+      "context": "A boast in the Hall of Warriors mentions a pig in the sequence of battlefield killings.",
+      "description": "A pig referenced in a boast about killing a Tellarite; used to illustrate brutality in battle.",
+      "lines": [
+        "BURLY: I was the first to board their starship. With one blow from my bat'leth, I beheaded their helmsman, a Tellarite. The pig didn't even have time to raise his weapon."
+      ],
+      "is_simile": false
+    }
+  ]
+}

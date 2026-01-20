@@ -1,0 +1,15 @@
+{
+  "episode_num": "35",
+  "episode_title": "The Doomsday Machine",
+  "series": "tos",
+  "similes": [
+    {
+      "line": "SPOCK: Evidently programmed to ignore anything as small as a ship",
+      "speaker": "SPOCK",
+      "adjective": "small",
+      "referent": "ship",
+      "referent_type": "object",
+      "is_scifi": true
+    }
+  ]
+}

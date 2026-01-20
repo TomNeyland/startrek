@@ -1,0 +1,24 @@
+{
+  "episode_num": "407",
+  "episode_title": "Q-less",
+  "moments": [
+    {
+      "description": "O'Brien is caught in repeated station-wide power drains and graviton surges that escalate from outages to structural damage and imminent catastrophic destruction, culminating in DS9 being pulled into the wormhole with O'Brien calculating that everyone will be \"in a billion pieces\" if they enter it without power to counteract the pull.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After the runabout Ganges returns nearly powerless, DS9 begins suffering unexplained power losses and graviton build-ups. Hull fractures and an atmosphere leak occur, and the station is physically dragged toward the wormhole as power continues to vanish. O'Brien is central in diagnostics, emergency actions, and the last-ditch plan to restore full power to trace the source while the station is minutes from entering the wormhole.",
+      "inflicted_by": "An embryonic lifeform in a container (brought aboard via Vash’s artifacts), whose growth converts station power into gravitons, creating a destructive graviton field; exacerbated by Q’s presence/chaos around events though not the direct cause.",
+      "obrien_reaction": "Angry and exhausted by the “stupid jokes,” urgently troubleshooting with inadequate Cardassian sensors, executes emergency shield/repair actions, and bluntly warns about the fatal consequences if the station hits the wormhole; follows Sisko’s risky order to bring reactors to full power anyway.",
+      "lines": [
+        "O'BRIEN: \"I can't explain it. It's like something tapped into the ship's systems and drained them dry.\"",
+        "O'BRIEN: \"I've double-checked every system. For the first time in a month, there's nothing wrong with any of them. It's got to be Q. Another one of his stupid jokes.\"",
+        "O'BRIEN: \"Damn it, Q. Enough is enough.\"",
+        "DAX: \"We're losing atmosphere.\" / SISKO: \"Decompression protocol. Mister O'Brien, raise the confinement shields.\" / O'BRIEN: \"Shields up.\"",
+        "O'BRIEN: \"I'm getting reports of hull fractures throughout the station.\"",
+        "O'BRIEN: \"Sir, we'll never find the source of the power drain using these bloody Cardassian internal sensors. They're just not sensitive enough.\"",
+        "O'BRIEN: \"Sir, there's not enough power left to make any difference. If we get sucked into that wormhole, we'll be in a billion pieces by the time we reach the Gamma Quadrant.\"",
+        "SISKO: \"Bring us to full power, Mister O'Brien. Everything you've got.\" / O'BRIEN: \"Aye, sir.\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "episode_num": "539",
+  "episode_title": "Honour Among Thieves",
+  "creatures": [
+    {
+      "name": "Chester",
+      "creature_type": "animal",
+      "context": "In Bilby's apartment, Bilby interacts with his pet cat, Chester, during their conversation and mealtime. The cat is used to illustrate Bilby's domestic setting.",
+      "description": "Domestic cat that belongs to Bilby; referenced by name as Chester.",
+      "lines": [
+        "BILBY: Chester doesn't like people sitting in his chair. Don't touch anything.",
+        "BILBY: Here you go, Chester."
+      ],
+      "is_simile": false
+    }
+  ]
+}

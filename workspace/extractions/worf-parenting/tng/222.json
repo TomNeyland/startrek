@@ -1,0 +1,35 @@
+{
+  "episode_num": "222",
+  "episode_title": "Imaginary Friend",
+  "moments": [
+    {
+      "description": "Worf sternly confronts Clara (and the unseen Isabella) for running in a restricted corridor, orders her back to quarters, and frames it as an 'incident' to be 'forgotten' if she complies—an intimidating, punitive approach to a child rather than a calming safety intervention.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Clara and Isabella are racing in the corridor and run into Worf. He stops them and questions them about being in an area 'not designated for children,' then dismisses them with a warning.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Shipboard rules/safety and security procedure; authority and discipline.",
+      "lines": [
+        "WORF: This area is not designated for children. Are you lost? Where are you supposed to be?",
+        "CLARA: We were only playing. We're sorry.",
+        "WORF: Return to your quarters, and we will forget this incident.",
+        "CLARA: Thank you. Come on."
+      ]
+    },
+    {
+      "description": "Worf observes Isabella (the alien entity) in the corridor but does not report it until later when Picard specifically describes her—missing an earlier opportunity to flag a suspicious, unknown child repeatedly accompanying Clara near sensitive areas.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Sickbay, Picard briefs Worf that an alien entity may be aboard manifesting as a 12-year-old blonde girl in a blue dress. Worf confirms he has seen her two days earlier near Engineering with Clara.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied uncertainty/assumption it was an ordinary child; only treats it as actionable once Command identifies it as a threat.",
+      "lines": [
+        "PICARD: ...an alien entity on board... manifested itself in the form of a twelve year old human girl... blonde hair, blue eyes",
+        "WORF [OC]: And a blue dress.",
+        "WORF: Yes sir, I have seen her.",
+        "PICARD [OC]: When?",
+        "WORF: Two days ago, near Engineering. She was with Miss Sutter."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "502",
+  "episode_title": "Drone",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: What I'm proposing is the only defence we have against that possibility, short of murder, and that's an order I'd prefer not to give. As I recall, Seven, there were a few crew members who had similar doubts about you."
+      ],
+      "context": "Janeway in the Ready Room discussing the maturation of the drone and whether to terminate it to prevent Borg assimilation; she reframes the option as a possible but undesired order.",
+      "target": "The Borg drone One (the maturation drone)",
+      "reason": "To prevent the drone from being assimilated by the Borg and to explore ways to give it a chance at individuality rather than destroying it.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

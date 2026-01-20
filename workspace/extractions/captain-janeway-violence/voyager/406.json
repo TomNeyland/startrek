@@ -1,0 +1,18 @@
+{
+  "episode_num": "406",
+  "episode_title": "Scientific",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Not much.",
+        "JANEWAY: Sorry. These lab rats are fighting back.",
+        "JANEWAY: You may find that you've underestimated us.",
+        "JANEWAY: If necessary."
+      ],
+      "context": "In the Ready Room, Janeway confronts Alzen during the alien experiment confrontation. She asserts authority and then physically slams Alzen against the wall as a show of force to halt the interference with Voyager and protect the crew.",
+      "target": "Alzen (alien scientist monitoring Voyager)",
+      "reason": "To stop the alien experimentation and defend the crew from harm.",
+      "violence_type": "physical"
+    }
+  ]
+}

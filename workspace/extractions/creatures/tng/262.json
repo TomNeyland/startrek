@@ -1,0 +1,17 @@
+{
+  "episode_num": "262",
+  "episode_title": "Inheritance",
+  "creatures": [
+    {
+      "name": "Crystalline Entity",
+      "creature_type": "monster",
+      "context": "Mentioned in relation to the Crystalline Entity that attacked Omicron Theta and injured Juliana; referenced again when describing the backstory of Juliana and the colony.",
+      "description": "A crystalline alien life form that attacked the Omicron Theta colony, injuring Juliana and contributing to the colony’s deaths.",
+      "lines": [
+        "DATA: After the attack of the Crystalline Entity.",
+        "SOONG: She was injured when the Crystalline Entity attacked. We made it as far as Terlina Three but, she slipped into a coma."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "episode_num": "205",
+  "episode_title": "Tattoo",
+  "creatures": [
+    {
+      "name": "lizard",
+      "creature_type": "animal",
+      "context": "During a memory sequence set in a Central American jungle, Young Chakotay notes that he was looking at a lizard before something vision-like appeared.",
+      "description": "A small reptile observed by Young Chakotay in the jungle memory.",
+      "lines": [
+        "YOUNG CHAKOTAY: I was just looking at a lizard when I saw it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "hawk",
+      "creature_type": "animal",
+      "context": "In the jungle exploration memory, a hawk is seen overhead and later referenced as the bird involved in a sudden attack.",
+      "description": "A hawk, a bird of prey, seen overhead and later involved in the memory sequence with Neelix.",
+      "lines": [
+        "NEELIX [OC]: The bird! The bird!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bugs",
+      "creature_type": "animal",
+      "context": "During the Central American jungle memory, KOLOPAK mentions the abundance of bugs in the rain-soaked environment.",
+      "description": "Insects common to a rain forest environment; mentioned as part of the jungle life.",
+      "lines": [
+        "KOLOPAK: Why do your Sky Spirits choose a place where it rains all the time? And it's hot, and there are so many bugs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Levodian flu",
+      "creature_type": "microorganism",
+      "context": "EMH describes a simulated Levodian flu as part of a medical demonstration, and Kes references the Doctor giving himself the flu to see what it’s like.",
+      "description": "A fictional influenza-like microorganism used in a holographic simulation; mentioned as a simulated illness.",
+      "lines": [
+        "EMH: Generally, no, but I have accepted your challenge. I've programmed myself with the symptoms of a twenty nine hour Levodian flu.",
+        "KES: The Doctor gave himself the Levodian flu to see what it's like.",
+        "EMH: It's a holographic simulation, not an actual virus."
+      ],
+      "is_simile": false
+    }
+  ]
+}

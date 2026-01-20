@@ -1,0 +1,25 @@
+{
+  "episode_num": "506",
+  "episode_title": "Nothing Human",
+  "moments": [
+    {
+      "lines": [
+        "Definitely grounds for court martial."
+      ],
+      "context": "Chakotay disobeys a direct order; Janeway asserts that such disobedience warrants disciplinary action.",
+      "target": "Commander Chakotay",
+      "reason": "To enforce the chain of command and warn of punishment for disobeying a direct order.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Beam the alien lifeform",
+        "Back to it's vessel. Now!"
+      ],
+      "context": "In Sickbay, an alien lifeform has leaped onto B'Elanna and Janeway orders it to be beamed away; on the bridge she reiterates the command to ensure the creature is removed.",
+      "target": "alien lifeform attached to B'Elanna",
+      "reason": "To remove the threat and save B'Elanna's life.",
+      "violence_type": "other"
+    }
+  ]
+}

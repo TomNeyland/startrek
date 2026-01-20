@@ -1,0 +1,32 @@
+{
+  "episode_num": "126",
+  "episode_title": "The Neutral Zone",
+  "moments": [
+    {
+      "description": "Advocates aggressive, potentially escalating posture toward the Romulans (battle stations/“only chance”) and frames the encounter in honor/vengeance terms, showing volatile warrior-first instincts that would be a damaging example for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In briefings and on the Bridge while investigating destroyed outposts and encountering a cloaked Romulan ship, Worf repeatedly urges seizing the moment militarily rather than following Picard’s de-escalation strategy.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats Romulans as inherently dishonourable; argues urgency/opportunity and implied Klingon martial pragmatism.",
+      "lines": [
+        "WORF: Romulans.",
+        "WORF: I agree with Commander Riker. This may be our only opportunity. We should seize it.",
+        "WORF: I agree, Captain. I recommend we go immediately to battle stations.",
+        "WORF: Captain, this may be our only chance."
+      ]
+    },
+    {
+      "description": "Openly vents personal grievance and species-hatred toward Romulans on the Bridge, requiring Picard to order him to control his emotions—modeling poor emotional regulation and prejudice in a high-stakes diplomatic moment.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "When a Romulan warbird decloaks and Picard attempts first contact, Worf interjects with an angry, personal rant about Romulans and honor rather than maintaining professional neutrality.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Revenge/trauma framed as Klingon honor: Romulans are “without honour” and killed his parents; therefore hostility is justified.",
+      "lines": [
+        "WORF: Captain, these are Romulans. They are without honour. They killed my parents in an attack on Khitomer when they were supposed to be our allies. They believe humans and Klingons are a waste of skin.",
+        "PICARD: Lieutenant, control your emotions. Please, open hailing frequencies."
+      ]
+    }
+  ]
+}

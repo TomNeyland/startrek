@@ -1,0 +1,27 @@
+{
+  "episode_num": "212",
+  "episode_title": "Threshold",
+  "creatures": [
+    {
+      "name": "giant salamanders",
+      "creature_type": "animal",
+      "context": "On planet surface at night, a pair of giant salamanders lie by a river; Tuvok, Chakotay, and two security guards beam down and stun them.",
+      "description": "Two large amphibians observed by the away team; they react to the torches and are stunned by Chakotay.",
+      "lines": [
+        "Night. A pair of giant salamanders are lying on the shore by a river. Tuvok and Chakotay, and two security guards, beam down. The salamanders react to their torches, and Chakotay stuns them."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "baby salamanders",
+      "creature_type": "animal",
+      "context": "Following the encounter with the adults, three baby salamanders emerge from a hole in the sand and slither off into the water; later referenced in officer logs as offspring.",
+      "description": "Three juvenile salamanders that emerge from sand and move toward the water; represent the offspring of the captured pair.",
+      "lines": [
+        "Three baby salamanders emerge from a hole in the sand and slither off into the water.",
+        "First Officer's log, supplemental. We've transported the Captain and Mister Paris back to Sickbay. As for their offspring, I've decided to leave them in their new habitat."
+      ],
+      "is_simile": false
+    }
+  ]
+}

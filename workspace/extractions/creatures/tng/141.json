@@ -1,0 +1,31 @@
+{
+  "episode_num": "141",
+  "episode_title": "Pen Pals",
+  "creatures": [
+    {
+      "name": "Betazoid kitten",
+      "creature_type": "animal",
+      "context": "Troi mentions having a Betazoid kitten, noting that her mother and the cat reacted badly to one another, in a discussion about pets.",
+      "description": "A Betazoid kitten referenced by Counselor Troi; used to illustrate memories of a past pet.",
+      "lines": [
+        "TROI: I had a Betazoid kitten once. My mother and the cat reacted badly to one another."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Arabian horse",
+      "creature_type": "animal",
+      "context": "Picard selects an Arabian horse as his holodeck mount and Data remarks on it as an excellent steed; the dialogue includes a mythic note about the horse’s origin.",
+      "description": "An Arabian horse (Arabian breed), used on the holodeck for romance and as a symbol of companionship; referenced with mythic lore about its creation.",
+      "lines": [
+        "PICARD: Horse. Earth horse.",
+        "PICARD: Arabian. The Arabs believed that Allah gathered the south wind and made the horse.",
+        "PICARD: It goes deeper than that. A fine war mare would sleep in a bedouin's tent, carry him into battle, feed his children with her milk.",
+        "PICARD: Hello, beautiful.",
+        "DATA: An excellent steed, sir. Sorry to disturb you, Captain.",
+        "PICARD: I should think the shifting passions of this beast would be far more terrifying."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "554",
+  "episode_title": "Take Me Out To The",
+  "moments": [
+    {
+      "description": "O'Brien suffers a serious baseball-practice injury (torn rotator cuff/shoulder damage) that sidelines him from playing, costing him a spot at third base and forcing him into a coaching role instead of participating.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "After the first disastrous practice session for Sisko's improvised baseball team, multiple players end up in the Infirmary. Bashir reports O'Brien's shoulder injury is bad enough that he cannot safely play in the upcoming game.",
+      "inflicted_by": "Accident during baseball practice/training; overexertion and inexperience with the sport",
+      "obrien_reaction": "Disappointed but accepts it; apologizes to Sisko for being unable to play and pivots to helping as coach when assigned.",
+      "lines": [
+        "JAKE: How's the shoulder, Chief?",
+        "BASHIR: He's out, I'm afraid. His rotator cuff was badly torn.",
+        "SISKO: Can't you repair the damage? I need him on third and he's anchoring the second half of the lineup.",
+        "BASHIR: I've repaired the rotator cuff, but the ligaments need time to knit together with the clavicular joint. I can't let him to play.",
+        "SISKO: Damn!",
+        "O'BRIEN: I'm sorry, sir. I was really looking forward to the game.",
+        "SISKO: Well, there's an old saying. Those who can't, coach. As for now, you are batting, pitching and first base coach.",
+        "O'BRIEN: Great. Which one was first base?"
+      ]
+    }
+  ]
+}

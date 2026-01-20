@@ -1,0 +1,31 @@
+{
+  "episode_num": "403",
+  "episode_title": "A Man Alone",
+  "creatures": [
+    {
+      "name": "Garanian bolites",
+      "creature_type": "animal",
+      "context": "Nog has bugs in a matchbox on the Promenade and Jake asks what they are; Nog identifies them as Garanian bolites.",
+      "description": "Bugs (insects) from the Garan system, kept in a matchbox.",
+      "lines": [
+        "NOG: Garanian bolites. Come on."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Shape-shifter",
+      "creature_type": "monster",
+      "context": "A shapeshifting alien life form is accused during a murder investigation; the crowd and characters refer to it as a shape-shifter.",
+      "description": "A shapeshifting life form capable of changing shape; central to the murder investigation; later revealed in relation to Ibudan as a clone.",
+      "lines": [
+        "CROWD: Shape-shifting freak.",
+        "ZAYRA: Shape-shifting freak.",
+        "CROWD: Freak! Shape-shifter.",
+        "ZAYRA: Freak! Murdering shifter.",
+        "ZAYRA: (leading the chant) Shifter! Shifter! Shifter!",
+        "ZAYRA: This shifter was the last Chief of Security when the Cardassians were here."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "episode_num": "230",
+  "episode_title": "Relics",
+  "creatures": [
+    {
+      "name": "alien space baby",
+      "creature_type": "monster",
+      "context": "Mentioned by Geordi La Forge in the corridor discussion about the Dyson Sphere, describing an alien life form inside the sphere that appeared to be feeding on the ship.",
+      "description": "An alien life form inside the Dyson Sphere, described as the size of a four-story building, which suckled power directly from the Enterprise's fusion reactors.",
+      "lines": [
+        "LAFORGE: So, this",
+        "alien space baby, which was about the size of a four story",
+        "building, really thought the Enterprise was its mother."
+      ],
+      "is_simile": false
+    }
+  ]
+}

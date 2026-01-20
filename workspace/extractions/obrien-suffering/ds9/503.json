@@ -1,0 +1,37 @@
+{
+  "episode_num": "503",
+  "episode_title": "Trials and",
+  "moments": [
+    {
+      "description": "O'Brien is caught in the K-7 bar brawl / security roundup and is arrested and questioned by Captain Kirk’s crew, forced to maintain a cover identity and avoid altering the timeline while under suspicion.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "During the bar fight started by Scott and Korax, O'Brien and Bashir get swept into the chaos; afterward they’re detained with Enterprise personnel and interrogated by Kirk about who threw the first punch.",
+      "inflicted_by": "K-7 bar brawl circumstances; Enterprise security; timeline constraints (temporal prime directive pressure)",
+      "obrien_reaction": "Tries to stay calm and inconspicuous; answers minimally to avoid attention; later vents amazement/unease at having to deceive Kirk.",
+      "lines": [
+        "KIRK: \"Who started the fight?\"",
+        "O'BRIEN: \"I don't know, sir.\"",
+        "BASHIR: \"That was close.\"",
+        "O'BRIEN: \"Me. Of all the people in the lineup, he asks me who threw the first punch.\"",
+        "O'BRIEN: \"I lied to Captain Kirk. I wish Keiko could have been here to see it.\""
+      ]
+    },
+    {
+      "description": "O'Brien is ordered into a nearly impossible manual search task: scan every tribble on K-7 for an explosive, as the tribble population explodes into the thousands/hundreds of thousands, creating a race-against-time scenario where failure could mean Kirk’s death and major timeline damage.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After Darvin reveals he used a tribble bomb set to detonate within the hour, Sisko assigns O'Brien/Bashir/Odo to K-7—without access to station-wide sensors—meaning they must manually scan tribbles while they multiply faster than teams can clear them.",
+      "inflicted_by": "Arne Darvin’s tribble bomb plot; tribbles’ rapid reproduction; limited sensor access on K-7",
+      "obrien_reaction": "Protests practicality of the order; expresses alarm at the scale; continues working frantically scanning and tossing tribbles anyway.",
+      "lines": [
+        "O'BRIEN: \"I'm not sure we can get to K-Seven's internal sensors.\"",
+        "SISKO: \"Then you will have to manually scan every tribble on the station.\"",
+        "O'BRIEN: \"There must be thousands of them by now.\"",
+        "BASHIR: \"Hundreds of thousands.\"",
+        "ODO: \"We've only been able to get through two decks. We're running out of time.\"",
+        "ODO: \"It's not a question of manpower, it's a question of multiplication.\""
+      ]
+    }
+  ]
+}

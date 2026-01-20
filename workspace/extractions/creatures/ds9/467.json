@@ -1,0 +1,16 @@
+{
+  "episode_num": "467",
+  "episode_title": "The Die Is Cast",
+  "creatures": [
+    {
+      "name": "Vicarian razorback",
+      "creature_type": "monster",
+      "context": "During Garak's interrogation of Odo in Warbird Odo's quarters, he mentions the possibility of Odo turning into a Vicarian razorback as a frightening demonstration of the stakes.",
+      "description": "A large, dangerous animal/beast referenced as a potential form Odo could take; used here as a threat/illustration of fear. No detailed description is provided in the dialogue.",
+      "lines": [
+        "You could turn yourself into a Vicarian razorback or stretch out your arms and strangle me from across the room."
+      ],
+      "is_simile": false
+    }
+  ]
+}

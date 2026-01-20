@@ -1,0 +1,64 @@
+{
+  "episode_num": "505",
+  "episode_title": "Let He Who Is Without",
+  "moments": [
+    {
+      "description": "Worf embraces and materially assists Pascal Fullerton’s ‘New Essentialists’ on Risa—an extremist/puritan movement—ultimately proposing and executing sabotage of Risa’s weather control grid to ‘teach’ Federation citizens a lesson. This escalates into Fullerton’s faction attempting dangerous tectonic feedback. Worf’s judgment (joining a radical cause, endorsing coercive tactics, collective punishment) is the kind of behavior that would model toxic, punitive ‘warrior’ morality to a child and helps validate extremist thinking.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On vacation, Worf is alienated by Risa’s pleasure culture and jealous/insecure in his relationship with Dax. He reads Fullerton’s tract, attends the rally, then seeks Fullerton out and offers a plan to drive people off-world by disabling the weather grid. Later he confronts Fullerton when the sabotage turns into potentially lethal seismic manipulation.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as rational preparation for real threats (Dominion/Borg), restoring ‘essential’ Federation values, and proving people have become soft; later reframes the ‘essential’ value as trust when he breaks with Fullerton.",
+      "lines": [
+        "FULLERTON: \"This world revels in the kind of self-indulgence that's eroding the foundations of Federation society. We intend to shut it down.\"",
+        "WORF: \"I would not dismiss Fullerton so quickly. His analysis of recent Federation history is both insightful and disturbing.\"",
+        "WORF: \"I cannot. The Essentialists are having a rally and I plan to attend.\"",
+        "WORF: \"This place is a bad influence on people.\"",
+        "(to Fullerton) WORF: \"You want to make people leave Risa. I think I know a way.\"",
+        "WORF: \"It was mine.\"",
+        "WORF: \"The grid has been deactivated. It will take three or four days to restore the system...\"",
+        "WORF: \"If Federation citizens cannot handle a little bad weather, how will they handle a Dominion invasion?\"",
+        "DAX: \"Ruin the vacations of a few hundred thousand people to bolster the moral fibre of the Federation.\"",
+        "FULLERTON: \"Mister Worf, you've been an inspiration to us all.\"",
+        "FULLERTON: \"Increase the feedback in the tectonic stress regulators.\"",
+        "WORF: \"Perhaps I was for a time. But I believe the Federation will survive the Dominion, the Borg and people like you.\"",
+        "WORF: \"...one of those values is trust.\""
+      ]
+    },
+    {
+      "description": "Worf repeatedly demonstrates controlling, culturally rigid, honor-coded expectations toward Dax—demanding loyalty as something that ‘reflects on’ him, invoking what a ‘Klingon woman’ would do, and criticizing her impulsiveness/self-control. While not directed at Alexander, it’s classic ‘impossible standards + shame’ relational behavior that would be damaging as a parenting model (conditional approval, cultural purity tests, and personal autonomy framed as dishonor/embarrassment).",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Throughout the trip Worf is jealous (Boday/Arandis), disapproves of Risian norms, and turns disagreements into Klingon cultural judgments about seriousness and loyalty. He explicitly ties Dax’s behavior to his public honor and implies she should conform to Klingon partner norms.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Justifies control as Klingon propriety and ‘seriousness’ in relationships; treats partner autonomy as dishonorable/grounds for suspicion; frames it as expectations of loyalty and reflection on his honor.",
+      "lines": [
+        "WORF: \"It is not proper for you to have lunch with an ex-lover while we are together.\"",
+        "WORF: \"If I am angry, it is because you do not take our relationship seriously.\"",
+        "WORF: \"If you were a Klingon woman, we would already be married.\"",
+        "WORF: \"That's no excuse. I have been loyal to you, and I expect you to be loyal to me in return.\"",
+        "WORF: \"At times, you are too impulsive. You act without thinking. You have no self-control.\"",
+        "WORF: \"Jadzia, you are my par'Machkai. And that means everything you do reflects on me.\"",
+        "DAX: \"I'm sorry if I embarrass you.\"",
+        "WORF: \"A Klingon woman would not have given me grounds for suspicion.\"",
+        "WORF: \"You may have lived among my people, but you are not a Klingon. I am.\""
+      ]
+    },
+    {
+      "description": "Worf responds to interpersonal frustration/jealousy by resorting to aggression and intimidation: he throws a horga’hn against the wall in anger, later manhandles and throws Fullerton across the room after being slapped, punctuating it with dominance (‘I will do as I please’). Even if partially provoked, it’s a volatile, physically escalatory conflict style—poor role modeling for a child observing how to handle embarrassment, insecurity, or disrespect.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After seeing Dax with Arandis, Worf storms out and smashes the fertility symbol. In the climax, Fullerton slaps him; Worf escalates to physical domination and hurls him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit Klingon/warrior norm of responding to insult with force; frames autonomy/dominance as his right; later undercuts it with ‘I am on vacation’ as a glib justification.",
+      "lines": [
+        "(stage direction) \"(Worf picks up the horga'hn and throws it against the wall.)\"",
+        "FULLERTON: \"Don't you walk away from me.\"",
+        "(stage direction) \"(Fullerton slaps Worf across the face. Worf picks Fullerton up by the lapels.)\"",
+        "WORF: \"I will do as I please.\"",
+        "(stage direction) \"(And throws him across the room.)\"",
+        "WORF: \"I am on vacation.\""
+      ]
+    }
+  ]
+}

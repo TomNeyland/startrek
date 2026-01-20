@@ -1,0 +1,38 @@
+{
+  "episode_num": "604",
+  "episode_title": "Dragon's Teeth",
+  "creatures": [
+    {
+      "name": "Dragon",
+      "creature_type": "mythological",
+      "context": "Chakotay and Janeway reference the Dragon's Teeth myth while exploring the Vaadwaur central chamber.",
+      "description": "A dragon from Greek myth; the teeth, when planted, sprout warriors who continue a war.",
+      "lines": [
+        "CHAKOTAY: Dragon's teeth.",
+        "JANEWAY: Dragon's teeth?",
+        "CHAKOTAY: An old Greek myth. After a dragon was killed in a war, its teeth were spread out over the battlefield. They took root and warriors sprung from the ground to continue the fighting."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Vulture",
+      "creature_type": "animal",
+      "context": "Chakotay describes the Vaadwaur threat as circling like vultures around Voyager.",
+      "description": "A bird of prey known for circling prey; used here in a simile.",
+      "lines": [
+        "CHAKOTAY: Circling like vultures."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Rat",
+      "creature_type": "animal",
+      "context": "Janeway tells Paris to act like a rat to find a way out of a jam.",
+      "description": "Metaphorical use of a rat to urge action; not literal animal interaction.",
+      "lines": [
+        "JANEWAY: Well, be a good rat and find us the cheese, hmm?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

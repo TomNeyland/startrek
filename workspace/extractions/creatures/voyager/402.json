@@ -1,0 +1,26 @@
+{
+  "episode_num": "402",
+  "episode_title": "Nemesis",
+  "creatures": [
+    {
+      "name": "Kradin beast",
+      "creature_type": "monster",
+      "context": "Chakotay and others discuss their enemy, the nemesis, referring to them as Kradin beasts throughout the clash zone and aftermath. The term is used multiple times as a descriptor for the alien aggressors.",
+      "description": "Described as monstrous alien life forms with grotesque features, referred to as beasts and murderers; the dialogue includes depictions of their flesh, glimpses, and upturned corpses as part of their terror.",
+      "lines": [
+        "CHAKOTAY: Why do you call them beasts?",
+        "NAMON: You'll glimpse them in the soon after. When you do, you'll fathom there's no heart thumping beneath their flesh. How many beasts will you send to the Wayafter, Rafin?",
+        "RAFIN: The nemesis wasn't scared to fume my village, nor scared to nullify my cousins and brothers in their sleep. And my old mother's mother, too, who never told an unkind word nor nullified an insect in all her days and nights on this sphere.",
+        "RAFIN: And who but a Krady beast would leave the nullified bodies of mine and ours upturned, so they'll never descend to the gloried Wayafter?",
+        "KARYA: The Kradin are beasty. I don't fathom why they flamed our homes, nor why they crave to nully us all.",
+        "PENNO: The Kradin leave our nullied defenders upturned. Is it true? You can tell me. Penno says I'm too small to be told, but I'm not.",
+        "CHAKOTAY: You're a Kradin beast. You destroyed that village, nullified Penno, took away Karya. She was only a child!",
+        "CHAKOTAY: The Kradin are beasts, murderers.",
+        "CHAKOTAY: How can you wear those colours? They're Kradin. They're beasts, murderers.",
+        "CHAKOTAY: Motherless beast!",
+        "BRONE: Those motherless Krady beasts."
+      ],
+      "is_simile": true
+    }
+  ]
+}

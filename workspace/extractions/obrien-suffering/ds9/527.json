@@ -1,0 +1,45 @@
+{
+  "episode_num": "527",
+  "episode_title": "Rocks And Shoals",
+  "moments": [
+    {
+      "description": "Marooned after their runabout is disabled in an uncharted nebula and they crash/ditch on a hostile planet, leaving O'Brien stranded with no working systems and facing Jem'Hadar forces.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In the Jem'Hadar control room, ship systems fail after a gravitational spike/nebula event; they subsequently end up in a planet’s atmosphere and must abandon ship, washing up on a shoreline with enemies nearby.",
+      "inflicted_by": "Uncharted dark-matter nebula/gravitational spike; wartime pursuit pressure; hostile environment",
+      "obrien_reaction": "Immediately assesses failures (sensors, impulse, everything offline) and shifts into survival/repair mode while following Sisko’s tactical orders.",
+      "lines": [
+        "O'BRIEN: Sensors are gone. Impulse engines offline. In fact, everything's offline. Emergency power's holding for now.",
+        "O'BRIEN: I don't know. We must have been hit by some kind of gravitational spike in the"
+      ]
+    },
+    {
+      "description": "Close-quarters ground engagement with Jem'Hadar forces while attempting to reach cover; O'Brien is under fire and forced into a life-or-death firefight on the shoreline.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Sisko’s group moves toward rock cover after detecting Jem'Hadar above them; an anxious Jem'Hadar opens fire, triggering an exchange of weapons fire.",
+      "inflicted_by": "Jem'Hadar attack (triggered by White withdrawal anxiety)",
+      "obrien_reaction": "Keeps moving under orders, takes cover, returns fire with the team, and assesses enemy behavior afterward.",
+      "lines": [
+        "SISKO: Tell the Chief to head for that large outcropping of rocks at ten o'clock. Walk, not run.",
+        "NEELEY: Chief, we need to make for those rocks up ahead.",
+        "(He starts firing. Our people dive for cover and return fire.)",
+        "O'BRIEN: Are they pulling out?"
+      ]
+    },
+    {
+      "description": "Forced into an ethically brutal no-win scenario: participates in setting an ambush/crossfire designed to wipe out Jem'Hadar attackers, confronting the reality of killing trapped soldiers rather than winning a clean escape.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Sisko briefs the team on creating a crossfire; debate ensues about “rules” and morality in wartime tactics, with O'Brien objecting to Garak’s ruthlessness.",
+      "inflicted_by": "War circumstances; Keevan’s betrayal that engineers the massacre; Sisko’s command decision",
+      "obrien_reaction": "Pushes back on the moral slide—asserts that even in war there are rules—then follows orders when the decision is made.",
+      "lines": [
+        "O'BRIEN: There are rules, Garak, even in a war.",
+        "GARAK: Correction. Humans have rules in war.",
+        "SISKO: This isn't a vote. The decision's mine."
+      ]
+    }
+  ]
+}

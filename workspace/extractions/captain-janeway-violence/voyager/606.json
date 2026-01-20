@@ -1,0 +1,33 @@
+{
+  "episode_num": "606",
+  "episode_title": "Riddles",
+  "moments": [
+    {
+      "lines": [
+        "All right, Seven. Light them up."
+      ],
+      "context": "Bridge sequence where Voyager engages the Ba'Neth outpost after detecting enemy weapons and preparing to fire.",
+      "target": "Ba'Neth outpost (Ba'Neth vessels/armed outpost)",
+      "reason": "To engage and neutralize the armed outpost and gain tactical advantage.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Cease fire immediately, or I'll transmit the coordinates of this outpost to the Kesat homeworld."
+      ],
+      "context": "Bridge confrontation with the Ba'Neth outpost as weapons are being charged; Janeway issues a warning to stop firing.",
+      "target": "Ba'Neth outpost",
+      "reason": "To coerce the outpost to cease firing by threatening to reveal their location to Kesat.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "It would be a shame if you forced me to hail them."
+      ],
+      "context": "Bridge negotiations with the Ba'Neth; Voyager uses the Kesat as leverage to compel cooperation.",
+      "target": "Ba'Neth",
+      "reason": "To pressure the Ba'Neth to cooperate by threatening escalation to Kesat contact.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

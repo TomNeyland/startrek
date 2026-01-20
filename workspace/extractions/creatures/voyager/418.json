@@ -1,0 +1,21 @@
+{
+  "episode_num": "418",
+  "episode_title": "The Omega Directive",
+  "creatures": [
+    {
+      "name": "Allos",
+      "creature_type": "other",
+      "context": "The away team discovers an injured alien named Allos on the lunar moon where Omega experiments occurred. He explains the accident and speaks of the salvation of his people.",
+      "description": "An injured alien scientist whose containment of Omega experiments failed; he views Omega as a salvation for his people and clashes with the Voyager crew over their actions.",
+      "lines": [
+        "ALLOS: There was an accident. We lost containment.",
+        "ALLOS: Yes.",
+        "ALLOS: Inside the primary test chamber. Who are you?",
+        "ALLOS: This is my life's work. The salvation of my people!",
+        "ALLOS: Small-minded creatures. You destroy whatever you don't understand!",
+        "ALLOS: You don't realise what you're doing. You don't know what this is, what this means."
+      ],
+      "is_simile": false
+    }
+  ]
+}

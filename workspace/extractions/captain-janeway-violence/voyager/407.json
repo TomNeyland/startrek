@@ -1,0 +1,78 @@
+{
+  "episode_num": "407",
+  "episode_title": "Year of Hell",
+  "moments": [
+    {
+      "lines": [
+        "All hands, battle stations. This is turning into the Week of Hell."
+      ],
+      "context": "Voyager comes under heavy attack from the Krenim. Janeway mobilizes the ship for combat.",
+      "target": "Krenim forces (warships)",
+      "reason": "Defend the ship and crew in the face of aggression.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Tom, I need your finesse. Let the Krenim get within five thousand metres of us."
+      ],
+      "context": "On the bridge during the firefight, Janeway pushes for close-quarters engagement to maximize effectiveness of weapons.",
+      "target": "Krenim forces",
+      "reason": "To maximize the chances of scoring hits using torpedoes and tactical timing.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Arm four of them. Stand by to open the launch doors. We're going to deploy them like mines."
+      ],
+      "context": "In the heat of battle, Janeway orders arming and deployment of torpedoes.",
+      "target": "Krenim vessels",
+      "reason": "To threaten and inflict damage, using torpedoes as mines.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Krenim vessels, you may have noticed we have a defence against your torpedoes now. I suggest you stand down."
+      ],
+      "context": "After Voyager’s new temporal shields prove effective, Janeway issues a warning.",
+      "target": "Krenim vessels",
+      "reason": "To deter continued aggression and avoid further violence.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Bring the ship about. We're going through their space whether they like it or not."
+      ],
+      "context": "Janeway asserts Voyager’s intent to push through Krenim space despite their objections.",
+      "target": "Krenim forces",
+      "reason": "To break through enemy area and pursue escape/homeward route.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "After threats, Voyager responds to the Krenim attack.",
+      "target": "Krenim forces",
+      "reason": "Self-defense and retaliation.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Attack pattern Omega. Engage."
+      ],
+      "context": "During the fleet engagement, Janeway commands a coordinated assault on the weapon ship.",
+      "target": "Krenim weapon ship (and associated vessels)",
+      "reason": "To disable the weapon and shift the battle in Voyager’s favor.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Time's up."
+      ],
+      "context": "As the battle culminates, Voyager commits to a decisive action by ramming the enemy vessel.",
+      "target": "Krenim timeship",
+      "reason": "To end the threat and restore balance by destroying the hostile vessel.",
+      "violence_type": "physical"
+    }
+  ]
+}

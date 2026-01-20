@@ -1,0 +1,16 @@
+{
+  "episode_num": "193",
+  "episode_title": "The Nth Degree",
+  "creatures": [
+    {
+      "name": "bee",
+      "creature_type": "animal",
+      "context": "In the scene where Barclay's sudden cognitive changes are discussed, Crusher hypothesizes that an allergic reaction to a bee sting could explain his condition.",
+      "description": "A bee (insect) is referenced as a potential trigger for Barclay's symptoms.",
+      "lines": [
+        "CRUSHER: Not necessarily. It might be something as simple as an allergic reaction to a bee sting."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "episode_num": "522",
+  "episode_title": "Empok Nor",
+  "moments": [
+    {
+      "description": "O'Brien leads a salvage team onto Empok Nor; their runabout is sabotaged and destroyed, trapping them on an abandoned, booby-trapped Cardassian station with hostile forces loose aboard.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After docking (to avoid transporter booby-traps), the runabout inexplicably undocks and explodes; O'Brien realizes they’re stranded without working tricorders/sensors and with the station’s transceiver missing.",
+      "inflicted_by": "Cardassian stasis-tube soldiers and/or Cardassian station sabotage/booby-traps",
+      "obrien_reaction": "Immediately shifts into crisis-command mode, assesses sabotage, tries to improvise a distress signal using the deflector grid, and orders the team into tasks while trying to avoid giving away positions.",
+      "lines": [
+        "O'BRIEN: A runabout doesn't disengage from its docking clamps and blow up all on its own.",
+        "O'BRIEN: That's possible, but one thing's for sure. They're out there somewhere, and considering what they did to the runabout, I don't think they're too friendly.",
+        "O'BRIEN: Neither's mine. They must've set up a dampening field.",
+        "PECHETTI: The station's subspace transceiver was ripped out when the Cardassians evacuated.",
+        "O'BRIEN: That's not a bad idea. The deflector grid is still relatively intact. If we could modify the field coils to emit a series of covariant pulses."
+      ]
+    },
+    {
+      "description": "Two of O'Brien’s team (Stolzoff and Pechetti) are brutally killed while under his command, turning the mission into a deadly nightmare and leaving him responsible for getting the survivors out.",
+      "suffering_type": "loss_and_grief",
+      "severity": "severe",
+      "context": "While teams are split up to restore power and build an SOS pulse system, Cardassian attackers ambush Pechetti and Stolzoff; O'Brien later finds their bodies on the Promenade.",
+      "inflicted_by": "Drugged Cardassian soldiers from the Third Battalion",
+      "obrien_reaction": "Visibly shaken but forces himself into leadership; tries to keep remaining crew focused and continues mission despite mounting deaths and fear.",
+      "lines": [
+        "O'BRIEN: Stolzoff? Stolzoff!",
+        "BOQ'TA: The Cardassians must've surprised them.",
+        "O'BRIEN: Take it easy. We're going to get out of here, you can count on that.",
+        "O'BRIEN: But we've got to stay focused."
+      ]
+    },
+    {
+      "description": "O'Brien’s remaining crew continue to die (Boq'ta murdered; Amaro stabbed to death), and O'Brien realizes Garak has turned into the primary threat—forcing O'Brien into a kill-or-be-killed posture against an ally.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "Garak, exposed to psychotropic drugs, murders Boq'ta and stabs Amaro; Amaro reports 'Garak' as the attacker before dying. O'Brien and Nog understand Garak is now hunting them.",
+      "inflicted_by": "Psychotropic-drug exposure causing Garak to become violently xenophobic/sadistic; Garak directly",
+      "obrien_reaction": "Rapidly re-evaluates the situation, accepts Garak as a lethal adversary, and prioritizes stopping him over the distress-signal plan; grimly acknowledges he may have to kill Garak.",
+      "lines": [
+        "AMARO: Garak. He stabbed me.",
+        "NOG: Chief, why would Garak do this?",
+        "O'BRIEN: Come on. He may still be close by.",
+        "O'BRIEN: Not anymore. The psychotropic drug. He must've been exposed to it. It's the only explanation.",
+        "NOG: He's coming after us, isn't he?",
+        "O'BRIEN: Yes.",
+        "O'BRIEN: Forget it! I've already lost four crewmen trying to send out that bloody signal.",
+        "O'BRIEN: Come on. We're going after Garak.",
+        "NOG: You mean, to kill him?",
+        "O'BRIEN: If that's what it takes to stop him, yes."
+      ]
+    },
+    {
+      "description": "Garak psychologically torments O'Brien by dredging up Setlik Three and accusing him of enjoying killing—pushing O'Brien into anger, shame, and the fear that his wartime self is still inside him.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "As Garak ‘plays’ with O'Brien via comms and staging, he frames O'Brien as a predator and interrogates his body count and feelings from the Cardassian war, explicitly trying to provoke bloodlust and guilt.",
+      "inflicted_by": "Garak (drugged), exploiting O'Brien’s wartime trauma from Setlik Three",
+      "obrien_reaction": "Initially resists and denies; then snaps into a confrontational decision to end it face-to-face—while trying not to become what Garak claims he is.",
+      "lines": [
+        "NOG: Chief, why does Garak keep bringing up Setlik Three?",
+        "O'BRIEN: Because he wants to get under my skin.",
+        "O'BRIEN: That doesn't mean I like thinking about what happened then. I was a soldier, Nog. Sometimes soldiers have to kill.",
+        "GARAK: You're a killer. Admit it.",
+        "GARAK: Oh, but you are. You proved that on Setlik Three. How many Cardassians did you kill? Ten? Twenty? A hundred?",
+        "O'BRIEN: I don't remember.",
+        "GARAK: Oh, but you remember how you felt.",
+        "GARAK: You enjoyed killing them, didn't you. You enjoyed watching the life drain from their eyes.",
+        "O'BRIEN: All right, Garak, you want to finish this game? Fine. Let's finish it."
+      ]
+    },
+    {
+      "description": "O'Brien walks into a grotesque tableau: Garak has arranged the corpses of O'Brien’s dead teammates (and the Cardassian soldiers) on the Promenade to ‘watch’—a horror scene engineered to blame and break him.",
+      "suffering_type": "wtf",
+      "severity": "extreme",
+      "context": "Before the final confrontation, O'Brien enters the Promenade and runs into Stolzoff’s corpse hanging on the wall; the other bodies are staged as an audience while Nog is held hostage.",
+      "inflicted_by": "Garak (drugged) staging bodies as psychological warfare",
+      "obrien_reaction": "Keeps functioning under shock and disgust, focuses on saving Nog, and proceeds with the no-weapons ‘duel’ despite the intimidation and horror.",
+      "lines": [
+        "(O'Brien enters, using his rifle flashlight sparingly. He walks into Stolzoff's corpse hanging from the wall. They're all there.)",
+        "GARAK: They've come to cheer you on, Chief. Your loyal team. Apparently they've forgiven you for getting them all killed.",
+        "NOG: Don't do it, Chief."
+      ]
+    },
+    {
+      "description": "O'Brien is forced into a brutal, personal fight with Garak while Nog is hostage; he takes repeated blows and has to use a risky phaser-overload blast to stop Garak—nearly killing him and living with that intent.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "On the Promenade, Garak forces O'Brien to disarm and then beats him down; O'Brien triggers a phaser overload via tricorder to knock Garak out, later admitting he intended the blast to be lethal if necessary.",
+      "inflicted_by": "Garak (drugged)",
+      "obrien_reaction": "Endures a beating, then out-thinks Garak with an engineering workaround; afterward, is sober and unsparing about his willingness to kill to protect Nog.",
+      "lines": [
+        "GARAK: I thought we agreed no weapons.",
+        "GARAK: Put it down, or say goodbye to the Ferengi.",
+        "(They exchange punches and O'Brien goes down.)",
+        "GARAK: I'm disappointed, Chief. I expected to see the bloodlust in your eyes but all I see is fear.",
+        "O'BRIEN: You're right. I'm an engineer.",
+        "(He taps his comm. badge, the tricorder triggers the phaser to overload and BOOM! Garak is knocked out by the blast.)",
+        "NOG: Is he dead? Did you kill him?",
+        "O'BRIEN: No. I didn't.",
+        "O'BRIEN: Don't take this the wrong way, but that was the plan.",
+        "GARAK: I understand."
+      ]
+    }
+  ]
+}

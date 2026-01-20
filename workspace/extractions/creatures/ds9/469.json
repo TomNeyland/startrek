@@ -1,0 +1,28 @@
+{
+  "episode_num": "469",
+  "episode_title": "Family Business",
+  "creatures": [
+    {
+      "name": "Tube grub",
+      "creature_type": "animal",
+      "context": "Rom mentions tube grubs as dinner during a Ferengi family meal at Ishka's house.",
+      "description": "Larval insects prepared as a Ferengi dish; served as dinner.",
+      "lines": [
+        "ROM: Tube grubs, extra juicy, just the way you like them."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hupyrian beetle",
+      "creature_type": "animal",
+      "context": "Quark notes that Ishka invested part of her profits in a Hupyrian beetle farm during the family dispute.",
+      "description": "Beetles farmed for profit; mentioned as part of Ishka's earnings.",
+      "lines": [
+        "QUARK: All right. She took a part of the monthly stipend I send her and",
+        "invested it in a Hupyrian beetle farm.",
+        "ISHKA: High quality beetles. The best."
+      ],
+      "is_simile": false
+    }
+  ]
+}

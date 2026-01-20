@@ -1,0 +1,35 @@
+{
+  "episode_num": "177",
+  "episode_title": "Brothers",
+  "creatures": [
+    {
+      "name": "Crystalline Entity",
+      "creature_type": "monster",
+      "context": "The Crystalline Entity is referenced as a dangerous life form that previously killed Noonian Soong; Soong mentions it in a simile about fleeing from it.",
+      "description": "A massive crystalline life form capable of destroying colonies; previously responsible for killing Soong.",
+      "lines": [
+        "DATA: You do bear a resemblance to Doctor Noonian Soong, the cyberneticist who constructed me. But, Doctor Soong was killed shortly afterward by the Crystalline Entity.",
+        "SOONG: I admit, I wouldn't have guessed I'd be running from a giant snowflake, but"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "plastic dinosaur",
+      "creature_type": "animal",
+      "context": "In Sickbay, Willie Potts is shown with a pair of plastic dinosaurs, illustrating the boys' childish prank and bond.",
+      "description": "A pair of plastic dinosaur figures used by Willie Potts.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "cove palm parasites",
+      "creature_type": "parasite",
+      "context": "Riker references the infectious nature of parasites inhabiting cove palm trees, tying to the boys' actions and the medical situation.",
+      "description": "Infectious parasites that inhabit cove palm trees.",
+      "lines": [
+        "RIKER: Are you aware of the infectious nature of the parasites which inhabit cove palm?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

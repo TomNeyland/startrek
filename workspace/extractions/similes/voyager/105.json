@@ -1,0 +1,15 @@
+{
+  "episode_num": "105",
+  "episode_title": "The Cloud",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "as thick as a Toarian ice storm out there.",
+      "speaker": "Captain Janeway",
+      "adjective": "thick",
+      "referent": "Toarian ice storm",
+      "referent_type": "event",
+      "is_scifi": true
+    }
+  ]
+}

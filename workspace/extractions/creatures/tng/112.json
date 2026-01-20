@@ -1,0 +1,26 @@
+{
+  "episode_num": "112",
+  "episode_title": "Too Short A Season",
+  "creatures": [
+    {
+      "name": "rat",
+      "creature_type": "animal",
+      "context": "Jameson describes the tunnels beneath the city as a rat's maze, illustrating the labyrinthine underground layout after the war.",
+      "description": "The phrase 'A rat's maze' is used to describe the network of underground tunnels beneath Mordan.",
+      "lines": [
+        "A rat's maze. When they rebuilt the city, they simply built over the tunnels."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Karnas is described as a dogged strategist, a metaphor for his tenacity and persistence.",
+      "description": "The adjective 'dogged' is derived from the animal, used to describe Karnas's stubborn, persistent approach to negotiation.",
+      "lines": [
+        "Karnas is a dogged strategist, Picard, not a brilliant one. He sticks to what works. He will kill the hostages if we do not get them out of there."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "episode_num": "489",
+  "episode_title": "Accession",
+  "moments": [
+    {
+      "description": "O'Brien struggles with unexpected news of Keiko's sudden pregnancy, privately showing anxiety about losing the small amount of couple-time he’d just begun to regain (anticipating renewed sleepless nights and strain), while trying to present happiness to others.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Keiko returns from months away and reveals she’s already pregnant; later, O’Brien confides in Bashir that he wasn’t ready for it to happen so soon and that he’d hoped for more time alone with Keiko now that Molly is older.",
+      "inflicted_by": "Life circumstances / unexpected timing of pregnancy",
+      "obrien_reaction": "Forces a cheerful front in public, then vents honestly to Bashir; tries to redirect into distractions (darts/holosuite) while processing the change.",
+      "lines": [
+        "MOLLY: \"Daddy! Daddy! I have a little brother!\"",
+        "KEIKO: \"Surprise.\"",
+        "O'BRIEN: \"A baby?\"",
+        "O'BRIEN: \"Oh, I know. But your last visit, you were only here the one night. I thought it'd take a couple of nights. To be honest, a lot more nights.\"",
+        "BASHIR: \"Something wrong, Chief?\"",
+        "O'BRIEN: \"No. Nothing at all. Couldn't be happier.\"",
+        "O'BRIEN: \"The thing is, Julian, now that Molly's a little older, I was hoping to being able to spend some time with Keiko again... but I wasn't expecting it to happen so soon.\""
+      ]
+    },
+    {
+      "description": "O'Brien is stuck in lonely domestic duty while Keiko immediately returns to intensive work, leaving him to entertain Molly and quietly mourn the loss of his own leisure/identity (symbolized by staring longingly at his unused holosuite costume).",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "At home, Keiko prioritizes cataloguing her survey specimens; O’Brien stays behind with Molly, and his visible longing for his old escapism highlights the emotional cost and isolation of being the default caregiver while his social outlet with Bashir evaporates.",
+      "inflicted_by": "Family/work demands and shifting household roles",
+      "obrien_reaction": "Swallows frustration, stays gentle with Molly, and silently yearns for time he used to have (holosuite friendship/escape).",
+      "lines": [
+        "KEIKO: \"Miles, I still have a lot of specimens I've got to catalogue for the survey.\"",
+        "O'BRIEN: \"Go ahead. I'll play with Molly.\"",
+        "MOLLY: \"I don't want to.\"",
+        "O'BRIEN: \"Can daddy colour, too?\"",
+        "(O'Brien looks at his Irish warrior costume with sadness and longing.)"
+      ]
+    },
+    {
+      "description": "O'Brien experiences loss of companionship and isolation as his friendship routine with Bashir (darts/holosuite time) collapses; he’s left on the outside while Bashir plays with others, and O’Brien resigns himself to going straight home.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "On the Promenade/Quark’s, O’Brien seeks Bashir for their usual bonding. Bashir is already playing darts with Morn; Quark notes O’Brien is ‘late’ for their reserved holosuite. O’Brien declines and leaves, emphasizing how cut off he feels now that family life has tightened around him.",
+      "inflicted_by": "Changing circumstances (Keiko’s return/pregnancy, time pressures) and social drift",
+      "obrien_reaction": "Tries to keep it light and joking, admits it ‘isn’t the same,’ then withdraws and goes home.",
+      "lines": [
+        "O'BRIEN: \"Seems like weeks.\"",
+        "O'BRIEN: \"I've set up a board in my quarters so Molly and I can play.\"",
+        "O'BRIEN: \"You and I were evenly matched.\"",
+        "BASHIR: \"We had a good rivalry going on.\"",
+        "QUARK: \"It's Thursday. I've got your usual holosuite reserved.\"",
+        "O'BRIEN: \"No, no, I've got to get home.\"",
+        "BASHIR: \"Wouldn't be the same.\"",
+        "O'BRIEN: \"You're right.\""
+      ]
+    },
+    {
+      "description": "O'Brien is framed (by Keiko) as the one who is 'really depressed,' revealing his emotional low point and how visible his unhappiness has become—while he himself has been minimizing/denying it.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After another quiet night where Keiko works late, she tells Miles that Bashir seems depressed without him and gently pushes Miles to go see him. Keiko then calls Bashir and claims Miles has been 'really depressed lately,' implicitly confirming Miles’ ongoing emotional slump.",
+      "inflicted_by": "Accumulated stress and loneliness from family/work pressures; Keiko’s intervention",
+      "obrien_reaction": "Initially deflects with sarcasm about Bashir having no family; then accepts the suggestion and perks up at the chance to reconnect.",
+      "lines": [
+        "O'BRIEN: \"That's okay I'll, er, I'll read.\"",
+        "O'BRIEN: \"No, I'm fine. (big sigh)\"",
+        "KEIKO: \"I ran into him the other day and he seemed depressed... he really misses you.\"",
+        "O'BRIEN: \"Poor guy. No family to come home to every night.\"",
+        "KEIKO: \"Maybe you should go find him... cheer him up a little.\"",
+        "KEIKO [OC]: \"I promised I wouldn't tell anyone, but he's been really depressed lately.\""
+      ]
+    }
+  ]
+}

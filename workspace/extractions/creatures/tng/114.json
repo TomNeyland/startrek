@@ -1,0 +1,50 @@
+{
+  "episode_num": "114",
+  "episode_title": "Datalore",
+  "creatures": [
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "Mentioned in a planet-surface observation to indicate the planet is lifeless.",
+      "description": "Earth insects are explicitly noted as absent on Data's home world.",
+      "lines": [
+        "First Officer's log, Stardate 4124.5. We have found Data's home to be a completely dead world made out of lifeless vegetation. No insects, not even soil bacteria."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "soil bacteria",
+      "creature_type": "microorganism",
+      "context": "Mentioned alongside insects in the planet’s lifeless description.",
+      "description": "Soil bacteria are noted as not present on the dead world.",
+      "lines": [
+        "First Officer's log, Stardate 4124.5. We have found Data's home to be a completely dead world made out of lifeless vegetation. No insects, not even soil bacteria."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "epidermal mold",
+      "creature_type": "microorganism",
+      "context": "Described as a mold used to give Data's exterior the desired finish.",
+      "description": "An epidermal mold used to produce the exterior appearance of Data’s duplicate.",
+      "lines": [
+        "RIKER: An epidermal mold. Made to give your exterior the desired finish."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Crystal Entity",
+      "creature_type": "monster",
+      "context": "Introduced as a great crystalline life form that feeds on life and later interacts with the Enterprise; described by Lore and observed on screen.",
+      "description": "A great crystalline entity that feeds on life energy and can strip life from an entire world.",
+      "lines": [
+        "Captain's log, Stardate 41242.5. Thanks to Lore's report, we now know what happened to the colonists. Beginning with a child's drawing, enhanced by Lore's description, our computer has constructed the image of a great crystalline entity which feeds on life, insatiably ravenous for the life force found in living forms, capable of stripping all life from an entire world.",
+        "LORE: Crystal Entity. Upon arriving here you can identify me as the machine named Data. (door bell) End of message. Come in, please.",
+        "LORE: And let us toast also the great Crystal Entity with whom I learned to communicate. Before Doctor Soong disassembled me, I earned its gratitude by revealing the way to the colonists. Can you image its gratitude when I give it the life on this vessel?",
+        "LORE: Crystal Entity form, it's your old friend.",
+        "WORF: It's like a giant snow flake crystal, but much more complex. The entire electromagnetic spectrum seems to play about inside it, but I haven't the slightest idea what it is, sir."
+      ],
+      "is_simile": true
+    }
+  ]
+}

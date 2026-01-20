@@ -1,0 +1,20 @@
+{
+  "episode_num": "432",
+  "episode_title": "The Alternate",
+  "moments": [
+    {
+      "description": "While tracking the escaped metamorphic lifeform alone inside a station conduit, O'Brien encounters a structural breach and is splashed/coated by falling \"gloop\" from above. He reacts in alarm and has to report in under pressure, discovering the creature is dead.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "Security and Engineering are searching the station's conduits for the missing specimen; O'Brien follows trace elements and investigates strange noises in a confined, hazardous maintenance crawlspace.",
+      "inflicted_by": "Escaped alien lifeform (and the dangerous conduit environment/structural breach)",
+      "obrien_reaction": "Keeps moving forward despite unease, jokes about not telling Keiko, then yelps when struck; quickly regains composure and reports the find to Security/Ops.",
+      "lines": [
+        "O'BRIEN: \"Hold on, I hear something.\"",
+        "O'BRIEN: \"I'm moving in closer. If you run into my wife, don't mention I did this.\"",
+        "O'BRIEN: \"It's a structural breach. Ahhh!\"",
+        "O'BRIEN: \"I'm okay. I'm fine. I found our missing lifeform. Except it isn't a lifeform anymore. It's dead.\""
+      ]
+    }
+  ]
+}

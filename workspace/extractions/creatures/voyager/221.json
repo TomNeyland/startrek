@@ -1,0 +1,52 @@
+{
+  "episode_num": "221",
+  "episode_title": "Resolutions",
+  "creatures": [
+    {
+      "name": "primate",
+      "creature_type": "animal",
+      "context": "Janeway and Chakotay encounter a primate in the woods near their shelter while investigating the planet's fauna and possible clues about the infection.",
+      "description": "A non-human primate on New Earth; it climbs a tree and interacts with the crew.",
+      "lines": [
+        "CHAKOTAY: I've detected primate life signs here, but I've never seen one.",
+        "JANEWAY: Hello. Are you hungry? Is that why you came here? I'm Kathryn, he's Chakotay. We've had to move into your neighbourhood, but I hope we can be friends.",
+        "JANEWAY: Maybe he'll come back.",
+        "CHAKOTAY: Looking for a pet?",
+        "JANEWAY: No. Looking for a clue about primate physiology on this planet. They must have to contend with insect bites too.",
+        "CHAKOTAY: I doubt that he can be domesticated, at least not very easily."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "eagle",
+      "creature_type": "animal",
+      "context": "CHAKOTAY uses a traditional saying involving an eagle to illustrate whether to quit or press on.",
+      "description": "An eagle referenced in a proverb; used as a symbol of wisdom about when to sleep or give up.",
+      "lines": [
+        "CHAKOTAY: My people have a saying. Even the eagle must know when to sleep. Maybe it's time we both considered that."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "burrowing insect",
+      "creature_type": "parasite",
+      "context": "Denara Pel explains the disease vector that carries the virus infecting the crew.",
+      "description": "A burrowing insect that carries the disease; known to have been targeted by an antiviral agent in their history.",
+      "lines": [
+        "DENARA [on viewscreen]: I know it well. There's a particular kind of burrowing insect that carries the disease. Years ago, we developed an anti-viral agent to combat it.",
+        "PARIS: I can't believe we haven't been able to find a cure for an insect bite."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "The crew is infected by a virus transmitted by the insect bite; Doctor is trying to develop counteragent; Vidiians involvement.",
+      "description": "A virus causing illness; no counteragent yet; environment shielding from effects; later serum from Denara Pel helps; The virus is the cause of disease.",
+      "lines": [
+        "EMH: I have not been able to develop a counteragent for the virus, and I have no other options to explore."
+      ],
+      "is_simile": false
+    }
+  ]
+}

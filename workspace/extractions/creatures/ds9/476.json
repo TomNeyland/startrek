@@ -1,0 +1,46 @@
+{
+  "episode_num": "476",
+  "episode_title": "The Visitor",
+  "creatures": [
+    {
+      "name": "redfish",
+      "creature_type": "animal",
+      "context": "Korena mentions a bayou-fresh dish with redfish in a scene about food and hospitality.",
+      "description": "A redfish, a species of fish, mentioned as a dish—blackened redfish fresh from the bayou.",
+      "lines": [
+        "KORENA: Blackened redfish fresh from the bayou."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "slug",
+      "creature_type": "animal",
+      "context": "Nog comments on the bayou environment, noting that the woods are crawling with slugs.",
+      "description": "Slug, a gastropod mollusk common in damp environments; mentioned in a joking exchange about wildlife in the woods.",
+      "lines": [
+        "NOG: Fish? When these woods are crawling with perfectly good slugs?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Stage direction notes the final scene with birds singing, indicating a peaceful moment.",
+      "description": "Birds, general avian life; mentioned in a closing scene.",
+      "lines": [
+        "The sun is out, the rain has stopped and the birds are singing."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "monsters",
+      "creature_type": "monster",
+      "context": "Jake recalls feeling ridiculous, like a child checking under the bed for monsters, in a memory of fears.",
+      "description": "Monsters, generic beings used in a simile to express fear or imagined threats.",
+      "lines": [
+        "I felt vaguely ridiculous, like a child insisting his parents check under his bed for monsters."
+      ],
+      "is_simile": true
+    }
+  ]
+}

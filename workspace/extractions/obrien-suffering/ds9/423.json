@@ -1,0 +1,65 @@
+{
+  "episode_num": "423",
+  "episode_title": "The Siege",
+  "moments": [
+    {
+      "description": "Forced separation from his wife and daughter during the evacuation; Keiko is angry and pleads with him to leave with them, and Molly asks if he’s coming too. O’Brien stays behind anyway, knowingly putting himself in danger while his family leaves.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "In O’Brien’s quarters during the station evacuation, Keiko packs to leave DS9 while the coup is unfolding; O’Brien chooses to remain with Sisko to resist the takeover and protect the wormhole.",
+      "inflicted_by": "The Bajoran coup/hostile takeover atmosphere and imminent assault on the station (Jaro/the Circle; broader political crisis).",
+      "obrien_reaction": "Tries to reconcile with Keiko, insists he has no choice because Sisko needs him; reassures Molly with a promise he’ll follow soon, but clearly accepts the risk of not making it.",
+      "lines": [
+        "O'BRIEN: Keiko, please, don't go like this.",
+        "KEIKO: They can have the whole Gamma Quadrant for all I care. Miles, come with us.",
+        "MOLLY: Are you coming too, Daddy?",
+        "O'BRIEN: Soon, baby. I'll come as soon as I can. I'll walk you to the airlock."
+      ]
+    },
+    {
+      "description": "Pinned down under fire in Security Office during the station’s armed takeover; he’s shot at at close range and forced to take cover and fight his way out in a running retreat.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "O’Brien is working with Li on sabotaging/repairing a wall panel in Security when Circle forces open fire; Sisko’s team uses a diversion/smoke bomb to extract them while troops pursue.",
+      "inflicted_by": "Bajoran assault forces loyal to Jaro/the Circle.",
+      "obrien_reaction": "Immediately drops to cover, returns fire, calls Sisko for help, then sprints for his life during the escape.",
+      "lines": [
+        "(O'Brien gets a component from a fritzing wall panel, then he and Li get shot at.)",
+        "O'BRIEN: Come on. Get down.",
+        "O'BRIEN: O'Brien to Sisko.",
+        "O'BRIEN: They've got us pinned down in here.",
+        "SISKO [OC]: On our way, Chief.",
+        "O'BRIEN: Now!"
+      ]
+    },
+    {
+      "description": "Witnesses Li Nalas being shot and killed at close range after Li tackles Day; O’Brien cries out in alarm as it happens and then has to continue on with the aftermath.",
+      "suffering_type": "loss_and_grief",
+      "severity": "moderate",
+      "context": "In Ops, as Krim is handing control back to Starfleet, Colonel Day refuses; Li lunges at Day and is fatally shot. O’Brien is present and reacts in the moment.",
+      "inflicted_by": "Colonel Day (shoots Li) amid the coup violence.",
+      "obrien_reaction": "Shouts a warning/cry in the moment; later appears subdued and reflective when discussing Li’s legacy with Sisko.",
+      "lines": [
+        "DAY: No!",
+        "O'BRIEN: Commander!",
+        "(Li leaps at Day and gets shot. Odo removes Day.)",
+        "LI: Off the hook, after all. (and dies)"
+      ]
+    },
+    {
+      "description": "Emotional/ethical strain after Li’s death: O’Brien confides doubts to Sisko about the ‘larger than life’ myth being built around Li, then is shut down and ordered (implicitly) to accept the heroic narrative. O’Brien has to swallow his feelings and comply.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After Li dies, Kira grieves and idealizes him; O’Brien privately asks Sisko about the mismatch between that legend and the Li he personally knew, and Sisko insists the official heroic story is what will stand.",
+      "inflicted_by": "The trauma of Li’s death plus institutional/political necessity to mythologize him (Sisko’s directive; Bajoran political reality).",
+      "obrien_reaction": "Raises the question cautiously, then backs down immediately and accepts the order with a resigned \"Yes, sir.\"",
+      "lines": [
+        "O'BRIEN: Sir, can I ask you something?",
+        "O'BRIEN: About Li Nalas.",
+        "O'BRIEN: ...she makes him sound like he was larger than life. like he was some kind of military genius. But the Li Nalas I",
+        "SISKO: Chief, Li Nalas was the hero of the Bajoran resistance... That's how I'll remember him when anybody asks.",
+        "O'BRIEN: Yes, sir."
+      ]
+    }
+  ]
+}

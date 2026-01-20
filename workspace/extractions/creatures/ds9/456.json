@@ -1,0 +1,37 @@
+{
+  "episode_num": "456",
+  "episode_title": "Fascination",
+  "creatures": [
+    {
+      "name": "Piggy",
+      "creature_type": "animal",
+      "context": "Molly is playing with her stuffed alien animals; O'Brien suggests she play with Piggy in her room to cheer up Keiko.",
+      "description": "A stuffed pig toy; Molly's plaything.",
+      "lines": [
+        "O'BRIEN: Well, listen. Why don't you go and play with Piggy in your room for a while and we'll see if Daddy can cheer Mommy up?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Andorian Bull",
+      "creature_type": "animal",
+      "context": "Keiko warns O'Brien that he might be moody by comparing him to an Andorian Bull in a simile.",
+      "description": "An Andorian bull; used as a simile to describe a mood.",
+      "lines": [
+        "KEIKO: No, you won't. You'll be disappointed and you'll start brooding and stomping around like an Andorian Bull."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Zanthi fever virus",
+      "creature_type": "microorganism",
+      "context": "Infirmary discussion diagnosing Lwaxana Troi's emotional transmission as a potential Zanthi fever virus infection affecting Betazoids' empathic abilities.",
+      "description": "A virus; Zanthi fever; affects empathic abilities of Betazoids.",
+      "lines": [
+        "LWAXANA: Zanthi fever? That's ridiculous, that's impossible. That only effects older Betazoids.",
+        "ZAN ... editing note: The transcript includes: \"Zanthi Fever is a virus which effects the empathic abilities of mature Betazoids.\""
+      ],
+      "is_simile": false
+    }
+  ]
+}

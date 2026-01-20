@@ -1,0 +1,77 @@
+{
+  "episode_num": "33",
+  "episode_title": "Who Mourns For Adonais?",
+  "creatures": [
+    {
+      "name": "electric eel",
+      "creature_type": "animal",
+      "context": "Chekhov cites energy-generating creatures as a comparison, specifically mentioning the electric eel on Earth as an example.",
+      "description": "An Earth electric fish capable of generating and controlling electricity.",
+      "lines": [
+        "CHEKOV: Sir, some creatures can generate and control energy with no harm to themselves. The electric eel on Earth, the giant dry worm of Antos Four, the fluffy"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "giant dry worm of Antos Four",
+      "creature_type": "monster",
+      "context": "Chekhov lists examples of creatures that can generate and control energy, including the giant dry worm of Antos Four.",
+      "description": "A large dry worm from Antos Four, cited as a creature that can generate and control energy.",
+      "lines": [
+        "CHEKOV: Sir, some creatures can generate and control energy with no harm to themselves. The electric eel on Earth, the giant dry worm of Antos Four, the fluffy"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "deer",
+      "creature_type": "animal",
+      "context": "During Apollo's demand for offerings, he instructs the crew to kill a deer as part of the sacrifice.",
+      "description": "An Earth animal used as a sacrificial offering by Apollo.",
+      "lines": [
+        "APOLLO: You will gather laurel leaves, light the ancient fires, kill a deer, make your sacrifices to me. Apollo has spoken!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "Apollo compares humans to gods and mentions Earth memories including shepherds and their flocks.",
+      "description": "Sheep are referenced as part of Earth's pastoral imagery and as the livestock that would be tended by humans.",
+      "lines": [
+        "APOLLO: The memories you bring of your lush and beautiful Earth, the green fields and blue skies, the simple shepherds and their flocks."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "goats",
+      "creature_type": "animal",
+      "context": "Kirk warns Carolyn's loyalty could lead to a need to herd goats as punishment.",
+      "description": "Goats are mentioned as an example of a lifestyle one might be forced to adopt under Apollo's influence.",
+      "lines": [
+        "KIRK: One more. And it depends on the lieutenant's loyalty. If she fails us, we'd better get used to herding goats."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cheshire Cat",
+      "creature_type": "animal",
+      "context": "Kirk corrects Chekov's reference to a cat by noting the Cheshire Cat from English stories.",
+      "description": "A fictional cat from English literature referenced in a joke about Apollo's disappearance.",
+      "lines": [
+        "CHEKOV: He disappeared again like the cat in that Russian story.",
+        "KIRK: Don't you mean the English story, the Cheshire Cat?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pan",
+      "creature_type": "mythological",
+      "context": "Apollo compares the crew and hints at Pan, the mythological god, in a monologue about being like him.",
+      "description": "Pan is a Greek god of the wild and shepherds; Apollo mentions him as a figure who bored him.",
+      "lines": [
+        "APOLLO [on viewscreen]: hat was your first lesson. Remember it. Captain Kirk, I invite you and your officers to join me. But do not bring that one, the one with the pointed ears. He is much like Pan, and Pan always bored me. No sad faces. This is a time to rejoice, not to fear. You are returning home. Let your hearts prepare to sing."
+      ],
+      "is_simile": false
+    }
+  ]
+}

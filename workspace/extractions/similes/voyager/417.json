@@ -1,0 +1,15 @@
+{
+  "episode_num": "417",
+  "episode_title": "Vis A Vis",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "The ship's not nearly as manoeuverable as a shuttle.",
+      "speaker": "Captain Kathryn Janeway",
+      "adjective": "manoeuverable",
+      "referent": "a shuttle",
+      "referent_type": "object",
+      "is_scifi": true
+    }
+  ]
+}

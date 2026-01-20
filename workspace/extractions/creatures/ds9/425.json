@@ -1,0 +1,16 @@
+{
+  "episode_num": "425",
+  "episode_title": "Cardassians",
+  "creatures": [
+    {
+      "name": "Cardassian zabu",
+      "creature_type": "animal",
+      "context": "Keiko mentions Cardassian zabu meat while discussing a dinner for Rugal, indicating Cardassian cuisine and the existence of native fauna.",
+      "description": "The meat of the Cardassian zabu, turquoise in color, used in a stew; described as a popular dish on Rugal's world.",
+      "lines": [
+        "KEIKO: It's a stew, made with Cardassian zabu meat. I thought Rugal might enjoy a dish that's popular on his own world."
+      ],
+      "is_simile": false
+    }
+  ]
+}

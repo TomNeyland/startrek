@@ -1,0 +1,56 @@
+{
+  "episode_num": "607",
+  "episode_title": "One Small Step",
+  "creatures": [
+    {
+      "name": "whale",
+      "creature_type": "animal",
+      "context": "Kelly references the biblical Jonah story, using a whale in a simile to describe his situation.",
+      "description": "A real Earth marine mammal; used in a simile to emphasize being in a difficult or trapped situation.",
+      "lines": [
+        "KELLY: I'm starting to feel like Jonah. How long was he in the belly of that whale? Three days? I got him beat by a day or two already."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fossilised microbes",
+      "creature_type": "microorganism",
+      "context": "SEVEN identifies fossilised microbes in ore during aft compartment analysis on the Delta Flyer.",
+      "description": "Fossilised microorganisms found in ore; appear to have metallic membranes.",
+      "lines": [
+        "SEVEN: The fossilised microbes in this ore appear to have had metallic membranes."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "metallic lifeforms",
+      "creature_type": "other",
+      "context": "Chakotay mentions metallic lifeforms as a possibility while discussing the microbes.",
+      "description": "General reference to metallic lifeforms; no specific organism named.",
+      "lines": [
+        "CHAKOTAY: We've speculated about the possibility of metallic lifeforms, but we've never discovered one."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "shroud of Kahless",
+      "creature_type": "mythological",
+      "context": "Janeway uses the shroud of Kahless as an example of mythological artifacts connected to exploration of history.",
+      "description": "Mythological Klingon artifact referenced in a discussion about history and exploration.",
+      "lines": [
+        "JANEWAY: By making us part of it. In the same way that excavating the obelisks of ancient Vulcan, or finding the shroud of Kahless made those explorers a part of their history."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "whale",
+      "creature_type": "animal",
+      "context": "(Duplicate entry as whale appears in the same simile as Jonah)",
+      "description": "Earth marine mammal; used in a simile.",
+      "lines": [
+        "KELLY: I'm starting to feel like Jonah. How long was he in the belly of that whale? Three days? I got him beat by a day or two already."
+      ],
+      "is_simile": true
+    }
+  ]
+}

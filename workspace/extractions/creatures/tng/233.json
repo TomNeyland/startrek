@@ -1,0 +1,32 @@
+{
+  "episode_num": "233",
+  "episode_title": "Rascals",
+  "creatures": [
+    {
+      "name": "Tarkassian razorbeast",
+      "creature_type": "monster",
+      "context": "Ro Laren uses a simile to describe jumping around like a Tarkassian razorbeast during a conversation about their transformed youth.",
+      "description": "A fictional predator referenced in a simile; no descriptive details provided in the episode.",
+      "lines": [
+        "RO JR: You can barely resist the urge to leap up and start jumping around like a Tarkassian razorbeast."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Talking fish (classroom computer interface)",
+      "creature_type": "animal",
+      "context": "In the schoolroom, the classroom computer interface is depicted as a talking fish that interacts with the characters and offers to display interior schematics or interesting plants or animals.",
+      "description": "A fish-like creature used as the voice/interface of the classroom computer system.",
+      "lines": [
+        "COMPUTER: Hello. I'm the classroom computer system. What can I do for you, today?",
+        "COMPUTER: I'm sorry, but I can't do that. Would you like to play a",
+        "game?",
+        "COMPUTER: I'm sorry, but I can't do that. Would you like to see some",
+        "interesting plants or animals?",
+        "COMPUTER: Yes, I can. The Enterprise is a Galaxy-class starship. Do you",
+        "know how to spell Enterprise? E N T E"
+      ],
+      "is_simile": false
+    }
+  ]
+}

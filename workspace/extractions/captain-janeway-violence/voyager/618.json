@@ -1,0 +1,25 @@
+{
+  "episode_num": "618",
+  "episode_title": "Child's Play",
+  "moments": [
+    {
+      "lines": [
+        "Target their tractor beam generator.",
+        "Fire."
+      ],
+      "context": "During the Borg sphere confrontation, Voyager is trapped by a Borg sphere. Seven has prepared the plan to use weapons, and Janeway orders engaging the foe to disable the tractor beam and escape.",
+      "target": "Borg Sphere's tractor beam generator",
+      "reason": "To disable the Borg's tractor beam and free Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "End transmission. Red alert. Battle stations."
+      ],
+      "context": "After the tense exchange with the Brunali and the looming Borg threat, Voyager escalates to a defensive, aggressive stance to protect the ship and pursue the plan to rescue Icheb.",
+      "target": "Borg Sphere",
+      "reason": "To intimidate the Borg and demonstrate readiness to fight if necessary.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "episode_num": "112",
+  "episode_title": "Cathexis",
+  "moments": [
+    {
+      "lines": [
+        "I want you all to be aware of something that has happened, something I must assume was due to the alien.",
+        "The Doctor has been deactivated, and we can't get him back online.",
+        "I have decided to divide my command protocols.",
+        "Don't do it, Harry."
+      ],
+      "context": "Bridge confrontation as Voyager is under alien influence; Janeway declares the Doctor's deactivation and reorganizes command, then warns Ensign Kim not to follow a dangerous directive.",
+      "target": "Harry Kim",
+      "reason": "To prevent Kim from taking action under the alien influence and to maintain control of the ship.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I want you all to be aware of something that has happened, something I must assume was due to the alien.",
+        "The Doctor has been deactivated, and we can't get him back online.",
+        "I have decided to divide my command protocols."
+      ],
+      "context": "Bridge confrontation where Janeway asserts control; she then physically strikes Tuvok to prevent him from seizing command.",
+      "target": "Tuvok",
+      "reason": "To subdue a security officer who may threaten her command due to the alien influence and to assert control of the Bridge.",
+      "violence_type": "physical"
+    }
+  ]
+}

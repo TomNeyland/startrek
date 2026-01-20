@@ -1,0 +1,18 @@
+{
+  "episode_num": "132",
+  "episode_title": "Loud As A Whisper",
+  "creatures": [
+    {
+      "name": "hen (mother hen)",
+      "creature_type": "animal",
+      "context": "Picard uses a chicken metaphor to describe Riker's protective behavior, calling him a \"mother hen\" during the away-team briefing.",
+      "description": "A hen (chicken). Used as a metaphor to imply Riker's overprotectiveness.",
+      "lines": [
+        "PICARD: Oh, cluck, cluck, Number One.",
+        "PICARD: You're being a mother hen. I appreciate your concern. Actually",
+        "I'm looking forward to meeting this mediator."
+      ],
+      "is_simile": true
+    }
+  ]
+}

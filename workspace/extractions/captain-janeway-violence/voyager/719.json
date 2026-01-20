@@ -1,0 +1,25 @@
+{
+  "episode_num": "719",
+  "episode_title": "Natural Law",
+  "moments": [
+    {
+      "lines": [
+        "Cease fire. I'm open to suggestions.",
+        "Do it."
+      ],
+      "context": "Voyager is attempting to break through an energy barrier surrounding Ventu territory. Janeway orders the crew to halt their phaser activity momentarily while considering a plan to detonate a torpedo to tinker with the barrier’s frequency.",
+      "target": "Energy barrier around Ventu territory",
+      "reason": "To penetrate the barrier and enable Voyager to transport through or through the barrier with modified instrumentation.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I don't find weapons fire of any kind restrained."
+      ],
+      "context": "After Ledosian weapons fire against Voyager and a shuttle, Janeway asserts that she will not tolerate aggression and signals a potential escalation.",
+      "target": "Ledosian vessel/ambassador",
+      "reason": "To defend Voyager and deter further aggression from the Ledosians in the conflict.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

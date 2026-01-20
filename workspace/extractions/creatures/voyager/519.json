@@ -1,0 +1,60 @@
+{
+  "episode_num": "519",
+  "episode_title": "Think Tank",
+  "creatures": [
+    {
+      "name": "Bevvox",
+      "creature_type": "other",
+      "context": "Kurros introduces Bevvox as a member of the Think Tank; Bevvox is a bioplasmic lifeform who communicates telepathically with the group.",
+      "description": "Bioplasmic lifeform; a member of the Think Tank; exo-sociology and quantum mechanics; founder of the group over 100 years ago; prefers variable gravity.",
+      "lines": [
+        "A bioplasmic lifeform.",
+        "His name is Bevvox. He prefers a variable gravity environment.",
+        "Bevvox founded our group more than one hundred years ago, after wandering the galaxy on his own for a few millennia."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "subspace mesomorph",
+      "creature_type": "monster",
+      "context": "Kurros mentions retrieving a Lyridian child's runaway pet, a subspace mesomorph.",
+      "description": "A runaway pet; no further details given in dialogue.",
+      "lines": [
+        "Just last month we helped retrieve a Lyridian child's runaway pet. A subspace mesomorph, I might add. We had to invent a whole new scanning technology just to find it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hazari",
+      "creature_type": "monster",
+      "context": "The Hazari are a technologically advanced, violent alien species involved in the chase; they are bounty hunters.",
+      "description": "Technologically advanced, extremely violent; hired to capture and deliver alien vessels.",
+      "lines": [
+        "SEVEN: The Hazari are hired to capture and deliver alien vessels.",
+        "JANEWAY: Two Hazari ships are approaching.",
+        "KURROS: Captain, when the Hazari strike in pairs, one ship always remains behind to reinforce the shields of the attacking vessel."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "jackals",
+      "creature_type": "animal",
+      "context": "Neelix uses 'jackals' as a simile to describe the Hazari.",
+      "description": "Earth canid; used metaphorically to describe Hazari's predatory behavior.",
+      "lines": [
+        "NEELIX: These Hazari. They're like jackals, circling, feinting to draw us out while they cut off every route of escape."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "whale",
+      "creature_type": "animal",
+      "context": "A line references the sound of a whale during the Think Tank scene.",
+      "description": "Earth mammal; the line notes a whale's sound as ambient sound during Think Tank.",
+      "lines": [
+        "(The sound of a whale.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

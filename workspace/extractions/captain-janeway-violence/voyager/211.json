@@ -1,0 +1,24 @@
+{
+  "episode_num": "211",
+  "episode_title": "Alliances",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: I appreciate your concerns, crewman, but let me make it absolutely clear. I'll destroy this ship before I turn any part of it over to the Kazon. So that's how the Maquis would do it, hmm?"
+      ],
+      "context": "Corridor confrontation with Hogan about giving the Kazon the ship; Janeway asserts she will destroy Voyager rather than surrender.",
+      "target": "Voyager (the ship)",
+      "reason": "To prevent handing the ship over to the Kazon and to preserve Federation principles in the face of coercion.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Energise."
+      ],
+      "context": "During the conference with Culluh and Seska, after Mabus betrays them, Janeway orders the beaming off of Mabus from Voyager.",
+      "target": "Mabus (Trabe envoy aboard Voyager)",
+      "reason": "To remove a treacherous participant and prevent further manipulation or danger.",
+      "violence_type": "physical"
+    }
+  ]
+}

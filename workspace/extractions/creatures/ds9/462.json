@@ -1,0 +1,37 @@
+{
+  "episode_num": "462",
+  "episode_title": "Prophet Motive",
+  "creatures": [
+    {
+      "name": "millipede",
+      "creature_type": "animal",
+      "context": "Quark orders a cup of millipede juice in his quarters, mentioning a beverage made from millipedes.",
+      "description": "Millipede juice is served as a drink; the line specifies to hold the shells.",
+      "lines": [
+        "QUARK: A cup of millipede juice, hold the shells."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hupyrian beetle",
+      "creature_type": "animal",
+      "context": "Quark and the Nagus discuss shipments of beetle-derived products during a bar/quarters scene, referencing Hupyrian beetle snuff.",
+      "description": "Beetle snuff is a product derived from beetles; the line mentions a shipment of this snuff.",
+      "lines": [
+        "QUARK: Drinks for everyone, compliments of the Grand Nagus. Is there anything else I get you, Nagus? We just got in a shipment of quality Hupyrian beetle snuff.",
+        "ZEK: Actually, I've lost my taste for beetle snuff. It might be fun for you and me, but it's no fun for the beetles."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "The wormhole-dwelling aliens known as the Prophets are invoked as the cause of the Nagus's changes and discussed by Quark.",
+      "description": "Wormhole-dwelling alien life forms residing in the Bajoran wormhole; referenced as the source of events that altered Zek.",
+      "lines": [
+        "QUARK: The Prophets. The aliens that live inside the wormhole. They did this to him, didn't they?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

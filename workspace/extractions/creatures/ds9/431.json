@@ -1,0 +1,36 @@
+{
+  "episode_num": "431",
+  "episode_title": "Rivals",
+  "creatures": [
+    {
+      "name": "Plygorian mammoth",
+      "creature_type": "animal",
+      "context": "Bashir compares his inability to hit the ball to hitting the broad side of a Plygorian mammoth during a racquetball match.",
+      "description": "A large alien mammoth-like animal referenced as an exaggerated target.",
+      "lines": [
+        "BASHIR: And I can't hit the broad side of a Plygorian mammoth."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "homing pigeon",
+      "creature_type": "animal",
+      "context": "A simile describing the ball’s return path in a racquetball rally: it returns to O’Brien’s hand like a homing pigeon.",
+      "description": "A real Earth bird used in a simile to illustrate the ball’s precise return.",
+      "lines": [
+        "(a second throw and after five bounces it returns to his palm like a homing pigeon)"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "intestinal bug",
+      "creature_type": "parasite",
+      "context": "Rom suspects poisoning of the canapés and mentions a possible intestinal parasite as an alternative to poison.",
+      "description": "A small intestinal parasite/microorganism referenced as a possible cause of trouble.",
+      "lines": [
+        "ROM: Maybe not poison, but a small intestinal bug? I wouldn't put it past him."
+      ],
+      "is_simile": false
+    }
+  ]
+}

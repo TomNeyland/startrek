@@ -1,0 +1,75 @@
+{
+  "episode_num": "416",
+  "episode_title": "If Wishes Were Horses",
+  "creatures": [
+    {
+      "name": "Baneriam Hawk",
+      "creature_type": "animal",
+      "context": "Odo is described with a simile comparing him to a Baneriam Hawk, illustrating his predatory focus or vigilance.",
+      "description": "A predatory bird from Baner, used as a metaphor.",
+      "lines": [
+        "The place is almost deserted. There hasn't been a ship in for three days and yet you just sit here like a Baneriam Hawk looking for prey."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Gunji jackdaw",
+      "creature_type": "animal",
+      "context": "A Gunji jackdaw is mentioned as running loose on the Promenade after the rift appears.",
+      "description": "A jackdaw (bird) associated with the Gunji.",
+      "lines": [
+        "ODO: Disappeared but now there's a Gunji jackdaw running loose down here."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Locusts",
+      "creature_type": "animal",
+      "context": "Rumpelstiltskin mentions saving crops from locusts, referencing a pestilent swarm.",
+      "description": "Locusts, an insect swarm that can devastate crops.",
+      "lines": [
+        "RUMPELSTILTSKIN: Ah, a farmer from Derry once tried to chase me off until I saved his crops from locusts"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "evil dwarfs",
+      "creature_type": "mythological",
+      "context": "Keiko mentions evil dwarfs in reference to fairy-tale creatures as a storytelling device.",
+      "description": "Mythological dwarfs from fairy tales that steal children.",
+      "lines": [
+        "KEIKO: Why we tell her stories about evil dwarfs that want to steal children?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Rumpelstiltskin",
+      "creature_type": "mythological",
+      "context": "Rumpelstiltskin appears as a fairy-tale character central to the story-within-a-story elements of the episode.",
+      "description": "A fairy-tale character who spins straw into gold and can demand a price for help.",
+      "lines": [
+        "RUMPELSTILTSKIN: Don't look so distraught. I'm only here to offer you my services if you should need them.",
+        "RUMPELSTILTSKIN: A pity you're sending the ladies away. It's as if all the life just went out of the room.",
+        "RUMPELSTILTSKIN: So where's the straw? I assume you want gold spun from straw?",
+        "RUMPELSTILTSKIN: Surely you must know. You were just telling the little one all about me.",
+        "RUMPELSTILTSKIN: Ah, the local constabularies. Gents, give me a small bit of courtesy and I'll be very pleasant, but try and lay a hand on me, and you'll soon regret it. Besides, I'm much too fast for you.",
+        "RUMPELSTILTSKIN: And now, my good host, if gold is not your pleasure, tell me your needs and I'll tell you my price.",
+        "RUMPELSTILTSKIN: You created me with powers beyond those of mortal men. I would be more than happy to use them to assist you, for a price.",
+        "RUMPELSTILTSKIN: I've always wanted a daughter.",
+        "RUMPELSTILTSKIN: Will you meet my price?",
+        "RUMPELSTILTSKIN: Are you willing give her up to save so many others?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Larosian virus",
+      "creature_type": "microorganism",
+      "context": "In Bashir's dream sequence, Dax references a virus as a possible cause of the strange phenomena.",
+      "description": "A virus of the Larosian species, implied to be responsible for the strange manifestations.",
+      "lines": [
+        "BASHIR: Funny, I was about to ask you the same question. (Dax kisses him) It must be this Larosian virus that's been going around. How do you feel?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

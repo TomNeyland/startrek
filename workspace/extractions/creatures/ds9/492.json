@@ -1,0 +1,16 @@
+{
+  "episode_num": "492",
+  "episode_title": "Shattered Mirror",
+  "creatures": [
+    {
+      "name": "bird of prey",
+      "creature_type": "animal",
+      "context": "On Defiant Bridge, an attacking Klingon ship is described as a predatory bird of prey as it locks onto the Defiant. This is used as a metaphor for the threat they are facing.",
+      "description": "A predatory bird reference used to describe the pursuing Klingon ship; conveys menace and danger.",
+      "lines": [
+        "O'BRIEN: A bird of prey has locked onto us."
+      ],
+      "is_simile": true
+    }
+  ]
+}

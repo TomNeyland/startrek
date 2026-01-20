@@ -1,0 +1,50 @@
+{
+  "episode_num": "505",
+  "episode_title": "Once Upon A Time",
+  "creatures": [
+    {
+      "name": "Tree Monster",
+      "creature_type": "monster",
+      "context": "In the Forest of Forever holodeck sequence, Naomi and Flotter discuss a tree monster, and Flotter explains that tree monsters are terrified of high-pitched noises.",
+      "description": "A bark-skinned tree monster that inhabits the forest in the Flotter story; described as frightening and involved in a plan where its presence is used to scare Trevis and protect water.",
+      "lines": [
+        "NAOMI: You know what I think? I think you're scared of the tree monster.",
+        "FLOTTER: Tree monsters are terrified of high-pitched noises."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ogre of Fire",
+      "creature_type": "mythological",
+      "context": "In the Forest of Forever holodeck sequence, Flotter and Trevis encounter an Ogre of Fire as part of the Flotter story, an entity that threatens the forest.",
+      "description": "A fire-associated mythological creature that appears as a fiery being; proclaims its intent to burn the forest and is part of the narrative within the holodeck forest.",
+      "lines": [
+        "OGRE [OC]: He is me, and I'm going to burn this forest to the ground!",
+        "TREVIS: Ogre of Fire! He's attacking us again."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Giant beetle",
+      "creature_type": "animal",
+      "context": "In the Forest of Forever, Neelix mentions a giant beetle as part of Flotter’s adventure in the forest.",
+      "description": "A large beetle noted as a target of Flotter’s adventure within the forest setting of the holodeck story.",
+      "lines": [
+        "NEELIX: Right now, she's off to conquer a giant beetle."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Stinger",
+      "creature_type": "animal",
+      "context": "In the Forest of Forever, the Flotter tale introduces a mosquito named Stinger as part of the adventures and humor.",
+      "description": "A mosquito named Stinger; described as the biggest mosquito in the story.",
+      "lines": [
+        "JANEWAY: At which point, Stinger was born.",
+        "NEELIX: Stinger?",
+        "JANEWAY: The biggest mosquito."
+      ],
+      "is_simile": false
+    }
+  ]
+}

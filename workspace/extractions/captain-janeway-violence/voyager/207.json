@@ -1,0 +1,33 @@
+{
+  "episode_num": "207",
+  "episode_title": "Maneuvers",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Mister Tuvok, return fire."
+      ],
+      "context": "Voyager is under fire from a Kazon raider after entering the hydrogen cloud; Janeway orders defensive action.",
+      "target": "Kazon raider",
+      "reason": "To defend the ship and retaliate against the attack.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Mister Paris, evasive pattern Delta four. Mister Tuvok, return fire."
+      ],
+      "context": "The Kazon raider closes in and fires; Janeway orders evasive maneuvers and a return fire.",
+      "target": "Kazon ship",
+      "reason": "To avoid further danger and neutralize the threat.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: We'll try to hold them off, but we don't have long. Mister Tuvok, phasers to maximum. Let's give them a little distraction."
+      ],
+      "context": "As the warp field is compromised, Janeway commands maximum phaser fire to delay the pursuing Kazon vessels.",
+      "target": "Kazon ships",
+      "reason": "To delay the attackers and buy time for the crew to manage the situation.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

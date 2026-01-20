@@ -1,0 +1,16 @@
+{
+  "episode_num": "195",
+  "episode_title": "The Drumhead",
+  "creatures": [
+    {
+      "name": "cockroach",
+      "creature_type": "animal",
+      "context": "During Admiral Satie's hearing, she uses a simile to describe spies and saboteurs as resembling cockroaches when exposed to the bright light of an open inquiry.",
+      "description": "A common Earth insect; used metaphorically to imply that spies hide in darkness and scatter when confronted with scrutiny.",
+      "lines": [
+        "SATIE: Because spies and saboteurs don't like the bright light of an open inquiry. They're like roaches, scurrying for the dark corner."
+      ],
+      "is_simile": true
+    }
+  ]
+}

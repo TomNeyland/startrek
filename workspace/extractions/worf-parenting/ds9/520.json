@@ -1,0 +1,71 @@
+{
+  "episode_num": "520",
+  "episode_title": "Children of Time",
+  "moments": [
+    {
+      "description": "Worf casually confirms a myth to a child that he can kill someone by looking at them, reinforcing a violent, fear-based legend about himself.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On Gaia, a boy (Gabriel) approaches Worf and asks if he is the Son of Mogh and whether it's true he can kill someone just by looking at them.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied intimidation/warrior persona; treats lethal violence as a normal extension of anger.",
+      "lines": [
+        "GABRIEL: Are you the son of Mogh?",
+        "WORF: I am.",
+        "GABRIEL: Is it true you can kill someone just by looking at them?",
+        "WORF: Only when I am angry."
+      ]
+    },
+    {
+      "description": "Worf embraces and validates a warrior cult built around his name (“Sons of Mogh”), praising their Klingon identity and legacy—doubling down on the same cultural pressure/warrior obsession that he later uses to judge and alienate Alexander.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Worf meets a group of colonists with Klingon affectations and ridges who identify themselves as his descendants and say they live as warriors as he taught their ancestors.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Legacy, honor, and “Klingon heart” rhetoric; treats warrior identity as the highest virtue to cultivate.",
+      "lines": [
+        "BROTA: We are the Sons of Mogh.",
+        "WORF: You are my descendents.",
+        "BROTA: Our hearts are Klingon. We live as warriors, just as you taught our ancestors long ago.",
+        "WORF: It is a great honour to know that my legacy has thrived on your world for so long. I can see the Klingon heart beats strong here.",
+        "PARELL: We've never plowed fields or milked chattel. We've lived as warriors, hunters."
+      ]
+    },
+    {
+      "description": "Worf agrees to personally kill Brota on request to provide an “honourable death,” normalizing suicide-by-ritual-killing as an acceptable answer to despair—an extreme and unhealthy model of ‘honor’ overriding life.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "On the eve of the settlement being erased from existence, Brota begs Worf to kill him rather than let him ‘wait for slaughter’ or cease to exist without a “warrior’s death.” Worf accepts.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames death as preferable/meaningful if it fits Klingon notions of honor; treats ritual killing as duty/mercy.",
+      "lines": [
+        "BROTA: Kill me, Worf. I have no enemies to fight, no glory to be won. Give me an honourable death.",
+        "PARELL: Don't make us wait for the end like farm animals waiting for slaughter.",
+        "WORF: I will come to you tomorrow and do what you ask."
+      ]
+    },
+    {
+      "description": "Worf endorses Kira’s self-sacrifice logic and volunteers to stay behind, framing the choice in terms of destiny and honor—while implicitly minimizing the cost of abandoning personal family bonds (mirroring his established pattern of deprioritizing fatherhood).",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "In the mess hall debate over whether to recreate the accident and strand the Defiant crew, Worf backs Kira’s willingness to die and positions staying as the honorable path.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Destiny/honor framing; suggests families ‘will survive no matter what,’ elevating abstract duty over personal relationships.",
+      "lines": [
+        "WORF: All Major Kira is saying is our families will survive no matter what we do. The colonists will not. If she is willing to sacrifice her life to save them, I am willing to remain here."
+      ]
+    },
+    {
+      "description": "Worf is explicitly called out for absentee parenting: O’Brien throws in Worf’s face that he ‘hardly see[s]’ his son, highlighting Worf’s ongoing absence from Alexander’s life even when the episode isn’t about Alexander.",
+      "fail_type": "absence",
+      "severity": "severe",
+      "context": "During the same mess hall argument, O’Brien pushes back on Worf’s moralizing about destiny and sacrifice by pointing out Worf’s limited involvement with Alexander.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Worf attempts to reframe the dispute as O’Brien fearing destiny rather than addressing the parenting critique.",
+      "lines": [
+        "O'BRIEN: That's easy for you to say. You hardly see your son.",
+        "WORF: And you are afraid to face your destiny."
+      ]
+    }
+  ]
+}

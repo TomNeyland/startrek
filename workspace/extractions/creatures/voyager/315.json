@@ -1,0 +1,67 @@
+{
+  "episode_num": "315",
+  "episode_title": "Favorite son",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "In Sickbay, Torres refers to Spot, the Voyager crew's cat, during a recovery scene.",
+      "description": "The ship's resident pet cat.",
+      "lines": [
+        "TORRES: See you later, Spot."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "speckled targ",
+      "creature_type": "monster",
+      "context": "During a medical moment, Torres remarks on Kim's appearance, saying he looks like a speckled targ.",
+      "description": "A targ is a Klingon beast; used here as a comparison.",
+      "lines": [
+        "It's kind of cute. Makes you look like a speckled targ."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Mendakan pox",
+      "creature_type": "microorganism",
+      "context": "Kim mentions dreaming of being sick with Mendakan pox, discussing a possible recurrence of the disease.",
+      "description": "A disease named Mendakan pox.",
+      "lines": [
+        "KIM: Last night I had a dream about being sick with the Mendakan pox when I was nine. Do you think this could be a recurrence?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "retrovirus",
+      "creature_type": "microorganism",
+      "context": "The Doctor speculates that the transfer of alien DNA could have occurred via a retrovirus during an away mission.",
+      "description": "A type of virus used to transfer genetic material.",
+      "lines": [
+        "EMH: The most likely transfer method would be a retrovirus. He was probably exposed during an away mission."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "Discussion about the possibility that a virus transferred DNA into Kim's cells.",
+      "description": "A virus; a general reference to a pathogenic virus.",
+      "lines": [
+        "CHAKOTAY: Wouldn't the biofilters pick up the virus and eliminate it?",
+        "EMH: but once the virus transferred the DNA into his cells, killing the messenger wouldn't have helped."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Sirens",
+      "creature_type": "mythological",
+      "context": "In the mess hall, Neelix and Kim reference the mythological Sirens from Odysseus’ tale.",
+      "description": "Mythological beings whose song lures sailors to danger in Greek myth.",
+      "lines": [
+        "KIM: But Odysseus had been warned that these women, the Sirens, sang a song so beautiful that any man who heard it would be lured to his death."
+      ],
+      "is_simile": false
+    }
+  ]
+}

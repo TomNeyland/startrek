@@ -1,0 +1,15 @@
+{
+  "episode_num": "308",
+  "episode_title": "Alter Ego",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "As I predicted, your responses were as formulaic as a mathematical",
+      "speaker": "The Doctor",
+      "adjective": "formulaic",
+      "referent": "mathematical",
+      "referent_type": "abstract",
+      "is_scifi": false
+    }
+  ]
+}

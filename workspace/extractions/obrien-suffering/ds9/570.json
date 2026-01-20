@@ -1,0 +1,28 @@
+{
+  "episode_num": "570",
+  "episode_title": "The Changing Face of",
+  "moments": [
+    {
+      "description": "Helplessly watches the Defiant get crippled by the Breen energy-dissipater weapon; can’t restore power, then has to abandon ship moments before it explodes—losing the ship he serves on and barely escaping with his life.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "During the battle of Chin'toka, the Breen weapon drains all power from the Defiant, causing cascading system failures, toxic conditions, hull breaches, injuries on the bridge, and forcing evacuation.",
+      "inflicted_by": "Breen energy dissipater weapon / Dominion-Breen forces in the Chin'toka battle",
+      "obrien_reaction": "Tries urgently to get systems back online, reports worsening structural failures, then accepts evacuation and helps others evacuate; shares a grim, respectful moment with Sisko before leaving the doomed ship.",
+      "lines": [
+        "O'BRIEN: \"Sir, they've locked weapons on us.\"",
+        "O'BRIEN: \"What the hell's?\"",
+        "SISKO: \"Chief?\"",
+        "O'BRIEN: \"I can't get anything back online. Somehow they're draining all our power.\"",
+        "EZRI: \"We're venting plasma coolant... The air's becoming toxic, Captain.\"",
+        "O'BRIEN: \"Sir, the ablative armour is starting to buckle.\"",
+        "WORF: \"We have hull breaches on decks three and four.\"",
+        "O'BRIEN: \"Without power for the emergency forcefields, there's no way to seal them.\"",
+        "SISKO: \"Abandon ship. You heard me. Everyone get to the escape pods now!\"",
+        "O'BRIEN: \"Captain.\"",
+        "SISKO: \"She's a fine ship.\"",
+        "O'BRIEN: \"No one'll argue with that. But like you say, it's time to go.\""
+      ]
+    }
+  ]
+}

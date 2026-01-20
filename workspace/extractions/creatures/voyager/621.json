@@ -1,0 +1,58 @@
+{
+  "episode_num": "621",
+  "episode_title": "Live Fast And Prosper",
+  "creatures": [
+    {
+      "name": "saurian",
+      "creature_type": "animal",
+      "context": "A saurian runs along a mine tunnel at the episode's opening; it establishes a mining setting with non-human fauna present.",
+      "description": "A saurian is seen running in a mine tunnel, indicating alien wildlife in the mining facility.",
+      "lines": [
+        "(A saurian runs along a mine tunnel.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gremlins",
+      "creature_type": "mythological",
+      "context": "Captain Janeway explains gremlins as imaginary creatures blamed for malfunctions; later, a line suggests one gremlin visited the replicator.",
+      "description": "Imaginary little creatures blamed for malfunctions; used as a metaphor for shipwide glitches.",
+      "lines": [
+        "JANEWAY: Gremlins.",
+        "JANEWAY: In the early days of aviation, engineers blamed imaginary little creatures called gremlins for malfunctions they could not explain.",
+        "JANEWAY: Well, one of your gremlins just paid a visit to the replicator system."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Redeemer of Light",
+      "creature_type": "mythological",
+      "context": "Dala mentions their Redeemer of Light, a central figure in Narvan religion; Neelix comments and they discuss pilgrimage.",
+      "description": "A mythological deity worshipped by Dala's Narva sect; considered an important religious figure.",
+      "lines": [
+        "DALA: You bear a striking resemblance to our Redeemer of Light."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "spore",
+      "creature_type": "microorganism",
+      "context": "In Neelix's off-screen narration, they search for the spore the Doctor wanted to grow antiviral proteins with.",
+      "description": "A microorganism (spore) used for antiviral protein growth; referenced during the away mission.",
+      "lines": [
+        "NEELIX: [OC]: Searching for the spore the Doctor wanted to grow antiviral proteins with."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "reptilian",
+      "creature_type": "animal",
+      "context": "The faux Starfleet captain is escorting a very tall reptilian in Dala's ship; stage direction.",
+      "description": "A very tall reptilian being accompanying Dala's group on the ship.",
+      "lines": [
+        "(The faux Starfleet captain is escorting a very tall reptilian.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

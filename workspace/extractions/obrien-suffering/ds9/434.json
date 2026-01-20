@@ -1,0 +1,95 @@
+{
+  "episode_num": "434",
+  "episode_title": "Whispers",
+  "moments": [
+    {
+      "description": "O’Brien experiences escalating paranoia and alienation as everyone around him (Keiko, Sisko, Kira, Bashir, even Jake) behaves ‘wrong,’ blocks his access, and seems to be conspiring against him—driving him to believe he’s been targeted and may be killed before he can warn the Paradas.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "After returning from Parada security training, he notices odd behavior (Keiko’s unfamiliar routines/food/affect, Sisko’s secrecy, restricted logs). His attempts to verify reality (home scans, station logs) are thwarted, reinforcing the sense that he’s isolated and being hunted.",
+      "inflicted_by": "Paradan government conspiracy using a replicant replacement; station leadership following security protocol to contain the replicant (unbeknownst to him).",
+      "obrien_reaction": "Becomes hypervigilant and frantic; compulsively investigates, scans his quarters, hacks restricted logs, seeks Odo as an ally, and prepares contingency devices while mentally spiraling into ‘no one is real’ fear.",
+      "lines": [
+        "I've got to try to set the record straight... I don't even know if I'll be alive by the time this log is recovered. I figure they'll be coming after me.",
+        "...all I could think of, as I looked at her, was that this was not my Keiko.",
+        "Aside from Jake, not one of them was, I don't know, real. I'm not sure who we can trust on the station at this point.",
+        "Relax, Chief. I'm giving you a clean bill of health."
+      ]
+    },
+    {
+      "description": "His marriage is emotionally destabilized when ‘Keiko’ feels subtly wrong and rejects intimacy, cooks an uncharacteristic ‘favorite meal,’ and generally behaves unlike his wife—leaving him frightened and heartsick rather than comforted at home.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "At dinner in their quarters, he tries to connect physically and emotionally after a hard day, but she is cold/withdrawn; he cannot eat, then privately concludes she isn’t really Keiko.",
+      "inflicted_by": "Replicant-programmed scenario and his resulting mistrust; the ‘Keiko’ he interacts with is part of the staged environment around the replicant O’Brien.",
+      "obrien_reaction": "Attempts affection; recoils, loses appetite, later conducts covert scans and obsesses over the mismatch, fixating on the fear that his wife has been replaced.",
+      "lines": [
+        "The replicator can keep it warm, and I can keep you warm.",
+        "(He kisses her, but she doesn't respond)",
+        "I'm just not in the mood.",
+        "But all I could think of, as I looked at her, was that this was not my Keiko."
+      ]
+    },
+    {
+      "description": "O’Brien is forcibly pursued and contained by his own colleagues; he’s confronted in Security by armed Sisko/Kira and Bashir with a hypospray (implied sedation), then hunted through the station as a dangerous fugitive.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After Odo ‘confirms’ suspicious elements, O’Brien realizes (incorrectly) Odo is compromised. Sisko/Kira/Bashir move to detain him; he escapes with a flash grenade, steals a phaser, and is pursued across DS9 with forcefields and security teams.",
+      "inflicted_by": "DS9 command staff acting under Paradan intel/security containment procedures to stop the replicant from accessing sensitive areas and leaving; Bashir attempting medical restraint.",
+      "obrien_reaction": "Panics and goes into survival mode—uses a flash grenade, disarms Kira, shoots security personnel (stun implied), bypasses forcefields, and flees via conduits to a runabout.",
+      "lines": [
+        "They got to you.",
+        "All right, let's have a little talk.",
+        "We don't want to hurt you.",
+        "Here, this'll help you relax.",
+        "(O'Brien throws his flash grenade down...)",
+        "Computer, lock on to my comm. badge. Initiate emergency transport...",
+        "Unable to complete request. Please contact station commander for assistance."
+      ]
+    },
+    {
+      "description": "He is fired upon by DS9 while escaping in a runabout; shields drop dangerously low and he reroutes emergency life support power to keep shields up—placing himself in direct life-threatening danger.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "After he defeats station moorings/tractor beam controls and launches, DS9 shoots at the departing runabout multiple times; he scrambles to maintain shields and power.",
+      "inflicted_by": "DS9 defensive systems under Sisko’s orders to prevent escape of the replicant.",
+      "obrien_reaction": "Cold, tactical, and desperate—throws up shields, reroutes life support to shields, and pushes toward the wormhole/Parada system despite being targeted.",
+      "lines": [
+        "You will not be allowed to leave.",
+        "If you check your systems, you'll find that the mooring clamps are already unlocked and your tractor beams are offline.",
+        "Are the shields holding, Computer.",
+        "Warning. Shields at forty nine percent.",
+        "Transfer emergency life support power to shield generators."
+      ]
+    },
+    {
+      "description": "He tries to report a ‘takeover’ to Admiral Rollman, only to be ordered to return—reinforcing his terror that even Starfleet is compromised and leaving him feeling totally alone and hunted.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Mid-flight, he opens a priority channel to Starbase 401 to warn Starfleet; Rollman orders him back and assures he won’t be harmed, which he interprets as confirmation of infiltration.",
+      "inflicted_by": "Starfleet command following containment instructions (from the Parada side/DS9), but to him it appears like conspiracy reaching into Starfleet.",
+      "obrien_reaction": "Cuts the transmission and doubles down on flight to the Parada system, escalating his conviction that the conspiracy is vast.",
+      "lines": [
+        "There's been some sort of takeover, a conspiracy.",
+        "Listen to me very carefully. Return to DS Nine immediately.",
+        "You will not be harmed.",
+        "Had someone or something started to infiltrate all of Starfleet?"
+      ]
+    },
+    {
+      "description": "O’Brien is shot during the confrontation on Parada Two and emerges battered; immediately afterward he is confronted with the existential horror that there is a ‘perfect’ duplicate of himself (a replicant) who believed he was Miles O’Brien and is now dying.",
+      "suffering_type": "wtf",
+      "severity": "extreme",
+      "context": "In a rebel chamber/tunnel complex, he holds Sisko/Kira at gunpoint; a Paradan shoots him as a door opens, revealing the replicant O’Brien. The replicant dies with a final message for Keiko, underscoring the identity-replacement horror.",
+      "inflicted_by": "Paradan government plot using replicants; the Paradan who shoots him in the chamber.",
+      "obrien_reaction": "Shocked and destabilized—processes the double with horror (“He’s perfect”), tries to understand what he was programmed to do, and is left with the emotional gut-punch of the duplicate’s dying words about Keiko.",
+      "lines": [
+        "(Another Paradan shoots O'Brien...)",
+        "He's perfect. He looks just like me.",
+        "Apparently he thought he was you.",
+        "Maybe in a strange sort of way, he was just trying to be a hero.",
+        "Tell her I love"
+      ]
+    }
+  ]
+}

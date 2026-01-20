@@ -1,0 +1,14 @@
+{
+  "episode_num": "104",
+  "episode_title": "Code Of Honour",
+  "creatures": [
+    {
+      "name": "Horse",
+      "creature_type": "animal",
+      "context": "Data brings in a statue of a horse in the Observation Lounge as a gift and token of gratitude from Earth's cultures during the diplomatic visit.",
+      "description": "A non-living statue of a horse presented as a diplomatic token; referenced while Picard notes Earth's historical achievements.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

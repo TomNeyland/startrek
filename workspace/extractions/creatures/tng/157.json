@@ -1,0 +1,42 @@
+{
+  "episode_num": "157",
+  "episode_title": "The Vengeance Factor",
+  "creatures": [
+    {
+      "name": "microvirus",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, Crusher explains that a microvirus was found in a Gatherer's body and later in Volnoth; the virus blocks autonomic nerve impulses and may have been engineered to kill specific individuals.",
+      "description": "A virus that blocks autonomic nerve impulses and targets cells with a specific DNA sequence; described as engineered and capable of killing only one Acamarian in a million.",
+      "lines": [
+        "CRUSHER: The old Gatherer on the planet? I know what caused his heart attack. The medical tricorder almost missed it, but there was a microvirus in his body, blocking his autonomic nerve impulses.",
+        "RIKER: And that stopped his heart?",
+        "CRUSHER: But here's the really interesting part. This microvirus will",
+        "only attach itself to cells which contain a very specific DNA sequence.",
+        "RIKER: How specific?",
+        "CRUSHER: Without knowing more about their genetic makeup, I can't be sure. But my guess is, this virus would only kill one Acamarian in a million.",
+        "RIKER: Pretty single-minded bug.",
+        "CRUSHER: Too single-minded. I can't believe it's a naturally occurring",
+        "virus.",
+        "RIKER: Meaning somebody engineered it.",
+        "CRUSHER: Meaning Volnoth was murdered.",
+        "CRUSHER: Commander? I've been digging through the medical database from",
+        "Acamar Three for hours, and I have found another victim of the same",
+        "microvirus that killed Volnoth. But only one. Fifty three years ago, a",
+        "Gatherer named Penthor-Mul.",
+        "RIKER: Data? Anything in your file on Penthor-Mul?",
+        "DATA: Yes, sir. He was a member of the Lornak clan. He was captured",
+        "while leading a Gatherer raid on an Acamarian outpost. He died of a",
+        "heart attack before his trial ended.",
+        "RIKER: Display Volnoth's birth record again.",
+        "CRUSHER: Lornak. The same clan.",
+        "RIKER: The only two recorded deaths by this microvirus both from the",
+        "same clan. What does that tell us, Doctor?",
+        "CRUSHER: If these microbes were engineered for murder, I'd say somebody",
+        "could be going after a whole family.",
+        "DATA: Commander, Chorgan, the present leader of the Gatherers, is also",
+        "from the Lornak clan."
+      ],
+      "is_simile": false
+    }
+  ]
+}

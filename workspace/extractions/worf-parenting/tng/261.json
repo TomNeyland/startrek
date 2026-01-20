@@ -1,0 +1,60 @@
+{
+  "episode_num": "261",
+  "episode_title": "Force of Nature",
+  "moments": [
+    {
+      "description": "Worf recommends sending reconnaissance probes into the Corridor, a standard tactical suggestion that shows his default reliance on militarized/command-and-control solutions rather than diplomacy or restraint (minor ‘warrior mindset’ role-modeling).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Senior staff mission briefing about searching the Hekaras Corridor for the missing medical transport Fleming amid dangerous tetryon interference.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pragmatic security/tactical efficiency—augmenting limited sensors to complete the search.",
+      "lines": [
+        "WORF: Could we send out reconnaissance probes to supplement the sensors?"
+      ]
+    },
+    {
+      "description": "Worf is quick to escalate to combat posture: calling out the Ferengi weapons lock, recommending/implementing shields and returning phaser fire. This reinforces a hair-trigger, force-first example of problem solving a child could internalize as ‘the right’ response to ambiguity.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "The Enterprise encounters a seemingly disabled Ferengi transport; it suddenly powers up, locks weapons, and fires on the Enterprise.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Defensive necessity and ship protection in response to an active threat.",
+      "lines": [
+        "WORF: Captain, I am picking up power emissions from the Ferengi ship. They are locking weapons.",
+        "PICARD: Shields up.",
+        "RIKER: Ready phasers. Prepare to return fire.",
+        "WORF: Phasers locked.",
+        "PICARD: Fire.",
+        "WORF: We sustained minimal damage to decks five and seven, sir."
+      ]
+    },
+    {
+      "description": "Worf reports the Hekaran ship’s movement and Serova as the sole occupant, then facilitates opening a channel—again functioning as tactical control/containment. Not a parenting moment, but it places Worf in the role of enforcing authority during a crisis driven by extremist tactics (the kind of scenario where his rigid security-first framing can read as validating escalation cycles).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Serova breaks from negotiations and takes a ship, intending to force proof by triggering a catastrophic event. The bridge tracks her departure and attempts to communicate.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Standard security/command procedure: identify contact, assess threat, communicate when ordered.",
+      "lines": [
+        "WORF: Captain, the Hekaran ship is moving off. There is one person on board. It is Serova.",
+        "PICARD: Mister Worf, open a channel."
+      ]
+    },
+    {
+      "description": "Worf focuses on structural integrity field power routing and damage calls as the ship risks destruction inside the rift—useful and professional, but emblematic of his emotionally narrow ‘duty only’ persona under extreme danger (a pattern that can model emotional suppression and stoicism as the only acceptable mode).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Enterprise is trapped in the subspace rift; distortion waves threaten to tear the ship apart while rescuing the Fleming’s crew.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty-bound crisis response: keep ship intact, follow command orders, report damage and system status.",
+      "lines": [
+        "WORF: Damage on decks six and fourteen. Our structural integrity field is holding.",
+        "PICARD: ...channel all available power to the structural integrity fields.",
+        "WORF: Aye, sir.",
+        "WORF: Structural integrity fields are failing on decks ten through sixteen. Switching to backups.",
+        "WORF: A structural breach is imminent."
+      ]
+    }
+  ]
+}

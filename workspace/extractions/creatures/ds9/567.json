@@ -1,0 +1,18 @@
+{
+  "episode_num": "567",
+  "episode_title": "Penumbra",
+  "creatures": [
+    {
+      "name": "defenceless animal",
+      "creature_type": "animal",
+      "context": "On the planet surface, Worf hunts an unspecified animal for food after escaping the Defiant; Ezri objects to killing it.",
+      "description": "Unspecified animal hunted and killed by Worf; Worf tracked it for hours and intends to eat it; Ezri objects.",
+      "lines": [
+        "EZRI: Why'd you have to kill a defenceless animal. We have plenty of field rations.",
+        "WORF: It took me hours to track this animal. And while doing so, I could have easily been attacked by a predator myself.",
+        "WORF: I killed it and now I am going to eat it. If you do not want any, then have some more field rations."
+      ],
+      "is_simile": false
+    }
+  ]
+}

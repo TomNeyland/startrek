@@ -1,0 +1,16 @@
+{
+  "episode_num": "566",
+  "episode_title": "Badda-Bing, Badda-Bang",
+  "creatures": [
+    {
+      "name": "junkyard dog",
+      "creature_type": "animal",
+      "context": "Vic uses a comparison to describe Mister Zeemo's temperament, implying Zeemo is as tough as a junkyard dog.",
+      "description": "A reference to a dangerous, aggressive dog used as a metaphor for Zeemo's menace.",
+      "lines": [
+        "he's meaner than a junkyard dog."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "episode_num": "215",
+  "episode_title": "Power Play",
+  "moments": [
+    {
+      "description": "O'Brien volunteers to beam down through extreme electromagnetic interference with only a pattern enhancer—explicitly warned he could rematerialise 'in a million pieces'—risking a lethal transport accident to rescue the crashed away team.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Transporter Room: La Forge cannot get a safe lock due to EM storms; O'Brien insists on attempting a high-risk solo transport with a pattern enhancer to reach Riker/Data/Troi before the storm hits.",
+      "inflicted_by": "Hazardous EM interference on the moon; urgent rescue circumstances.",
+      "obrien_reaction": "Calmly accepts the risk, insists he can boost the confinement beam, and proceeds anyway.",
+      "lines": [
+        "O'BRIEN: Sir, let me beam down with a pattern enhancer.",
+        "LAFORGE: Chief, there's no guarantee you won't rematerialise in a million pieces...",
+        "LAFORGE [OC]: His chances of getting down there safely are no better than fifty-fifty...",
+        "O'BRIEN [OC]: Yes sir.",
+        "O'BRIEN: I think I can make it."
+      ]
+    },
+    {
+      "description": "O'Brien is struck by lightning on the moon’s surface during the extraction attempt, knocking him down in the middle of the storm front that carries the alien entities.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "Moon surface: O'Brien goes to activate the pattern enhancers as the 'angry' storm hits; lightning strikes him and the team collapses just before transport succeeds.",
+      "inflicted_by": "Lightning/electromagnetic storm on the moon.",
+      "obrien_reaction": "Incapacitated by the strike; later appears medically 'mostly minor abrasions.'",
+      "lines": [
+        "(O'Brien goes to turn on the pattern enhancers, and gets hit by lightning. They all fall down.)"
+      ]
+    },
+    {
+      "description": "O'Brien is possessed by an anionic alien prisoner consciousness (Essex crew impersonation), losing control of his body and being forced to participate in violence, hostage-taking, and threats against crewmates and civilians.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "Enterprise: After returning from the moon, O'Brien (along with Troi and Data) is overtaken. He assaults Worf, shoots Riker, helps seize Ten Forward, disables transporters, and enforces the siege while O'Brien's own mind is suppressed.",
+      "inflicted_by": "Anionic energy lifeforms/prisoner entities from the moon superimposing neural patterns during transport.",
+      "obrien_reaction": "While possessed: ruthless compliance and tactical control. Afterward: intense anger and violation, expressing a wish he could have killed the entity inside him.",
+      "lines": [
+        "(O'Brien disarms Worf and pushes him over the railing...)",
+        "(O'Brien shoots Riker.)",
+        "O'BRIEN: This way!",
+        "O'BRIEN: Their communicators. Now they will learn nothing but what we tell them.",
+        "TROI: It was as though my own consciousness were pushed to the side...",
+        "O'BRIEN: If I could've killed that thing inside me, I would have."
+      ]
+    },
+    {
+      "description": "O'Brien terrorises and psychologically violates his wife Keiko while possessed—forcing her to the floor at phaser-point in Ten Forward, then later dredging up intimate memories (bracelet/early romance) and attempts to kiss her against her will, frightening her into screaming for him to get away.",
+      "suffering_type": "relationship_strain",
+      "severity": "severe",
+      "context": "Ten Forward hostage situation with Keiko and Molly present. Possessed O'Brien uses personal marital history to manipulate/torment Keiko, escalating to unwanted physical intimacy while she pleads for it to stop.",
+      "inflicted_by": "Possessing entity using O'Brien’s memories and body to control and intimidate Keiko.",
+      "obrien_reaction": "While possessed: harsh, domineering, ignores Keiko’s fear; later (unpossessed) remorseful/angry at the entity and relieved to be back with his family.",
+      "lines": [
+        "KEIKO: Miles?",
+        "O'BRIEN: On the floor!",
+        "O'BRIEN: I gave you that. In a place called McKinley Park. Green grass. Tall trees.",
+        "KEIKO: Please don't.",
+        "O'BRIEN: You said, Miles, you make me feel so happy.",
+        "KEIKO: No! Get away! Get away from me.",
+        "KEIKO: I'm just glad to have you back.",
+        "O'BRIEN: If I could've killed that thing inside me, I would have."
+      ]
+    },
+    {
+      "description": "O'Brien’s child is directly endangered during the siege: Molly is present in Ten Forward amid a phaser firefight, then is seized/used as leverage during the 'pick one to die' ultimatum, with possessed O'Brien helping facilitate her being taken as a hostage.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "Ten Forward: crossfire injures multiple people; later Data threatens to kill hostages and someone grabs Molly. Keiko pleads; the situation explicitly places Molly at risk of execution to coerce Picard.",
+      "inflicted_by": "Possessed Troi/Data/O'Brien and their hostage-taking tactics; broader firefight conditions.",
+      "obrien_reaction": "While possessed: complicit/commanding and unresponsive to Keiko’s pleas; after: relief and desire for the possessing entity’s destruction.",
+      "lines": [
+        "(Molly is howling)",
+        "DATA: Pick one to die, Captain, or I kill them both.",
+        "O'BRIEN: You.",
+        "(Another woman takes Molly)",
+        "KEIKO: Please, let her stay.",
+        "(Miles lets Keiko hand Molly over to the woman again)"
+      ]
+    },
+    {
+      "description": "O'Brien is subjected to an attempted exorcism via plasma shock: he visibly writhes in agony as the forced 'pain receptors' tactic is used to drive the entity out of him—only for the energy to re-enter when the attempt is aborted.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "Ten Forward: Ro fires a plasma charge timed with a brief forcefield drop. Troi and O'Brien are hit (Data steps out of range), causing extreme pain and temporary expulsion of the anionic entities before they return.",
+      "inflicted_by": "Enterprise crew’s forced pain-induction plan (plasma shock) to expel the entities; tactical timing failure leads to repeat violation as entities re-enter.",
+      "obrien_reaction": "Incapacitated by pain; loses the entity briefly; then is re-possessed when Picard orders abort and the energies return.",
+      "lines": [
+        "CRUSHER: If your theory is accurate... what would happen if we were to inflict pain on the others?",
+        "RO: A plasma shock. It would be painful but it wouldn't cause any physical harm.",
+        "(Troi and Miles writhe in agony in the turquoise light, and two balls of energy leave them)",
+        "(The two balls of energy return to Troi and Miles)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "episode_num": "222",
+  "episode_title": "Basics",
+  "creatures": [
+    {
+      "name": "ducks",
+      "creature_type": "animal",
+      "context": "During a discussion about the ship under attack, Janeway notes that the crew feels overwhelmed, saying it feels like being pecked to death by ducks.",
+      "description": "A flock of ducks used in a simile to convey the sense of being overwhelmed by the situation.",
+      "lines": [
+        "JANEWAY: I don't know, but it feels like we're being pecked to death by ducks."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "gorilla",
+      "creature_type": "animal",
+      "context": "On the planet, natives are described as fighting in a manner reminiscent of gorillas, shown in a stage direction.",
+      "description": "Natives are described as fighting like gorillas.",
+      "lines": [
+        "(The native males square up to each other and fight like gorillas. A female screams as Chakotay walks down the slope towards them. The fight ends and they try to wave Chakotay away.)"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": " giant serpent",
+      "creature_type": "monster",
+      "context": "While exploring the planet’s surface, the crew encounters a giant serpent sleeping in a cave, presenting a dangerous obstacle.",
+      "description": "A giant serpent sleeping in a cave which later becomes a hazard as they navigate the terrain.",
+      "lines": [
+        "(That way lies a cave with a giant serpent sleeping in it.)",
+        "(A crewman slips on the ledge and hangs by his fingertips above the serpent. It stirs as they pull him back up.)",
+        "It snaps at them, and they fire arrows and spears at it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "worms",
+      "creature_type": "animal",
+      "context": "While foraging for food at the camp, the crew discovers worms, which are considered as a potential food source.",
+      "description": "Worms found by the crew while foraging.",
+      "lines": [
+        "(She does so and finds some worms.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beetle",
+      "creature_type": "animal",
+      "context": "During meal planning at the camp, beetles are referenced as a potential food item, leading to a caution about beetle stew.",
+      "description": "Beetles mentioned in the context of food preparation.",
+      "lines": [
+        "JANEWAY: Take them to Neelix and tell him to hold off on the beetle stew, at least for the time being."
+      ],
+      "is_simile": false
+    }
+  ]
+}

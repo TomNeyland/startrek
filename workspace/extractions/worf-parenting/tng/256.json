@@ -1,0 +1,44 @@
+{
+  "episode_num": "256",
+  "episode_title": "Gambit part 1",
+  "moments": [
+    {
+      "description": "Worf adopts (and escalates) Riker’s crude undercover pretext by bluntly telling Yranac they’re looking for a man who “impregnated your sister,” treating a supposed sexual/pregnancy dishonor as a bargaining tool in a tense shakedown.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On Dessica Two in a rough bar, Riker/Troi/Crusher/Worf are using intimidation and a fabricated story to extract information about Picard’s disappearance/death. Worf leans into ‘family honor’ framing and makes the cover story more graphic and aggressive.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pragmatism + Klingon-style directness; leaning on ‘family honour’ language to pressure a witness for intel.",
+      "lines": [
+        "WORF: I explained to him that we are looking for a man who impregnated your sister."
+      ]
+    },
+    {
+      "description": "Worf pushes a simple, force-forward response—“We must do something. We cannot just sit here.”—encouraging action-over-deliberation while Data is trying to proceed methodically after Riker is captured.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "After the away team is attacked and Riker is taken, Data (acting captain) opts to return to the surface to investigate due to lack of tracking options. Worf argues for immediate action, reflecting his recurring impulse toward direct confrontation rather than patient strategy.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/warrior mindset: a captured comrade demands immediate decisive response.",
+      "lines": [
+        "WORF: Sir, they have taken Commander Riker. We must do something. We cannot just sit here.",
+        "DATA: On the contrary, Lieutenant. That is precisely what we must do."
+      ]
+    },
+    {
+      "description": "Worf objects to dropping the Enterprise’s shields (a prudent safety concern), but ultimately complies—modeling rigid obedience within a high-stakes scenario where he’s ordered into vulnerability without being given the full rationale.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "During the standoff at Calder Two, Data orders Worf to prepare to drop shields in response to Riker’s apparent attempt to transmit access codes—part of Data/Riker’s covert plan. Worf warns they’ll be defenseless, then follows the order.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Chain of command/discipline: follows orders even when he strongly disagrees.",
+      "lines": [
+        "WORF: Sir, we would be totally defenceless.",
+        "DATA: I am aware of that.",
+        "WORF: Sir, as soon as they see",
+        "DATA: Mister Worf, that is an order.",
+        "WORF: Aye, sir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "episode_num": "470",
+  "episode_title": "Shakaar",
+  "moments": [
+    {
+      "description": "O'Brien's shoulder catastrophically fails mid-darts match: it pops out of its socket and Bashir diagnoses a rotator cuff tear with severe degenerative damage requiring surgery (possible replacement of the humeral socket). This abruptly ends his long winning streak and forces immediate medical intervention.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "In Quark's during O'Brien's 47th straight darts match; Quark hands him a synthale, O'Brien reaches back awkwardly and is suddenly injured in front of the crowd while bets are being taken.",
+      "inflicted_by": "Accidental overuse/degenerative damage culminating in an awkward movement while playing darts (no intentional attacker); exacerbated by the ongoing streak/pressure to keep playing.",
+      "obrien_reaction": "Vocal pain, then tries to downplay it and push through to finish the game; reluctantly accepts he needs surgery when he can't raise his arm.",
+      "lines": [
+        "O'BRIEN: Argh!",
+        "BASHIR: It's his shoulder. It's popped out of its socket. Get me the tricorder.",
+        "O'BRIEN: It's all right. Just pop it back in, Julian. I'll be all right.",
+        "BASHIR: Oh, no. I'm afraid it's not that simple this time, Chief. You've got a rotator cuff tear and severe degenerative damage.",
+        "O'BRIEN: Surgery?",
+        "O'BRIEN: Wait, wait, wait. Look, I'm in the zone. I just need",
+        "O'BRIEN: Argh! I just need surgery."
+      ]
+    },
+    {
+      "description": "Post-surgery emotional/psychological letdown: O'Brien realizes he's \"out of the zone\" and believes he may never experience that peak performance state again, mourning the loss of the streak and the feeling that came with it.",
+      "suffering_type": "psychological_trauma",
+      "severity": "minor",
+      "context": "Back at Quark's after Bashir has repaired/replaced the shoulder; O'Brien tests his throw and immediately sees his accuracy is gone.",
+      "inflicted_by": "Aftereffects of injury/surgery and the abrupt end of his unusual run of confidence/skill.",
+      "obrien_reaction": "Resigned acceptance; reflects sadly but calmly that it was a once-in-a-lifetime feeling.",
+      "lines": [
+        "O'BRIEN: No. I can feel it. I'm out of the zone.",
+        "O'BRIEN: You know, I've played sports all my life and I've never been in the zone like that before. Probably never will again, but it felt good while it lasted."
+      ]
+    }
+  ]
+}

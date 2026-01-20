@@ -1,0 +1,33 @@
+{
+  "episode_num": "523",
+  "episode_title": "Relativity",
+  "moments": [
+    {
+      "lines": [
+        "Go ahead, fire."
+      ],
+      "context": "In the Ready Room, Admiral Patterson delivers news about the space-time fractures and Voyager’s situation. Janeway responds to the suggestion of escalating violence with a direct line.",
+      "target": "Space-time fracture/saboteur threatening Voyager (unnamed at this moment)",
+      "reason": "To indicate she is prepared to use force if necessary to deal with the threat to Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "On the Bridge during the battle with the Kazon vessels; Voyager is under attack and Janeway orders offensive action.",
+      "target": "Kazon ships attacking Voyager",
+      "reason": "To defend Voyager from attack and disable the enemy.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Come here often?"
+      ],
+      "context": "Corridor near the climax where Braxton has intruded Voyager and is being confronted. Janeway subdues him with a phaser at his throat while he is being restrained.",
+      "target": "Captain Braxton (the saboteur)",
+      "reason": "To intimidate and physically subdue the saboteur and assert control of the situation.",
+      "violence_type": "physical"
+    }
+  ]
+}

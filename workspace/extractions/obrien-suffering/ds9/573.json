@@ -1,0 +1,85 @@
+{
+  "episode_num": "573",
+  "episode_title": "Extreme Measures",
+  "moments": [
+    {
+      "description": "Sloan uses a veiled threat against Keiko and O’Brien’s children to intimidate him while Sloan is trapped on a biobed under forcefield.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "In the science lab, Bashir and O’Brien interrogate Sloan about Odo’s disease using illegal Romulan mind probes. Sloan pivots to psychological leverage by implying harm could come to O’Brien’s family if Sloan is hurt/killed.",
+      "inflicted_by": "Luther Sloan / Section 31 intimidation tactics",
+      "obrien_reaction": "Immediately alarmed and defensive; challenges Sloan’s insinuation and stays tense while Bashir warns him it’s a mind game.",
+      "lines": [
+        "SLOAN: Hello, Chief. How's the family? Everyone okay at home?",
+        "O'BRIEN: What's that supposed to mean?",
+        "SLOAN: Nothing. I'd just hate to see anything happen to them.",
+        "SLOAN: Trust me, Chief, if something were to happen to me"
+      ]
+    },
+    {
+      "description": "O’Brien is shot in the ribs (and experiences full pain) while trapped inside Sloan’s mindscape, during an armed confrontation with a Section 31 ‘agent’.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "Inside the mental link, a leather-clad agent blocks their path and shoots Bashir; O’Brien tackles the agent and gets shot before knocking him out—though ‘unreal,’ the pain is neurologically induced and debilitating.",
+      "inflicted_by": "Sloan’s mind/defenses manifesting as a Section 31 agent; mental-link sensory feedback",
+      "obrien_reaction": "Protective and combative (tackles the agent), then shaken by how real the pain is; urgently presses Bashir to get them out.",
+      "lines": [
+        "AGENT: You're in a restricted area.",
+        "(The agent shoots Bashir in the shoulder.)",
+        "O'BRIEN: You shot him!",
+        "(O'Brien tackles the agent, but gets shot in the ribs before punching him out.)",
+        "O'BRIEN: It doesn't make sense. I mean, if none of this is real, why does it hurt so much?"
+      ]
+    },
+    {
+      "description": "O’Brien faces imminent death when Bashir becomes too weak to trigger the exit mechanism from the mind-link; O’Brien believes they may die trapped in Sloan’s mind, and worries about Keiko and the kids not knowing why he’s gone.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "After the shooting, Bashir cannot initiate the hypothalamic feedback loop to break the link. With Sloan’s brain failing, they appear trapped on a countdown, seeing a ‘tunnel’/light that reads like approaching death.",
+      "inflicted_by": "Sloan’s collapsing brain + mind-link mechanism; injury-induced weakness preventing escape",
+      "obrien_reaction": "Panic and grim resignation turn into determination; expresses regret about not warning Keiko, then forces action—insists they keep going ‘right up until the end.’",
+      "lines": [
+        "BASHIR: I can't.",
+        "O'BRIEN: What do you mean, you can't?",
+        "BASHIR: I just tried the hypothalamic feedback loop. I must be too weak.",
+        "O'BRIEN: Julian, we have to get out of here!",
+        "O'BRIEN: So, this is it?",
+        "O'BRIEN: I should've left a note for Keiko to let her what we were planning.",
+        "O'BRIEN: No, I want her and the kids to understand why I had to do this.",
+        "O'BRIEN: You know, the tunnel to the Great Beyond!",
+        "O'BRIEN: No. No, no, no. Come on, we can't just sit here waiting for death."
+      ]
+    },
+    {
+      "description": "Relationship strain surfaces under crisis: O’Brien fixates on Keiko and the children as he anticipates dying, and clashes with Bashir during a raw exchange that touches a long-running sore point (“She always said I liked you more than I liked her”).",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Still trapped and believing death is imminent, O’Brien’s last-thoughts turn to his marriage and how Keiko will interpret his sacrifice; the conversation needles an existing insecurity in his relationship.",
+      "inflicted_by": "Crisis-induced stress and perceived impending death; emotional pressure of the situation",
+      "obrien_reaction": "Agitated, defensive, then pained honesty; doubles down on love for Keiko while acknowledging the emotional mess of the moment.",
+      "lines": [
+        "O'BRIEN: That's what'll upset her the most. She always said I liked you more than I liked her.",
+        "BASHIR: That's ridiculous.",
+        "O'BRIEN: Right. Yeah.",
+        "O'BRIEN: Julian, you are starting to annoy me.",
+        "O'BRIEN: I love my wife."
+      ]
+    },
+    {
+      "description": "Reality-breaking psychological ordeal: O’Brien realizes their ‘return’ to normal life is a fabrication—Sloan is still manipulating their perceptions, and the environment destabilizes as Sloan’s mind dies, forcing O’Brien through a collapsing, violent mindscape while racing the clock.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "Back ‘on DS9,’ Bashir notices the book reset/misprint and concludes they never truly woke up. O’Brien protests (Keiko ‘asleep’ nearby), then accepts the horrifying possibility that his home reality is a mental construct as tremors and system-wide chaos escalate.",
+      "inflicted_by": "Sloan’s mind using their memories; mental link persisting as Sloan dies",
+      "obrien_reaction": "Disbelief and protective insistence about Keiko’s presence, then rapid recalibration to survival mode as the station ‘reality’ starts breaking apart.",
+      "lines": [
+        "BASHIR: It's Sloan. We're still inside his mind.",
+        "O'BRIEN: What are you talking about? These are my quarters. Keiko's asleep in that room.",
+        "BASHIR: No, she isn't. Sloan is drawing on our memories, making us think we're back on the station.",
+        "O'BRIEN: He's trying to stop us finding the cure.",
+        "O'BRIEN: What's going on?",
+        "BASHIR: Sloan's dying. His mind's shutting down. We haven't got much time."
+      ]
+    }
+  ]
+}

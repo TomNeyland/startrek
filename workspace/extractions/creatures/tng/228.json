@@ -1,0 +1,76 @@
+{
+  "episode_num": "228",
+  "episode_title": "Realm of Fear",
+  "creatures": [
+    {
+      "name": "Arachnids",
+      "creature_type": "animal",
+      "context": "In the transporter room discussion, O'Brien uses 'arachnids' to describe the feared creatures encountered in the past, illustrating Barclay's fear of transport.",
+      "description": "General term for spiders; O'Brien describes them as sickening, crawly little things with many legs.",
+      "lines": [
+        "O'BRIEN: Arachnids. Sickening, crawly little things, don't you think? All those legs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Talarian hook spiders",
+      "creature_type": "animal",
+      "context": "O'Brien recounts a past mission where the emitter system was infested with hook spiders, illustrating the dangers of transport and space engineering.",
+      "description": "Spiders; long legs; part of a dangerous infestation around an emitter; 'hook' spiders; half a metre long legs.",
+      "lines": [
+        "O'BRIEN: Turns out the entire system was infested with Talarian hook spiders.",
+        "O'BRIEN: You ever seen a Talarian hook spider?",
+        "O'BRIEN: Their legs are half a metre long.",
+        "O'BRIEN: Well, I had a choice. Do I walk away and let the emitter blow itself to hell, or do I crawl in the Jeffries tube with twenty hook spiders?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Christina",
+      "creature_type": "animal",
+      "context": "Ten Forward scene where Barclay is introduced to Christina, the spider, as O'Brien presents her to Barclay.",
+      "description": "A pet tarantula owned by O'Brien; identified as Lycosa tarantula in dialogue.",
+      "lines": [
+        "O'BRIEN: I thought you might like to meet Christina. Christina, Lieutenant Barclay.",
+        "BARCLAY: It's your pet spider."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Lycosa tarantula",
+      "creature_type": "animal",
+      "context": "O'Brien introduces the species of Christina, the spider, during the Ten Forward scene.",
+      "description": "Spider species; the scientific name given for Christina.",
+      "lines": [
+        "O'BRIEN: Lycosa tarantula. Don't worry, she won't bite."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "maggot",
+      "creature_type": "animal",
+      "context": "In the transporter experience during the Yosemite transport, a maggot-like creature appears in the beam and is observed by Barclay and crew.",
+      "description": "A maggot-like organism observed in the transporter beam; stage directions mention 'maggot thing' that bites Barclay's arm.",
+      "lines": [
+        "(as Barclay is beamed back and forth, that maggot thing is in the sparkles)",
+        "(including a maggot thing that bites his arm)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "quasi-energy microbes",
+      "creature_type": "microorganism",
+      "context": "The microbes exist within the distortion field of the plasma streamer; they invade Barclay and others after the transporter incident.",
+      "description": "Quasi-energy microbes; exist within plasma streamer distortion; later cause infections/disruptions; They are later removed by biofilters and returned to plasma streamer.",
+      "lines": [
+        "DATA: That is correct. They appear to be quasi-energy microbes that exist within the distortion field of the plasma streamer.",
+        "DATA: The microbes exist simultaneously as both matter and energy. The biofilter cannot distinguish them from the matter stream.",
+        "CRUSHER: Some of these microbes are also in your body, Reg.",
+        "BARCLAY: They were in Lieutenant Kelly's body as well. That's what caused the contractions during the autopsy.",
+        "Captain's log, stardate 46043.6. The reprogrammed biofilter was effective in removing the alien microbes from Mister Barclay and the four crewmembers. The microbes have been returned to the plasma streamer.",
+        "BARCLAY: Inside me?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

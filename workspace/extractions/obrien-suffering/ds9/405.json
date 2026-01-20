@@ -1,0 +1,51 @@
+{
+  "episode_num": "405",
+  "episode_title": "Babel",
+  "moments": [
+    {
+      "description": "O'Brien is the first clearly identified victim of the engineered 'aphasia' virus: his language processing breaks down so he can’t understand others or make himself understood, quickly progressing from mild word errors to complete gibberish.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "After repairing command-level replicators, O'Brien starts feeling ill/hot and then begins producing scrambled, nonsensical speech in Ops; he’s taken to the Infirmary where Bashir confirms a language/perception dysfunction consistent with aphasia (later identified as a virus).",
+      "inflicted_by": "Sabotage device in the replicator pattern generator; synthetic aphasia virus (originally planted years earlier).",
+      "obrien_reaction": "Tries to keep working and insist he’s fine, then becomes increasingly frustrated/compelled to speak in broken phrases; attempts to communicate via a PADD but it’s also nonsense; needs to be physically guided back onto the bed for examination.",
+      "lines": [
+        "O'BRIEN: I'm just a bit hot. The environmental controls must be acting up again.",
+        "O'BRIEN: Major, larks true pepper.",
+        "KIRA: Chief, you're not making any sense.",
+        "O'BRIEN: Round the turbulent quick. Well, close the reverse harbour.",
+        "(PADD text) 'Flame the dark true, salt way link, complete strike, limits victory, frosted wake, simple hesitation'",
+        "BASHIR: \"He's incapable of expressing himself or understanding others.\"",
+        "O'BRIEN: \"Way link complete. Way link!\""
+      ]
+    },
+    {
+      "description": "O'Brien’s condition deteriorates from ‘just’ aphasia into a life-threatening systemic crisis: high fever, autonomic nervous system failure, unresponsive to treatment, with an imminent death estimate.",
+      "suffering_type": "physical_injury",
+      "severity": "extreme",
+      "context": "In the hospital ward and Infirmary as the station-wide outbreak worsens, O'Brien is shown very still and feverish; Bashir reports the virus has attacked his autonomic nervous system and cannot be countered with available interventions.",
+      "inflicted_by": "The mutating synthetic aphasia virus (ingested via contaminated replicated food, later airborne).",
+      "obrien_reaction": "Too ill to meaningfully respond; becomes an emergency case requiring intensive care while Bashir races for a cure.",
+      "lines": [
+        "JABARA: \"He's running a high fever.\"",
+        "BASHIR: \"The virus has attacked his autonomic nervous system.\"",
+        "BASHIR: \"I've been unable to lower his fever.\"",
+        "SISKO: \"What are his chances?\"",
+        "BASHIR: \"Unless I find some way to counteract the virus, he'll be dead in twelve hours.\""
+      ]
+    },
+    {
+      "description": "O'Brien is unknowingly used as the trigger for the station-wide catastrophe: while doing his duties fixing replicators, he accidentally activates a hidden sabotage device that seeds the virus into replicated food, effectively making him ‘patient zero’ and tying his work directly to the outbreak.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Investigation reveals a Cardassian-built device hidden in the replicator pattern generator; Sisko and Kira conclude O'Brien set it off during repairs, after which command-level food becomes contaminated and the virus spreads beyond control.",
+      "inflicted_by": "Booby-trapped replicator sabotage device planted on the station (Bajoran-origin virus; Cardassian tech power core).",
+      "obrien_reaction": "Not able to defend/explain himself due to aphasia; later recovers and returns to duty, implicitly bearing the burden of having been the inadvertent trigger.",
+      "lines": [
+        "KIRA: \"I found it inside the replicator's pattern generator.\"",
+        "SISKO: \"O'Brien must have accidently triggered it when he repaired the system.\"",
+        "KIRA: \"In effect, it built the virus directly into the replicated food at a molecular level.\""
+      ]
+    }
+  ]
+}

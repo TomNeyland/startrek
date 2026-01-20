@@ -1,0 +1,74 @@
+{
+  "episode_num": "475",
+  "episode_title": "Hippocratic Oath",
+  "moments": [
+    {
+      "description": "Worf fixates on Quark’s patron as a known criminal and repeatedly pushes for immediate punitive action, questioning why the person isn’t already in prison and implying station security is too lax.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "At Quark’s, Worf reviews a wanted notice and frames the situation in strictly carceral terms, contrasting DS9’s messier reality with his preferred enforcement style.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Law-and-order absolutism; criminals should be incarcerated and security should act decisively.",
+      "lines": [
+        "WORF: This picture is accurate enough to establish that your customer is Regana Tosh, who is known to be associated with a Markalian smuggling operation.",
+        "WORF: If he is a known criminal, why does your security chief not do anything about him?",
+        "WORF: Yes. But not in prison."
+      ]
+    },
+    {
+      "description": "Worf shows poor judgment and boundary issues by inserting himself into Odo’s investigation, second-guessing Odo’s methods, and escalating into a confrontational critique of Odo’s competence.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Worf treats station security like a starship chain-of-command problem and refuses to accept Odo’s investigative discretion, repeatedly pressing for arrests and accusing Odo of not doing his job.",
+      "alexander_reaction": "not present",
+      "worf_justification": "“Vigilance” and a security mindset from his prior role; belief that decisive enforcement is the proper approach.",
+      "lines": [
+        "SISKO: But remember, Odo is chief of security on this station, and you're the strategic operations officer.",
+        "WORF: I have remained vigilant.",
+        "WORF: You are supposed to be watching the Ferengi.",
+        "WORF: You do not seem to be performing them at all.",
+        "ODO: ...stop interfering in mine."
+      ]
+    },
+    {
+      "description": "Worf conducts an unauthorized break-in/surveillance at Quark’s after hours (vigilante-style), then later blunders into Odo’s undercover sting, nearly compromising a broader operation.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Worf breaks into Quark’s upper level to watch a suspected transaction, then confronts Quark/Tosh at the payoff moment, forcing Odo to abandon a larger infiltration plan.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Belief he is preventing a felony and “about to arrest these criminals,” prioritizing immediate action over long-term strategy.",
+      "lines": [
+        "(It is after closing time. Worf breaks into Quark's top floor and watches Quark...)",
+        "WORF: Trafficking in illegal merchandise is a felony under Federation law.",
+        "WORF: I was just about to arrest these criminals.",
+        "ODO: I should arrest you for interfering in my investigation.",
+        "ODO: ...I could infiltrate the entire Markalian smuggling operation. Now I suppose I'll have to settle for the middleman."
+      ]
+    },
+    {
+      "description": "Worf centers Klingon power politics and normalizes aggressive conquest logic (“declare victory,” expansionist “next victory”), reinforcing a militaristic worldview that values dominance and strength—problematic as a model for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In a senior staff briefing, Worf matter-of-factly describes Klingon behavior as strategic and self-justifying, without ethical pushback.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Realpolitik framing of Klingon honor/power: leaders maintain legitimacy by projecting strength and claiming victory regardless of facts.",
+      "lines": [
+        "WORF: If the invasion was seen as a failure, Gowron would have been assassinated by now. He simply declared victory and returned home.",
+        "SISKO: Now he's looking for his next victory."
+      ]
+    },
+    {
+      "description": "Worf admits to Sisko that he hindered Odo’s investigation—highlighting his inability to adapt, rigid thinking, and impulsive interference, all of which reflect poor judgment and self-control as a role model.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After the sting is compromised, Worf self-reports but frames it as difficulty adapting from the Enterprise’s clear friend/enemy paradigm to DS9’s “shades of grey.”",
+      "alexander_reaction": "not present",
+      "worf_justification": "Cultural/occupational rigidity: he prefers clear allies/enemies and decisive action; struggles with ambiguity.",
+      "lines": [
+        "WORF: ...I think you should know that I hindered his investigation.",
+        "WORF: When I served on the Enterprise, I always knew who were my allies and who were my enemies.",
+        "SISKO: Let's just say DS Nine has more shades of grey."
+      ]
+    }
+  ]
+}

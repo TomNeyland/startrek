@@ -1,0 +1,52 @@
+{
+  "episode_num": "604",
+  "episode_title": "Dragon's Teeth",
+  "moments": [
+    {
+      "lines": [
+        "Triangulate. Fire."
+      ],
+      "context": "On Voyager's bridge, Gedrin helps by providing access via a Vaadwaur satellite; Janeway orders the ship to triangulate the shot and fire at the lead Vaadwaur/Turei vessel.",
+      "target": "Lead Turei vessel",
+      "reason": "Neutralize the pursuing ships and leverage Gedrin's assistance to destroy the lead attacker",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I need to inform you about a change of plan. I want you to deactivate the particle cannons on all but ten of your assault vessels. Then we'll proceed on schedule."
+      ],
+      "context": "In the readiness/coordination phase with Gaul and the Vaadwaur aboard the Vaadwaur central complex, Janeway sets new combat parameters to limit Vaadwaur firepower while Voyager engages the Turei threat.",
+      "target": "Gaul and the Vaadwaur assault fleet",
+      "reason": "To constrain Vaadwaur firepower and ensure Voyager can manage the confrontation",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I'm going to leave this planet in one hour, with or without you."
+      ],
+      "context": "Following the plan adjustment, Janeway issues a clear deadline to Gaul/Vaadwaur to commit to Voyager's terms or face departure without them.",
+      "target": "Gaul and the Vaadwaur",
+      "reason": "To compel cooperation and prevent delays that could endanger Voyager",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "What's more important to you? Deleting the records of a Federation ship that means you no harm, or defending yourselves against hundreds of Vaadwaur fighters who are determined to invade your underspace?",
+        "I suggest you pick your enemy."
+      ],
+      "context": "In the bridge/ready-room exchange with Gaul, Janeway pressures him to reveal true motives and to choose sides, framing the choice as a stark, high-stakes decision.",
+      "target": "Gaul (and by extension Vaadwaur forces aligned with Voyager)",
+      "reason": " coercion to align with Voyager against the Vaadwaur threat; pressuring honesty and commitment",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "If the Vaadwaur board this ship, we'll fight them hand to hand if we have to."
+      ],
+      "context": "During the Vaadwaur attack, with the ship under bombardment and boarding threats, Janeway issues a direct pledge to defend Voyager physically if boarded.",
+      "target": "Vaadwaur boarders",
+      "reason": "To deter boarding and prepare for close-quarters combat",
+      "violence_type": "physical"
+    }
+  ]
+}

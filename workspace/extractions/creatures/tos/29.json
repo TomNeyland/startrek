@@ -1,0 +1,57 @@
+{
+  "episode_num": "29",
+  "episode_title": "Operation: Annihilate!",
+  "creatures": [
+    {
+      "name": "gel-creatures",
+      "creature_type": "parasite",
+      "context": "Gelatinous-looking alien life forms on Deneva attach to surfaces and later invade inhabitants, acting as parasitic organisms that control hosts.",
+      "description": "Gelatinous alien life forms from Deneva; attach to structures and invade host bodies, eventually spreading and taking over the inhabitants.",
+      "lines": [
+        "SPOCK: One of the creatures will have to be captured and analysed, Captain.",
+        "KIRK: The alien creatures on Deneva have been destroyed"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "One-celled creature (brain-cell)",
+      "creature_type": "microorganism",
+      "context": "In the bio-lab, Spock describes a one-celled creature resembling a brain cell, suggesting it may be part of a larger organism.",
+      "description": "A single-celled organism described as resembling a huge brain cell; appears to be the fundamental unit within the larger parasitic creature.",
+      "lines": [
+        "SPOCK: Unimportant at the moment, Doctor. Please observe. Interesting, gentlemen. A one-celled creature resembling, more than anything else, a huge, individual brain cell."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Used in a simile to illustrate sensory perception; comparing the creatures' sensitivity to light to dogs' hearing sensitivity.",
+      "description": "Earth dog used in a simile to compare sensory sensitivities; not a life form itself in this plot.",
+      "lines": [
+        "MCCOY: Just as dogs are sensitive to certain sounds which humans cannot hear, these creatures evidently are sensitive to light which we cannot see."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bee",
+      "creature_type": "animal",
+      "context": "Described as part of a simile to explain the stinger left by the parasite.",
+      "description": "Earth bee; the stinger of the creature is described as being similar to a bee's stinger.",
+      "lines": [
+        "MCCOY: The same. Evidently, when the creature attacks, it leaves a stinger much like a bee or wasp, leaving one of these in the victim's body."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "wasp",
+      "creature_type": "animal",
+      "context": "Described as part of a simile to explain the stinger left by the parasite.",
+      "description": "Earth wasp; referenced together with bees to describe the stinger of the parasite.",
+      "lines": [
+        "MCCOY: The same. Evidently, when the creature attacks, it leaves a stinger much like a bee or wasp, leaving one of these in the victim's body."
+      ],
+      "is_simile": true
+    }
+  ]
+}

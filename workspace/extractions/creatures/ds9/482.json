@@ -1,0 +1,16 @@
+{
+  "episode_num": "482",
+  "episode_title": "Our Man Bashir",
+  "creatures": [
+    {
+      "name": "termites",
+      "creature_type": "animal",
+      "context": "Sisko uses termites as a metaphor to describe how extensive the damage is and why the plan may require drastic action.",
+      "description": "Termites are wood-damaging insects; used here as a metaphor for severe degradation requiring demolition and rebuilding.",
+      "lines": [
+        "There comes a time when a house has been so damaged by termites that you must not only kill the termites but demolish the house and build again."
+      ],
+      "is_simile": true
+    }
+  ]
+}

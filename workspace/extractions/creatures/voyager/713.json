@@ -1,0 +1,49 @@
+{
+  "episode_num": "713",
+  "episode_title": "The Void",
+  "creatures": [
+    {
+      "name": "luhvian quail",
+      "creature_type": "animal",
+      "context": "Mentioned as the third course in a formal dinner aboard Voyager during the Void.",
+      "description": "Quail served in truffle sauce with roasted chadre kab.",
+      "lines": [
+        "NEELIX: For our third course, luhvian quail in truffle sauce, served with roasted chadre kab."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "vultures",
+      "creature_type": "animal",
+      "context": "Used to describe scavengers and the raiders' approach as the crew fights to defend resources.",
+      "description": "Scavenging birds; referenced as circling and as eating the dead.",
+      "lines": [
+        "PARIS: The vultures are circling.",
+        "JANEWAY: Vultures eat the dead, Mister Paris. We're not dead yet."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gremlins",
+      "creature_type": "mythological",
+      "context": "Questioned whether gremlins sabotaging engines are real or merely myth.",
+      "description": "Mythical creatures associated with causing mechanical trouble.",
+      "lines": [
+        "PARIS: Who says gremlins in the engine are a myth?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Fantome",
+      "creature_type": "other",
+      "context": "Alien life form aboard Voyager; interacts with EMH and crew, demonstrates advanced physiology and communication through sound.",
+      "description": "An intelligent Void alien whose physiology can refract lifesigns; demonstrates musical communication and other abilities.",
+      "lines": [
+        "EMH: Fantome seems to be a music lover.",
+        "SEVEN: Fantome picks up the item relating to the tone.",
+        "JANEWAY: And where Fantome's people are going to go."
+      ],
+      "is_simile": false
+    }
+  ]
+}

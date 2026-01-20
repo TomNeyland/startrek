@@ -1,0 +1,26 @@
+{
+  "episode_num": "401",
+  "episode_title": "The Gift",
+  "creatures": [
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": "Janeway uses the phrase \"What's the alternative? Toss her back to the wolves?\" as a metaphor for danger if Seven of Nine is left to the Borg or harmed. This reference frames the risk in terms of wild predatory animals.",
+      "description": "Earth canid, used as a metaphor for danger and predation.",
+      "lines": [
+        "JANEWAY: What's the alternative? Toss her back to the wolves?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "omnicordial lifeforms",
+      "creature_type": "other",
+      "context": "Seven mentions Galactic Cluster three as a transmaterial energy plane intersecting twenty two billion omnicordial lifeforms, describing a vast and exotic life-form landscape.",
+      "description": "A cosmic, alien lifeform concept described as omnicordial lifeforms; little detail beyond their existence.",
+      "lines": [
+        "SEVEN: Galactic Cluster three is a transmaterial energy plane intersecting twenty two billion omnicordial lifeforms."
+      ],
+      "is_simile": false
+    }
+  ]
+}

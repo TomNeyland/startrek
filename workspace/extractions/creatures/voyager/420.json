@@ -1,0 +1,16 @@
+{
+  "episode_num": "420",
+  "episode_title": "Living Witness",
+  "creatures": [
+    {
+      "name": "hedgehog",
+      "creature_type": "animal",
+      "context": "During a briefing in the pseudo briefing room, Paris calls Neelix a 'hedgehog' as an insult while discussing fighter shuttles.",
+      "description": "No details about the creature are provided in the episode; 'hedgehog' is used as an insult.",
+      "lines": [
+        "Watch your mouth, hedgehog."
+      ],
+      "is_simile": false
+    }
+  ]
+}

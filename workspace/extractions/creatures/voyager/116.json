@@ -1,0 +1,26 @@
+{
+  "episode_num": "116",
+  "episode_title": "Projections",
+  "creatures": [
+    {
+      "name": "pus hog",
+      "creature_type": "animal",
+      "context": "Neelix hurls a taunt at a Kazon during the mess hall sequence, calling him a 'pus hog' as part of his aggression.",
+      "description": "A real Earth animal (hog/pig) used as an insult.",
+      "lines": [
+        "NEELIX: I hope that crushed your skull, Kazon pus hog."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Caretaker",
+      "creature_type": "other",
+      "context": "EMH explains that the mysterious array is controlled by an entity later known as the Caretaker (also called 'Banjo man'), an alien life form.",
+      "description": "An alien life form described as caring for a species known as the Ocampa; also referred to as 'Banjo man' in dialogue.",
+      "lines": [
+        "EMH: Actually, no. This is the array you discovered is controlled by an entity you will come to know as the Caretaker. Or Banjo man. He's actually an alien life form who's caring for a species known as the Ocampa who live nearby."
+      ],
+      "is_simile": false
+    }
+  ]
+}

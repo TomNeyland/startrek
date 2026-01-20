@@ -1,0 +1,46 @@
+{
+  "episode_num": "134",
+  "episode_title": "A Matter of Honour",
+  "moments": [
+    {
+      "description": "Worf matter-of-factly confirms to Riker that on a Klingon ship the First Officer is expected to assassinate a weakened Captain (and that the Second would do the same to the First). This normalizes murder-as-promotion and frames it as an orderly, honorable system—exactly the kind of violent warrior ideology that would be poisonous as a parental/role-model influence.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the corridor before Riker transfers to the Klingon ship, Riker asks Worf about Klingon chain-of-command customs and whether assassination is an expected duty.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats it as pragmatic tradition—\"the Klingon system\"—and implies it prevents weakness/chaos through expected violent succession.",
+      "lines": [
+        "RIKER: It's my understanding that one of the duties of the First Officer of a Klingon ship is to assassinate his Captain?",
+        "WORF: Yes, sir.",
+        "WORF: When and if the Captain becomes weak and unable to perform, it is expected that his honourable retirement should be assisted by his First.",
+        "WORF: Your Second Officer will assassinate you for the same reasons.",
+        "WORF: The Klingon system has operated successfully for centuries."
+      ]
+    },
+    {
+      "description": "Worf snaps at Ensign Mendon on the bridge, policing him with a cold, escalating warning. He doesn’t simply correct; he threatens future offense (“You didn't. Yet.”). This is a pattern of emotionally harsh, hyper-aggressive ‘discipline’ that mirrors how Worf later treats Alexander—rigid expectations, low warmth, quick intimidation.",
+      "fail_type": "harsh_criticism",
+      "severity": "mild",
+      "context": "After the Klingon captain ends a hail abruptly, Mendon comments on Klingon lack of hospitality. Worf shuts him down sharply at duty stations.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon-style strictness/authority and insistence on discipline and deference at one’s station.",
+      "lines": [
+        "MENDON: Not very hospitable, are they?",
+        "WORF: That is not your concern. Observe your station, Ensign Mendon.",
+        "MENDON: Didn't mean to offend you.",
+        "WORF: You didn't. Yet."
+      ]
+    },
+    {
+      "description": "Worf frames Mendon’s mistake as an opportunity for Worf to ‘instruct’ him in etiquette, in a stern, superior way. It’s less mentorship than dominance—modeling the emotionally closed, correction-heavy approach Worf brings to parenting (teaching ‘how to behave’ without emotional support).",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "After Picard and Worf reprimand Mendon for not reporting the hull organism promptly, Picard leaves Data and Mendon to continue analysis; Worf adds a final cutting remark.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Positions himself as enforcing proper conduct/chain-of-command—‘Enterprise etiquette’ as a rule set rather than supportive guidance.",
+      "lines": [
+        "WORF: And then I will instruct you in Enterprise etiquette."
+      ]
+    }
+  ]
+}

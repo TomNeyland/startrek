@@ -1,0 +1,42 @@
+{
+  "episode_num": "261",
+  "episode_title": "Force of Nature",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "Spot is Lieutenant Laforge's pet cat aboard the Enterprise. Data and Laforge discuss Spot's misbehavior and Data attempts to train her aboard ship.",
+      "description": "Domestic cat that causes mischief (breaking a vase, teapot, scratching furniture) and repeatedly interacts with Data and Laforge. Data devises training methods to control her behavior; Spot is referenced in multiple training discussions and is central to a subplot about animal training.",
+      "lines": [
+        "DATA: Why is Spot under the bed?",
+        "DATA: Has Spot been misbehaving?",
+        "DATA: Spot does not respond to verbal commands.",
+        "DATA: Geordi, I have taken your suggestion regarding Spot.",
+        "DATA: I have begun training her.",
+        "DATA: I began with simple conditioned response exercises and followed with environmental enhancement. Next I plan to explore bioconditioning devices.",
+        "DATA: Such as sensor nets for behaviour modification or biofeedback motivators. Unfortunately, I have been less than successful.",
+        "LAFORGE: Data, the cat is out of control. Half the time I wasn't sure if she was going to lick me or scratch my face off.",
+        "DATA: I have consulted numerous animal training manuals. Some of them claim that cats are inherently untrainable.",
+        "LAFORGE: She had that cat jumping into her arms on command.",
+        "LAFORGE: Well, as I recall, she walked around for two months with a piece of tuna in her blouse.",
+        "DATA: I am teaching Spot to jump down from the desk on my command.",
+        "DATA: I am somewhat concerned that my training efforts will ultimately fail.",
+        "DATA: It is part of her training programme. I am teaching Spot to jump down from the desk on my command.",
+        "DATA: Spot. Spot. Spot, down. Spot, down. Down. Spot.",
+        "DATA: I suppose I must accept that possibility. It may be that Spot lacks the intelligence necessary to learn the appropriate responses to my commands.",
+        "LAFORGE: I don't know about Spot, but it seems to me your training is coming along just fine. Come on, let's go."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tuna",
+      "creature_type": "animal",
+      "context": "The cat's training method included a routine where a piece of tuna was used as a lure. Laforge mentions this practice as part of her sister's technique.",
+      "description": "Piece of tuna used by Laforge's sister to entice Spot into training, illustrating the cat-training theme in the episode.",
+      "lines": [
+        "LAFORGE: Well, as I recall, she walked around for two months with a piece of tuna in her blouse."
+      ],
+      "is_simile": false
+    }
+  ]
+}

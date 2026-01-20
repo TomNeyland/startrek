@@ -1,0 +1,16 @@
+{
+  "episode_num": "74",
+  "episode_title": "The Cloud Minders",
+  "creatures": [
+    {
+      "name": "plant bacteria",
+      "creature_type": "microorganism",
+      "context": "Spock notes zenite is shipped all over the galaxy wherever there is danger of plant bacteria.",
+      "description": "Mentions the existence of plant bacteria as microorganisms.",
+      "lines": [
+        "SPOCK: Incredible. Zenite is shipped all over the galaxy wherever there is danger of plant bacteria. No side effects have ever been reported."
+      ],
+      "is_simile": false
+    }
+  ]
+}

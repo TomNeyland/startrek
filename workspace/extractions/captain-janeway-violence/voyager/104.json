@@ -1,0 +1,34 @@
+{
+  "episode_num": "104",
+  "episode_title": "Phage",
+  "moments": [
+    {
+      "lines": [
+        "Let's make a little heat of our own."
+      ],
+      "context": "Janeway orders the crew to fire phasers at the rock face in the planetoid cavern to expose a hidden tunnel containing dilithium deposits.",
+      "target": "rock face in planetoid cavern",
+      "reason": "to reveal a route into the cave system and access dilithium",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I can't begin to understand what your people have gone through. They may have found a way to ignore the moral implications of what you are doing, but I have no such luxury. I don't have the freedom to kill you to save another. My culture finds that to be a reprehensible and entirely unacceptable act. If we were closer to home I would lock you up and turn you over to my authorities for trial, but I don't even have that ability here, and I am not prepared to carry you forever in our brig. So I see no other alternative but to let you go.",
+        "Take a message to your people. If I ever encounter your kind again, I will do whatever is necessary to protect my people from this harvesting of yours. Any aggressive actions against this ship or it's crew will be met by the deadliest force. Is that clear?"
+      ],
+      "context": "In sickbay, Janeway confronts the Vidiians after Neelix’s organs were removed and sets terms, indicating she may use deadly force if they threaten Voyager’s crew.",
+      "target": "Dereth and Motura (Vidiians)",
+      "reason": "to prevent further organ harvesting and protect the Voyager crew",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Tractor them."
+      ],
+      "context": "Having located the alien ship that left the planet, Janeway orders Voyager to tractor the ship to pursue it.",
+      "target": "alien ship (Vidiians’ vessel)",
+      "reason": "to pursue and prevent escape with Neelix’s organs",
+      "violence_type": "other"
+    }
+  ]
+}

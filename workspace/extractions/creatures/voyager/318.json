@@ -1,0 +1,27 @@
+{
+  "episode_num": "318",
+  "episode_title": "Distant Origin",
+  "creatures": [
+    {
+      "name": "Eryops",
+      "creature_type": "animal",
+      "context": "Mentioned during a Holodeck sequence that reconstructs primeval history to explore human and Voth ancestry; Eryops is shown as a probable early amphibian ancestor.",
+      "description": "An extinct Devonian-period amphibian; described as the last common ancestor of cold-blooded and warm-blooded organisms.",
+      "lines": [
+        "COMPUTER: Genus Eryops. Devonian Era."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hadrosaur",
+      "creature_type": "animal",
+      "context": "Shown in the Holodeck as part of a primeval-history sequence to illustrate evolutionary progression toward humans.",
+      "description": "A genus of duck-billed dinosaurs (hadrosaurs); depicted as a large, bipedal reptile, described as two metres tall and using its tail for support.",
+      "lines": [
+        "COMPUTER: Genus Hadrosaur. Cretaceous Era.",
+        "JANEWAY: What if the Hadrosaur didn't die off? What if some of them survived that extinction and continued to evolve?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

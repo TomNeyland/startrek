@@ -1,0 +1,56 @@
+{
+  "episode_num": "190",
+  "episode_title": "Galaxy's Child",
+  "creatures": [
+    {
+      "name": "Space life form",
+      "creature_type": "animal",
+      "context": "The Enterprise encounters an unknown energy-absorbing space life form that probes the ship and later births an offspring.",
+      "description": "A plasma-energy life form that interacts with the Enterprise, draining energy and eventually dying after the interaction.",
+      "lines": [
+        "DATA: The life form has increased its energy output by fifty percent.",
+        "DATA: Sir, the life form is draining energy directly from the fusion reactors.",
+        "DATA: The life form's patterns are stable, Captain. It seems able to withstand the solar radiation.",
+        "TROI: It's imprinted on us. It thinks the Enterprise is its mother.",
+        "DATA: The life form is draining energy directly from the fusion reactors.",
+        "DATA: Yes, sir. It appears to be a smaller, less developed version of the original creature.",
+        "DATA: The offspring is emitting high frequency radio transmissions.",
+        "DATA: The creature is now in direct contact with the hull, sir."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Junior",
+      "creature_type": "animal",
+      "context": "The unknown life form births a smaller offspring, referred to as the baby 'Junior' and later helps that infant interact with the ship.",
+      "description": "A smaller version of the space life form; the newborn emerges during the procedure; It attaches to the hull and later interacts with the adults.",
+      "lines": [
+        "CRUSHER: Captain, I'd like to announce the birth of a large baby something.",
+        "(and out slips a miniature version of the space creature)",
+        "PICARD: Well done, Doctor. Well done.",
+        "PICARD: Mister La Forge, Doctor Brahms, congratulations. You've weaned the baby."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Circassian plague cat",
+      "creature_type": "animal",
+      "context": "Guinan uses the Circassian plague cat as a simile to describe Leah Brahms' personality in Ten Forward, implying she is unfriendly.",
+      "description": "A fictional Earth creature used in a simile; the term is used as a measure of a person's friendliness.",
+      "lines": [
+        "LAFORGE: Guinan, the woman is about as friendly as a Circassian plague cat, only cares about her work, hates what I've done to her engines, and to top it off she's married."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Three adult aliens",
+      "creature_type": "other",
+      "context": "Three adult aliens approach Enterprise to intercept while the life form is near the hull.",
+      "description": "Three adult aliens appear as the potential other life forms responding to the situation; no species specifics given.",
+      "lines": [
+        "(three adult aliens are on their way)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

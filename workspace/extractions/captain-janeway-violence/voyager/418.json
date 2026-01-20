@@ -1,0 +1,52 @@
+{
+  "episode_num": "418",
+  "episode_title": "The Omega Directive",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Mister Kim, you ask too many questions. Change of plans, gentlemen. Increase the charge to eighty isotons."
+      ],
+      "context": "In the engineering lab, Janeway overrides the plan and orders a stronger explosive charge to be placed in the harmonic chamber to deal with the Omega threat.",
+      "target": "Omega molecules (Omega threat)",
+      "reason": "To ensure destruction of Omega by increasing the explosive charge.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Not to me, not to my crew, and not to the people who live in this quadrant. I'm going to neutralise this threat, Seven, with or without your help."
+      ],
+      "context": "In the Ready Room with Seven, Janeway asserts that she will neutralise Omega even if Seven does not assist.",
+      "target": "Omega threat (Omega molecule)",
+      "reason": "To stop the Omega threat and protect the quadrant.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: I'm afraid so. I've been authorised to use whatever means necessary to destroy it.",
+        "JANEWAY: Tom, I've calculated the location of the molecules. I'll transfer the coordinates to the helm. Take us there at full impulse."
+      ],
+      "context": "Bridge briefing about the Omega Directive; Janeway confirms authorization to use all means to destroy Omega and orders heading to its location.",
+      "target": "Omega molecules",
+      "reason": "To destroy Omega to prevent catastrophe in subspace.",
+      "violence_type": "implied_threat"
+    },
+    {
+      "lines": [
+        "JANEWAY: Tuvok, load the gravimetric torpedo. Once we've jettisoned the chamber, fire."
+      ],
+      "context": "In the laboratory, preparing to deploy the harmonic chamber and trigger its destruction of Omega; Janeway orders the torpedo to be fired.",
+      "target": "Omega molecules",
+      "reason": "To destroy Omega by firing the gravimetric torpedo.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Omega's too dangerous. I won't risk half the quadrant to satisfy our curiosity. It's arrogant, and it's irresponsible. The final frontier has some boundaries that shouldn't be crossed, and we're looking at one."
+      ],
+      "context": "During the confrontation over how far to push Omega experimentation; Janeway asserts limits to protect the quadrant.",
+      "target": "Omega",
+      "reason": "Safety and responsibility to protect the quadrant.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

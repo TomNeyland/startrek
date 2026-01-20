@@ -1,0 +1,15 @@
+{
+  "episode_num": "102",
+  "episode_title": "Parallax",
+  "moments": [
+    {
+      "lines": [
+        "In command school, they taught us to always remember that manoeuvring a starship is a very delicate process. But over the years I've learned that sometimes you just have to punch your way through."
+      ],
+      "context": "During the shuttlecraft sequence to reach the rupture in the event horizon, Janeway asserts a aggressive, forceful approach to breaking through the barrier.",
+      "target": "The spatial distortion/rupture in the event horizon",
+      "reason": "To force Voyager through the rupture to escape the singularity.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

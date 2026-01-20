@@ -1,0 +1,15 @@
+{
+  "episode_num": "716",
+  "episode_title": "Q2",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "Q: He's as quiet as a Zizznian church mouse. You'll forget he's even",
+      "speaker": "Q",
+      "adjective": "quiet",
+      "referent": "Zizznian church mouse",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

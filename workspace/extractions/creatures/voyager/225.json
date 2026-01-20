@@ -1,0 +1,43 @@
+{
+  "episode_num": "225",
+  "episode_title": "Flashback",
+  "creatures": [
+    {
+      "name": "vulture",
+      "creature_type": "animal",
+      "context": "Chakotay uses the line 'The vultures are circling' to express the sense of looming danger during the Voyager's crisis.",
+      "description": "A metaphorical reference to vultures circling overhead, signaling impending doom.",
+      "lines": [
+        "CHAKOTAY: The vultures are circling."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "crustacean",
+      "creature_type": "animal",
+      "context": "Neelix mentions the crustacean in a memory about his mother's stories; it is a memory element rather than a creature actively present.",
+      "description": "A crustacean is referenced as part of Neelix's memory/story.",
+      "lines": [
+        "NEELIX: My favourite was the one about the crustacean who"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "viral parasite",
+      "creature_type": "parasite",
+      "context": "During the mind-meld, the EMH identifies a viral parasite masquerading as a memory engram; it migrates between hosts and is targeted by thoron radiation.",
+      "description": "A brain-dwelling viral parasite that disguises itself as memory engrams to hide in hosts; killed by thoron radiation.",
+      "lines": [
+        "EMH: Its clearly a viral parasite of some kind but its origin and genome classification are not on record.",
+        "KES: Apparently the parasite used the childhood memory of a falling girl as camouflage.",
+        "EMH: The virus thrives on peptides generated in the brain. It evades the bodys immune system by disguising itself as a memory engram.",
+        "KES: Creating a false memory so traumatic that the mind would repress it. And thats where it would live in person after person, hiding in a part of the brain that conscious mind would want to avoid at all costs.",
+        "EMH: The virus is migrating. Its embedding itself in the captains brain.",
+        "EMH: The virus protein structures are breading down.",
+        "KES: We were able to kill it using thoron radiation.",
+        "JANEWAY: What about the girl? Did she ever really exist, or did the organism invent the memory."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "episode_num": "140",
+  "episode_title": "The Icarus Factor",
+  "creatures": [
+    {
+      "name": "Rectyne Monopod",
+      "creature_type": "animal",
+      "context": "Mentioned during a Holodeck Klingon Rite of Ascension sequence; Chief O'Brien recalls a time when painstiks were used against the creature, illustrating Klingon ritual harshness.",
+      "description": "An alien life form described as two-ton; used in a demonstration of Klingon painstiks, with the creature leaping several metres and dying from cephalic pressures.",
+      "lines": [
+        "O'BRIEN: Those are Klingon painstiks. I once saw one of them used against a two-ton Rectyne Monopod. Poor creature jumped five metres at the slightest touch. It finally died from excessive cephalic pressures."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "Worf comments on a fish Riker is holding in his quarters, prompting a memory of Alaska.",
+      "description": "A fish being held by Riker; used merely as a personal anecdote by Worf.",
+      "lines": [
+        "WORF: That is a fish you are holding."
+      ],
+      "is_simile": false
+    }
+  ]
+}

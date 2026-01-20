@@ -1,0 +1,48 @@
+{
+  "episode_num": "110",
+  "episode_title": "State of Flux",
+  "creatures": [
+    {
+      "name": "vakol fish",
+      "creature_type": "animal",
+      "context": "Neelix warns about the planet's edible fruit and uses a simile referencing a vakol fish to describe possible danger.",
+      "description": "A fish described as capable of puffing up and potentially lethal if bitten. The line implies a poisonous or dangerous creature.",
+      "lines": [
+        "NEELIX: Kaylos. Ah. Aren't they gorgeous? One bite'll kill you. Puff you up like a vakol fish."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bloodworms",
+      "creature_type": "animal",
+      "context": "Chakotay notes that the life signs on the planet surface are 'bloodworms' and mentions Neelix wanting to collect some for cooking.",
+      "description": "An aquatic invertebrate lifeform; no further details are provided in the dialogue.",
+      "lines": [
+        "CHAKOTAY: Nothing but bloodworms. Neelix wants to bring some back for a tartar"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Orkett's disease",
+      "creature_type": "microorganism",
+      "context": "In Sickbay and related scenes, Orkett's disease is cited as a possible cause of Seska's blood anomalies and is discussed by Seska, Chakotay, and the Doctor.",
+      "description": "A childhood virus that swept through the Bajoran work camps during the occupation.",
+      "lines": [
+        "SESKA: It\u00127s a side effect of Orkett's disease. Ask your doctor.",
+        "CHAKOTAY: Before you even mentioned Orkett's disease to me, the Doctor had already discounted that as a possible explanation for your blood anomalies.",
+        "EMH: And may I say a doctor less informed about Bajoran medicine might have been fooled, but my programme includes the complete Bajoran medical text on Orkett's disease."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "Seska says 'Oh, thank the Prophets' during a moment in the cave scene.",
+      "description": "Bajoran mythological beings/deities referenced in a common Bajoran exclamation.",
+      "lines": [
+        "SESKA: Oh, thank the Prophets."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "episode_num": "515",
+  "episode_title": "Bliss",
+  "creatures": [
+    {
+      "name": "bioplasmic organism",
+      "creature_type": "monster",
+      "context": "The Voyager crew investigates a wormhole with bioplasmic activity and Seven identifies a lifeform inside the anomaly that appears to manipulate them.",
+      "description": "A massive, alien bioplasmic lifeform inside the wormhole. It is described as being able to sense thoughts and desires, telepathically influence the crew, and consume biomatter and starships; it inhabits a digestive chamber within the anomaly.",
+      "lines": [
+        "SEVEN: Voyager has been lured into the digestive chamber of a bioplasmic organism. We require your assistance in charting an escape route.",
+        "QATAI: Anomaly? It's a beast! Cunning, deadly.",
+        "QATAI: Telepathy. Psychogenic manipulation. He senses your thoughts, your desires, and then he preys on them.",
+        "NAOMI: Like a pitcher plant.",
+        "NAOMI: How do we get out of the monster?",
+        "SEVEN: It's not a monster, it's a bioplasmic organism, and we will find a way out.",
+        "EMH: The beast has been manipulating your crew. The moment he realised you were beginning to suspect something, he made sure you were deactivated.",
+        "QATAI: We kill him!",
+        "QATAI [on monitor]: The beast is already altering course. I’ll handle repairs myself.",
+        "NAOMI: The monster ate his ship, too."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Nokaro",
+      "creature_type": "monster",
+      "context": "Qatai recounts a past encounter with the Nokaro, using it to illustrate the danger and deception of such lifeforms.",
+      "description": "An alien life form (Nokaro) referenced in a backstory. Qatai recalls a crew lured by a “green paradise” only to be destroyed; serves as a cautionary memory of a dangerous encounter.",
+      "lines": [
+        "QATAI:\u001fIt's the silence I hate. The way he takes you without a fight. It was the same way with the Nokaro. A crew of nearly three thousand. Families mostly, mine included, looking for a New World to settle. But they came across our friend here and he showed them what they wanted to see. A glistening green paradise. By the time I responded to their distress call, all that was left of them was some fading engine emissions. That was thirty nine years ago. Thirty nine years, two weeks, four days."
+      ],
+      "is_simile": false
+    }
+  ]
+}

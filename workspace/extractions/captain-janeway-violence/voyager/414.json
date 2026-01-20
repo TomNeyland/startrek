@@ -1,0 +1,46 @@
+{
+  "episode_num": "414",
+  "episode_title": "Prey",
+  "moments": [
+    {
+      "lines": [
+        "Surrender the creature to me and you will not be harmed."
+      ],
+      "context": "In Sickbay, Voyager’s crew has captured the Hirogen hunter and the wounded 8472; Janeway negotiates with the Hirogen Alpha about handing over the creature to Voyager in exchange for safety.",
+      "target": "ALPHA (Hirogen leader)",
+      "reason": "To compel Alpha to surrender the 8472 specimen and prevent further violence.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "It's time we convince them otherwise, or like any other cornered animal, we'll show our teeth."
+      ],
+      "context": "On the Bridge, Janeway asserts Voyager will respond to the Hirogen threat with force if diplomacy fails.",
+      "target": "Hirogen (hunter party)",
+      "reason": "To deter the Hirogen from continuing the attack by signaling escalation of violence.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "If you attempt to circumvent me, I'll throw you in the Brig."
+      ],
+      "context": "Cargo Bay, Janeway confronts Seven of Nine after she disobeyed orders and asserts control over her access to ship systems.",
+      "target": "Seven of Nine",
+      "reason": "To enforce obedience and demonstrate Captain-level authority after disobedience.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "From this point forward, you will no longer have access to any primary systems on this ship. Not without my direct authorisation.",
+        "If you attempt to circumvent me, I'll throw you in the Brig.",
+        "I still need your expertise in the Astrometrics lab if you're willing.",
+        "If not, you can spend your time here in the Cargo Bay.",
+        "Is that understood?"
+      ],
+      "context": "Cargo Bay, Janeway imposes control over Seven’s access and issues consequences for future disobedience; she also reiterates the need for Seven's help.",
+      "target": "Seven of Nine",
+      "reason": "To enforce discipline, restrict Seven’s access, and ensure cooperation for the mission.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

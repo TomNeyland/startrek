@@ -1,0 +1,59 @@
+{
+  "episode_num": "137",
+  "episode_title": "Contagion",
+  "moments": [
+    {
+      "description": "After Troi notes the Romulan commander is 'extremely anxious,' Worf immediately frames her anxiety as likely guilt for mass murder, pushing a hostile assumption despite inconclusive evidence about the Yamato’s destruction.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Bridge discussion right after first contact with Sub-Commander Taris; the Enterprise does not yet know what destroyed the Yamato, and Data reports no evidence of weapons fire.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Suspicion of the Romulans as enemies; assumes anxiety implies culpability and treats worst-case hostility as most likely.",
+      "lines": [
+        "TROI: She's extremely anxious.",
+        "WORF: Understandable if she just destroyed a Federation starship.",
+        "RIKER: Your scan was inconclusive. We don't know what happened to the Yamato."
+      ]
+    },
+    {
+      "description": "Worf escalates fear-based conjecture about Romulan capabilities ('unless they have overcome that deficiency') and asserts the Yamato was destroyed while the Romulans were cloaked, reinforcing an aggressive, paranoia-forward posture that Picard has to shut down.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Bridge immediately after the Romulans cloak; the crew is speculating about what happened to the Yamato and whether the Romulans can fire while cloaked.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Tactical vigilance; assumes the most dangerous possibility to justify readiness to fight.",
+      "lines": [
+        "RIKER: Good. They can't fire when they're cloaked.",
+        "WORF: Unless they have overcome that deficiency. The Yamato was destroyed while they were cloaked.",
+        "PICARD: Enough. Answers. I want answers, not conjecture."
+      ]
+    },
+    {
+      "description": "While on Iconia with Picard and Data, Worf repeatedly pushes a hardline interpretation that the Iconians were conquerors and implies the technology would be used as a weapon—defaulting to warrior-worldview/cultural suspicion even when Picard and Data argue the evidence is ambiguous.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Iconian control room as the gateway activates; Picard considers that the 'hostile' probe effects may have been accidental and that history may be written by victors.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon/security mindset: interpret unknown advanced tech through the lens of conquest and weaponization; distrust of seemingly benevolent explanations.",
+      "lines": [
+        "WORF: Like the Iconians did.",
+        "WORF: But we do know that the Iconians were conquerors."
+      ]
+    },
+    {
+      "description": "Worf warns Picard that the captain’s plan will get him killed ('Captain, you will be killed'), but ultimately complies without proposing an alternative—highlighting Worf’s tendency to default to duty/obedience under extreme stakes rather than openly challenging a suicidal command beyond a brief objection.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Iconian control room: Picard orders Worf to carry damaged Data through the unverified gateway as a test and to get him back to the Enterprise, while Picard stays behind to initiate a self-destruct sequence to deny the tech to the Romulans.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Starfleet duty/chain of command; mission-first calculus (save ship/deny tech) overriding personal safety concerns.",
+      "lines": [
+        "WORF: Sir, we have not yet established that that is truly a gateway.",
+        "PICARD: This will be the test.",
+        "WORF: Captain, you will be killed.",
+        "PICARD: ...Mister Worf, I am depending on you. You must get Data back to the Enterprise. He may be their only hope.",
+        "WORF: Aye, sir."
+      ]
+    }
+  ]
+}

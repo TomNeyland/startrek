@@ -1,0 +1,22 @@
+{
+  "episode_num": "208",
+  "episode_title": "Unification Part 1",
+  "moments": [
+    {
+      "description": "Worf explains that Gowron is deliberately ignoring Picard because he is \"rewriting Klingon history\" to erase the Federation’s role in the Klingon Civil War—showing Worf’s continued entanglement with Klingon political honor narratives and normalization of propaganda/honor-over-truth thinking (a bad value set for a child to absorb).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Enterprise bridge, Picard is frustrated that Klingon leadership won’t answer three days of hails while he needs a cloaked ship for a high-stakes mission. Worf offers the cultural/political reason and the bridge crew discusses Gowron’s ego and revisionism.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit Klingon-political pragmatism: explaining Gowron’s behavior as an honor/power move (saving face by erasing inconvenient truth).",
+      "lines": [
+        "PICARD: Still no response from the Klingons, Mister Worf?",
+        "WORF: No, sir.",
+        "WORF: I believe I know why our messages are not being answered. Gowron has been rewriting Klingon history.",
+        "RIKER: Rewriting history?",
+        "WORF: Yes. He is claiming it was his courage, his genius, which brought an end to the civil war.",
+        "WORF: In the new version there is no mention made of the Federation's help in his rise to power."
+      ]
+    }
+  ]
+}

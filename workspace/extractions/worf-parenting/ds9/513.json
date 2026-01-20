@@ -1,0 +1,36 @@
+{
+  "episode_num": "513",
+  "episode_title": "By Inferno's Light",
+  "moments": [
+    {
+      "description": "Worf repeatedly insists on continuing the Dominion-run combat matches despite multiple broken ribs and serious risk of death, framing potential death as preferable to yielding.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "In the internment camp, Worf has been forced into daily fights for the Jem'Hadar’s training/entertainment. After several matches, Bashir diagnoses broken ribs and warns Worf could die if he keeps fighting. Worf refuses to stop, and Martok backs him as the 'only honourable thing to do.'",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor; refusal to yield; accepting death as the honorable outcome (Klingon warrior ethos).",
+      "lines": [
+        "BASHIR: \"You've got three broken ribs, maybe four.\"",
+        "BASHIR: \"Not if you keep fighting, they won't... he might even die.\"",
+        "WORF: \"I will fight.\"",
+        "BASHIR: \"Then I will die. But I will not yield.\"",
+        "MARTOK: \"It is the only honourable thing to do.\""
+      ]
+    },
+    {
+      "description": "Worf’s battlefield rhetoric and death-seeking posture escalates as he welcomes lethal combat against Ikat'ika, declaring death as desirable and refusing to stand down even after 'honour has been satisfied.'",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "During the climactic match with Ikat'ika, Worf is being beaten down. Martok tells him honour is satisfied and to stay down; Worf refuses, continuing until Ikat'ika ultimately yields (before Deyos orders them shot and they’re beamed out).",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon ideology of glorious death and not yielding; personal sense of honor overriding self-preservation.",
+      "lines": [
+        "WORF: \"Today is a good day to die.\"",
+        "MARTOK: \"Worf, honour has been satisfied. Stay down.\"",
+        "WORF: \"I will not yield.\"",
+        "IKAT'IKA: \"It's over.\"",
+        "WORF: \"It is not over.\""
+      ]
+    }
+  ]
+}

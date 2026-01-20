@@ -1,0 +1,50 @@
+{
+  "episode_num": "202",
+  "episode_title": "Darmok",
+  "creatures": [
+    {
+      "name": "Birds",
+      "creature_type": "animal",
+      "context": "Ambient on the planet surface where Picard and Dathon meet; birds are heard in the background.",
+      "description": "A general, Earth avian presence heard as ambient life.",
+      "lines": [
+        "Birds are twittering, the meadow flowers are tall."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Beast at Tanagra",
+      "creature_type": "monster",
+      "context": "In Picard's recounting of Darmok and Jalad's tale, the pair mention a beast at Tanagra as part of their mythic narrative.",
+      "description": "A creature encountered in the Tanagra portion of the Tamarian myth, later used to illustrate the unknowns of their storytelling.",
+      "lines": [
+        "PICARD: The beast? There was a creature at Tanagra? Darmok and Jalad, the beast at Tanagra. Darmok and Jalad at Tanagra."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "El-Adrel entity",
+      "creature_type": "monster",
+      "context": "A hostile alien life form encountered on El-Adrel during the standoff with the Tamarian ship.",
+      "description": "Unknown life form whose presence and energy characteristics are tracked by the crew; described as an entity.",
+      "lines": [
+        "RIKER: Here’s the situation on El-Adrel. The entity has moved off several hundred metres.",
+        "DATA: Nine metres and closing. The energy output of the entity has doubled, Commander. Six metres.",
+        "CRUSHER: If the entity decides to attack again, the Captain may be facing it alone."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bull of Heaven",
+      "creature_type": "mythological",
+      "context": "Part of the Gilgamesh myth recounted by Picard to illustrate the Tamarian way of storytelling.",
+      "description": "Mythical celestial bull from the Epic of Gilgamesh; referenced to convey imagery within the Tamarian myth.",
+      "lines": [
+        "PICARD: The new friends went out into the desert together, where the great bull of heaven was killing men by the hundreds.",
+        "Enkidu caught the bull by the tail.",
+        "Gilgamesh struck it with his sword."
+      ],
+      "is_simile": false
+    }
+  ]
+}

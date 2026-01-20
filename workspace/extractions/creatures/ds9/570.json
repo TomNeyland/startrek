@@ -1,0 +1,21 @@
+{
+  "episode_num": "570",
+  "episode_title": "The Changing Face of",
+  "creatures": [
+    {
+      "name": "Pah wraiths",
+      "creature_type": "mythological",
+      "context": "Mentioned as Bajoran mythological, demon-like beings. Dukat and Winn discuss releasing them from the Kosst Amojan and embracing their power, making them central to the plot of the episode.",
+      "description": "Non-corporeal demonic life forms from Bajoran mythology, connected to the Kosst Amojan. They are portrayed as powerful and potentially dangerous beings that can be released or embraced for power.",
+      "lines": [
+        "DUKAT: The Pah wraiths are waiting to embrace you.",
+        "DUKAT: The Pah wraiths are not evil, but they are powerful. And they're willing to share their power with you. The question is, do you want it?",
+        "WINN: But first, we release them from the fire caves.",
+        "DUKAT: As soon as we release them from the fire caves.",
+        "WINN: The Pah wraiths sent you to destroy me.",
+        "DUKAT: There, you see? The Pah wraiths have judged you and found you worthy. Their secrets are now your secrets to do with as you please. Take their gift and use it. Seize the power they're offering you!"
+      ],
+      "is_simile": false
+    }
+  ]
+}

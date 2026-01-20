@@ -1,0 +1,26 @@
+{
+  "episode_num": "317",
+  "episode_title": "Real Life",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Charlene uses a proverb about little birds to encourage the children to get along.",
+      "description": "Generic reference to small birds; no specific species identified.",
+      "lines": [
+        "CHARLENE: Now, children, little birds in their nest get along."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "harmful micro-organisms",
+      "creature_type": "microorganism",
+      "context": "Jeffrey describes a microfilter implant to cleanse blood of harmful micro-organisms as part of his school project.",
+      "description": "Microorganisms too small to stimulate an immune response; no specific organisms named.",
+      "lines": [
+        "JEFFREY: I've designed a microfilter implant which will make it possible to cleanse blood of harmful micro-organisms too small to stimulate an immune response."
+      ],
+      "is_simile": false
+    }
+  ]
+}

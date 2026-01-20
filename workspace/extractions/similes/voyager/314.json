@@ -1,0 +1,23 @@
+{
+  "episode_num": "314",
+  "episode_title": "Darkling",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "ZAHIR: We have a saying. My course is as elusive as a shadow across the",
+      "speaker": "ZAHIR",
+      "adjective": "elusive",
+      "referent": "shadow",
+      "referent_type": "abstract",
+      "is_scifi": false
+    },
+    {
+      "line": "ZAHIR: My course is as elusive as a shadow across the sky.",
+      "speaker": "ZAHIR",
+      "adjective": "elusive",
+      "referent": "shadow",
+      "referent_type": "abstract",
+      "is_scifi": false
+    }
+  ]
+}

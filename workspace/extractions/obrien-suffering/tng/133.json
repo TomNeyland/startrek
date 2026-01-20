@@ -1,0 +1,49 @@
+{
+  "episode_num": "133",
+  "episode_title": "Unnatural Selection",
+  "moments": [
+    {
+      "description": "O'Brien must execute a high-stakes quarantine transport using styrolite/stasis timing adjustments, where being even slightly wrong could expose the Enterprise to the same rapid-aging plague that killed the Lantree crew. The situation carries implicit life-or-death pressure and fear of catastrophic failure, even though he is not personally infected.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Picard orders a genetically-altered child beamed up from quarantined Darwin Station inside styrolite, requiring O'Brien to alter timing so the containment materializes microseconds ahead of the subject.",
+      "inflicted_by": "The unknown contagion/rapid-aging crisis and quarantine conditions; command urgency",
+      "obrien_reaction": "Methodical, cautious insistence on precision; delays until confident it will work correctly.",
+      "lines": [
+        "O'BRIEN: It's the styrolite. I'm altering the delta-T so the styrolite coding materialises two micro-seconds ahead of the child.",
+        "O'BRIEN [OC]: It has to be right the first time.",
+        "PICARD: Well take all the time you need.",
+        "O'BRIEN: Ready, Captain."
+      ]
+    },
+    {
+      "description": "O'Brien realizes the transporter biofilter is useless against the outbreak, meaning normal safety measures cannot protect the crew. He has to deliver the bad news and help improvise a risky, unprecedented workaround under time pressure as Pulaski rapidly ages off-ship.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In the observation lounge, the senior staff debates beaming Pulaski and Data back. O'Brien explains why standard transporter protections failed and proposes using the transporter trace to control reconstitution as a novel mitigation strategy.",
+      "inflicted_by": "Unknown pathogen effects that bypass transporter biofilters; the emergency involving Pulaski",
+      "obrien_reaction": "Blunt, technically grounded warning; pivots immediately into proposing a desperate technical option.",
+      "lines": [
+        "O'BRIEN: The transporter's biofilter won't protect us. The boy was transported twice already and still infected Doctor Pulaski.",
+        "O'BRIEN: We might try the trace.",
+        "O'BRIEN: As you know, the transporter keeps a record of all transmissions, a pattern if you will.",
+        "O'BRIEN: I'd have to make extensive modifications."
+      ]
+    },
+    {
+      "description": "O'Brien undertakes dangerous, irreversible transporter modifications where failure would effectively kill Pulaski (no reverse-transport possible). He has to proceed knowing the transport is 'one way only' and watch Pulaski begin materializing as an aged body before the fix finally takes, narrowly averting her death.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In the transporter room, with Picard, Data, and La Forge present, O'Brien completes a jury-rigged genetic-filter transporter based on a recovered hair-follicle DNA sample. The process cannot be undone if it fails, and Pulaski is mid-crisis on Darwin Station.",
+      "inflicted_by": "The rapid-aging genetic alteration; constraints of transporter technology; time pressure",
+      "obrien_reaction": "Warns Picard about the one-way risk; monitors medical scans; makes a critical last-second adjustment during materialization.",
+      "lines": [
+        "O'BRIEN: Almost ready, sir. There's just one thing.",
+        "O'BRIEN: This modification's one way only. If it doesn't work we won't be able to reverse transport the Doctor back to the planet.",
+        "O'BRIEN: Thank you, sir. I'll be monitoring the medical scans. But you'll be able to tell if it's worked by watching the stack.",
+        "PICARD: It's not working.",
+        "O'BRIEN: Captain, wait."
+      ]
+    }
+  ]
+}

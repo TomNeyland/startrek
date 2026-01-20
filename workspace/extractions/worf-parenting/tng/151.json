@@ -1,0 +1,58 @@
+{
+  "episode_num": "151",
+  "episode_title": "The Survivors",
+  "moments": [
+    {
+      "description": "Worf immediately offers to incapacitate Kevin Uxbridge during first contact, escalating a tense but non-lethal situation where the Enterprise is ostensibly on a rescue mission.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On Rana Four’s preserved lawn, Kevin has Riker trapped in a snare and is confronting the away team. Worf defaults to force as a solution.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied security-first mindset; treating a suspicious civilian as a combatant.",
+      "lines": [
+        "WORF: Should I incapacitate him, Commander?"
+      ]
+    },
+    {
+      "description": "Worf bluntly chastises Kevin for trying to hold them off with a nonfunctioning weapon, praising “gall” rather than de-escalating—modeling a warrior-value response (admiring audacity) over calm, empathetic engagement with traumatized survivors.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Inside the Uxbridge house, after learning Kevin’s weapon was a bluff, Worf frames the encounter in terms of martial bravado.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior admiration of boldness; reframing a fearful act as courage.",
+      "lines": [
+        "WORF: Sir. May I say your attempt to hold the away team at bay with a nonfunctioning weapon was an act of unmitigated gall.",
+        "KEVIN: Didn't fool you, huh?",
+        "WORF: I admire gall."
+      ]
+    },
+    {
+      "description": "Worf arrogantly overpromises security certainty—staking his reputation that no hostile force remains—then is proven wrong when the warship appears. This is poor judgment and a bad example of confidence over caution.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After initial scans show no attackers in-system, Picard warns that ships can hide; Worf insists his thoroughness rules that out.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pride in his thoroughness and competence; equating confidence with reliability.",
+      "lines": [
+        "PICARD: ...It turns out that they had dismantled their ship and hidden it.",
+        "WORF: Those Andorians did not have to contend with someone of my thoroughness. I will stake my reputation.",
+        "RIKER: Now where did that come from?",
+        "WORF: I, er, cannot explain this, Captain."
+      ]
+    },
+    {
+      "description": "Worf participates in a high-intensity escalation to full phasers and torpedoes (“rapid fire with all weapons on full”) that results in heavy shipwide casualties (66 injured). While not solely his decision, it’s a clear instance of normalized lethal-force problem-solving that would be a terrible model for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Bridge, the unknown warship attacks with overwhelming power; Picard/Riker order full weapons fire and Worf executes weapons operations amid severe damage and injuries.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty and combat necessity; following lawful orders in battle.",
+      "lines": [
+        "RIKER: Lieutenant Worf, fire phasers on full with a simultaneous spread of torpedoes.",
+        "RIKER: Commence rapid fire with all weapons on full.",
+        "WORF: Shields down. Internal damage. Weapon systems control has been lost.",
+        "CRUSHER: Sixty-six."
+      ]
+    }
+  ]
+}

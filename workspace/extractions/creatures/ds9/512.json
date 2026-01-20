@@ -1,0 +1,38 @@
+{
+  "episode_num": "512",
+  "episode_title": "In Purgatory's Shadow",
+  "creatures": [
+    {
+      "name": "sabre bear",
+      "creature_type": "animal",
+      "context": "Martok mentions that he hunted sabre bear on Kang's Summit, illustrating the dangerous memories from his past.",
+      "description": "A bear-like predator referenced as a hunting quarry in Martok's past.",
+      "lines": [
+        "MARTOK: The same thing happened to me, except I was hunting sabre bear out on Kang's Summit. Little did I know I was being stalked as well."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "riding hound",
+      "creature_type": "animal",
+      "context": "Enabran Tain recalls Garak's childhood, mentioning Garak riding a riding hound as a formative memory.",
+      "description": "A dog used as a vivid memory/motif in Tain's description of Garak's perseverance.",
+      "lines": [
+        "TAIN: I can still see you on the back of that riding hound. You must have fallen off a dozen times but you never gave up."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "changeling",
+      "creature_type": "other",
+      "context": "Odo identifies himself as a changeling; later dialogue references the changeling that replaced him and its actions.",
+      "description": "Odo's shapeshifting alien life form; described as gelatinous and not solid at times.",
+      "lines": [
+        "I'm a changeling, not a solid.",
+        "And now I'm told the changeling that replaced me has caused the death of countless Klingons.",
+        "WORF: We must escape and warn Captain Sisko before that changeling carries out his mission."
+      ],
+      "is_simile": false
+    }
+  ]
+}

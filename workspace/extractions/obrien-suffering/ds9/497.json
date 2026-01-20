@@ -1,0 +1,49 @@
+{
+  "episode_num": "497",
+  "episode_title": "Body Parts",
+  "moments": [
+    {
+      "description": "Keiko is gravely injured in the Volga accident (concussion, broken ribs, internal hemorrhaging), and O'Brien rushes to the infirmary terrified for both her and their unborn child.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "After the damaged runabout emerges from the wormhole, Bashir requests emergency transport with Keiko and Kira as patients. O'Brien arrives at the infirmary in panic and is updated by Kira while Keiko is still in surgery.",
+      "inflicted_by": "Runabout accident in an asteroid field (deflectors overwhelmed; fuel pod explosion)",
+      "obrien_reaction": "Guilt and panic; repeatedly seeks reassurance about the baby and Keiko, visibly distraught.",
+      "lines": [
+        "O'BRIEN: I never should have let her go. Not in her condition.",
+        "O'BRIEN: The baby? Oh, my God.",
+        "KIRA: Keiko's still in surgery but she's going to be just fine.",
+        "KIRA: No, no, Chief. The baby's fine.",
+        "O'BRIEN: Are you sure?"
+      ]
+    },
+    {
+      "description": "O'Brien learns their unborn child had to be surgically transferred into Kira's womb, meaning Keiko can’t carry to term—Kira will have to have 'his baby,' creating a profound loss of normal parenthood and a long, intimate dependency on a friend/colleague.",
+      "suffering_type": "family_transformed",
+      "severity": "extreme",
+      "context": "Bashir explains in the wardroom that the baby's autonomic functions were failing, so he transplanted the fetus into Kira; due to Bajoran gestation/vascularization, transferring the baby back would likely cause massive hemorrhage for Kira and severe trauma for the baby, so Kira must carry to term.",
+      "inflicted_by": "Medical emergency caused by the accident; biological incompatibilities/risks of re-transfer",
+      "obrien_reaction": "Shock and disbelief; tries to find a way to return the baby to Keiko, then is forced to accept the new reality.",
+      "lines": [
+        "KIRA: Everything's okay. The baby just had a change of address, that's all.",
+        "KIRA: Your son's living here now.",
+        "O'BRIEN: But the Major's Bajoran. How can she carry a human child?",
+        "BASHIR: Major Kira will have to carry the baby to term.",
+        "O'BRIEN: So, what you're telling me is that Major Kira's going to have my baby?"
+      ]
+    },
+    {
+      "description": "Keiko and O'Brien experience emotional strain and grief over being separated from their own unborn child, needing to 'make appointments' to be with the baby; O'Brien admits he has no solution.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "While Keiko recovers at home, she talks to Miles about inviting Kira over more because she can’t stand being away from the baby; it’s a raw moment of helplessness for both.",
+      "inflicted_by": "Consequences of the emergency pregnancy transfer (situation/medical necessity)",
+      "obrien_reaction": "Supportive but helpless; acknowledges the pain and uncertainty without an answer.",
+      "lines": [
+        "KEIKO: I should be grateful that my baby's alive and well, but I shouldn't have to make appointments to be with my own child.",
+        "KEIKO: Miles, what are we going to do?",
+        "O'BRIEN: I don't know."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "episode_num": "118",
+  "episode_title": "When The Bough Breaks",
+  "creatures": [
+    {
+      "name": "tribble",
+      "creature_type": "animal",
+      "context": "Alexandra is shown with a tribble as a pet while on Aldea, illustrating the presence of familiar Earth fauna among the children.",
+      "description": "A small, furry life form kept as a pet by a child; tribbles are non-sentient animal-like creatures known from Star Trek lore.",
+      "lines": [
+        "(So he does, uncomfortably, while she hangs on to her pet tribble. Did I mention that before?)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dolphin",
+      "creature_type": "animal",
+      "context": "Harry sculpted a dolphin and described it to Wesley; it represents an Earth animal and a memory of his life near the ocean.",
+      "description": "A sculpture of a dolphin; Harry identifies it as a dolphin and notes its oceanic associations; he mentions he'd lived near the ocean.",
+      "lines": [
+        "HARRY: It's a dolphin.",
+        "HARRY: You know, it swims in the ocean. Like a fish, only it's not a fish."
+      ],
+      "is_simile": true
+    }
+  ]
+}

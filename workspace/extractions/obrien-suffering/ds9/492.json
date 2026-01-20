@@ -1,0 +1,22 @@
+{
+  "episode_num": "492",
+  "episode_title": "Shattered Mirror",
+  "moments": [
+    {
+      "description": "Mirror-universe O'Brien ('Smiley') kidnaps/holds Captain Sisko at gunpoint as leverage, refusing to let him leave and using Jake as bait—placing O'Brien in the role of captor and coercer in a life-or-death wartime scheme.",
+      "suffering_type": "wtf",
+      "severity": "moderate",
+      "context": "On Terok Nor, Sisko beams over alone; Mirror O'Brien blocks his return, has armed rebels seize Sisko’s weapon, and reveals they lured Jake across to force Sisko to help finish their Defiant under deadline pressure.",
+      "inflicted_by": "Mirror-universe O'Brien (Smiley) and rebel guards; the looming Alliance fleet",
+      "obrien_reaction": "Coldly pragmatic and manipulative; frames it as necessity for the rebellion and threatens death/slavery if Sisko refuses.",
+      "lines": [
+        "O'BRIEN: \"Welcome back, Captain.\"",
+        "O'BRIEN: \"They weren't invited.\"",
+        "O'BRIEN: \"Jake's not going anywhere.\"",
+        "O'BRIEN: \"and neither are you.\"",
+        "O'BRIEN: \"Which is why we had to use your son to lure you over here. We need your help, Captain. No one else will do.\"",
+        "O'BRIEN: \"Otherwise the Defiant won't be ready, and you and your son will die along with the rest of us. Or worse still, spend the rest of your lives working in the ore processing centre...\""
+      ]
+    }
+  ]
+}

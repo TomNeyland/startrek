@@ -1,0 +1,15 @@
+{
+  "episode_num": "419",
+  "episode_title": "Unforgettable",
+  "moments": [
+    {
+      "lines": [
+        "Do it. This is the moment, Chakotay. Either we give her up or we fire back. Which one is it?"
+      ],
+      "context": "Captain Janeway issues an ultimatum during a tense standoff with cloaked Tracer ships: either they surrender Kellin to the pursuing attackers or they respond with force to defend Voyager.",
+      "target": "Tracer ships (the cloaked attackers) (and Kellin as the potential bargaining chip)",
+      "reason": "To decide between handing Kellin over to the Tracers or engaging the attackers to protect Voyager",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "episode_num": "239",
+  "episode_title": "Aquiel",
+  "moments": [
+    {
+      "description": "Worf escalates a diplomatic dispute into a personal, honor-based insult, calling Governor Torak a coward and trading slurs instead of keeping the investigation professional.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Observation lounge interrogation of Aquiel; Torak resents Federation suspicion. When Torak objects to continued Klingon suspicion, Worf needles him into a ritualized insult exchange.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor culture—equates admitting mistakes and accepting scrutiny with courage; uses Klingon notions of shame to pressure compliance.",
+      "lines": [
+        "WORF: Have the courage to admit your mistakes. Or are you a lo'Be Vos?",
+        "TORAK: At least I do not wear the uniform of the P'tak!"
+      ]
+    },
+    {
+      "description": "Worf takes custody of Morag at phaser-point, treating the situation as a show of force; reinforces Worf’s default to intimidation and martial dominance as problem-solving.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "After Morag admits to stealing priority Starfleet messages, Picard asks that Morag remain aboard. Worf escorts him away under guard.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/security—Morag is a suspect and needs to be detained; Klingon-style directness in enforcement.",
+      "lines": [
+        "TORAK: Take him.",
+        "WORF: This way."
+      ]
+    },
+    {
+      "description": "Worf confronts Morag in his quarters with a drawn phaser and a command threat rather than de-escalation or standard security procedure; models violence-first authority.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Later, when the crew suspects a coalescent organism, Worf is dispatched to secure Morag quickly. He enters Morag’s quarters weapon-ready.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Immediate security imperative—possible shapeshifting killer; Worf defaults to tactical domination.",
+      "lines": [
+        "(Worf enters, phaser drawn)",
+        "WORF: Do not move.",
+        "MORAG: What is this?",
+        "WORF: You will come with me."
+      ]
+    }
+  ]
+}

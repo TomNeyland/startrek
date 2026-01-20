@@ -1,0 +1,108 @@
+{
+  "episode_num": "522",
+  "episode_title": "11:59",
+  "creatures": [
+    {
+      "name": "lion",
+      "creature_type": "animal",
+      "context": "Henry mentions the Lions as a hypothetical threat in ancient Rome, using it as a metaphor when discussing danger or punishment.",
+      "description": "A real Earth predator referenced as a historical threat. Used as a metaphor for danger.",
+      "lines": [
+        "If this were Roman times, they'd feed me to the lions."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Artemis",
+      "creature_type": "mythological",
+      "context": "NEELIX mentions Artemis while listing ancient wonders discussed during a meal.",
+      "description": "Goddess Artemis; temple at Ephesus cited as one of the wonders.",
+      "lines": [
+        "NEELIX: The temple of Artemis at Ephesus."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hector",
+      "creature_type": "mythological",
+      "context": "Henry invokes Hector, a Trojan hero, in a line about war-front logistics.",
+      "description": "Trojan hero, son of Priam; used as a reference to heroic deeds.",
+      "lines": [
+        "HENRY: Glorious Hector, son of Priam, slips past the Greek front lines",
+        "bringing much-needed supplies to the embattled city of Troy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Priam",
+      "creature_type": "mythological",
+      "context": "Priam is mentioned in the same line as Hector, as a Trojan king.",
+      "description": "King of Troy; father of Hector; referenced in the same line.",
+      "lines": [
+        "HENRY: Glorious Hector, son of Priam, slips past the Greek front lines",
+        "bringing much-needed supplies to the embattled city of Troy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Hercules",
+      "creature_type": "mythological",
+      "context": "Jason references Hercules along with other heroes as examples of great figures who grew up with single parents.",
+      "description": "Mythological hero; part of a list of legendary figures.",
+      "lines": [
+        "JASON: Hercules, Achilles, Odysseus. They all grew up with single parents."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Achilles",
+      "creature_type": "mythological",
+      "context": "Jason references Achilles along with Hercules and Odysseus as heroes with single-parent upbringings.",
+      "description": "Mythological hero; part of a list of legendary figures.",
+      "lines": [
+        "JASON: Hercules, Achilles, Odysseus. They all grew up with single parents."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Odysseus",
+      "creature_type": "mythological",
+      "context": "Jason references Odysseus along with Hercules and Achilles as heroes with single-parent upbringings.",
+      "description": "Mythological hero; part of a list of legendary figures.",
+      "lines": [
+        "JASON: Hercules, Achilles, Odysseus. They all grew up with single parents."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Zeus",
+      "creature_type": "mythological",
+      "context": "Henry invokes Zeus to illustrate divine protection over travellers.",
+      "description": "King of the Olympian gods; invoked as a protective figure.",
+      "lines": [
+        "HENRY: Well, in any case, she's unarmed and chilled to the bone. I think we can handle her. Zeus himself watched over travellers. We should follow his example. Make yourself at home."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pig",
+      "creature_type": "animal",
+      "context": "MOSS uses the term pigheadedness to describe Henry's stubbornness in a political confrontation.",
+      "description": "Pig used metaphorically to describe stubborn behavior.",
+      "lines": [
+        "MOSS: Henry Janeway's pigheadedness doesn't change that."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "galliforms",
+      "creature_type": "animal",
+      "context": "Jason uses the term galliforms to describe the people in the store during a moment of levity.",
+      "description": "Galliformes are a group of birds (e.g., chickens); used as a metaphor for people.",
+      "lines": [
+        "JASON: No one here but us galliforms."
+      ],
+      "is_simile": true
+    }
+  ]
+}

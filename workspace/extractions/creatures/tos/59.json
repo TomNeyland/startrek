@@ -1,0 +1,24 @@
+{
+  "episode_num": "59",
+  "episode_title": "The Enterprise Incident",
+  "creatures": [
+    {
+      "name": "Cheshire cat",
+      "creature_type": "animal",
+      "context": "The Enterprise escapes the Romulan ship by energising a cloaking device, and the ship vanishes. The moment is described in the narration with the simile referencing a Cheshire cat.",
+      "description": "A fictional feline known for its disappearing act, used here as a simile to describe the Enterprise vanishing.",
+      "lines": [
+        "(Scott does, and the Enterprise gently vanishes, like a Cheshire cat."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Nomad",
+      "creature_type": "other",
+      "context": "During a Romulan confrontation, Kirk mentions a globe with bits of Nomad sticking out of its control console, describing Nomad as part of the device they are dealing with.",
+      "description": "Nomad is an alien machine life form referenced in stage directions, visible as bits sticking out of a globe on the Romulan ship.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

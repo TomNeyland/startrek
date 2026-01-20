@@ -1,0 +1,16 @@
+{
+  "episode_num": "528",
+  "episode_title": "Behind The Lines",
+  "creatures": [
+    {
+      "name": "creature of habit",
+      "creature_type": "other",
+      "context": "During a scene in Quark's cafe, Kira describes Damar as predictable and set in his routines by saying he is a 'creature of habit'.",
+      "description": "A metaphorical reference to Damar's habitual behavior; no actual creature is discussed.",
+      "lines": [
+        "KIRA: Damar's a creature of habit, all right. After a hard day at work, he deserves his glass of kanar. Why are the Jem'Hadar always in here, he asks himself. They don't drink, they don't eat, they don't gamble. All they do is take up space."
+      ],
+      "is_simile": true
+    }
+  ]
+}

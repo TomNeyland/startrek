@@ -1,0 +1,20 @@
+{
+  "episode_num": "101",
+  "episode_title": "Encounter at Farpoint",
+  "creatures": [
+    {
+      "name": "space jellyfish",
+      "creature_type": "monster",
+      "context": "Unknown alien life form threatening Farpoint Station is revealed; it transforms into jellyfish-like beings and interacts with the crew.",
+      "description": "An energy-based alien life form encountered at Farpoint Station; can assume a jellyfish-like shape. It later is shown to consist of two beings, feeding on energy and capable of manipulating their environment.",
+      "lines": [
+        "TROI: Then it was a pair of creatures I was sensing. One down there in grief and pain, the other up here, filled with anger.",
+        "ZORN: Please believe me, we meant no harm to the creature. It was starving for energy.",
+        "ZORN: We did feed it.",
+        "PICARD: Not merely a vessel, somehow it is alive.",
+        "PICARD: Attacking those who had captured, capture its mate."
+      ],
+      "is_simile": false
+    }
+  ]
+}

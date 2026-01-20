@@ -1,0 +1,43 @@
+{
+  "episode_num": "510",
+  "episode_title": "Counterpoint",
+  "moments": [
+    {
+      "lines": [
+        "If I have to."
+      ],
+      "context": "Corridor scene as Devore warships close in on Voyager; Janeway indicates willingness to use force to reach the wormhole.",
+      "target": "Devore warships",
+      "reason": "To deter the Devore and warn that Voyager will defend itself to reach the wormhole.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "You may stand a chance against one of our warships, but not against two.",
+        "If I stay your best chance of escape will be lost."
+      ],
+      "context": "Corridor discussion about pursuing Voyager by Devore ships; Janeway asserts the risk of staying and the need to press on.",
+      "target": "Devore warships",
+      "reason": "To warn Kashyk that remaining could jeopardize their escape and to maintain leverage in the situation.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "I could confine you to quarters. I was planning on asking you to stay with us once we got through the wormhole."
+      ],
+      "context": "In Kashyk’s quarters, during the asylum discussion; Janeway asserts confinement as a possible option.",
+      "target": "Kashyk",
+      "reason": "To deter Kashyk from acting against Voyager’s interests and to keep him under control.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I'll have to insist you remain under guard. No hard feelings."
+      ],
+      "context": "In the Ready Room/Bridge area during negotiations after Kashyk’s defection; Janeway imposes guards.",
+      "target": "Kashyk",
+      "reason": "To enforce security and prevent Kashyk from interfering with Voyager’s plans.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

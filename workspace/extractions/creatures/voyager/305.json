@@ -1,0 +1,50 @@
+{
+  "episode_num": "305",
+  "episode_title": "Warlord",
+  "creatures": [
+    {
+      "name": "Tieran",
+      "creature_type": "parasite",
+      "context": "Kes's body is inhabited by the consciousness of a dangerous Ilari man named Tieran, effectively acting as a parasite that has taken over Kes's body.",
+      "description": "An ancient Ilari war hero whose consciousness has transferred into Kes's body, using Kes to influence Voyager and advance his political goals. He exerts telepathic influence and is involved in the transfer mechanism via cortical implants.",
+      "lines": [
+        "DEMMAS: I believe your crewmember has been inhabited by the consciousness of a very dangerous man, named Tieran.",
+        "TIERAN-KES: Ah, the venerated Autarch. I've been looking forward to meeting you for a long time.",
+        "TIERAN-KES: This was stolen from me two hundred years ago, and I've dedicated every moment since to putting it back where it belongs.",
+        "TIERAN-KES: Do something about these headaches while you're at it. They make it difficult to concentrate.",
+        "TIERAN-KES: There's a familiar presence in this room. Not any of you.",
+        "Someone from this body's previous life. Someone she knew well. Seal the room! We have an uninvited guest.",
+        "TIERAN-KES: With these new abilities, it's a simple matter to reach into someone's mind. With some people it's effortless. Others require a little more work.",
+        "TIERAN-KES: You may have my body but you'll never have my mind.",
+        "KES: You're a monster, Tieran, and I have no compassion for you.",
+        "TIERAN-KES: Not break you, free you from all that repression. All you have to do is let go. I can help you release your own strength, and give you what you've always secretly desired.",
+        "TIERAN-KES: You may resist and try to fight me, but eventually I will defeat you. I haven't existed for two centuries to be brought down by a child!",
+        "KES: You died a long time ago. Now it's time to let go.",
+        "KES: Tieran?",
+        "TIERAN-KES: There will be no more rescues.",
+        "TIERAN-KES: With these new abilities, it's a simple matter to reach into someone's mind. With some people it's effortless. Others require a little more work."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "frightened animal",
+      "creature_type": "animal",
+      "context": "Tieran-Kes uses a simile to describe how Demmas’s actions would make her behave, likening herself to an animal.",
+      "description": "A simile in which the character fears being driven to behave like a frightened animal by political pressure.",
+      "lines": [
+        "TIERAN-KES: I won't allow Demmas to make me run like some frightened animal."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "monster",
+      "creature_type": "monster",
+      "context": "Tieran-Kes explicitly refers to herself as a monster during a confrontation with Voyager.",
+      "description": "A self-identification used by Tieran-Kes during their confrontation, suggesting that Tieran is a dangerous entity or force.",
+      "lines": [
+        "TIERAN-KES: I'm really not a monster. I have no quarrel with Voyager. Your crew did save my life once when my ship was about to explode. I haven't forgotten that. This has been a friendly warning, Captain, but it's the last one. Now, I strongly suggest that you accept your losses and be on your way."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "57",
+  "episode_title": "Elaan of Troyius",
+  "creatures": [
+    {
+      "name": "Troyian pig",
+      "creature_type": "animal",
+      "context": "Elaan uses the insult 'Troyian pig' during a confrontation with Kryton in Elaan's quarters, demonstrating her disdain for him and the situation.",
+      "description": "A pig used as an insult referring to a Troyian individual.",
+      "lines": [
+        "ELAAN: Kryton! Remove that Troyian pig."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Troyian dog",
+      "creature_type": "animal",
+      "context": "Elaan complains about the gift of a Troyian dog being worn around her neck as a wedding token.",
+      "description": "A dog of Troyian origin used as a gift/reward; the phrase suggests a necklace or adornment symbolizing an obligation.",
+      "lines": [
+        "ELAAN: I would strangle if I was to put the gift of a Troyian dog around my neck."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Troyian fawn",
+      "creature_type": "animal",
+      "context": "Elaan questions if she is a 'soft Troyian fawn' to need pillows, mocking fragility and pampering in the context of the wedding arrangements.",
+      "description": "A fawn (young deer) used as a metaphor for softness and delicacy in Elaan's demeanor.",
+      "lines": [
+        "ELAAN: Am I a soft Troyian fawn to need pillows to sit on?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "episode_num": "144",
+  "episode_title": "Up The Long Ladder",
+  "creatures": [
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "Listed among the Bringloidi refugees' cargo on the transporter pad during the transport sequence.",
+      "description": "A sheep carried as livestock among the refugees' belongings.",
+      "lines": [
+        "(And onto the pad come - six adult, one child, a sheep, goat, chicken,"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "goat",
+      "creature_type": "animal",
+      "context": "Listed among the Bringloidi refugees' cargo on the transporter pad during the transport sequence.",
+      "description": "A goat carried as livestock among the refugees' belongings.",
+      "lines": [
+        "(And onto the pad come - six adult, one child, a sheep, goat, chicken,"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "chicken",
+      "creature_type": "animal",
+      "context": "Listed among the Bringloidi refugees' cargo on the transporter pad during the transport sequence.",
+      "description": "A chicken carried as livestock among the refugees' belongings.",
+      "lines": [
+        "(And onto the pad come - six adult, one child, a sheep, goat, chicken,"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "porker",
+      "creature_type": "animal",
+      "context": "Part of the Bringloidi's livestock transported in the second group.",
+      "description": "A pig among the refugees' animals.",
+      "lines": [
+        "The second transport group includes a porker, ducks in a crate and so on"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ducks",
+      "creature_type": "animal",
+      "context": "Part of the Bringloidi's livestock transported in the second group.",
+      "description": "A group of ducks transported in crates.",
+      "lines": [
+        "The second transport group includes a porker, ducks in a crate and so on"
+      ],
+      "is_simile": false
+    }
+  ]
+}

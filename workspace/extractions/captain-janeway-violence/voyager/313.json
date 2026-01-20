@@ -1,0 +1,69 @@
+{
+  "episode_num": "313",
+  "episode_title": "Rise",
+  "moments": [
+    {
+      "lines": [
+        "Fire!"
+      ],
+      "context": "A large asteroid is tumbling toward a planet; Voyager fires a photon torpedo to vaporize it.",
+      "target": "the asteroid",
+      "reason": "to vaporize the asteroid to prevent collision with the planet",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Target the fragments. Destroy them."
+      ],
+      "context": "The asteroid fragments survive initial vaporization and continue on a collision path; Janeway orders the destruction of the fragments.",
+      "target": "asteroid fragments",
+      "reason": "to prevent debris from reaching and impacting the planet",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Battle stations."
+      ],
+      "context": "Voyager faces an approaching threat from the Etanian Order ship; the captain orders readiness for combat.",
+      "target": "Etanian Order ship (potential hostiles)",
+      "reason": "to prepare Voyager for possible engagement",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I'm not going anywhere until you've lowered your weapons."
+      ],
+      "context": "Voyager confronts the Etanian ship; Janeway issues an ultimatum to de-escalate before Voyager moves.",
+      "target": "Etanian Order ship",
+      "reason": "to force the aggressor to disarm before Voyager proceeds",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "The Etanian ship begins firing; Voyager counters with defensive fire.",
+      "target": "Etanian vessel",
+      "reason": "defense against hostile action",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Fire at will."
+      ],
+      "context": "Continued space battle with the Etanians; Janeway authorizes a full offensive response.",
+      "target": "Etanian vessel",
+      "reason": "to disable/defeat the attacker",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Target their weapons array. Fire!"
+      ],
+      "context": "Voyager aims to disable the enemy by targeting their weapons system and firing.",
+      "target": "Etanian vessel",
+      "reason": "to disable the enemy's weapons",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

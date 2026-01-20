@@ -1,0 +1,48 @@
+{
+  "episode_num": "521",
+  "episode_title": "Blaze of Glory",
+  "creatures": [
+    {
+      "name": "sabre bear",
+      "creature_type": "animal",
+      "context": "Martok uses the sabre bear as a predator analogy in a discussion about dangers and threats.",
+      "description": "A sabre bear is a large predatory mammal used here as a metaphor for danger.",
+      "lines": [
+        "A sabre bear is most deadly when it is trapped with no hope of escape."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ligorian mastodon",
+      "creature_type": "animal",
+      "context": "DAX compares the Defiant's warp signature to a Ligorian mastodon moving through the forest.",
+      "description": "A large, imaginary predator from the Ligorian species; used to evoke a powerful, unseen presence.",
+      "lines": [
+        "It's like a Ligorian mastodon moving through the forest. You may not be able to see it, but it definitely makes the leaves rustle."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "loon",
+      "creature_type": "animal",
+      "context": "Eddington refers to a coin featuring a bird as a loon, explaining it's a Canadian loonie.",
+      "description": "A loon, a real Earth waterbird; the 'loonie' is a Canadian one-dollar coin with a loon on it.",
+      "lines": [
+        "EDDINGTON: You didn't happen to see an old Earth coin, about this big with a bird on the front?",
+        "SISKO: A bird?",
+        "EDDINGTON: A loon, actually. My lucky looney. It's an old Canadian coin. Been in the family for over two hundred years."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tube grub",
+      "creature_type": "animal",
+      "context": "Nog's dinner sauce is described as a puree of tube grubs, central to the meal.",
+      "description": "Insect larvae used as food; referenced as a key ingredient in the sauce.",
+      "lines": [
+        "SISKO: Well it should. It's puree of tube grubs."
+      ],
+      "is_simile": false
+    }
+  ]
+}

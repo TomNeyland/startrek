@@ -1,0 +1,17 @@
+{
+  "episode_num": "170",
+  "episode_title": "The Most Toys",
+  "creatures": [
+    {
+      "name": "Lapling",
+      "creature_type": "animal",
+      "context": "A glove puppet with huge blue eyes in Fajo's den is identified as a Lapling; Data notes its extinction status and Fajo describes it as the last surviving member of its species.",
+      "description": "A glove puppet with large blue eyes, presented by Fajo as a Lapling—the last surviving member of its species and described as a defenseless creature.",
+      "lines": [
+        "DATA: I thought they were extinct.",
+        "FAJO: Extinct? Good. That is what is generally believed. She is the last surviving member of her species. They're very defenseless creatures, really."
+      ],
+      "is_simile": false
+    }
+  ]
+}

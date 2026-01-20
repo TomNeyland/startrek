@@ -1,0 +1,27 @@
+{
+  "episode_num": "447",
+  "episode_title": "The Search, part 1",
+  "moments": [
+    {
+      "description": "O'Brien is sent planetside with Dax to an apparently unmanned Dominion relay outpost; after they pull critical transmission data, an alarm sounds, power is cut, contact is lost, and a security shield prevents transport. O'Brien is effectively trapped and then abandoned as the Defiant flees incoming Jem'Hadar ships, leaving him to likely capture/interrogation by the Dominion.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Defiant covertly decloaks to beam Dax and O'Brien to Callinon Seven to survey a subspace relay. The outpost turns out to be a trap with an unexpected field shielding it from transport, and Jem'Hadar reinforcements arrive.",
+      "inflicted_by": "Dominion/Jem'Hadar (trap outpost + security shield), plus tactical necessity/order from Sisko to withdraw",
+      "obrien_reaction": "He expresses immediate unease about how easily they gained access, pushes to get the information quickly and leave, then is cut off mid-mission as the trap springs and evacuation becomes impossible.",
+      "lines": [
+        "SISKO: \"I plan to send Dax and O'Brien down to survey the relay station on the surface.\"",
+        "O'BRIEN: \"I'm into the main directory.\"",
+        "DAX: \"That was fast.\"",
+        "O'BRIEN: \"Yes, it was. A bit too fast if you ask me.\"",
+        "DAX: \"Then let's get the information and get out of here.\"",
+        "O'BRIEN: \"That's fine with me.\"",
+        "KIRA: \"We've lost contact with them.\"",
+        "SISKO: \"Get them out of there!\"",
+        "KIRA: \"I can't. Some kind of shield has appeared around the outpost. I can't get through it.\"",
+        "T'RUL: \"...fight the Jem'Hadar over two expendable crew members.\"",
+        "BASHIR: \"No one is expendable.\""
+      ]
+    }
+  ]
+}

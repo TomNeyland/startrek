@@ -1,0 +1,16 @@
+{
+  "episode_num": "9",
+  "episode_title": "Balance of Terror",
+  "creatures": [
+    {
+      "name": "bird-of-prey",
+      "creature_type": "animal",
+      "context": "During the briefing about the Romulan ship, Stiles compares its appearance to a giant bird-of-prey, describing the emblem painted on its hull.",
+      "description": "The Romulan vessel is depicted with a large bird-of-prey image painted on its belly, used as a symbol of its menace.",
+      "lines": [
+        "You'll know, sir. They're painted like a giant bird-of-prey."
+      ],
+      "is_simile": true
+    }
+  ]
+}

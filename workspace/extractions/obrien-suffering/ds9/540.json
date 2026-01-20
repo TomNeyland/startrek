@@ -1,0 +1,34 @@
+{
+  "episode_num": "540",
+  "episode_title": "Change Of Heart",
+  "moments": [
+    {
+      "description": "Keiko has been away for six months, and O'Brien admits he’s obsessively throwing himself into challenges (like beating Quark at tongo) specifically to keep his mind off her absence—an understated but real emotional strain and loneliness.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "In O'Brien's quarters while preparing to play a holosuite program with Bashir, O'Brien instead insists on practicing tongo and eventually reveals the personal reason behind his fixation.",
+      "inflicted_by": "Keiko’s prolonged absence / separation (circumstances off-screen)",
+      "obrien_reaction": "He masks it with competitiveness and humor, compulsively seeking distractions and escalating the tongo plan into recruiting Bashir to take Quark down.",
+      "lines": [
+        "O'BRIEN: Exactly. I have to do something to keep my mind off the fact that Keiko's been away for six months."
+      ]
+    },
+    {
+      "description": "O'Brien’s plan to beat Quark collapses when Bashir gets manipulated and they lose their buy-in—O'Brien is frustrated and disappointed, but it’s mainly a bruised ego and a reminder that his chosen distraction isn’t working.",
+      "suffering_type": "professional_indignity",
+      "severity": "minor",
+      "context": "At Quark’s, O'Brien backs Bashir in a high-stakes tongo game; Quark distracts Bashir with emotional talk about Dax, and Quark wins with a “total monopoly,” wiping them out.",
+      "inflicted_by": "Quark (psychological gamesmanship during tongo)",
+      "obrien_reaction": "He chastises Bashir for losing focus, accepts the loss, reassures Bashir’s humanity, and suggests getting a drink to move on.",
+      "lines": [
+        "QUARK: Total monopoly.",
+        "BASHIR: Miles?",
+        "O'BRIEN: We're busted.",
+        "O'BRIEN: Focus, Julian, focus.",
+        "O'BRIEN: You lost.",
+        "O'BRIEN: Not your fault. Genetically engineered or not, you're still human.",
+        "O'BRIEN: Let's go get a drink."
+      ]
+    }
+  ]
+}

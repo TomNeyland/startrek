@@ -1,0 +1,60 @@
+{
+  "episode_num": "265",
+  "episode_title": "Homeward",
+  "moments": [
+    {
+      "description": "Worf reflexively frames morality through 'duty' and 'honour' during the Boraalan crisis, backing Picard’s strict Prime Directive stance and condemning Nikolai for saving lives. This highlights Worf’s habitual prioritization of rules/abstractions over compassionate outcomes—an attitude that repeatedly harms his ability to parent with empathy and flexibility.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "After Picard refuses to intervene to save the Boraalans, Nikolai is outraged; Worf tries to help with the comm link but mainly polices Nikolai’s obedience to orders and the Prime Directive.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty to the captain; upholding the Prime Directive; 'honour' as obedience to principle.",
+      "lines": [
+        "WORF: \"Your duty was to respect the Captain's orders and to uphold the Prime Directive.\"",
+        "PICARD: \"This is one of those times when we must face the ramifications of the Prime Directive and honour those lives which we cannot save.\"",
+        "NIKOLAI: \"Duty. That's all that really matters to you, isn't it?\""
+      ]
+    },
+    {
+      "description": "Worf engages in harsh, shaming judgment toward Nikolai—cutting off the relationship rather than communicating—showing a cold, punitive conflict style that mirrors how he often treats Alexander when disappointed (withdrawal, moral condemnation, emotional distance).",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "In the turbolift after discovering Nikolai has secretly transported the Boraalans onto the Enterprise, Worf escalates to disgrace and disowning language.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Family honor; personal disgrace by association; obedience to orders.",
+      "lines": [
+        "WORF: \"You have disgraced yourself and you have disgraced me. I want nothing more to do with you.\""
+      ]
+    },
+    {
+      "description": "Worf boasts/insists on being the 'good son' and condemns Nikolai as 'wild and disobedient,' valorizing rigid dutifulness over emotional nuance. As a role-model pattern, it reinforces Worf’s toxic, approval-based value system—exactly the kind of standard he later forces onto Alexander (be like me / be a warrior / do your duty).",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "Worf and Nikolai argue about consequences and childhood; Worf contrasts his own obedience with Nikolai’s chaos, framing worthiness as dutiful compliance.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Being dutiful is morally superior; avoiding causing parents pain; discipline as virtue.",
+      "lines": [
+        "NIKOLAI: \"Oh, if only I could have been like you. Worf, the perfect son.\"",
+        "WORF: \"I was not perfect, but I was not wild and disobedient.\"",
+        "WORF: \"You were too busy doing your duty.\"",
+        "WORF: \"I would rather be accused of that than making our mother weep.\""
+      ]
+    },
+    {
+      "description": "Worf moralizes Nikolai’s relationship with Dobara as 'dishonour' and tries to control his brother’s life choice (“I cannot allow you to stay here”), defaulting to honor-policing and coercion. This is poor role-model behavior: possessive, judgmental, and willing to escalate toward violence to enforce 'honour'—a dynamic that would be especially damaging for a child observing it.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the holodeck planet surface, Worf confronts Nikolai about mating with Dobara; the confrontation escalates to implied lethal force (\"You will have to kill me first\").",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor codes; protecting Dobara’s 'honour'; asserting authority/control.",
+      "lines": [
+        "WORF: \"How could you have mated with a Boraalan? What were you thinking?\"",
+        "WORF: \"As usual, you are thinking only of yourself.\"",
+        "WORF: \"You have treated Dobara with dishonour.\"",
+        "NIKOLAI: \"I love her and we're going to raise our child together.\"",
+        "WORF: \"That is not possible. I cannot allow you to stay here.\"",
+        "NIKOLAI: \"You will have to kill me first.\""
+      ]
+    }
+  ]
+}

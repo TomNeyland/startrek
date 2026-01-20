@@ -1,0 +1,60 @@
+{
+  "episode_num": "217",
+  "episode_title": "Deadlock",
+  "moments": [
+    {
+      "lines": [
+        "And I'm in no mood to donate any organs today. Options, Mister Paris?"
+      ],
+      "context": "On the bridge during the crisis with the Vidiians and the plasma bursts; Janeway asserts a hardline stance against organ harvesting.",
+      "target": "Vidiians (hostile aliens)",
+      "reason": "To deter the Vidiians and demonstrate resolve in the face of threat.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I've made my decision! Please don't make me call security and have you escorted off my ship, because you know I'll do it."
+      ],
+      "context": "During the confrontation with the counterpart Captain on the bridge, asserting control over the situation.",
+      "target": "Captain Janeway of the other Voyager (JANEWAY 2)",
+      "reason": "To enforce authority and compel agreement by threatening removal from the ship.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I'm not about to let that happen. I'll destroy this ship."
+      ],
+      "context": "In the negotiations between the two Janeways, the alternate Captain threatens drastic action to force a outcome.",
+      "target": "Original Voyager (Captain Janeway's ship)",
+      "reason": "To prevent the other from taking actions that would endanger the ships/crew.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "You're going to self-destruct your ship."
+      ],
+      "context": "During the tense exchange about potential actions to resolve the crisis, the alternate Janeway threatens the other ship's destruction.",
+      "target": "Original Voyager (Captain Janeway's ship)",
+      "reason": "To coerce the other captain into complying with her plan.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Move it, Ensign! That's an order!"
+      ],
+      "context": "During the Vidiians boarding, Janeway 2 issues a direct command to a crew member.",
+      "target": "Ensign Kim (and crew under her)",
+      "reason": "To expedite response to crisis and maintain control of the situation.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "Mutual annihilation."
+      ],
+      "context": "In the crisis of merging the two ships, the possibility of catastrophic destruction is acknowledged.",
+      "target": "Both Voyagers / both crews",
+      "reason": "To emphasize the high stakes and potential violent outcome if no agreement is reached.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "episode_num": "483",
+  "episode_title": "Homefront",
+  "creatures": [
+    {
+      "name": "trout",
+      "creature_type": "animal",
+      "context": "In Sisko's restaurant, Joseph comments on a trout and muses that it's beautiful and almost too pretty to eat.",
+      "description": "A freshwater fish; mentioned as beautiful and pretty.",
+      "lines": [
+        "This is one beautiful fish. Seems a shame to eat a trout this pretty. Why, you should thank me for the privilege of simply looking at it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alligator",
+      "creature_type": "animal",
+      "context": "In Sisko's restaurant, there's a stuffed alligator hanging from the ceiling; later Joseph warns Jake he'll bump his head on it.",
+      "description": "A large reptile, depicted as a decorative display; referenced as a potential hazard.",
+      "lines": [
+        "If you keep this up, you'll be bumping your head on that alligator before too long."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "crayfish",
+      "creature_type": "animal",
+      "context": "During a family scene in the restaurant, Joseph mentions a vat of crayfish in the back that needs cleaning and is addressed to Nog.",
+      "description": "Freshwater crustacean; mentioned as a commodity in the restaurant.",
+      "lines": [
+        "I have a vat of crayfish in the back that needs cleaning and it's got your name on it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tube grubs",
+      "creature_type": "animal",
+      "context": "Nog talks about his preference for tube grubs and asks for live ones.",
+      "description": "Larvae of insects; mentioned as a food item",
+      "lines": [
+        "NOG: I like tube grubs, and your father is the only person on this planet who can get me live ones."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "seagull",
+      "creature_type": "animal",
+      "context": "A seagull lands at Starfleet HQ and later is discussed as an example of birds that changelings might imitate.",
+      "description": "Common seabird; referenced in discussions about changelings imitating lifeforms.",
+      "lines": [
+        "ODO: If all they're doing is flying around imitating seagulls, we don't have much to worry about.",
+        "BENTEEN: Well, if you ask me, that was a pretty convincing seagull.",
+        "ODO: Thank you. Though I'm not sure the gulls would agree."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "shrimp",
+      "creature_type": "animal",
+      "context": "In the restaurant, Joseph suggests the shrimp Creole as a dish.",
+      "description": "A seafood crustacean; referenced in a menu suggestion.",
+      "lines": [
+        "SISKO: I would recommend the shrimp Creole. Look, Dad"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "Dax mentions that the wormhole activity might be a message from Bajoran Prophets; Sisko acknowledges.",
+      "description": "Bajor religious deities/deities-like beings referenced as a possible explanation for wormhole activity.",
+      "lines": [
+        "DAX: Maybe the Prophets don't recognise you with the new beard.",
+        "SISKO: If it is, they didn't tell me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

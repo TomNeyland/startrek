@@ -1,0 +1,15 @@
+{
+  "episode_num": "21",
+  "episode_title": "Tomorrow is Yesterday",
+  "series": "tos",
+  "similes": [
+    {
+      "line": "bruise or two, our Captain is as healthy as a proverbial horse. He'll",
+      "speaker": "Dr. McCoy",
+      "adjective": "healthy",
+      "referent": "proverbial horse",
+      "referent_type": "fauna",
+      "is_scifi": false
+    }
+  ]
+}

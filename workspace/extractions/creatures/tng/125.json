@@ -1,0 +1,37 @@
+{
+  "episode_num": "125",
+  "episode_title": "Conspiracy",
+  "creatures": [
+    {
+      "name": "mealworms",
+      "creature_type": "animal",
+      "context": "In the dining room, a bowl of live mealworms is presented to Picard during dinner with Aaron and Savar; Picard recoils at the sight.",
+      "description": "Live mealworms served in a bowl as food.",
+      "lines": [
+        "The bowl contains live mealworms."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "parasitic being (Quinn's parasite)",
+      "creature_type": "parasite",
+      "context": "In Sickbay, Crusher reveals that an alien parasite has invaded Admiral Quinn's body, controlling his brain and breathing through a gill.",
+      "description": "Alien parasite that inhabits a host, with a visible gill protruding from the back of Quinn's neck; capable of controlling the host.",
+      "lines": [
+        "A parasitic being has invaded Quinn's body. It has complete control over all brain functions. It seems to breath through a small gill protruding from the back of Quinn's neck."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien parasite (general)",
+      "creature_type": "parasite",
+      "context": "Crusher describes the parasite's effects; later the crew discusses life forms infiltrating Starfleet.",
+      "description": "Parasitic life form that can stimulate strength and manipulate hosts.",
+      "lines": [
+        "The parasite appears to stimulate the",
+        "victim's adrenal glands, generate great strength"
+      ],
+      "is_simile": false
+    }
+  ]
+}

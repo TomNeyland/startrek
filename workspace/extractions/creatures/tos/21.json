@@ -1,0 +1,38 @@
+{
+  "episode_num": "21",
+  "episode_title": "Tomorrow is Yesterday",
+  "creatures": [
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Dr. McCoy uses a simile to describe Captain Kirk's health after an injury.",
+      "description": "A horse; used in a simile to describe physical condition.",
+      "lines": [
+        "MCCOY: Well, Jim, with the exception of a slight bruise or two, our Captain is as healthy as a proverbial horse. He'll be coming out of it in a minute or two."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Bluejay",
+      "creature_type": "animal",
+      "context": "Jet fighter callsign Bluejay 4 is used while tracking the UFO; later Christopher refers to 'Bluejay Four'.",
+      "description": "Bird; used as the callsign for a fighter aircraft (Bluejay 4) and referenced again as 'Bluejay Four'.",
+      "lines": [
+        "FLIGHT [OC]: Bluejay 4, this is Blackjack. We're tracking you and the UFO.",
+        "FLIGHT [OC]: Bluejay 4, you should be close enough for visual contact.",
+        "CHRISTOPHER: Blackjack, this is Bluejay Four. I could have sworn there was some kind of ship, but nothing could have moved that fast."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "chicken",
+      "creature_type": "animal",
+      "context": "A sergeant mentions chicken soup during a brief pause at the base.",
+      "description": "Domestic fowl; mentioned in the line about chicken soup.",
+      "lines": [
+        "SERGEANT: Maybe some chicken soup."
+      ],
+      "is_simile": false
+    }
+  ]
+}

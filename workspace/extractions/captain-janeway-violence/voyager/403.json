@@ -1,0 +1,15 @@
+{
+  "episode_num": "403",
+  "episode_title": "Day of Honor",
+  "moments": [
+    {
+      "lines": [
+        "We'll have to shut down non-essential systems. Reroute power to the shields. We're going to fight."
+      ],
+      "context": "Bridge moment during the standoff with the Caatati after weapons are at the ready but shields are low; Janeway directs defensive posture and signals readiness to engage in combat.",
+      "target": "Caatati ships",
+      "reason": "To defend Voyager and its crew against the aggressors and to protect members of the crew in danger.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

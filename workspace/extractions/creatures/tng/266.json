@@ -1,0 +1,35 @@
+{
+  "episode_num": "266",
+  "episode_title": "Sub Rosa",
+  "creatures": [
+    {
+      "name": "Ronin",
+      "creature_type": "parasite",
+      "context": "Ronin is introduced as Beverly's lover but is revealed to be an anaphasic lifeform that inhabits hosts and can merge with them; his presence drives the haunting and energy phenomena on Caldos as he seeks a union with Beverly.",
+      "description": "Anaphasic energy/lifeform that behaves parasitically, inhabiting hosts and using energy transfer methods (e.g., candles, energy beams) to merge with a chosen individual. It has a centuries-long history, can take corporeal form briefly, and becomes increasingly dangerous as it seeks to merge with Beverly.",
+      "lines": [
+        "RONIN [OC]: Beverly.",
+        "RONIN [OC]: Don't you remember? I came to you last night while you were asleep.",
+        "RONIN [OC]: Yes. You saw me at the funeral.",
+        "RONIN [OC]: I'm a spirit.",
+        "RONIN [OC]: I found a home with Jessel Howard. She was a pretty lass with a mane of red hair, and eyes like diamonds. I loved her very much. When she died, I stayed with her daughter, and her daughter, and on down through the years, generation after generation.",
+        "RONIN [OC]: When your family moved out into the galaxy, I moved with them.",
+        "RONIN [OC]: We're becoming one, Beverly. We're going to be together.",
+        "RONIN [OC]: I love you, Beverly, just as I loved Felisa before you.",
+        "RONIN [OC]: Yes. You and I plan to be together for the rest our lives.",
+        "RONIN [OC]: All right. I must go with you.",
+        "RONIN [OC]: I am your love. I am the one who will take care of you.",
+        "RONIN [OC]: Beverly, come with me.",
+        "RONIN [OC]: We're nearly merged now. As two candles join to form a single light, so we will flourish as one.",
+        "RONIN [OC]: Yes. If I'm away from it for too long, I begin to weaken. That's why the women in your family have always kept the candle lit.",
+        "RONIN [OC]: The candle's on the ship. I'll go with you.",
+        "RONIN [OC]: Beverly, there’s something more important we should talk about.",
+        "RONIN: Then we'll be together, always.",
+        "RONIN: Earth. Scotland.",
+        "RONIN: The power transfer beam. I can travel along it.",
+        "RONIN [OC]: Beverly, we must stop the others. They cannot exhume the body."
+      ],
+      "is_simile": false
+    }
+  ]
+}

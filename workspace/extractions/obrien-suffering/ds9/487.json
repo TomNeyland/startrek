@@ -1,0 +1,20 @@
+{
+  "episode_num": "487",
+  "episode_title": "The Sons of Mogh",
+  "moments": [
+    {
+      "description": "O'Brien and Kira stumble into a dangerous Klingon operation near Bajoran space: a nearby high-energy discharge, a Klingon Bird-of-Prey decloaks, and the Korinar threatens them at disruptor-point while ordering them out of the area.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Returning to DS9 in the runabout Yukon, they investigate an unexplained explosion; Klingons aggressively force them to disengage.",
+      "inflicted_by": "IKS Korinar (Klingon military intimidation)",
+      "obrien_reaction": "Reports the weapons lock and complies with Kira’s order to withdraw while continuing to scan the area.",
+      "lines": [
+        "O'BRIEN: Some kind of high energy discharge. It was pretty close. Only five thousand kilometres from here.",
+        "KLINGON [OC]: You will alter course and return to Bajoran space immediately.",
+        "O'BRIEN: They've locked their disruptors onto us, Major.",
+        "KIRA: Take us home, Chief. But keep scanning the coordinates of that explosion."
+      ]
+    }
+  ]
+}

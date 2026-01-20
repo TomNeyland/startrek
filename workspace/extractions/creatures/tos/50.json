@@ -1,0 +1,16 @@
+{
+  "episode_num": "50",
+  "episode_title": "By Any Other Name",
+  "creatures": [
+    {
+      "name": "Kelvan true form",
+      "creature_type": "monster",
+      "context": "Spock recalls the Kelvans' non-host true form after experiencing their minds, describing their appearance as immense beings with many tentacle-like limbs.",
+      "description": "In their true form, Kelvans are immense beings with a hundred tentacle-like limbs; their minds have control across all limbs, enabling each limb to perform a different function.",
+      "lines": [
+        "SPOCK: Immense beings, a hundred limbs which resemble tentacles. Minds of such control and capacity that each limb is capable of performing a different function."
+      ],
+      "is_simile": false
+    }
+  ]
+}

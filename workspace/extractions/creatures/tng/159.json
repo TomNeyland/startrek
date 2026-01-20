@@ -1,0 +1,16 @@
+{
+  "episode_num": "159",
+  "episode_title": "The Hunted",
+  "creatures": [
+    {
+      "name": "insect",
+      "creature_type": "animal",
+      "context": "In the Brig, Deanna Troi uses a simile to describe Roga Danar as an 'interesting specimen' that landed on their ship 'like an insect' to be studied under the microscope.",
+      "description": "A metaphorical reference; no actual insect is described.",
+      "lines": [
+        "ROGA: Not at all. I am comfortable, well fed and housed. Oh no, the Angosians take good care of their prisoners. It's simply a matter of never being able to leave. What about you, Counsellor? Do you always visit the prisoners? Are you a specialist in criminal behaviour? Or am I just an interesting specimen that landed on your ship like an insect to be studied under your microscope?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

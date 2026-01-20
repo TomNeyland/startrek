@@ -1,0 +1,31 @@
+{
+  "episode_num": "199",
+  "episode_title": "In Theory",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "Data's pet cat is mentioned when La Forge finds Spot wandering in the corridor, and later in domestic scenes as Spot interacts with Data and is referenced in conversation.",
+      "description": "Domestic cat owned by Data; a recurring pet in the Enterprise setting.",
+      "lines": [
+        "LAFORGE: Data. Missing someone? I found Spot wandering through the corridor two sections away.",
+        "JENNA: The cat's out of the bag.",
+        "DATA: Spot?",
+        "DATA: In that particular moment, I was reconfiguring the warp field parameters, analysing the collected works of Charles Dickens, calculating the maximum pressure I could safely apply to your lips, considering a new food supplement for Spot.",
+        "DATA: Hello, Spot.",
+        "DATA: The door sensor is programmed to recognise only humanoid forms for entry and egress. Spot could not have triggered the mechanism."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Targ",
+      "creature_type": "animal",
+      "context": "In Ten Forward, Guinan lists a cocktail’s ingredients, mentioning Targ milk, which implies the targ is an animal used for milk.",
+      "description": "Milk derived from a targ, a creature within the Star Trek universe; milk used as part of a drink.",
+      "lines": [
+        "GUINAN: Eighty seven percent Saurian Brandy. Targ milk and Danisian mead comprise the rest. There is an unusually high concentration of fructose compounds and monosaccharides."
+      ],
+      "is_simile": false
+    }
+  ]
+}

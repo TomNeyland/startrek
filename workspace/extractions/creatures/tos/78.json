@@ -1,0 +1,30 @@
+{
+  "episode_num": "78",
+  "episode_title": "All Our Yesterdays",
+  "creatures": [
+    {
+      "name": "Leech",
+      "creature_type": "animal",
+      "context": "In the 17th Century sequence, the wench uses the word leech to refer to a physician who’ll ask no questions, highlighting medical practices of the era.",
+      "description": "A leech is a bloodsucking parasite historically used in medicine; here it is used as a metaphor for a predatory doctor.",
+      "lines": [
+        "WENCH: Oh, I think the rum gull must've kicked you in the head. Come on, love. I know a leech who'll ask no questions."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Witch",
+      "creature_type": "mythological",
+      "context": "In the 17th-C century jail scene, Kirk is accused of witchcraft; witches are discussed by the Wench and Judge, reflecting the era's beliefs.",
+      "description": "A mythological figure associated with magic and sorcery; referenced as a belief by the people of that time.",
+      "lines": [
+        "Captain's log, stardate 5943.9. The people of this time believe in witches, and witchcraft is what I've been accused of.",
+        "WENCH: He's a witch!",
+        "WENCH: He speaks to unseen spirits. He's a witch! You heard the voices!",
+        "WENCH: Witch! Witch! Witch! They'll burn ya.",
+        "KIRK: There are no witches."
+      ],
+      "is_simile": false
+    }
+  ]
+}

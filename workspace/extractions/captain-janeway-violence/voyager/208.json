@@ -1,0 +1,24 @@
+{
+  "episode_num": "208",
+  "episode_title": "Resistance",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: They want a fight. Don't give them one."
+      ],
+      "context": "Market place confrontation with Mokra; Janeway warns against engaging the Mokra to de-escalate violence as Caylem, Janeway, and the others attempt to obtain information and assist in rescue.",
+      "target": "Mokra forces / market crowd",
+      "reason": "To avoid a violent confrontation and de-escalate the situation while seeking information and escape.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "JANEWAY: I won't get killed if you tell me what you know."
+      ],
+      "context": "Market place negotiation with Darod about information on the prison and escape; Janeway tries to pressure Darod into revealing information while facing risk to her life.",
+      "target": "Darod (Mokra associate) / Mokra authorities",
+      "reason": "To coerce Darod into providing information by highlighting risk to her life and the potential consequences of withholding information.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

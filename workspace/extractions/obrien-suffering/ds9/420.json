@@ -1,0 +1,90 @@
+{
+  "episode_num": "420",
+  "episode_title": "In the Hands of the",
+  "moments": [
+    {
+      "description": "O'Brien realizes his missing E-J-Seven interlock tool was stolen, and the investigation quickly turns into discovering a crewmate (Ensign Aquino) has been murdered and his body hidden in a plasma conduit—triggering guilt/anger that his tools were used in the chain of events and that station systems are vulnerable.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "While repairing systems with his new assistant Neela, O'Brien finds his critical tool missing; later he helps piece together that Aquino is dead and may have borrowed the tool shortly before being killed and disposed of.",
+      "inflicted_by": "Neela/Winn’s conspiracy (tool theft and murder cover-up) and the broader station sabotage",
+      "obrien_reaction": "Becomes immediately alarmed and possessive about the tool; insists he doesn’t misplace tools; later fixates on the irregularities and pushes for a deeper investigation.",
+      "lines": [
+        "O'BRIEN: Bloody hell.",
+        "O'BRIEN: My E-J-Seven's missing. It was here yesterday.",
+        "O'BRIEN: No, I don't misplace my tools.",
+        "O'BRIEN: Bashir has confirmed that the remains were human.",
+        "BASHIR: ...It's definitely Aquino, but the power flow in the conduit didn't kill him... exposed to a directed energy discharge...",
+        "ODO: Set to kill."
+      ]
+    },
+    {
+      "description": "O'Brien lashes out publicly when a Bajoran vendor refuses to sell jumja sticks to him and Keiko (religious/political intimidation tied to the school crisis), escalating to physically grabbing the vendor—showing mounting stress and hostility directed at his family.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "On the Promenade amid rising anti-school sentiment, a vendor denies service; Keiko has to restrain/de-escalate Miles in public.",
+      "inflicted_by": "Bajoran extremists/social pressure stirred by Vedek Winn’s campaign",
+      "obrien_reaction": "Explodes in anger, grabs the vendor, then is pulled away by Keiko; immediately spirals into despair about belonging on the station and suggests transferring away.",
+      "lines": [
+        "VENDOR: Sorry, we're all out.",
+        "O'BRIEN: What? What are all these?",
+        "VENDOR: These aren't for sale.",
+        "O'BRIEN: Not for sale, huh?",
+        "O'BRIEN: How would you like a jumja stick",
+        "KEIKO: Miles.",
+        "ODO: Is there a problem?",
+        "O'BRIEN: You're damned right there is.",
+        "O'BRIEN: Maybe you were right. Maybe we've no business here. I'll put in for a transfer and"
+      ]
+    },
+    {
+      "description": "Keiko and the school become targets of terrorism: a bomb attack on the schoolroom leads O'Brien to sprint into an active disaster scene fearing for Keiko’s life; Keiko is left shaken afterward, directly endangering O'Brien’s family and home life.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "After O'Brien and Odo connect Aquino’s murder to sabotage, an explosion rocks the school; O'Brien arrives amid flames and secondary blasts searching for Keiko.",
+      "inflicted_by": "Neela acting under Vedek Winn’s influence (religious-extremist plot)",
+      "obrien_reaction": "Panicked search and shouting for Keiko; relief on finding her alive; later reports she’s shaken but determined to continue teaching.",
+      "lines": [
+        "(BOOM!)",
+        "O'BRIEN: The school!",
+        "O'BRIEN: Keiko! Keiko!",
+        "KEIKO: Miles!",
+        "SISKO: How is she, Chief?",
+        "O'BRIEN: She's pretty shaken up, sir, but she's planning to hold classes tomorrow..."
+      ]
+    },
+    {
+      "description": "O'Brien discovers a protected security subprogram apparently created under his own authority (“Chief of Operations Miles O’Brien”), indicating his identity/access has been weaponized in a larger attack. This is a violation of trust and a direct threat that his systems—and by extension his family—could be compromised using his credentials.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "While tracing anomalies, O'Brien finds an encrypted file (ANA) that claims to be protected by his personal security access, forcing him into a race to decrypt and understand an unfolding plot.",
+      "inflicted_by": "Neela’s covert sabotage (and the station’s compromised security architecture)",
+      "obrien_reaction": "Shock and urgency; immediately escalates to Dax, starts manual isolation/decryption, and rushes to Security to locate the subspace device and potential threat vector.",
+      "lines": [
+        "O'BRIEN: What the hell? Computer, identify subprogram labelled ANA",
+        "COMPUTER: That file is protected by a personal security access code.",
+        "O'BRIEN: On whose authority?",
+        "COMPUTER: Chief of Operations Miles O'Brien.",
+        "O'BRIEN: Me? I never saw this file before. Override command.",
+        "COMPUTER: Unable to comply. State security code to release protection."
+      ]
+    },
+    {
+      "description": "O'Brien realizes his assistant Neela—someone he mentored and trusted—has used their shared repair work to plant a subspace device and disable (or spoof) weapon detection, enabling a planned assassination attempt. This betrayal hits personally and professionally, and he has to warn Sisko that his own subordinate may have compromised station security.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "O'Brien traces the anomalous file and subspace relay back to the Security Office isolinear coprocessor he repaired with Neela, then urgently contacts Sisko during Bareil’s public appearance.",
+      "inflicted_by": "Neela (radicalized agent) acting under Vedek Winn’s influence",
+      "obrien_reaction": "Connects the dots with dawning horror; urgently reports his suspicion up the chain; focuses on stopping the attack rather than denial.",
+      "lines": [
+        "O'BRIEN: It's in the isolinear co-processor.",
+        "DAX: Didn't you just repair that unit two days ago?",
+        "O'BRIEN: Yes, I did. With Neela.",
+        "O'BRIEN: I think the weapon detectors on the Promenade may have been disabled.",
+        "O'BRIEN: I mean, Neela may have disabled them.",
+        "SISKO: Your assistant?",
+        "O'BRIEN: Yes, sir."
+      ]
+    }
+  ]
+}

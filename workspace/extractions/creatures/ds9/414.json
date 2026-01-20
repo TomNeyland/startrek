@@ -1,0 +1,50 @@
+{
+  "episode_num": "414",
+  "episode_title": "The Storyteller",
+  "creatures": [
+    {
+      "name": "Dal'Rok",
+      "creature_type": "monster",
+      "context": "The Dal'Rok is introduced as a terrible creature that lives in the woods north of the village and is central to the village's ritual story; it appears each night during the five-night period and is ultimately defeated by the villagers' unity.",
+      "description": "A fearsome creature that haunts the village and appears as a manifestation created by the storyteller's tale; depicted as hungry and dangerous, ultimately defeated by light and unity.",
+      "lines": [
+        "FAREN: The Dal'Rok.",
+        "O'BRIEN: What's the Dal'Rok?",
+        "FAREN: It's a terrible creature that lives in the woods just north of the village. Every year at the end of harvest it appears.",
+        "FAREN: Yes, it always comes for five nights. This will be the fourth.",
+        "FAREN: And only the Sirah is strong enough to defeat it.",
+        "SIRAH: The Dal'Rok.",
+        "SIRAH: The Dal'Rok wakes.",
+        "O'BRIEN: Yes, the Dal'Rok is here, and it's hungry. But the village is prepared to fight, like it has always fought, with the lights, the shimmering lights.",
+        "O'BRIEN: I was sent by Commander Sisko. This Dal'Rok or whatever will be returning tonight and everybody's counting on me to be able to stop it. The only trouble is, I don't have the slightest idea how I'm supposed to do that.",
+        "O'BRIEN: Once upon a time, there was a Dal'Rok. And it lives there, in the woods, and he hated the village and all of the villagers and he wanted to see them destroyed.",
+        "O'BRIEN: Yes, the Dal'Rok is here, and it's hungry.",
+        "SIRAH: The Dal'Rok's anger is like a wave crashing down on the village.",
+        "HOVATH: The Dal'Rok is a fearsome enemy. The mountains tremble with its fury. But our prosperity is its misery. Our unity is its vulnerability. And our strength is its doom.",
+        "HOVATH: Look, the Dal'Rok trembles. It fears our strength. It fears our determination. It knows it cannot stand against us because the village is united. We are as one.",
+        "O'BRIEN: The Dal'Rok or whatever will be returning tonight and everybody's counting on me to be able to stop it."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Targ",
+      "creature_type": "monster",
+      "context": "Quark mentions selling Klingon targs in Quark's back room, referencing a herd of these beasts.",
+      "description": "Klingon targ is a large, aggressive beast; referenced as a herd being sold or traded.",
+      "lines": [
+        "QUARK: (to Morn) So I sold them a whole herd of Klingon targs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "During a briefing in Sirah's chamber, Bashir notes the village environment and checks for infections.",
+      "description": "Microscopic organisms (bacteria) associated with environmental contamination; mentioned as being absent in the environment.",
+      "lines": [
+        "BASHIR: No sign of any airborne infections. The soil appears to be free of pollutants, and the ground water clear of bacterial contamination."
+      ],
+      "is_simile": false
+    }
+  ]
+}

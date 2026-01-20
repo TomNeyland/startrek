@@ -1,0 +1,36 @@
+{
+  "episode_num": "194",
+  "episode_title": "The Next Generation Transcripts -Qpid",
+  "creatures": [
+    {
+      "name": "Leech",
+      "creature_type": "parasite",
+      "context": "In Marian's chamber, a Nurse mentions leeches as a treatment for fever.",
+      "description": "Fresh leeches used to drain fever.",
+      "lines": [
+        "NURSE: Well, I wasn't thinking of spirits, Milady, but I have some nice fresh leeches. To drain the fever."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Klabnian eel",
+      "creature_type": "animal",
+      "context": "Q threatens to turn Vash into a Klabnian eel during a confrontation.",
+      "description": "An eel from the Klabnian culture; a fictional alien life form.",
+      "lines": [
+        "Q: Do you deny that you care for this woman? Believe me, I'd be doing you a big favour if I turned her into a Klabnian eel."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Jackal",
+      "creature_type": "animal",
+      "context": "In the Castle courtyard, Q remarks that Sir Guy has snared the jackal.",
+      "description": "Jackal used as a metaphor for someone captured by Sir Guy.",
+      "lines": [
+        "Q: Congratulations, Sir Guy. I see you've snared the jackal."
+      ],
+      "is_simile": true
+    }
+  ]
+}

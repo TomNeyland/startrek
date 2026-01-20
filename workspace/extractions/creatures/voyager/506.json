@@ -1,0 +1,70 @@
+{
+  "episode_num": "506",
+  "episode_title": "Nothing Human",
+  "creatures": [
+    {
+      "name": "alien lifeform (crustacean)",
+      "creature_type": "animal",
+      "context": "An injured four-armed crustacean alien lifeform is brought into Sickbay after leaping onto B'Elanna and being beamed aboard; it is treated by the Doctor while the crew debates how to handle it.",
+      "description": "A long, four-armed crustacean with big eyes; it attaches to B'Elanna and secretes a paralysing agent, causing serious medical concerns.",
+      "lines": [
+        "EMH: The physiology is so unusual the tricorder can't make heads or tails of it. The creature's obviously injured, but I haven't a clue how to treat it or even diagnose it.",
+        "KIM: Lifesigns?",
+        "KIM: One. Non-humanoid. It's very faint. Probably injured.",
+        "JANEWAY: Beam the alien lifeform",
+        "EMH: No! You'll hurt B'Elanna!",
+        "TORRES: Get it off of me!",
+        "JANEWAY: Janeway to Kim. Beam the alien lifeform",
+        "EMH: It's piercing her neck!",
+        "EMH: The lifeform has taken control of her body at the autonomic level, drawing proteins from her tissues, white blood cells from her arteries.",
+        "EMH: The tendrils are withdrawing from her lungs, liver, kidneys. The alien's life signs are failing.",
+        "EMH: I can't remove it surgically, not without doing irreparable harm to B'Elanna's organs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Klingon-Human Hybrid",
+      "creature_type": "other",
+      "context": "During holographic consultations, Moset describes the patient as Klingon-Human Hybrid after noting less pronounced cranial ridges.",
+      "description": "A Klingon-Human hybrid, indicated by distorted Klingon features and described as such by Crell Moset and discussed by the holographic doctor.",
+      "lines": [
+        "MOSET: Klingon. No, the cranial ridges are less pronounced.",
+        "Klingon-human hybrid.",
+        "EMH: Exactly. Let's hope your instincts about the creature are equally insightful."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Fostossa virus",
+      "creature_type": "microorganism",
+      "context": "References to the Fostossa virus are made in relation to Cardassian experiments and their potential use in vaccines, as well as a hospital outbreak.",
+      "description": "A virus studied for vaccine development; its samples and outbreak are discussed in relation to Moset's wartime activities.",
+      "lines": [
+        "SEVEN: He was purchasing biochemical agents, including every known strain of the Fostossa virus.",
+        "KIM: Four days after he received the virus samples there was a minor outbreak of Fostossa in the vicinity of his hospital.",
+        "CHAKOTAY: Ensign, the man you're accusing cured the Fostossa virus. He stopped an epidemic that killed thousands of Bajorans."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "cytoplasmic pseudoparasite",
+      "creature_type": "parasite",
+      "context": "The phrase appears as a proposed title for Moset's hypothetical research paper describing a cross-species parasitic invasion.",
+      "description": "A cytoplasmic pseudoparasite proposed in a satirical/academic context to describe the lifeform’s effect in the Klingon-Human Hybrid.",
+      "lines": [
+        "MOSET: Total Systemic Invasion of a Klingon-Human Hybrid by a Cytoplasmic Pseudoparasite. Has a nice ring to it, don't you think?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lower animals",
+      "creature_type": "animal",
+      "context": "Moset discusses the ethics of his experiments by referencing the use of animals in medical research.",
+      "description": "Phrase used to reference the broader concept of animal testing in the history of science.",
+      "lines": [
+        "MOSET: Hmm? My God, half the medical knowledge acquired on Earth came through experiments on lower animals."
+      ],
+      "is_simile": false
+    }
+  ]
+}

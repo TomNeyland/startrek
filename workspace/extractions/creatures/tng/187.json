@@ -1,0 +1,55 @@
+{
+  "episode_num": "187",
+  "episode_title": "Devil's Due",
+  "creatures": [
+    {
+      "name": "Ardra",
+      "creature_type": "mythological",
+      "context": "Ardra is the main antagonist, presenting herself as a mythic figure and the supposed devil who promises peace to Ventax Two in exchange for servitude.",
+      "description": "A shapeshifting alien con artist who uses illusion and advanced tech masquerading as magic; she adopts multiple mythic identities and manipulates the Ventaxians through a contractual ruse.",
+      "lines": [
+        "ARDRA: The devil! Now there's one I haven't heard in a long time.",
+        "ARDRA: I have many names, my pale friend. I'm Mendora in the Berussian Cluster. Torak to the Drellians. The Klingons call me Fek'lhr.",
+        "ARDRA: And don't talk like some ancient prophet around me, with thees and thous and most powerful ones. It was appealing for a few centuries, but I bore easily.",
+        "ARDRA: I choose Mister Data. Any objections?",
+        "ARDRA: You. By all rights, your body is already mine, but I want more. I want your heart, your mind, your soul, and I want you to give them to me without resistance, of your own free will. So, do you still wish to pursue this most dangerous game?",
+        "ARDRA: Android. Of course. How wonderful. An unexpected bonus.",
+        "ARDRA: The contract agrees to deliver the people of Ventax Two into the personal servitude of Ardra after one thousand years of peace. I have compared the terms to the body of laws which govern the planet. The language of the agreement is correct in every detail, sir.",
+        "ARDRA: Such speed and accuracy. You're much too talented to be human.",
+        "ARDRA: I am Ardra.",
+        "ARDRA: The same Ardra who negotiated a contract with these people ten centuries ago today.",
+        "ARDRA: Jared. In the contract, does it specify how you would know me when I return?",
+        "ARDRA: If you win, I'll take you to the ruins of Ligillium.",
+        "ARDRA: The Zaterl Emerald? You know where it is?",
+        "ARDRA: Oh, you are too clever. But I have enough jewels. If you wish this foolish arbitration, I will choose my own prize.",
+        "ARDRA: You would have had a lot more fun if you'd lost. Till we meet again, Jean-Luc Picard of the Starship Enterprise.",
+        "ARDRA: I am Ardra.",
+        "ARDRA: The same Ardra who negotiated a contract with these people ten centuries ago today.",
+        "ARDRA: You know, your body is already mine, but I want more. I want your heart, your mind, your soul, and I want you to give them to me without resistance, of your own free will. So, do you still wish to pursue this most dangerous game?",
+        "DATA: DATA: So you do purport to be the mythic figure Ardra?",
+        "ARDRA: Oh, Picard, I will enjoy you morning, noon and night."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Fek'lhr",
+      "creature_type": "mythological",
+      "context": "Ardra claims the Klingon demon Fek'lhr as one of her aliases, underscoring her supposed mythic nature.",
+      "description": "Fek'lhr, the Klingon Guardian of Gre'thor, is invoked as an alias of Ardra; the demon form appears during the trial sequence.",
+      "lines": [
+        "FEK'LHR: Ah, but I am I am the Guardian of Gre'thor. Where the dishonoured go when they die."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Devil",
+      "creature_type": "mythological",
+      "context": "During Ardra's dramatic illusion, she briefly manifests a demon form labeled 'DEVIL' that speaks to Picard.",
+      "description": "A demon form of Ardra, described as the Devil in the visual illusion; appears on Ventax Two during the arbitration scene.",
+      "lines": [
+        "DEVIL: Can you explain it, Picard?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

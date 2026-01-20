@@ -1,0 +1,15 @@
+{
+  "episode_num": "205",
+  "episode_title": "Tattoo",
+  "moments": [
+    {
+      "lines": [
+        "Mister Kim believes if we bombard the crust with antithoron radiation, we can decontaminate it before excavation begins."
+      ],
+      "context": "On the Voyager bridge, Janeway references a plan proposed by Kim to bombard the planetary crust with antithoron radiation to decontaminate it before excavation.",
+      "target": "The polyferranide crust / planetary surface environment at the excavation site",
+      "reason": "To decontaminate the crust so excavation can begin without contamination or damage to the deposit.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

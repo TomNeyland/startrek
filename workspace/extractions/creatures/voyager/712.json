@@ -1,0 +1,73 @@
+{
+  "episode_num": "712",
+  "episode_title": "Prophecy",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "EMH uses a targ as a simile to describe a Klingon woman's health in Sickbay.",
+      "description": "A Klingon wild boar-like creature; referenced as a benchmark of health.",
+      "lines": [
+        "EMH: Because you are healthy as a targ."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "Klingon delicacy served in the mess hall; Neelix encourages Captain Janeway to try it.",
+      "description": "Live worm-like creature served as food in Klingon culture.",
+      "lines": [
+        "NEELIX: Captain, you must try the gagh."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "nehret",
+      "creature_type": "microorganism",
+      "context": "A deadly Klingon retrovirus that infects Klingons and even threatens the unborn child; discussed in Sickbay and cargo bay.",
+      "description": "A retrovirus that lies dormant, contagious among Klingons; treated with stem-cell-derived antivirus.",
+      "lines": [
+        "KOHLAR: The nehret always comes without warning.",
+        "EMH: It’s a retrovirus that destroys the cells by attacking the cytoplasmic membranes.",
+        "JANEWAY: Is it contagious?",
+        "EMH: Only to Klingons. If you'd give us some privacy, I'd like to examine Lieutenant Torres.",
+        "TORRES: The baby too?",
+        "EMH: I'm afraid so.",
+        "T`GRETH: The nehret.",
+        "T`GRETH: They both carry it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kahless",
+      "creature_type": "mythological",
+      "context": "Klingons refer to their mythic figure Kahless while discussing tradition and identity.",
+      "description": "Klingon mythological figure central to Klingon culture and iconography.",
+      "lines": [
+        "KOHLAR: Where are the images of Kahless? Where is your family crest?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kuvah'Magh",
+      "creature_type": "mythological",
+      "context": "A prophesied savior and unborn child of B'Elanna Torres; Klingons believe the Kuvah'Magh will lead them to a new empire.",
+      "description": "Foretold savior of Klingons; unborn child of B'Elanna Torres; prophesied in scrolls.",
+      "lines": [
+        "KOHLAR: The Kuvah'Magh is the unborn child of B'Elanna Torres.",
+        "TORRES: It says the Kuvah'Magh will be descended from a noble house. I don't come from one and I'm pretty sure my husband doesn't, either.",
+        "KOHLAR: We all have nobility in our blood if we go back far enough.",
+        "TORRES: So these scrolls can mean anything you want them to.",
+        "KOHLAR: It is written that the mother of the Kuvah'Magh would be an off-worlder.",
+        "TORRES: A lot of Klingons are born off-world.",
+        "KOHLAR: It also says that you would have lived a life of solitude, and endured many hardships. That's accurate, isn't it?",
+        "TORRES: According to this, I'm supposed to have won a glorious victory against an army of ten thousand warriors.",
+        "KOHLAR: Haven't you?",
+        "PARIS: Maybe we should name her Kuvah'Magh, just to be safe.",
+        "KOHLAR: The scrolls instruct us to follow her wherever she goes."
+      ],
+      "is_simile": false
+    }
+  ]
+}

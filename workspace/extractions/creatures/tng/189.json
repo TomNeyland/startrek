@@ -1,0 +1,16 @@
+{
+  "episode_num": "189",
+  "episode_title": "First Contact",
+  "creatures": [
+    {
+      "name": "creatures from outer space",
+      "creature_type": "other",
+      "context": "Mentioned in the Medical Facility Corridor by Nilrem when discussing genetic irregularities and public panic, implying that space travel has attracted alien life forms.",
+      "description": "A vague reference to extraterrestrial life, with no specific details about appearance or nature.",
+      "lines": [
+        "NILREM: It's all the space flights. They have attracted creatures from outer space."
+      ],
+      "is_simile": false
+    }
+  ]
+}

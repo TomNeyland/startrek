@@ -1,0 +1,26 @@
+{
+  "episode_num": "429",
+  "episode_title": "Second Sight",
+  "creatures": [
+    {
+      "name": "kitten",
+      "creature_type": "animal",
+      "context": "The warp drive on the Prometheus is described as purring like a kitten during technical testing, making a comparison to a cat.",
+      "description": "A small domestic cat; used in a simile to describe the warp drive's sound.",
+      "lines": [
+        "All right, Lieutenant. I've got the warp drive on the Prometheus purring like a kitten. It'll do nine point six in a pinch but I wouldn't take it any faster."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "worms",
+      "creature_type": "animal",
+      "context": "During breakfast in Sisko's quarters, Jake jokes about Klingon food being worms.",
+      "description": "Earthworms; mentioned as a dietary item in Klingon cuisine with no further detail.",
+      "lines": [
+        "JAKE: So then Tiet looked down at Altrina's lunch and said, Klingon food? Those are worms."
+      ],
+      "is_simile": false
+    }
+  ]
+}

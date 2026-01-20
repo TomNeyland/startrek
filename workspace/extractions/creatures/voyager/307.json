@@ -1,0 +1,64 @@
+{
+  "episode_num": "307",
+  "episode_title": "Macrocosm",
+  "creatures": [
+    {
+      "name": "macrovirus",
+      "creature_type": "microorganism",
+      "context": "The Voyager crew are infected by a macrovirus that mutates into macroscopic form and drives an outbreak.",
+      "description": "A virus that can exist microscopically and then grow to macroscopic size; can be airborne; shows growth in tissue, and gains mass to form a lifeform; attracted to infrared radiation; becomes extremely dangerous.",
+      "lines": [
+        "EMH: Voyager has been infected by a macrovirus.",
+        "EMH: The macroviruses are attracted to infra-red radiation. Set your tricorder to emit a thermal scattering signal. It will make it more difficult to target you. Ready when you are.",
+        "Two macroviruses pin the EMH onto the deck and nearly stab his mobile emitter.",
+        "The Paxau resort programme is activated and the macroviruses are let into the holodeck.",
+        "The macroviruses overwhelmed me on deck ten and my portable emitter was nearly destroyed. I've taken refuge inside the shuttlebay, in a shuttlecraft.",
+        "EMH: I believe the larger macroviruses are driven by some sort of instinct to assemble their host population."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lavafly",
+      "creature_type": "animal",
+      "context": "Neelix recalls lavaflies in Rinax marshlands and uses them to describe heat and climate.",
+      "description": "Insects described as the most vicious lavaflies; large (six centimetres long) per the dialogue; used to illustrate extreme heat.",
+      "lines": [
+        "NEELIX: Fifty degrees Celsius, ninety percent humidity, and the most vicious lavaflies you've ever seen.",
+        "NEELIX: Except that we had three suns and the lavaflies grew to be six centimetres long.",
+        "JANEWAY: Six centimetres?",
+        "NEELIX: Insect repellant was a booming business."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tiny insects",
+      "creature_type": "animal",
+      "context": "During the attack by the macrovirus, tiny insects escape from a boil on Ensign Kim's neck and precede a larger life form.",
+      "description": "Tiny insects that fly out of a boil on Kim's neck; they accompany a larger three-tentacled life form.",
+      "lines": [
+        "Tiny insects fly out of the boil on his neck, then a massive three tentacled thing flies at Janeway, throwing her over a table."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "three-tentacled life form",
+      "creature_type": "monster",
+      "context": "A macroscopic life form that emerges from the macrovirus infection, described as three tentacled and capable of injecting with a central injector.",
+      "description": "A macroscopic life form with three tentacles; attacks Janeway during the holodeck encounter; part of the macrovirus infection.",
+      "lines": [
+        "Tiny insects fly out of the boil on his neck, then a massive three tentacled thing flies at Janeway, throwing her over a table."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "The line \"ready for bear\" is used as a simile to describe Janeway's readiness.",
+      "description": "A bear is used in a simile to imply readiness.",
+      "lines": [
+        "(Rambo or Ripley Janeway locks and loads, ready for bear.)"
+      ],
+      "is_simile": true
+    }
+  ]
+}

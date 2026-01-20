@@ -1,0 +1,36 @@
+{
+  "episode_num": "155",
+  "episode_title": "The Enemy",
+  "moments": [
+    {
+      "description": "Worf refuses to donate ribosomes to save the life of a dying Romulan, explicitly choosing vengeance/hatred over a moral duty to preserve life, even though there is 'absolutely no risk' to him and he is the only compatible donor. This is a clear instance of violent, grievance-driven ethics—exactly the kind of behavior that would be a corrosive example for a child (teaching that trauma justifies letting enemies die).",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Crusher informs Worf he is the only compatible ribosome donor and that the Romulan will die without the transfusion. Worf refuses on the grounds that Romulans killed his parents. Riker and later Picard press him to reconsider; Worf still refuses until the Romulan dies.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Revenge/tribal blame rooted in personal trauma: he frames donation as giving up his parents' 'lifeblood' to their killers; treats hatred as permanently justified ('always the time and place').",
+      "lines": [
+        "CRUSHER: \"This Romulan didn't murder your parents. And you are the only one who can save his life.\"",
+        "WORF: \"Then he will die.\"",
+        "WORF: \"If you had seen them kill your parents, you would understand, Doctor, it is always the time and place for those feelings.\"",
+        "RIKER: \"Must you blame all Romulans for that?\"",
+        "WORF: \"Yes.\"",
+        "PICARD: \"I beg you to volunteer.\"",
+        "WORF: \"I cannot.\"",
+        "CRUSHER [OC]: \"The Romulan has died.\""
+      ]
+    },
+    {
+      "description": "Worf advocates detaining and interrogating the Romulan survivor rather than returning him, pushing a hardline, militarized response. While not directed at Alexander, it models a worldview that prioritizes suspicion and coercion over diplomacy—another poor template for a child learning ethics and conflict resolution.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After Tomalak contacts the Enterprise and Picard weighs the diplomatic stakes, Worf argues there is 'no reason' to return the Romulan and that he should be held and interrogated.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security-first reasoning; implicit Klingon/Federation tactical mindset that treats the Romulan primarily as an intelligence asset/threat rather than a patient/person.",
+      "lines": [
+        "WORF: \"Captain, I see no reason to return the Romulan to his ship. He should be held and interrogated.\"",
+        "RIKER: \"We have every right to detain him, sir.\""
+      ]
+    }
+  ]
+}

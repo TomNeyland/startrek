@@ -1,0 +1,26 @@
+{
+  "episode_num": "544",
+  "episode_title": "His Way",
+  "creatures": [
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Vic uses the image of a cat to describe Odo's dancing ability during a banter in the Las Vegas holosuite sequence.",
+      "description": "A domesticated feline; used as a metaphor to compliment Odo's dancing style.",
+      "lines": [
+        "VIC: The cat can swing."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "pigeon",
+      "creature_type": "animal",
+      "context": "Vic teases Odo about his stiff posture by saying the only things attracted to him would be pigeons.",
+      "description": "A common Earth bird; used in a metaphor to imply Odo's statue-like pose on stage.",
+      "lines": [
+        "VIC: There you go, tensing up again. Look at you. I mean, you're standing there like a statue. I mean, the only things you're going to attract are pigeons. Sit down. Relax. Take a couple of deep breaths. You do that and everything you want will come to you."
+      ],
+      "is_simile": true
+    }
+  ]
+}

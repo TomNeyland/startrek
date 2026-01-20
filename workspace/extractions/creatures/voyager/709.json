@@ -1,0 +1,38 @@
+{
+  "episode_num": "709",
+  "episode_title": "Shattered",
+  "creatures": [
+    {
+      "name": "Molly",
+      "creature_type": "animal",
+      "context": "Chakotay references Captain Janeway's dog Molly while discussing Janeway's future memories.",
+      "description": "Irish Setter; rescued from a pound on Taris Seti Four; runt of the litter; described as having spunk; associated with Janeway's memories of life in the past.",
+      "lines": [
+        "CHAKOTAY: How's Molly, your Irish Setter? You rescued her from a pound on Taris Seti four. She was the runt of the litter, but you thought she had spunk. You love music, but you never learned to play an instrument. Something you still regret."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Macrovirus",
+      "creature_type": "microorganism",
+      "context": "In the corridor after injecting gel packs, a macrovirus from Macrocosm appears and is later identified as a threat the ship had encountered before.",
+      "description": "A virus from Macrocosm; a lifeform capable of infecting the ship; encountered in multiple timeframes; described as a macrovirus.",
+      "lines": [
+        "CHAKOTAY: A macrovirus. They infected the ship a few years ago."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Arachnia",
+      "creature_type": "monster",
+      "context": "In the Holodeck Chaotica sequence, Arachnia appears as the Queen of the Spider People; Chaotica interacts with her.",
+      "description": "Spider-people/arachnid-inspired alien creature; a queen-like figure within the Chaotica Holodeck program; part of the Spider People fantasy.",
+      "lines": [
+        "CHAOTICA: Arachnia, you beguiled me once with your foul potions. Did you think you could toy with my affections again?",
+        "CHAKOTAY: Arachnia.",
+        "CHAOTICA: Fool! Don't you recognise the Queen of the Spider People? Arachnia, my bride. I knew you'd return to me one day, so I could watch you die."
+      ],
+      "is_simile": false
+    }
+  ]
+}

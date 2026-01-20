@@ -1,0 +1,28 @@
+{
+  "episode_num": "465",
+  "episode_title": "Improbable Cause",
+  "creatures": [
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": "Reference to Bashir's retelling of the children's story 'The Boy Who Cried Wolf' where a wolf attacks a shepherd's flock, used to illustrate the consequences of lying and lost trust.",
+      "description": "A wolf that appears in the fable; in the story, villagers are misled by the boy's cries and the wolf eventually attacks the flock.",
+      "lines": [
+        "BASHIR: It's a children's story about a young shepherd boy who gets lonely while tending his flock. So he cries out to the villagers that a wolf is attacking the sheep.",
+        "BASHIR: I'm not finished. The next day the boy does it again, and the next day, too, and on the fourth day a wolf really comes. The boy cries out at the top of his lungs, but the villagers ignore him and the boy and his flock are gobbled up."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "Part of the same fable Bashir is recounting; the sheep are the flock that the wolf attacks.",
+      "description": "The flock tended by the shepherd boy; they are the prey in the wolf's attack in the story.",
+      "lines": [
+        "BASHIR: It's a children's story about a young shepherd boy who gets lonely while tending his flock. So he cries out to the villagers that a wolf is attacking the sheep.",
+        "BASHIR: I'm not finished. The next day the boy does it again, and the next day, too, and on the fourth day a wolf really comes. The boy cries out at the top of his lungs, but the villagers ignore him and the boy and his flock are gobbled up."
+      ],
+      "is_simile": false
+    }
+  ]
+}

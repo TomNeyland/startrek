@@ -1,0 +1,28 @@
+{
+  "episode_num": "179",
+  "episode_title": "Remember Me",
+  "creatures": [
+    {
+      "name": "Traveller",
+      "creature_type": "other",
+      "context": "An alien life form from Tau Alpha C who appears as a mysterious visitor from Crusher’s past. He aids Wesley by guiding the crew to stabilize the warp bubble and open a gateway to rescue Beverly Crusher.",
+      "description": "A mysterious alien from Tau Alpha C capable of manipulating warp fields with thought. He appears during the warp-bubble crisis and assists in creating a gateway between realities to bring Beverly Crusher back.",
+      "lines": [
+        "WESLEY: He was Kosinski's assistant. He was an alien from Tau Alpha C. He said he was some kind of Traveller.",
+        "TRAVELLER: Our goal will be to create a stable gateway between our reality and your mother's reality.",
+        "TRAVELLER: There, there it is. We're moving into phase now. There's your warp bubble, Wesley.",
+        "TRAVELLER: It is collapsing.",
+        "TRAVELLER: There is a power within each of us that most people haven't begun to realise, but you have begun, or else I would not have known to come here now. Together we may be able to open a gateway for her. But she must choose to walk through it.",
+        "TRAVELLER: I can help, but I can't do it myself. Wesley, there is a power within each of us that most people haven't begun to realise, but you have begun, or else I would not have known to come here now.",
+        "TRAVELLER: Begin by letting go of your guilt, Wesley.",
+        "TRAVELLER: Begin entering your warp field equations. Now close your eyes. See past the numbers. Trust yourself.",
+        "TRAVELLER: When the time comes, you will, Wesley. You will.",
+        "TRAVELLER: Let go of the anticipation, the expectations, the demands upon yourself. Let it all go. Leave it behind. Yes. The ability is there inside of you. You do not need to look for it.",
+        "TRAVELLER: It is time, Wesley.",
+        "TRAVELLER: (phasing in) It's not over, Wesley. There's still a way.",
+        "CRUSHER: The Traveller used his thoughts to alter warp fields. Thoughts became reality. Now I'm in a warp field. Could my thoughts have changed this reality? Come on, Beverly! What's the next step? What was I thinking at the moment Wesley's bubble formed? Dalen Quaice. He said all the people he'd known were gone. I thought of Jack, I went to see Wesley, the flash in Engineering. That's when it started. That's when I started losing everybody. My thoughts created this universe. Can they get me out of it again?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

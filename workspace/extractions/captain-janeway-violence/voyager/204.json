@@ -1,0 +1,33 @@
+{
+  "episode_num": "204",
+  "episode_title": "Persistence of Vision",
+  "moments": [
+    {
+      "lines": [
+        "I suspect it was a calculated move. An attempt to intimidate us."
+      ],
+      "context": "After the Bothan ship hails Voyager, Janeway interprets the encounter as intimidation tactics used by the Others.",
+      "target": "Bothan government/Their vessel",
+      "reason": "To assess the threat and determine an appropriate diplomatic/defensive response.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "We could destroy your technology. Or adjust your brain wave patterns to prevent telepathy. And then we could turn you over to the government of Mithren. We could even keep you confined in our brig behind a force field."
+      ],
+      "context": "On the Bridge after learning about the Bothan telepathic field, Janeway lays out potential violent countermeasures against the telepathic threat.",
+      "target": "Bothan telepath/telepathic technology",
+      "reason": "To stop the telepathic intrusion and protect the ship and its crew.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "I won't let you touch me."
+      ],
+      "context": "Turbolift scene where Mark attempts to kiss Janeway; she asserts her boundaries and resists.",
+      "target": "Mark (the man in the holodeck/vision)",
+      "reason": "To resist an unwanted advance and protect personal boundaries.",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

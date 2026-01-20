@@ -1,0 +1,18 @@
+{
+  "episode_num": "312",
+  "episode_title": "Unity",
+  "creatures": [
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "During Chakotay's viewing of Riley's Borg-linked memories, he sees Riley's memories including horses running free on a ranch.",
+      "description": "A real-world Earth horse depicted in Riley's recollections.",
+      "lines": [
+        "(Chakotay sees some of Riley's memories. An attacking Cube, horses",
+        "running free on a ranch, bluebonnets, her grandfather, the battle of",
+        "Wolf 359, the Klingon homeworld. Much later -)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

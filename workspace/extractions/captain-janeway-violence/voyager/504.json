@@ -1,0 +1,70 @@
+{
+  "episode_num": "504",
+  "episode_title": "In The Flesh",
+  "moments": [
+    {
+      "lines": [
+        "I'm not going anywhere."
+      ],
+      "context": "Janeway confronts Boothby's Earth-recreation and demands an explanation and the return of Chakotay; she signals willingness to employ Borg nanoprobes.",
+      "target": "Boothby’s re-creation of Earth / Boothby",
+      "reason": "To secure Chakotay's return and force an explanation for the intrusion.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Not until you return my First Officer and give me a damn good explanation for what you're doing in our galaxy."
+      ],
+      "context": "Janeway asserts Voyager’s position and seeks to compel Boothby to justify the intrusion.",
+      "target": "Boothby / his Earth-recreation",
+      "reason": "To obtain an explanation and the return of Chakotay.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "I've targeted your re-creation with Borg nanoprobes, and we're willing to use them if you force us to."
+      ],
+      "context": "Janeway warns Boothby that Voyager can deploy Borg nanoprobes against the Earth-recreation.",
+      "target": "Boothby’s re-creation of Earth / Boothby",
+      "reason": "To deter Boothby from continuing the deception and to gain compliance.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Shields to maximum. Charge weapons. All hands, this is the bridge. Tactical alert. Report to your posts and stand by to engage the enemy."
+      ],
+      "context": "8472 forces are closing in; Voyager prepares for potential battle.",
+      "target": "8472 habitat/forces",
+      "reason": "To defend Voyager and deter an invasion.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Target their weapons array."
+      ],
+      "context": "Strategic command during the confrontation with 8472.",
+      "target": "8472 weapons array",
+      "reason": "To disable the enemy’s weapons and reduce the threat.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "One of us has to take our finger off the trigger. It might as well be me."
+      ],
+      "context": "In a standoff, Janeway suggests de-escalation to avoid war.",
+      "target": "All participants in the standoff (Federation crew and 8472 participants)",
+      "reason": "To de-escalate and avert a potentially catastrophic conflict.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Seven, disarm the warheads. Do it.",
+        "Do it."
+      ],
+      "context": "In the climax of the re-creation confrontation, Janeway commands disarmament to reduce the threat.",
+      "target": "8472 warheads/weapons within the habitat",
+      "reason": "To reduce threat and push for a peaceful resolution while maintaining leverage.",
+      "violence_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "episode_num": "414",
+  "episode_title": "Prey",
+  "creatures": [
+    {
+      "name": "Species 8472",
+      "creature_type": "monster",
+      "context": "The Hirogen prey on Voyager is identified as Species 8472, a formidable alien life form they are hunting and intend to kill or capture.",
+      "description": "A formidable alien life form from fluidic space, described as having many lives and capable of regenerating. It is pursued by Hirogen and eventually becomes the focus of Voyager's attempt to protect it and return it home.",
+      "lines": [
+        "JANEWAY: The last time we ran into this species, it was impervious to our scanners.",
+        "ALPHA: Six months ago, this species invaded our galaxy with thousands of ships. We were barely able to fight them off.",
+        "ALPHA: Yes. A formidable alien. We captured it two days ago, but it broke free of its restraints, attacked us. Release me. I must continue the hunt.",
+        "JANEWAY: Not without your ship, and not in this condition. You'll die without treatment. Let us help you.",
+        "EMH: Species 8472 appears to be regenerating. I'm no exobiologist, but I'd say this fellow is becoming highly agitated.",
+        "KIM: 8472 and the Hirogen, they've been beamed to one of the attacking ships."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": "The Hirogen are described or referenced as predators in a simile, and later Voyager refers to the halted intruder as “our wolf” in Sickbay.",
+      "description": "Metaphoric reference to a predator; used in dialogue to compare beings (the Hirogen or the 8472) to wolves.",
+      "lines": [
+        "CHAKOTAY: Like wolves.",
+        "JANEWAY: How's our wolf in Sickbay?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "mouse",
+      "creature_type": "animal",
+      "context": "Paris mentions tracking a mouse as an example of his tracking experience.",
+      "description": "Earth small rodent used in a spoken example of tracking through infrastructure.",
+      "lines": [
+        "PARIS: I once tracked a mouse through Jefferies tube thirty two."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "silicon-based lifeform",
+      "creature_type": "other",
+      "context": "Chakotay references encountering an unusual lifeform, illustrating the diversity of life they have tracked.",
+      "description": "A silicon-based lifeform mentioned as an example of unusual biology, tracked through extreme environments such as the neutronium mantle of a collapsed star.",
+      "lines": [
+        "CHAKOTAY: I once tracked a silicon-based lifeform through the neutronium mantle of a collapsed star."
+      ],
+      "is_simile": false
+    }
+  ]
+}

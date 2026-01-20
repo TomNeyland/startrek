@@ -1,0 +1,47 @@
+{
+  "episode_num": "306",
+  "episode_title": "The Q and the Grey",
+  "creatures": [
+    {
+      "name": "Klingon Targ",
+      "creature_type": "monster",
+      "context": "In a line where Q lists possible mates, he mentions a Klingon Targ as a potential mate.",
+      "description": "A Klingon targ, a fierce beast referenced as a possible mate in Q's rhetoric.",
+      "lines": [
+        "I could have chosen a Klingon Targ, the Romulan empress, a Cyrillian microbe."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cyrillian microbe",
+      "creature_type": "microorganism",
+      "context": "Part of the same line where Q lists potential mates, illustrating the breadth of beings considered as mates.",
+      "description": "A microbe from the Cyrillian species, cited among potential mates.",
+      "lines": [
+        "I could have chosen a Klingon Targ, the Romulan empress, a Cyrillian microbe."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Single-celled organism",
+      "creature_type": "microorganism",
+      "context": "Q boasts about beating out a single-celled organism in comparison to Janeway, as part of his boastful banter.",
+      "description": "A single-celled organism, referenced as a comparison in Q's boast about his conquests.",
+      "lines": [
+        "Really? I beat out a single-celled organism? How flattering."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cocker spaniel puppy",
+      "creature_type": "animal",
+      "context": "In the Ready Room, Janeway notices a cocker spaniel puppy; Q offers to give him to her as a token of affection.",
+      "description": "A cocker spaniel puppy, depicted as a pet present in the Ready Room scene.",
+      "lines": [
+        "JANEWAY: He's adorable. But this has to stop.",
+        "Q: Please, accept him as a small token of my affection."
+      ],
+      "is_simile": false
+    }
+  ]
+}

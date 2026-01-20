@@ -1,0 +1,73 @@
+{
+  "episode_num": "136",
+  "episode_title": "The Dauphin",
+  "moments": [
+    {
+      "description": "Worf dismisses Anya (Salia’s guardian) with open contempt when reporting on their accommodations, signaling impatience and lack of empathy toward a vulnerable dependent/guardian situation.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, Picard asks Worf whether the passengers’ accommodations are satisfactory; Worf uses the moment to complain about Anya rather than focus on duty of care.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied belief that Anya is unreasonable/undeserving of respect; protective-security mindset over hospitality.",
+      "lines": [
+        "PICARD: Mister Worf, have our passenger's accommodations met with their approval?",
+        "WORF: I doubt if anything ever meets with that woman's approval, sir."
+      ]
+    },
+    {
+      "description": "Worf offers Wesley crude, culturally chauvinistic dating advice (“Beg like a human”), reinforcing a demeaning view of humans and reducing emotional connection to humiliation—an example of the kind of toxic guidance a child could internalize.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Bridge, Wesley asks Worf how to approach Salia romantically; Worf frames human courtship as begging and contrasts it with violent Klingon mating ritual.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Leaning on 'Klingon way' as inherently superior; uses cultural stereotype as guidance.",
+      "lines": [
+        "WORF: That is how the Klingon lures a mate.",
+        "WESLEY: Are you telling me to go yell at Salia?",
+        "WORF: No. Men do not roar. Women roar. Then they hurl heavy objects. And claw at you.",
+        "WESLEY: What does the man do?",
+        "WORF: He reads love poetry. He ducks a lot.",
+        "WORF: Then go to her door. Beg like a human."
+      ]
+    },
+    {
+      "description": "Worf’s admiration for Anya’s lethal, hyper-protective capabilities (“perfect protector”) valorizes dangerous force as an ideal solution—exactly the sort of ‘might makes right’ lesson that would be harmful as a parenting model.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After Anya attempts to kill a patient in Sickbay to eliminate a theoretical risk, Worf and the senior staff discuss what she is; Worf focuses on her utility as a protector rather than the moral breach.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security-first mentality; equates protection with power and combat effectiveness.",
+      "lines": [
+        "ANYA: Kill the patient!",
+        "PULASKI: What?",
+        "WORF: Such a creature would make a perfect protector."
+      ]
+    },
+    {
+      "description": "Worf frames a confrontation with Anya in dominance terms (“We will see”), escalating a volatile situation with machismo rather than de-escalation—poor judgment and emotionally rigid ‘prove yourself’ behavior a child shouldn’t learn from.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the corridor outside Salia’s quarters, Worf enforces Picard’s restriction on Anya. Anya challenges his ability to control her; Worf responds as if it’s a contest.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Authority and control as the core of security; pride after being ‘underestimated.’",
+      "lines": [
+        "ANYA: No, you cannot control me.",
+        "WORF: We will see."
+      ]
+    },
+    {
+      "description": "Worf bonds with Anya through mutual combat respect, treating her primarily as an ‘opponent’ and aspiring to fight again—prioritizing warrior ethos and violence-as-connection over reflection on the danger she posed to civilians (e.g., the Sickbay patient).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Near the end, Worf escorts Salia to the transporter; Anya and Worf trade compliments rooted in combativeness and shared protector identity.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor culture: respect is earned through strength and worthy opposition; camaraderie through battle.",
+      "lines": [
+        "ANYA: You will be happy to see me leave.",
+        "WORF: No. You are a worthy opponent.",
+        "ANYA: Perhaps we shall fight again. On the same side.",
+        "WORF: It would be an honour."
+      ]
+    }
+  ]
+}

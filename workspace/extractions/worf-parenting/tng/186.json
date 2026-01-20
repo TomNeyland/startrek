@@ -1,0 +1,61 @@
+{
+  "episode_num": "186",
+  "episode_title": "The Wounded",
+  "moments": [
+    {
+      "description": "Worf asserts that Cardassians have 'no honour' and that he does not trust them, framing an entire species as dishonorable and untrustworthy.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, early discussion about approaching the Cardassian border and expecting a hail; Troi urges trust under the treaty.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon concept of honor; trust must be earned",
+      "lines": [
+        "WORF: The Cardassians have no honour. I do not trust them.",
+        "TROI: They're our allies now, Mister Worf. We have to trust them.",
+        "WORF: Trust is earned, not given away."
+      ]
+    },
+    {
+      "description": "Worf eagerly and somewhat vindictively agrees to escort a detained Cardassian aide ('Gladly'), projecting enjoyment of punitive/security action rather than restraint.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, Worf has just hauled Telle in for attempting to access weapons-related computer files; Picard orders Telle confined and asks Worf to accompany him back to quarters.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security enforcement; personal hostility toward Cardassians implied",
+      "lines": [
+        "PICARD: Go to your quarters. You are confined there for the duration of this expedition.",
+        "PICARD: Mister Worf, please accompany him.",
+        "WORF: Gladly, Captain."
+      ]
+    },
+    {
+      "description": "Worf presses Picard to treat Cardassian observers as a security threat (guards, restricted access), reinforcing suspicion-first militarized posture instead of diplomacy.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Bridge briefing before Cardassians come aboard; Worf argues for security detail/guards in sensitive areas; Picard emphasizes they are guests.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Ship security; distrust of Cardassians",
+      "lines": [
+        "WORF: Sir, it is necessary to assign them a security detail.",
+        "PICARD: They're our guests, Mister Worf. I don't want them to feel like prisoners.",
+        "WORF: At least allow me to post guards in some of the sensitive areas of the ship.",
+        "PICARD: Very well, let's limit their access. But you instruct your people they are guests.",
+        "WORF: Aye, sir."
+      ]
+    },
+    {
+      "description": "Worf highlights (and resists) that giving Cardassians the Phoenix's prefix codes will allow them to dismantle its shields—then complies, showing his instincts run toward decisive, potentially lethal escalation even while voicing the consequence.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Bridge: Picard orders Worf to relay the Phoenix prefix codes to a Cardassian warship to stop Maxwell from attacking a supply ship; Worf warns this will leave the Phoenix defenseless but obeys.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Obedience to orders; security calculus about lethal consequences acknowledged",
+      "lines": [
+        "PICARD: Very well. Mister Worf, relay the prefix codes of the Phoenix to the Cardassian warship.",
+        "WORF: Sir, they will be able to dismantle its shields. The Phoenix will not have a chance.",
+        "PICARD: I cannot allow Maxwell to ambush that supply ship. Mister Worf, now.",
+        "WORF: Yes, Captain."
+      ]
+    }
+  ]
+}

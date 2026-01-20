@@ -1,0 +1,29 @@
+{
+  "episode_num": "501",
+  "episode_title": "Night",
+  "creatures": [
+    {
+      "name": "Night alien",
+      "creature_type": "other",
+      "context": "In Sickbay, Voyager's EMH treats a Night alien indigenous to the Void, who pleads for help against the Malon and explains their plight.",
+      "description": "A life form indigenous to the Void; physiology evolved to survive in complete darkness; extremely photosensitive; dying from theta radiation exposure; communicates with the crew.",
+      "lines": [
+        "NIGHT ALIEN: You are allied with the Malon.",
+        "NIGHT ALIEN: They will want me.",
+        "NIGHT ALIEN: Their ships are poison.",
+        "NIGHT ALIEN: They're killing us.",
+        "NIGHT ALIEN: Nothing.",
+        "NIGHT ALIEN: We were ignorant. We attacked you. Forgive us.",
+        "NIGHT ALIEN: They're poisoning our space. We don't know why.",
+        "NIGHT ALIEN: I will show you how.",
+        "NIGHT ALIEN: I am grateful.",
+        "NIGHT ALIEN: We have lived here for millions of years, undisturbed until the Malon came.",
+        "NIGHT ALIEN: We need your help.",
+        "NIGHT ALIEN: Will you help us?",
+        "NIGHT ALIEN: We tell them they are killing us. They won't listen. We tried to stop them. They're too strong!",
+        "NIGHT ALIEN: We don't know how."
+      ],
+      "is_simile": false
+    }
+  ]
+}

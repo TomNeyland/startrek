@@ -1,0 +1,51 @@
+{
+  "episode_num": "318",
+  "episode_title": "Distant Origin",
+  "moments": [
+    {
+      "lines": [
+        "All stop. Intruder alert."
+      ],
+      "context": "Bridge scene as Voth intruders are detected approaching Voyager; the crew declares an intruder situation.",
+      "target": "Two Voth lifeforms onboard Voyager (intruders on the bridge)",
+      "reason": "To respond to an unauthorized presence on the ship",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Show yourselves."
+      ],
+      "context": "After a containment/shield disruption, Janeway orders the intruders to reveal themselves on the bridge.",
+      "target": "Two Voth lifeforms on deck two (intruders)",
+      "reason": "To identify and confront the intruders",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Adjust hand phasers to a dispersion frequency of one point eight five gigahertz. That should disrupt their cloaking technology."
+      ],
+      "context": "Bridge sequence where the crew plans to reveal the cloaked intruders by disrupting their cloaking tech.",
+      "target": "Voth intruders (on Voyager)",
+      "reason": "To reveal and observe the intruders",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Arm yourselves."
+      ],
+      "context": "Alert status escalation on Voyager as intruders remain onboard; security prepares for confrontation.",
+      "target": "Voyager crew/any intruders on board",
+      "reason": "To prepare the crew to defend the ship",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Lieutenant Paris, fire."
+      ],
+      "context": "Engineering/Ready Room sequence as Voyager comes under threat from the intruders and the ship is being attacked.",
+      "target": "The alien/Voth vessel attacking Voyager",
+      "reason": "To defend the ship against an active threat",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

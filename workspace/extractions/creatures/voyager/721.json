@@ -1,0 +1,16 @@
+{
+  "episode_num": "721",
+  "episode_title": "Renaissance Man",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "monster",
+      "context": "During a personal confession, the Doctor compliments Seven's saxophone playing by saying it reminded him of a wounded targ, using the targ as a simile.",
+      "description": "A boar-like alien beast referenced in the dialogue; no physical description is provided in the episode beyond its use as a simile.",
+      "lines": [
+        "I told Lieutenant Torres that your saxophone playing reminded me of a wounded targ. I should've put it more delicately. I'm sorry."
+      ],
+      "is_simile": true
+    }
+  ]
+}

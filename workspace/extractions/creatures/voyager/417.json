@@ -1,0 +1,67 @@
+{
+  "episode_num": "417",
+  "episode_title": "Vis A Vis",
+  "creatures": [
+    {
+      "name": "Grease monkey",
+      "creature_type": "animal",
+      "context": "Used by the Doctor to describe Paris as a capable but rough mechanic; also referenced as the name of a Holodeck programme in Paris’s world.",
+      "description": "A slang term for a mechanic; used metaphorically to describe Paris. Also appears as the Holodeck programme title Grease Monkey.",
+      "lines": [
+        "Me, I'm just a pilot. A grease monkey. And as hard as I might try to become a better assistant, it's clear to me now that I'll never be half the healer that you are."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Genetic virus",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, the Doctor notes a second DNA pattern and suggests it could be caused by a genetic virus.",
+      "description": "A virus possibly responsible for the second DNA pattern observed in Paris/Steth’s altered state.",
+      "lines": [
+        "EMH: Neurological scans yielded very little, but I did find something very interesting in his blood analysis. There are traces of a second DNA pattern in his nucleotide structure. Possibly the result of a genetic virus."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Steth",
+      "creature_type": "other",
+      "context": "The alien shapeshifter who swapped bodies with Tom Paris and uses the alias Steth; later revealed to be part of the body-swap plot.",
+      "description": "An alien identity thief from Benthan who swaps bodies; presents as Tom Paris at times.",
+      "lines": [
+        "STETH: Hello. I'm Steth, a guest of your captain.",
+        "PARIS/STETH [on viewscreen]: We're dealing with an alien who's some sort of identity thief. He traded places with me. Please, beam us aboard.",
+        "PARIS/STETH [on viewscreen]: Not Steth. I'm Tom Paris.",
+        "PARIS/STETH [on viewscreen]: Twenty thousand kilometres and closing.",
+        "PARIS/STETH: Good. I've just about overridden all the lock-out commands. No offence, but I'd like to get out of your body as soon as possible.",
+        "JANEWAY: Welcome back, Mister Steth.",
+        "JANEWAY: I know this sounds crazy, Captain, but I'm not Steth. I'm Tom Paris.",
+        "PARIS/STETH [on viewscreen]: The other day, in your office, you told me I'd turned my life around. Well, give me the chance to prove it. Let me go after the shuttle. It is the only way we can get everybody back into the right body."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Avek",
+      "creature_type": "other",
+      "context": "Commander Avek of the Benthan Guard arrives to seize Voyager and demand surrender.",
+      "description": "Benthan Guard commander; antagonist who tries to capture Voyager.",
+      "lines": [
+        "AVIK [OC]: This is Commander Avek of the Benthan Guard. We're taking you into custody. Prepare to surrender the vessel to us at once.",
+        "AVIK [OC]: We do not negotiate with thieves."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Daelen",
+      "creature_type": "other",
+      "context": "Daelen reveals the body-swapping has occurred and that the alien inhabiting Paris’s body is reclaiming its own body.",
+      "description": "An alien life form involved in the identity swap, later linked to the body that Paris inhabits.",
+      "lines": [
+        "DAELEN: You know what I'm here for.",
+        "DAELEN: Look at me. You did wear this body for nearly a year before you switched it with mine. That's my body you're in now. I want it back.",
+        "DAELEN: The coaxial drive will be online in a few minutes.",
+        "DAELEN: The alien seems capable of some sort of selective DNA exchange. He absorbs new DNA while depositing his current genetic material into his victims. Let's hope he can reverse that process."
+      ],
+      "is_simile": false
+    }
+  ]
+}

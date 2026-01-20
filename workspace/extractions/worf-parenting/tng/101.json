@@ -1,0 +1,46 @@
+{
+  "episode_num": "101",
+  "episode_title": "Encounter at Farpoint",
+  "moments": [
+    {
+      "description": "Worf’s immediate impulse is to respond to Q with violence, advising Picard that their “only choice is to fight,” reinforcing a default-to-combat mindset rather than restraint or problem-solving.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "After Q vanishes from the bridge following his first encounter and threats, the senior staff debates options.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit Klingon/warrior instinct: confrontation is the proper/only response.",
+      "lines": [
+        "WORF: Sir, respectfully submit our only choice is to fight."
+      ]
+    },
+    {
+      "description": "Worf refuses (on cultural/identity grounds) the order to take command of the saucer section to protect civilians/families, framing evacuation/safety as dishonourable compared to staying for battle—prioritizing warrior honor over duty to protect lives.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Picard orders saucer separation so families and most crew can escape while the stardrive section confronts the threat.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon identity and warrior honor; sees separation/escape as shameful compared to fighting alongside his captain.",
+      "lines": [
+        "PICARD: Now hear this. Print-out message, urgent, all stations on all decks. Prepare for emergency saucer sever. You will command the saucer section, Lieutenant.",
+        "WORF: I am a Klingon, sir. For me to seek escape when my Captain goes into battle.",
+        "PICARD: You are a Starfleet officer, Lieutenant.",
+        "WORF: Aye, sir."
+      ]
+    },
+    {
+      "description": "Worf attempts to fire on Q (or at least raises his weapon reflexively), prompting Picard to reprimand him for an impulsive, futile, escalatory reaction—poor judgment that models trigger-happy aggression under stress.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Q appears on the viewscreen during a bridge conversation; Worf reacts too quickly with a weapon response.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security reflex / perceived threat response; no explicit justification beyond apology and desire to improve.",
+      "lines": [
+        "PICARD: Lieutenant! Do you intend to blast a hole through the viewer?",
+        "WORF: Sorry, sir",
+        "RIKER: You reacted fast, Mister Worf.",
+        "PICARD: But futilely.",
+        "WORF: I will learn to do better, sir."
+      ]
+    }
+  ]
+}

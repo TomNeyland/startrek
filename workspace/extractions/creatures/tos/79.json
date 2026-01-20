@@ -1,0 +1,16 @@
+{
+  "episode_num": "79",
+  "episode_title": "Turnabout Intruder",
+  "creatures": [
+    {
+      "name": "Vians of Minara",
+      "creature_type": "other",
+      "context": "Janice Lester references an alien life form from Minara, the Vians, as part of a past event that influenced her actions and beliefs about the life-transfer situation.",
+      "description": "An alien life form from Minara mentioned by Janice Lester; they allegedly demanded that Bones die in a past encounter.",
+      "lines": [
+        "When the Vians of Minara demanded that we let Bones die, we didn't permit it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

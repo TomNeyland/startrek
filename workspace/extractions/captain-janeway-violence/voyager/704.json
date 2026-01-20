@@ -1,0 +1,24 @@
+{
+  "episode_num": "704",
+  "episode_title": "Repression",
+  "moments": [
+    {
+      "lines": [
+        "Commander, lower your weapon."
+      ],
+      "context": "Holodeck confrontation where Teero's mind control has enabled Tuvok to threaten Janeway with a weapon; Janeway commands Tuvok to lower his weapon to prevent violence.",
+      "target": "Tuvok (mind-controlled)",
+      "reason": "To prevent Tuvok from firing under Teero's influence and to de-escalate the situation.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Don't do this."
+      ],
+      "context": "Brig scene where Teero's mind control attempts to influence Tuvok to attack Janeway; Janeway intervenes, urging Tuvok not to commit violence.",
+      "target": "Tuvok (mind-controlled)",
+      "reason": "To stop Tuvok from harming Janeway and to resist Teero's manipulation.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

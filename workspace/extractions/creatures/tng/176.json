@@ -1,0 +1,16 @@
+{
+  "episode_num": "176",
+  "episode_title": "Suddenly Human",
+  "creatures": [
+    {
+      "name": "t'stayan",
+      "creature_type": "monster",
+      "context": "Endar explains that Jono broke his ribs riding on a t'stayan, a six-hooved powerful beast, during a youth contest.",
+      "description": "A six-hooved beast used in Talarians' youth contests; described as a powerful creature in Endar's account.",
+      "lines": [
+        "Jono broke his ribs riding on a t'stayan. Six hooves. A very powerful beast."
+      ],
+      "is_simile": false
+    }
+  ]
+}

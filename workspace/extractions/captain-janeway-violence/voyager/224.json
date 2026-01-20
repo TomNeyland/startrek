@@ -1,0 +1,33 @@
+{
+  "episode_num": "224",
+  "episode_title": "False Profits",
+  "moments": [
+    {
+      "lines": [
+        "One way or another, you're coming with us."
+      ],
+      "context": "Janeway issues an ultimatum to Arridor and Kol on the planet, threatening to remove them by force to stop their exploitation and secure the wormhole's return.",
+      "target": "Arridor and Kol (Ferengi leaders)",
+      "reason": "To compel the Ferengi to accompany Voyager back to the Alpha Quadrant and hand them over to authorities, thereby stopping their exploitation of the local population.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Stand by to initiate the photon burst, Mister Kim."
+      ],
+      "context": "On the Bridge, Janeway orders the crew to prepare a photon burst to beam the away team off the planet to Voyager, in response to the Ferengi's deception and danger.",
+      "target": "Away team on the planet (Chakotay and Paris; Neelix in disguise not sure; the immediate target is Chakotay and Paris)",
+      "reason": "To beam the away team off the planet back to Voyager in order to rescue them.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Beam those men back now, Mister Kim."
+      ],
+      "context": "Janeway orders the Ferengi aboard Voyager to be beamed back, removing them from the ship and continuing the pursuit.",
+      "target": "Arridor and Kol (Ferengi) aboard Voyager shuttle/ship",
+      "reason": "To remove the Ferengi from Voyager to ensure they cannot interfere and to return them for transport back to Ferengi authorities.",
+      "violence_type": "physical"
+    }
+  ]
+}

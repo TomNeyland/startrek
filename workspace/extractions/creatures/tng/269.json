@@ -1,0 +1,87 @@
+{
+  "episode_num": "269",
+  "episode_title": "Masks",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "In the clay sculpture class, Troi uses a bird as a reference to evoke a feeling or image data should convey, illustrating how a creature can influence art.",
+      "description": "A generic bird is discussed as a model of wings of different sizes and the idea of flying.",
+      "lines": [
+        "TROI: What do you think about when you see a bird?",
+        "TROI: Not at all. Birds have wings of all sizes, Eric."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snake",
+      "creature_type": "animal",
+      "context": "During engineering, the torpedo is described as containing threats; snakes are mentioned as being inside the torpedo as part of Masaka's influence transforming the ship.",
+      "description": "Snakes are described as being inside a torpedo, intertwined with Masaka and vines in the environment.",
+      "lines": [
+        "(the torpedo is full of snakes, Masaka is on the wall monitor and there are vines)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Masaka",
+      "creature_type": "mythological",
+      "context": "Masaka is a central, mythic alien life form featured in the archive that Data experiences as multiple personalities; she awakens and attempts to take over the Enterprise. The discussion toward the temple and symbols frames her as a deity-like figure.",
+      "description": "An alien, queen-like figure who embodies a mythic archetype within the archive; associated with the sun symbol, temple, and ritual power; she can threaten the ship and its crew.",
+      "lines": [
+        "DATA-IHAT: Masaka is waking.",
+        "DATA-IHAT: Captain. Ihat referred to her as a queen, and it's not unusual in ceremonial cultures to find royalty symbolised by a sun.",
+        "DATA-MASAKA: Korgano.",
+        "PICARD: Masaka.",
+        "DATA-MASAKA: Go away.",
+        "PICARD: Please, hear us. Your archive is destroying",
+        "DATA-MASAKA: I do not hear you.",
+        "WORF: She will not even listen to us.",
+        "PICARD: Then we will have to find someone too whom she will listen.",
+        "PICARD: Masaka, show yourself. I will go with you.",
+        "DATA-MASAKA: Korgano.",
+        "PICARD: Are you surprised to see me?",
+        "DATA-MASAKA: I thought I had escaped you.",
+        "PICARD: You should know that is impossible.",
+        "DATA-MASAKA: You are a fine hunter but I am a powerful prey. You will never catch me.",
+        "PICARD: Do you want to be the prey forever?",
+        "DATA-MASAKA: I thought I was alone. I thought I would not have to share the sky with you.",
+        "PICARD: But without me you are not complete. I know you so well. You live for the chase, as do I. Will you not miss being the hunter, pursuing me, forcing me from the sky so that you can rise again?",
+        "DATA-MASAKA: You know me well, Korgano.",
+        "PICARD: I think that you are beginning to tire. It is difficult, brightening the sky forever.",
+        "DATA-MASAKA: I am getting sleepy. You always do that to me.",
+        "PICARD: So that you can wake with the dawn and begin the hunt again.",
+        "DATA-MASAKA: Let the hunt begin again. I am eager for that.",
+        "(Data falls asleep)",
+        "PICARD: As am I.",
+        "PICARD: Masaka.",
+        "DATA-MASAKA: Korgano.",
+        "PICARD: Are you surprised to see me?",
+        "DATA-MASAKA: I thought I had escaped you.",
+        "PICARD: You should know that is impossible.",
+        "DATA-MASAKA: You are a fine hunter but I am a powerful prey. You will never catch me.",
+        "PICARD: Do you want to be the prey forever?",
+        "DATA-MASAKA: I thought I was alone. I thought I would not have to share the sky with you.",
+        "PICARD: But without me you are not complete. I know you so well. You live for the chase, as do I. Will you not miss being the hunter, pursuing me, forcing me from the sky so that you can rise again?",
+        "DATA-MASAKA: You know me well, Korgano.",
+        "PICARD: Ihat risked his life to show me that symbol, and Masaka killed him for doing it. I think we have to risk it.",
+        "(Data falls asleep)"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Korgano",
+      "creature_type": "mythological",
+      "context": "Korgano is Masaka's father, a mythic figure who is said to be able to stop Masaka; his presence and symbol (the moon symbol) are sought within the archive to control Masaka. He appears as an ancient figure in the temple and is discussed as Masaka's nemesis.",
+      "description": "An ancient, mythic figure known as Masaka's father; associated with a moon symbol and the possibility of stopping Masaka; not actively pursuing Masaka anymore but could play a crucial role in resolving the conflict.",
+      "lines": [
+        "DATA-ELDER: It won't help you. Korgano no longer pursues her. Only he can stop her.",
+        "LAFORGE: I've found it, Captain. This is the only place in the archive where Korgano's moon symbol appears by itself, not linked with Masaka.",
+        "PICARD: If we can find Korgano in the archive and bring him out, then perhaps he could force Masaka to leave.",
+        "TROI: Captain, we know so little about this culture and even less about Korgano. How would you convince Masaka that you're him?",
+        "PICARD: In one sense, Korgano is Masaka's nemesis. Whatever this symbol represents, it could be for us a means to control her."
+      ],
+      "is_simile": false
+    }
+  ]
+}

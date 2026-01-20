@@ -1,0 +1,46 @@
+{
+  "episode_num": "277",
+  "episode_title": "All Good Things",
+  "creatures": [
+    {
+      "name": "humans",
+      "creature_type": "animal",
+      "context": "During Q's dialogue, he uses the phrase ape-like race to describe humans, illustrating a simile about humanity's progress.",
+      "description": "Humans described as an 'ape-like race' in a critical analogy.",
+      "lines": [
+        "Q: Of being inferior. Seven years ago I said we'd be watching you, and we have been, hoping that your ape-like race would demonstrate some growth, give some indication that your minds have room for expansion."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Terrellian plague",
+      "creature_type": "microorganism",
+      "context": "Data mentions an outbreak of Terrellian plague on Romulus as part of the plan to access a medical ship across the border.",
+      "description": "Terrellian plague, a disease mentioned as having outbreak on Romulus.",
+      "lines": [
+        "DATA: There was an outbreak of Terrellian plague on Romulus."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "skunk",
+      "creature_type": "animal",
+      "context": "In Data's Cambridge Data's library scene, Jessel comments on Picard's hair: 'Looks like a bloody skunk.'",
+      "description": "A skunk; used to describe the grey hair.",
+      "lines": [
+        "JESSEL: If you're really his friend, you'll get him to take that grey out of his hair. Looks like a bloody skunk."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "Q remarks about Picard's pet/fish, insinuating concern for Picard's animal companion.",
+      "description": "A reference to a fish, used to imply concern for Picard's pet.",
+      "lines": [
+        "Q: The anomaly. My crew. My ship. I suppose you're worried about your fish, too. Well, if it puts your mind at ease, you've saved humanity once again."
+      ],
+      "is_simile": false
+    }
+  ]
+}

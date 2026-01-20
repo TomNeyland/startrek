@@ -1,0 +1,66 @@
+{
+  "episode_num": "166",
+  "episode_title": "Allegiance",
+  "creatures": [
+    {
+      "name": "Wogneer creatures",
+      "creature_type": "animal",
+      "context": "Mentioned by Haro as part of Captain Picard's history of risking his life for others.",
+      "description": "Wogneer creatures are referenced as part of a list of Picard's notable deeds; no details are provided about them in this scene.",
+      "lines": [
+        "HARO: Captain Picard's put his life at stake for others many times. The primitive culture on Mintaka Three, the Wogneer creatures in the Ordek Nebula."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cor Caroli Five plague",
+      "creature_type": "microorganism",
+      "context": "Picard mentions Cor Caroli Five while discussing past dangers and his actions.",
+      "description": "A plague named Cor Caroli Five; referenced as part of Picard's history of heroism.",
+      "lines": [
+        "PICARD: And Cor Caroli Five."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Phyrox Plague",
+      "creature_type": "microorganism",
+      "context": "Haro references the Phyrox Plague while acknowledging Picard's past acts of courage.",
+      "description": "A plague named Phyrox Plague; mentioned as part of the historic challenges Picard has faced.",
+      "lines": [
+        "HARO: Right. Helping to cure the Phyrox Plague."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Picard replica",
+      "creature_type": "other",
+      "context": "Aliens replace Tholl and Esoqq with replicas, including a Picard replica on the Enterprise.",
+      "description": "A replica of Captain Picard created by aliens to study leadership and authority; later involved in the Enterprise.",
+      "lines": [
+        "ALIEN 1: To further our knowledge of alien interaction, we borrowed you, Tholl, and Esoqq, and replaced you with replicas.",
+        "THOLL: You mean there's a copy of me on Mizar Two?",
+        "PICARD: An impostor running my ship.",
+        "ALIEN 2: No longer. Commander Riker has taken charge of the Enterprise.",
+        "ALIEN 1: Our replicas of Tholl and Esoqq explored this issue on Mizar Two and on Chalna, just as our Picard replica did on the Enterprise."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Aliens (telepathically linked life form)",
+      "creature_type": "other",
+      "context": "Telepathically linked aliens conducting an experiment on authority and captivity; they reveal their abilities and intentions.",
+      "description": "A telepathically linked alien species that conducts experiments on leadership, captivity, and human morality; they can replicate living matter.",
+      "lines": [
+        "ALIEN 1: To further our knowledge of alien interaction, we borrowed you, Tholl, and Esoqq, and replaced you with replicas.",
+        "ALIEN 2: Our transporter is able to replicate living matter, including the brain's many trillion dendritic connections where memory is stored.",
+        "ALIEN 1: Our replicas of Tholl and Esoqq explored this issue on Mizar Two and on Chalna, just as our Picard replica did on the Enterprise.",
+        "ALIEN 1: Our species is telepathically linked. We are all in continual contact.",
+        "ALIEN 2: Much more efficient than your primitive vocal communications.",
+        "ALIEN 1: We would like to pursue this study, but of course your awareness of it would taint the results.",
+        "ALIEN 2: We will therefore return you to your places of origin."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "episode_num": "500",
+  "episode_title": "The Ship",
+  "creatures": [
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Muniz uses a simile to compare nurses to voles, saying he's known nicer voles and prettier ones.",
+      "description": "Earth mammal, a small rodent.",
+      "lines": [
+        "I've known nicer voles. Certainly prettier ones."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Regalian fleaspiders",
+      "creature_type": "animal",
+      "context": "Quark imports Regalian fleaspiders illegally; the crew discuss them and their venom.",
+      "description": "Alien spiders (fleaspiders) from Regalia; venom can be used to synthesize a drug.",
+      "lines": [
+        "ODO: Quark brought aboard a shipment of Regalian fleaspiders without an import permit.",
+        "BASHIR: The spiders were for you, Major. I can synthesise a drug from their venom that should improve your circulation."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "changeling",
+      "creature_type": "monster",
+      "context": "A shapeshifting alien life form infiltrates the ship; it's discovered in the cargo and the hull.",
+      "description": "Shapeshifting alien life form; can imitate others; in this scene it can't hold its form and is dying.",
+      "lines": [
+        "SISKO: It's a changeling."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Founder",
+      "creature_type": "monster",
+      "context": "DAX identifies the presence of a Founder aboard; the Vorta and Jem'Hadar seek this life form.",
+      "description": "Leader of the Dominion's Founders; a powerful shapeshifter whose remains are valued.",
+      "lines": [
+        "DAX: That's what the Vorta's been looking for, a Founder."
+      ],
+      "is_simile": false
+    }
+  ]
+}

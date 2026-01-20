@@ -1,0 +1,58 @@
+{
+  "episode_num": "513",
+  "episode_title": "By Inferno's Light",
+  "moments": [
+    {
+      "description": "O'Brien discovers the station’s graviton emitter array was sabotaged, causing their attempt to collapse (and permanently close) the wormhole to backfire—stabilizing it instead and enabling Dominion reinforcement access. He’s left facing the catastrophic consequences of an irreversible mistake inflicted by an unseen infiltrator.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "During the attempt to destroy the wormhole, O'Brien reports sabotage; later he explains the damage and that the wormhole is now effectively indestructible, raising the stakes of the coming war.",
+      "inflicted_by": "A saboteur (later understood to be a Changeling infiltrator) who altered the emitter array",
+      "obrien_reaction": "Alarmed and incredulous; then clinically explains the extent of the sabotage and its disastrous strategic implications.",
+      "lines": [
+        "O'BRIEN: Someone sabotaged the emitter array.",
+        "O'BRIEN: The emitters had the exact opposite effect to what we'd intended.",
+        "O'BRIEN: Instead, they made the matrix even more stable. Not even trilithium explosives could destroy it now.",
+        "DAX: So the Dominion can send reinforcements through the wormhole whenever they want."
+      ]
+    },
+    {
+      "description": "O'Brien is forced to operate under prolonged, high-stakes paranoia when evidence points to an infiltrator aboard DS9 (blood screenings, missing engineer, replicated components wiped). His close working environment has been compromised, and he has to proceed knowing anyone could be a Changeling.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After the sabotage and Dominion/Cardassian developments, Sisko orders station-wide countermeasures; O'Brien is directly involved in operational readiness while the threat is internal and unknown.",
+      "inflicted_by": "Changeling infiltration and sabotage campaign",
+      "obrien_reaction": "Uneasy, pressured; focused on duties while acknowledging the growing danger.",
+      "lines": [
+        "BASHIR 2: Looks like it's time for another round of blood screenings. Obviously we have a changeling infiltrator on the station.",
+        "SISKO: We can't afford to take any chances. I want blood screenings and phaser sweeps. If he's out there, we've got to find him."
+      ]
+    },
+    {
+      "description": "O'Brien’s family is evacuated off-station due to imminent war and station danger; he’s specifically worried about Molly being old enough to understand and be frightened, adding helpless parental anxiety on top of his operational burden.",
+      "suffering_type": "family_endangered",
+      "severity": "moderate",
+      "context": "In a conversation with (the impostor) Bashir, O'Brien confirms Keiko and the kids are on Bajor but expresses worry about Molly’s fear as the crisis escalates.",
+      "inflicted_by": "Dominion/Cardassian threat and the escalating war situation forcing evacuation",
+      "obrien_reaction": "Concerned, protective, anxious; trying to keep functioning while worrying about his child’s emotional state.",
+      "lines": [
+        "O'BRIEN: They made it safely to Bajor, but I'm worried about Molly.",
+        "O'BRIEN: She's getting old enough to know when something's wrong. I think she's scared."
+      ]
+    },
+    {
+      "description": "O'Brien is unknowingly socially and professionally manipulated for weeks by a Changeling impersonating Dr. Bashir—learning afterward that he trusted and interacted with an infiltrator who used that access to attempt mass destruction (the Yukon sun-bomb plot). The realization reframes weeks of his life as compromised, violating trust and safety.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "After the Yukon incident and Bashir’s return, O'Brien reacts to the revelation that “Bashir” had been a Changeling for about a month, meaning many routine interactions and decisions occurred under enemy deception.",
+      "inflicted_by": "Changeling impostor posing as Dr. Julian Bashir",
+      "obrien_reaction": "Shocked and unsettled; self-reproachful about missing obvious signs; uses gallows humor to cope.",
+      "lines": [
+        "O'BRIEN: Four weeks? Are you telling me I've been hanging around with a changeling for over a month?",
+        "BASHIR: And you never even suspected it wasn't me?",
+        "O'BRIEN: No. The worst part is, the clues were right in front of me.",
+        "O'BRIEN: Well, for one thing, he was a lot easier to get along with."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "439",
+  "episode_title": "Blood Oath",
+  "creatures": [
+    {
+      "name": "genetic virus",
+      "creature_type": "microorganism",
+      "context": "Part of Dax's memory about Curzon's blood oath and the Albino's actions; it mentions the Albino infecting children as part of his vengeance.",
+      "description": "A genetic virus that infected three Klingon children and killed them.",
+      "lines": [
+        "Somehow, he infected three innocent children with a genetic virus that killed them."
+      ],
+      "is_simile": false
+    }
+  ]
+}

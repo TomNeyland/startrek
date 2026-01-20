@@ -1,0 +1,71 @@
+{
+  "episode_num": "493",
+  "episode_title": "The Muse",
+  "creatures": [
+    {
+      "name": "changeling",
+      "creature_type": "monster",
+      "context": "During a moment in Odo's quarters, Lwaxana references Odo's shapeshifting by using a simile about a changeling holding its shape for too long.",
+      "description": "A shapeshifting alien life form referenced in a metaphor; the term changeling refers to Odo's species.",
+      "lines": [
+        "LWAXANA: Like a changeling who's had to hold his shape too long."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Onaya",
+      "creature_type": "monster",
+      "context": "Onaya is a psionic alien life form who enters Jake Sisko's life and manipulates his creativity, promising to unlock talents and grant immortality across several scenes.",
+      "description": "A psionic energy–based alien entity that enhances Jake's creativity and then seeks immortality by granting powers to others.",
+      "lines": [
+        "ONAYA: You're a writer. I could see you were somewhere else. Some place you were inventing.",
+        "ONAYA: I can spot a creative soul a galaxy away. My name is Onaya.",
+        "ONAYA: I love Cardassian architecture, the way things flow together. Kell used to say that every element had to be of a piece, yet have a beauty all it's own.",
+        "ONAYA: There are ways. Exercises. Techniques.",
+        "ONAYA: Can you show them to me?",
+        "ONAYA: Come to my quarters tonight.",
+        "ONAYA: Now, what's the most ambitious story you ever wanted to tell?",
+        "ONAYA: So many it all seems so big to you right now. You're afraid that you can't do it justice?",
+        "ONAYA: But I'll bet you know what the first line is.",
+        "ONAYA: I have something I want to show you something.",
+        "ONAYA: Revalus used it when he wrote The Wait.",
+        "ONAYA: Here.",
+        "ONAYA: Paper. I've never worked on paper before.",
+        "ONAYA: Revalus used to say that a writer should put pen to paper as if he were a painter putting brush to canvas. It's part of what he called visceral writing.",
+        "ONAYA: What's that?",
+        "ONAYA: It's one of the techniques I told you about.",
+        "ONAYA: That's why you're here.",
+        "ONAYA: Isn't it? The opening line of your novel. Write it down.",
+        "ONAYA: Now keep going.",
+        "ONAYA: What do you mean, keep going?",
+        "ONAYA: Write whatever comes to you. The idea is to create a stream of consciousness and see where that takes you. You can edit later. Just write the first thing that comes to mind. I won't look.",
+        "ONAYA: Let the words tumble out of you. Don't censor them. Feel the pen in your hand, the texture of the paper. Let yourself fall into a rhythm. You feel where my thumbs are? That's your foramen magnum. It's a focal point of the body's bioelectric field. There's another one here. (his temples) The Vulcans call them qui'lari. The Indians of ancient Earth called them shakras. I know how to stimulate them to make you feel restful or energised or even creative.",
+        "ONAYA: Yes, that's it. Let them flow.",
+        "ONAYA: Here.",
+        "ONAYA: Paper. I've never worked on paper before.",
+        "ONAYA: Revalus used to say that a writer should put pen to paper as if he were a painter putting brush to canvas. It's part of what he called visceral writing.",
+        "ONAYA: It's one of the techniques I told you about.",
+        "ONAYA: That's why you're here.",
+        "ONAYA: Isn't it? The opening line of your novel. Write it down.",
+        "ONAYA: Now keep going.",
+        "ONAYA: Write whatever comes to you. The idea is to create a stream of consciousness and see where that takes you. You can edit later. Just write the first thing that comes to mind. I won't look.",
+        "ONAYA: Let the words tumble out of you. Don't censor them. Feel the pen in your hand, the texture of the paper. Let yourself fall into a rhythm. You feel where my thumbs are? That's your foramen magnum. It's a focal point of the body's bioelectric field. There's another one here. (his temples) The Vulcans call them qui'lari. The Indians of ancient Earth called them shakras. I know how to stimulate them to make you feel restful or energised or even creative.",
+        "ONAYA: Let them flow.",
+        "ONAYA: Yes, that's it. Let them flow.",
+        "ONAYA: Jake, you should rest.",
+        "ONAYA: Your father will be home soon. You should be there.",
+        "ONAYA: Enough.",
+        "ONAYA: Is that what you did to Jake? Look at him!",
+        "ONAYA: They all die in the end, but look what I gave them in return. Immortality. Their names will live on forever.",
+        "ONAYA: And you, what do you get out of it?",
+        "ONAYA: What I need to survive so I can go on, find others and unlock their talents as well. He was the youngest I ever found. So eager, ready to give everything he had in one great burst. What a waste. I will never forget you, Jake.",
+        "ONAYA: You're not going anywhere.",
+        "ONAYA: Catullus, Tarbolde, Keats. a hundred others. I unlocked their potential.",
+        "ONAYA: They all die in the end, but look what I gave them in return. Immortality. Their names will live on forever.",
+        "ONAYA: What I need to survive so I can go on, find others and unlock their talents as well. He was the youngest I ever found. So eager, ready to give everything he had in one great burst. What a waste. I will never forget you, Jake.",
+        "ONAYA: You're not going anywhere."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "190",
+  "episode_title": "Galaxy's Child",
+  "series": "tng",
+  "similes": [
+    {
+      "line": "LAFORGE: Hoped? Guinan, the woman is about as friendly as a Circassian",
+      "speaker": "LAFORGE",
+      "adjective": "friendly",
+      "referent": "Circassian",
+      "referent_type": "person",
+      "is_scifi": false
+    }
+  ]
+}

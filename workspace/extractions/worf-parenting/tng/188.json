@@ -1,0 +1,68 @@
+{
+  "episode_num": "188",
+  "episode_title": "Clues",
+  "moments": [
+    {
+      "description": "Worf treats pain/possible injury as something he should not acknowledge, only reporting it because he was ordered to. This models emotional/physical suppression and stoic macho posturing as virtue.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In Sickbay after Troi’s incident, Worf comes in rubbing his wrist but initially resists seeking help.",
+      "alexander_reaction": "not present",
+      "worf_justification": "\"A warrior does not complain\" / Klingon stoicism; compliance with the Captain’s order rather than self-care.",
+      "lines": [
+        "WORF: A warrior does not complain about physical discomfort, but the Captain ordered us to report anything out of the ordinary."
+      ]
+    },
+    {
+      "description": "Worf immediately leaps to suspecting Data as the one who broke his wrist, emphasizing strength/violence as the plausible explanation and feeding a climate of accusation rather than reflection or de-escalation.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Ready room discussion about Worf’s broken-and-reset wrist discovered during the missing day.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as a capability-based assumption: Data is one of the few strong/fast enough to do it.",
+      "lines": [
+        "WORF: There are very few individuals on board who could have broken my wrist. Commander Data is one of those individuals.",
+        "WORF: Well, he does possess the speed and the strength."
+      ]
+    },
+    {
+      "description": "Worf defaults to full militarized posture—maximum shields, weapons ready—framing the encounter in aggressive combat terms first. While tactically sensible, it’s still the warrior-first mindset he constantly models.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Returning to the T-tauri system, Picard orders defensive readiness; Worf rapidly escalates to armed status and reports weapons readiness.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/security: following orders and standard threat response.",
+      "lines": [
+        "PICARD: Mister Worf, maximum shields. Ready all weapons.",
+        "WORF: Shields up. Photon torpedoes armed. Phasers standing by."
+      ]
+    },
+    {
+      "description": "Worf points a phaser at the possessed Troi—an impulsive, lethal-ready response against a crewmate’s body. Picard has to stop him, underscoring Worf’s reflex to solve problems with force.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On the bridge, Troi is being used as a Paxan conduit. Worf raises his weapon to shoot; Picard intervenes and Data warns it would harm Troi’s body.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protecting the ship from a perceived hostile entity; immediate threat response.",
+      "lines": [
+        "TROI: You have invaded our system.",
+        "(Worf points a phaser at Troi)",
+        "PICARD: No, Worf.",
+        "DATA: You will only harm Counsellor Troi's body."
+      ]
+    },
+    {
+      "description": "During the flashback of the first Paxan confrontation, Worf charges at the possessed Troi with a phaser and gets physically thrown—resulting in his broken wrist. It’s a repeat of the same impulse: violent direct action, even when it risks comrades and is tactically futile against superior tech.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Flashback on the bridge: Paxans take control of Troi’s body to communicate; Worf reacts by rushing in with a weapon and is overpowered, injuring himself.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior reflex/self-defense; treating the situation as a fight to win rather than a negotiation to preserve life.",
+      "lines": [
+        "DATA [OC]: They took control of Counsellor Troi's body to communicate with us.",
+        "WORF: Captain!",
+        "(Worf dashes over with a phaser. Troi grabs his wrist and throws him across the Bridge. That's how his wrist got broken)"
+      ]
+    }
+  ]
+}

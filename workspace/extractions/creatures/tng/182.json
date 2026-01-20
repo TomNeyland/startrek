@@ -1,0 +1,26 @@
+{
+  "episode_num": "182",
+  "episode_title": "Future Imperfect",
+  "creatures": [
+    {
+      "name": "Curtis Creek fish",
+      "creature_type": "animal",
+      "context": "In a holodeck memory of a Curtis Creek fishing programme, Jean-Luc recalls his mother attempting to net the fish while he and his father watch.",
+      "description": "An unspecified fish encountered in a family fishing memory used to illustrate reminiscences about the past.",
+      "lines": [
+        "And then Mom tried to net the fish, and she fell in the creek, too. And then you tried to pull us both out, and you fell in."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Barash",
+      "creature_type": "monster",
+      "context": "In the climactic tunnel sequence, Ethan reveals his true form as Barash, an alien life form.",
+      "description": "Grey alien with big eyes and very long fingers; Barash is the alien identity Ethan takes on.",
+      "lines": [
+        "My name is Barash."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "147",
+  "episode_title": "Peak Performance Stardate: 42923.4 Original Airdate: 10 Jul, 1989",
+  "creatures": [
+    {
+      "name": "Achilles",
+      "creature_type": "mythological",
+      "context": "In Data's quarters, Pulaski compares Data's sulking to Achilles in his tent, using a mythic reference during a tense moment.",
+      "description": "Achilles is a figure from Greek mythology, invoked in a simile.",
+      "lines": [
+        "PULASKI: How long are you going to sit sulking like Achilles in his tent?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "episode_num": "412",
+  "episode_title": "Vortex",
+  "creatures": [
+    {
+      "name": "Bird",
+      "creature_type": "animal",
+      "context": "Croden uses the image of cutting the necks of fowl to illustrate his brutality and equate it with killing.",
+      "description": "Birds are referenced as dinner and used to draw a grisly comparison to murder; Croden describes slaughtering fowl and implies similar ease in killing people.",
+      "lines": [
+        "Only a short, slaughter knife that I used for cutting the necks of fowl we would prepare for supper.",
+        "Imagine my surprise when I discovered that the necks of the security officers were no more difficult to cut than the birds.",
+        "Even the sound they made as the blade crossed their gullets were similar."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Chamra Vortex stone",
+      "creature_type": "microorganism",
+      "context": "In the infirmary, Bashir identifies the stone as a life form; Odo notes it's alive and possibly related to him.",
+      "description": "An amalgam of organic material and some sort of crystal; described as a living stone, potentially a distant cousin of Odo.",
+      "lines": [
+        "It's an amalgam of organic material and some sort of crystal.",
+        "You mean it's alive?",
+        "More or less. It's almost like a transitional stage between organic and inorganic matter. I've only seen one life form that even remotely resembles it.",
+        "Me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

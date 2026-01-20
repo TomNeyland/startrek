@@ -1,0 +1,39 @@
+{
+  "episode_num": "574",
+  "episode_title": "The Dogs Of War",
+  "creatures": [
+    {
+      "name": "morphogenic virus",
+      "creature_type": "microorganism",
+      "context": "In the infirmary, Bashir explains that Odo was infected with a morphogenic virus, discussing how it was transmitted and used by Section Thirty One.",
+      "description": "A virus that can alter morphogenic properties; discussed as the cause of infection in Odo and used as a carrier by a rogue organization to pass the disease to the Founders.",
+      "lines": [
+        "BASHIR: When I first discovered that you'd become infected with the morphogenic virus, I assumed you'd contracted it from the Founders.",
+        "ODO: Didn't I?",
+        "BASHIR: No. The fact is, it was you who transmitted the disease to them.",
+        "ODO: But how did I get it?",
+        "BASHIR: You were deliberately infected.",
+        "ODO: By whom?",
+        "BASHIR: Section Thirty One. They used you as a carrier, hoping you would pass on the disease to the Founders. I'm sure you were never meant to develop symptoms.",
+        "ODO: I don't care whether they meant to kill me or not. The reality is the Federation set out to destroy my people.",
+        "BASHIR: Section Thirty One aren't part of the Federation> They're a rogue organisation that",
+        "ODO: Don't split hairs with me, Doctor. They used me as an instrument to try to commit genocide. Now we may be at war with the Founders, but that's no excuse.",
+        "BASHIR: I completely agree.",
+        "ODO: And what does Starfleet intend to do about it?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "The Prophets",
+      "creature_type": "mythological",
+      "context": "Kasidy and Sisko discuss Bajoran religious beliefs, referencing the Prophets and Sisko's status as Emissary.",
+      "description": "Non-corporeal alien life forms worshipped by Bajor; considered deities in Bajoran religion.",
+      "lines": [
+        "KASIDY: The Prophets. They warned you that marrying me would bring you sorrow.",
+        "KASIDY: I know we have. And I know that we said we wouldn't let the Prophets run our lives. But that was, that was before this. What if they were trying to tell you something? That something may happen to my baby?",
+        "SISKO: I am the Emissary of the Prophets and I know that nothing is going to happen. Everything is going to be all right."
+      ],
+      "is_simile": false
+    }
+  ]
+}

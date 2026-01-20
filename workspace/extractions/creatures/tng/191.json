@@ -1,0 +1,16 @@
+{
+  "episode_num": "191",
+  "episode_title": "Night Terrors",
+  "creatures": [
+    {
+      "name": "rat",
+      "creature_type": "animal",
+      "context": "In Ten Forward, Gillespie uses a simile to express that the crew are being treated like test subjects, saying they are stuck here 'like rats.'",
+      "description": "A common Earth rodent used in laboratories; here invoked as a metaphor for the crew's confinement and perceived experimentation.",
+      "lines": [
+        "GILLESPIE: Well, I think it's some kind of experiment. You see, Captain Picard is trying to see how long we'll take it, stuck here like rats."
+      ],
+      "is_simile": true
+    }
+  ]
+}

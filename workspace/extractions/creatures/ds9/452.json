@@ -1,0 +1,16 @@
+{
+  "episode_num": "452",
+  "episode_title": "The Abandoned",
+  "creatures": [
+    {
+      "name": "shrimp",
+      "creature_type": "animal",
+      "context": "Mentioned as the seafood component in a dinner prepared by Sisko for Mardah and Jake; it is part of the Shrimp Creole dish.",
+      "description": "A crustacean, a real Earth animal; referenced as an ingredient in Shrimp Creole.",
+      "lines": [
+        "SISKO: Shrimp Creole with Mandalay sauce. One of my father's recipes."
+      ],
+      "is_simile": false
+    }
+  ]
+}

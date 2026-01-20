@@ -1,0 +1,69 @@
+{
+  "episode_num": "540",
+  "episode_title": "Change Of Heart",
+  "moments": [
+    {
+      "description": "Worf impulsively kills a Jem'Hadar in close combat by throwing his mek'leth (after a firefight), modeling lethal, warrior-first problem-solving and comfort with killing at close range.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On Soukara, Worf and Dax are ambushed by three Jem'Hadar in a clearing. They exchange fire; Worf finishes the last attacker with a thrown bladed weapon.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Tactical necessity / warrior reflexes; he treats lethal force as straightforward and unquestioned.",
+      "lines": [
+        "(shots are exchanged then Worf throws his mek'leth to kill the third.)"
+      ]
+    },
+    {
+      "description": "After Dax is badly wounded, Worf becomes emotionally shut down and harsh, rejecting humor and warmth, and frames any lightness as a dereliction of duty—showing the kind of rigid, emotionally repressed mindset that would be damaging as a parental model.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "Dax tries to lighten the mood while they race the clock through the jungle with no tricorders; Worf insists 'this is neither the time nor the place' and treats emotional connection as distraction.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty and vigilance: he claims joking made him lower his guard and endangered the mission and his wife.",
+      "lines": [
+        "DAX: Just trying to lighten the mood.",
+        "WORF: This is neither the time nor the place.",
+        "DAX: What happened to that new Worf? You know, the one with the sense of humour?",
+        "WORF: That was a mistake.",
+        "WORF: It means if I had not been joking with you, I would not have allowed the Jem'Hadar to get so close.",
+        "WORF: ...by ignoring my duty, I allowed my wife to be injured and I put the entire mission in jeopardy. It will not happen again."
+      ]
+    },
+    {
+      "description": "Worf prepares to leave Dax alone, bleeding internally, with only a medkit and instructions—prioritizing mission completion over staying with an injured loved one until he reverses himself later. This reflects a pattern of choosing duty over intimate caregiving in the moment.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Dax’s condition worsens; Worf acknowledges his duty requires finishing the extraction even if she may die, lays out a plan to return in 40–45 hours, and starts to depart.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Starfleet duty/mission necessity; the intelligence is 'potentially invaluable' and he frames leaving as required regardless of feelings.",
+      "lines": [
+        "WORF: My duty requires that I complete the mission regardless of my personal feelings.",
+        "WORF: The information Lasaran has could be potentially invaluable to the war effort.",
+        "WORF: I will be back tomorrow night.",
+        "WORF: I can have you in the stasis chamber on the runabout in forty five hours.",
+        "DAX: Just kiss me and go.",
+        "(Worf obeys... and leaves her crying.)"
+      ]
+    },
+    {
+      "description": "Worf ultimately abandons the mission (and the chance to extract intelligence that could save millions) to go back for Dax—showing major poor judgment and an all-or-nothing, impulsive decision style. As a role model, it’s a stark example of letting emotion override professional responsibility with catastrophic stakes.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After leaving, Worf’s resolve breaks; he turns back, carries Dax out, and later admits to Sisko he could have made the rendezvous but chose not to. The operative dies as a result.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Personal bond over consequences: he frames it as being unable to stand against his own heart; marriage/love supersedes Starfleet and consequences.",
+      "lines": [
+        "SISKO: Could you have made the rendezvous?",
+        "WORF: Yes.",
+        "SISKO: Yet you turned back to save Jadzia?",
+        "WORF: Yes.",
+        "SISKO: Were you aware that the information that man had could have saved millions of lives?",
+        "WORF: Yes.",
+        "WORF: ...I had to go back and it did not matter what Starfleet thought or what the consequences were. She was my wife and I could not leave her.",
+        "SISKO: As your captain, it is my duty to tell you that you made the wrong choice.",
+        "SISKO: ...this will go into your service record, and... you probably won't be offered a command on your own after this.",
+        "SISKO: You and Jadzia are not to be assigned to a mission on your own ever again."
+      ]
+    }
+  ]
+}

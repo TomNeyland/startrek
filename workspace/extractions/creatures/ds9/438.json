@@ -1,0 +1,28 @@
+{
+  "episode_num": "438",
+  "episode_title": "Profit and Loss",
+  "creatures": [
+    {
+      "name": "Mordian butterfly",
+      "creature_type": "animal",
+      "context": "Mentioned during Natima and Quark's holosuite memories of their past, describing a Mordian butterfly landing on Natima/Quark's noses as part of their reminiscence of Rhymus Major.",
+      "description": "A butterfly referenced as part of a holosuite memory; its wings are described as beating.",
+      "lines": [
+        "NATIMA: And a Mordian butterfly landed on your nose.",
+        "QUARK: And a Mordian butterfly got stuck on my nose.",
+        "QUARK: His wings were beating almost as fast as my heart."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "flitterbird",
+      "creature_type": "animal",
+      "context": "Mentioned in the same holosuite memory, describing the whisper of flitterbird wings over their heads.",
+      "description": "A bird-like creature whose wings are described as whispering in the memory.",
+      "lines": [
+        "NATIMA: The whisper of flitterbird wings over our heads."
+      ],
+      "is_simile": false
+    }
+  ]
+}

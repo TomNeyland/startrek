@@ -1,0 +1,16 @@
+{
+  "episode_num": "537",
+  "episode_title": "One Little Ship",
+  "creatures": [
+    {
+      "name": "Seltan carnosaur",
+      "creature_type": "animal",
+      "context": "In a memory recount at Quark's, Bashir and O'Brien describe the Jem'Hadar encounter and compare his size to a Seltan carnosaur, using the creature as a hyperbolic size reference.",
+      "description": "A large dinosaur-like carnivorous creature referenced in dialogue as a size comparison.",
+      "lines": [
+        "O'BRIEN: He looked as tall as a Seltan carnosaur."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "episode_num": "421",
+  "episode_title": "Demon",
+  "moments": [
+    {
+      "lines": [
+        "Release Voyager and I'll speak to my crew. And if they're willing, I'll let you duplicate the rest of us."
+      ],
+      "context": "On the Demon-class planet, Janeway threatens the entity (Demon Kim) to release Voyager and promises to allow the crew to be duplicated if they cooperate.",
+      "target": "Demon Kim (the replicated crew member) and the demon collective",
+      "reason": "To secure the release of Voyager and prevent further duplication/hostile action.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Janeway to Tuvok. Fire.",
+        "JANEWAY: I'll fire again.",
+        "JANEWAY: You leave me no choice.",
+        "JANEWAY: Janeway to Tuvok. Hold your fire."
+      ],
+      "context": "Confrontation with the Demon duplicate aboard Voyager as it threatens the ship; Janeway sequences a firing solution to stop the threat and then calls off the fire.",
+      "target": "Demon Kim (the replicate threatening Voyager)",
+      "reason": "To stop the immediate threat to Voyager and crew and regain control of the situation.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

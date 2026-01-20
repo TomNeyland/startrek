@@ -1,0 +1,16 @@
+{
+  "episode_num": "524",
+  "episode_title": "Warhead",
+  "creatures": [
+    {
+      "name": "Terrelian pheasant",
+      "creature_type": "animal",
+      "context": "Paris mentions a Terrelian pheasant as part of a romantic dinner for the anniversary of his first date with B'Elanna. It is listed alongside asparagus and a rose as his planned meal.",
+      "description": "A Terrelian pheasant, a bird used as part of a meal in Paris's dinner order.",
+      "lines": [
+        "PARIS: Neelix, you're a saint. Okay, that'll be one bottle of Mouton Rothschild, a 2342 if it's in the database. A Terrelian pheasant, steamed asparagus, and a single rose."
+      ],
+      "is_simile": false
+    }
+  ]
+}

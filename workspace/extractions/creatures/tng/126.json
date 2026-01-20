@@ -1,0 +1,26 @@
+{
+  "episode_num": "126",
+  "episode_title": "The Neutral Zone",
+  "creatures": [
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "During a tense exchange, Ralph uses the phrase 'where the bear sits' to imply who holds power or the position of dominance among the group.",
+      "description": "A real-world bear is referenced as a metaphor; no physical description provided.",
+      "lines": [
+        "RALPH: Even if you're right, what can we do about it? And besides, these old boys here don't need us telling them where the bear sits. Look here what that young fella made for me."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "pit woofie",
+      "creature_type": "animal",
+      "context": "Data and the others discuss what to do with the rescued humans; Data mentions a 'low mileage pit woofie', hinting at a dog-like pet as a life form; later Sonny references wanting such dogs.",
+      "description": "A dog-like companion; a pet animal; no detailed description provided.",
+      "lines": [
+        "DATA: Commander, a low mileage pit woofie?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

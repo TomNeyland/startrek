@@ -1,0 +1,15 @@
+{
+  "episode_num": "703",
+  "episode_title": "Critical Care",
+  "moments": [
+    {
+      "lines": [
+        "Don't bother, Harry. Just beam him to the brig."
+      ],
+      "context": "On the Bridge, Voyager locks onto Gar's ship with a tractor beam. Gar hails, and Janeway orders to beam him to the brig to prevent escape and pressure him for information.",
+      "target": "Gar",
+      "reason": "Detain Gar for interrogation and prevent escape after he attacked/abducted the Doctor's program.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

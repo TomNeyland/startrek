@@ -1,0 +1,36 @@
+{
+  "episode_num": "497",
+  "episode_title": "Body Parts",
+  "creatures": [
+    {
+      "name": "fungus",
+      "creature_type": "microorganism",
+      "context": "Keiko O'Brien wants to rappel down the cliffs of Undalar to collect a fungus sample, illustrating her botanical interests during pregnancy.",
+      "description": "A fungus; no species specified.",
+      "lines": [
+        "She wanted to go back to Bajor and rappel down the cliffs of Undalar to get a fungus sample."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snail",
+      "creature_type": "animal",
+      "context": "Quark mentions a drink called snail juice at his bar, invoking the image of snails.",
+      "description": "A snail; referenced as the source of a beverage, snail juice.",
+      "lines": [
+        "Let me pour you a snail juice."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Rom asks Quark if he closed the vole belly deal, referencing a Ferengi business deal with a wordplay on ‘vole’.",
+      "description": "A vole is mentioned as part of a Ferengi deal; no other details.",
+      "lines": [
+        "Did you close the vole belly deal?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

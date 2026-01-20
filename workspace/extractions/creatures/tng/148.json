@@ -1,0 +1,61 @@
+{
+  "episode_num": "148",
+  "episode_title": "Shades of Gray",
+  "creatures": [
+    {
+      "name": "Unknown microorganism",
+      "creature_type": "microorganism",
+      "context": "During a geological survey on Surata Four, Commander Riker is infected by an unidentified microorganism; the crew study the microbe to understand and treat the infection.",
+      "description": "Infects the nervous system, not strictly a bacteria or a virus, but with elements of both; invades the sciatic nerve and multiplies rapidly, with potential to spread to the brain.",
+      "lines": [
+        "PULASKI: The Commander's nervous system has been invaded by an unknown microorganism. Not a bacteria, not a virus, but with the elements of both.",
+        "PULASKI: There's the point of entry. The microbes are infecting the great sciatic nerve, and they are multiplying at an incredible rate. There.",
+        "PULASKI: Not surgically. The organisms fuse to the nerve, intertwining at the molecular level.",
+        "PULASKI: This microorganism is very mysterious. I can't even figure out what's keeping it alive.",
+        "PULASKI: Oh, I can kill it but not without destroying the nerves it's inhabiting.",
+        "PULASKI: The infection is spreading. It will eventually reach the brain.",
+        "PULASKI: And if it interfered with neural activity there?",
+        "PULASKI: The growth rate has doubled.",
+        "RIKER: This bug is persistent, I'll admit that.",
+        "PULASKI: We've eradicated the infection."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Rattlesnake",
+      "creature_type": "animal",
+      "context": "Riker recounts a family anecdote about a rattlesnake during his illness to illustrate resilience.",
+      "description": "A venomous North American viper known for delivering painful bites; referenced as a life-and-death comparison.",
+      "lines": [
+        "RIKER: I’m not worried. We Rikers are ornery, too. As a matter of fact, my great grandfather once got bit by a rattlesnake. After three days of intense pain, the snake died."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Armus",
+      "creature_type": "monster",
+      "context": "On the planet Skin of Evil, Armus, a dark, oily life-form, attacks the crew in a hostile encounter.",
+      "description": "A malevolent, non-humanoid alien life form inhabiting a slick on the planet; demonstrates telekinetic aggression and drains life energy.",
+      "lines": [
+        "ARMUS: I warn you.",
+        "RIKER: The creature attacked us. Lieutenant Yar is down.",
+        "ARMUS: Touch him and he dies.",
+        "ARMUS [OC]: And so do the survivors of the crash.",
+        "ARMUS: If any of you leave now, he dies."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Form of life",
+      "creature_type": "other",
+      "context": "In a memory sequence, Admiral Quinn presents a mysterious life form documented by a survey team on an uncharted planet.",
+      "description": "An unnamed alien life form described as a form of life; presented as superior, with no further detail provided in this segment.",
+      "lines": [
+        "QUINN: A form of life. It was discovered accidentally by a survey team on an uncharted planet.",
+        "RIKER: Why haven't we heard anything about that?",
+        "QUINN: Oh, you'll be hearing about it shortly, but first there remains much scientific study to be done. After all, it is a superior form of life."
+      ],
+      "is_simile": false
+    }
+  ]
+}

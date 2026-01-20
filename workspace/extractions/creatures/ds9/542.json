@@ -1,0 +1,26 @@
+{
+  "episode_num": "542",
+  "episode_title": "Inquisition",
+  "creatures": [
+    {
+      "name": "Klingon bird of prey",
+      "creature_type": "animal",
+      "context": "Sloan recounts the Dominion affair and mentions that his son's convoy dropped out of warp to rendezvous with a Klingon bird of prey, illustrating the kind of hostile encounter they faced.",
+      "description": "A predatory bird-inspired Klingon warship class; the phrase 'bird of prey' denotes a type of vessel modeled after a bird.",
+      "lines": [
+        "When my son's convoy dropped out of warp to rendezvous with a Klingon bird of prey, they found three Dominion attack ships waiting for them instead."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gag'h",
+      "creature_type": "animal",
+      "context": "Bashir, while hungry in his quarters, mentions gag'h, a Klingon live worm dish.",
+      "description": "A Klingon edible worm creature served as food; a living worm-like organism.",
+      "lines": [
+        "It's a little too early for gag'h."
+      ],
+      "is_simile": false
+    }
+  ]
+}

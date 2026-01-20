@@ -1,0 +1,36 @@
+{
+  "episode_num": "710",
+  "episode_title": "Lineage",
+  "creatures": [
+    {
+      "name": "parasite",
+      "creature_type": "parasite",
+      "context": "Inside Lieutenant Torres, a lifesign is detected; Seven of Nine suggests it could be a parasite.",
+      "description": "An unidentified organism detected inside Torres; considered a potential parasitic life form.",
+      "lines": [
+        "ICHEB: I'm detecting another lifesign.",
+        "SEVEN: Inside Lieutenant Torres. It could be a parasite."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "flying fish",
+      "creature_type": "animal",
+      "context": "In Torres' memory of a camping trip, the family notes a flying fish during their outing.",
+      "description": "A flying fish seen during a family camping moment; described as having jumped several feet in the air.",
+      "lines": [
+        "CARL: We saw a flying fish today.",
+        "JOHN: We sure did. It jumped five feet in the air."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "worm",
+      "creature_type": "animal",
+      "context": "In the Torres memory of a camping trip, a worm is seen on the ground and later involved in a prank.",
+      "description": "Earthworm encountered during a camping memory; used in a prank where a worm is placed on B'Elanna's sandwich.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

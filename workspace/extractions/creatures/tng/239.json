@@ -1,0 +1,39 @@
+{
+  "episode_num": "239",
+  "episode_title": "Aquiel",
+  "creatures": [
+    {
+      "name": "Maura",
+      "creature_type": "animal",
+      "context": "Aquiel's domesticated dog Maura is present on Relay Station and interacts with the crew during their investigation.",
+      "description": "Aquiel's pet dog, referred to as Maura, appears in Aquiel's quarters and accompanying scenes.",
+      "lines": [
+        "LAFORGE: Hey, pooch. hey, pooch, come on out of there. Come on. Come on. Hey, pooch, what are you doing in there?",
+        "AQUIEL: Maura! Come here, girl. Come on, Maura.",
+        "LAFORGE: Maura. That's the name.",
+        "AQUIEL: Maura. Shame on you. That's not like you. What a naughty dog.",
+        "LAFORGE: Yeah. Maura got a little restless.",
+        "AQUIEL: Maura, come on, not now. Maura, I said not now. Come on, give me a break here. Go lay down!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Coalescent organism",
+      "creature_type": "microorganism",
+      "context": "A rare microscopic lifeform that can absorb other organisms and mimic their form; implicated as the cause of Rocha's fate and possibly Aquiel/Uhnari's experiences.",
+      "description": "A theoretical coalescent organism that absorbs hosts, then becomes the organisms they've absorbed, potentially taking on their cellular structure and even their memories.",
+      "lines": [
+        "CRUSHER: This is going to sound very farfetched, but have you ever heard of a coalescent organism?",
+        "CRUSHER: They're rare microscopic lifeforms which need to absorb other organisms in order to survive. Now, that in itself isn't so unusual, but coalescents become the organisms they've absorbed, right down to the cellular level.",
+        "RIKER: So you think that Rocha was killed by one of these organisms?",
+        "CRUSHER: It's possible that something happened to him before he was posted to the relay station.",
+        "CRUSHER: I've checked the records. Before he was posted to the relay station, Rocha served on an outpost in the Triona System. That is a remote sector. Maybe he was absorbed by a coalescent during that mission.",
+        "CRUSHER: The microscopic organisms have a cycle of no more than five to ten seconds. We can only assume a larger, more complex coalescent would have a cycle of days, even weeks.",
+        "PICARD: Doctor, if what you're saying is true, then Rocha attacked Lieutenant Uhnari to find a new body.",
+        "RIKER: That means Uhnari is a coalescent.",
+        "WORF: There was one other person on the station. Morag. It is possible he was the one who was absorbed."
+      ],
+      "is_simile": false
+    }
+  ]
+}

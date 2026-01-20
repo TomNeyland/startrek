@@ -1,0 +1,26 @@
+{
+  "episode_num": "508",
+  "episode_title": "Thirty Days",
+  "creatures": [
+    {
+      "name": "electric eel",
+      "creature_type": "animal",
+      "context": "During the Delta Flyer encounter, the crew faces a massive underwater threat. Kim compares the creature to an electric eel after observing its biothermic discharges.",
+      "description": "Massive underwater life form capable of emitting biothermic discharges; described by a crew member as resembling an electric eel.",
+      "lines": [
+        "KIM: It's like some kind of electric eel."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "marine life",
+      "creature_type": "animal",
+      "context": "Chakotay comments on the ocean world encountered by the Moneans, noting the biosphere includes fauna.",
+      "description": "General reference to the fauna inhabiting the Monean ocean; no specific species named.",
+      "lines": [
+        "CHAKOTAY: A concentrated mass of oxygen and hydrogen. Lots of animal and plant life."
+      ],
+      "is_simile": false
+    }
+  ]
+}

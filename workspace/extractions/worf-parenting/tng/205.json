@@ -1,0 +1,51 @@
+{
+  "episode_num": "205",
+  "episode_title": "Disaster",
+  "moments": [
+    {
+      "description": "During an emergency mass-casualty situation in Ten Forward, Keiko goes into labor and Worf responds with irritation/denial, telling her she 'cannot' have the baby 'at this time' rather than offering reassurance or emotional support—modeling emotional repression and control in a crisis.",
+      "fail_type": "denial",
+      "severity": "mild",
+      "context": "Ship-wide disaster after a quantum filament strike; Ten Forward has become a triage area and Worf is left in charge. Keiko suddenly has contractions and announces she is in labor.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit insistence on situational control/appropriateness: treating childbirth as something that should be postponed because the timing is inconvenient during an emergency.",
+      "lines": [
+        "KEIKO: I'm having contractions.",
+        "KEIKO: No, I mean contractions. I'm going into labour.",
+        "WORF: You cannot. This this is not a good time, Keiko.",
+        "KEIKO: It's not open for debate. Like it or not, this baby is coming."
+      ]
+    },
+    {
+      "description": "Worf leans on rigid, procedural thinking and a computer-simulation mindset ('orderly' delivery 'by the book'), showing poor emotional attunement and discomfort with messy human needs under stress—behavior that would be a bad model for a child needing empathy and flexibility.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Keiko's labor progresses; Keiko asks if the baby has turned and whether Worf has delivered a baby before. Worf admits he only did a Starfleet emergency medical simulation and repeatedly defaults to confidence without empathy.",
+      "alexander_reaction": "not present",
+      "worf_justification": "He reassures himself with training/competence claims and the expectation that reality should match Klingon/Starfleet order and discipline (\"everything will be fine,\" reliance on simulation).",
+      "lines": [
+        "KEIKO: Worf, have you ever done this before?, delivered a baby?",
+        "WORF: Yes. No. I have taken the Starfleet Emergency Medical Course. In a computerised simulation, I assisted in the delivery of a human baby.",
+        "KEIKO: Sometimes it doesn't go by the book, Worf.",
+        "WORF: I am sure everything will be fine.",
+        "WORF: The computer simulation was not like this. That delivery was very orderly.",
+        "KEIKO: Well, I'm sorry!"
+      ]
+    },
+    {
+      "description": "Worf adopts a harsh, command-style coaching approach ('urge you gently but firmly' followed by repeated barking 'Push' commands), prioritizing control and intensity over comfort—an example of his cold, martial affect that would translate poorly to parenting and emotional support.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Keiko reaches full dilation but labor isn't proceeding exactly as Worf expects; he becomes directive and insistent during the pushing stage.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames his behavior as the correct procedural method from training: he 'must' urge her to push harder, treating support as a task with prescribed language.",
+      "lines": [
+        "WORF: Bearing down is the next stage. It should start at full dilation. Why has it not begun?",
+        "WORF: Did you feel an uncontrollable urge to push?",
+        "WORF: Now you must push with each contraction and I must urge you gently but firmly to push harder.",
+        "WORF: Push, Keiko. Push hard. Push, Keiko. Push. Push.",
+        "KEIKO: I am pushing!"
+      ]
+    }
+  ]
+}

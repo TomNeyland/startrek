@@ -1,0 +1,46 @@
+{
+  "episode_num": "2",
+  "episode_title": "Where No Man Has Gone Before",
+  "creatures": [
+    {
+      "name": "white mice",
+      "creature_type": "animal",
+      "context": "Spock uses a simile to describe how Mitchell's future relation to the crew will diverge, comparing it to a ship full of white mice.",
+      "description": "Earth laboratory mice; used here as a metaphor for a population or group that is harmless or easily managed.",
+      "lines": [
+        "SPOCK: We'll never reach an Earth base with him aboard, Jim. You heard the mathematics of it. In a month he'll have as much in common with us as we'd have with a ship full of white mice."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "Kirk and Mitchell mention a prior discussion where Mitchell claimed humans would be like insects by comparison.",
+      "description": "Generic insects referenced as a metaphor for being crushed if they got in the way.",
+      "lines": [
+        "KIRK: You've been testing your ability to take over the Enterprise. In the transporter room, you said something about us seeming like insects by comparison, squashing us if we got in your way."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "rodent things",
+      "creature_type": "animal",
+      "context": "Mitchell recalls Dimorus’s wildlife and its poisoned darts as a memory.",
+      "description": "Rodent-like creatures from the planet Dimorus, noted for throwing poisoned darts.",
+      "lines": [
+        "MITCHELL: My friend James Kirk. remember those rodent things on Dimorus? The poisoned darts they threw? I took one meant for you."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Nightingale Woman",
+      "creature_type": "animal",
+      "context": "Mitchell references a poem/book title in a memory, invoking bird imagery.",
+      "description": "Title of a poem/book; includes the term Nightingale, a bird.",
+      "lines": [
+        "MITCHELL: My love has wings. Slender, feathered things with grace in upswept curve and tapered tip. The Nightingale Woman, written by Phineas Tarbolde on the Canopius planet back in 1996. It's funny you picked that one, Doctor."
+      ],
+      "is_simile": false
+    }
+  ]
+}

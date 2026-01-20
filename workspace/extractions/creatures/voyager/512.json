@@ -1,0 +1,29 @@
+{
+  "episode_num": "512",
+  "episode_title": "Latent Image",
+  "creatures": [
+    {
+      "name": "chicken",
+      "creature_type": "animal",
+      "context": "EMH uses a cosmic analogy and mentions chicken soup while describing the deterministic nature of the universe.",
+      "description": "Earth domesticated fowl referenced in a metaphor about the inevitability of events; no physical description is given.",
+      "lines": [
+        "EMH: The primordial atom burst, sending out its radiation, setting everything in motion. One particle collides with another, gases expand, planets contract, and before you know it we've got starships and holodecks and chicken soup. In fact, you can't help but have starships and holodecks and chicken soup, because it was all determined twenty billion years ago!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Jetal",
+      "creature_type": "other",
+      "context": "Jetal is an alien Ensign aboard Voyager; her memory-imaged death is central to the EMH's investigation and memory recovery.",
+      "description": "Alien humanoid Ensign aboard Voyager who appears in the Doctor's holographic memory sequences; she dies during the alien attack depicted in the memories.",
+      "lines": [
+        "JETAL: Neelix, the power's down. Jetal to Torres.",
+        "JETAL: Doctor, I have a shuttle to fly.",
+        "JETAL: Our sensors are dead.",
+        "JETAL: I'm going to kill you."
+      ],
+      "is_simile": false
+    }
+  ]
+}

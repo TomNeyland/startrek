@@ -1,0 +1,15 @@
+{
+  "episode_num": "402",
+  "episode_title": "Nemesis",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "sphere. That should be as easy as a long sleep.",
+      "speaker": "UNKNOWN",
+      "adjective": "easy",
+      "referent": "long sleep",
+      "referent_type": "abstract",
+      "is_scifi": false
+    }
+  ]
+}

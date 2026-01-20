@@ -1,0 +1,36 @@
+{
+  "episode_num": "706",
+  "episode_title": "Flesh and Blood",
+  "creatures": [
+    {
+      "name": "wounded animal",
+      "creature_type": "animal",
+      "context": "During a tense exchange on the Voyager bridge, Captain Janeway references the danger posed by a wounded animal as a simile for the holographic prey.",
+      "description": "A generic, unnamed animal used metaphorically to illustrate danger; no specific species given.",
+      "lines": [
+        "JANEWAY: You know as well as I do that a wounded animal can be dangerous."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "holograms",
+      "creature_type": "other",
+      "context": "Throughout the episode, holographic life forms produced by holo-emitters are discussed as learning, adaptive beings that can hunt and fight; they become the focal 'creatures' in the story.",
+      "description": "Holographic life forms with memory and tactical algorithms; they can learn and adapt.",
+      "lines": [
+        "TORRES: Enhanced memory, comprehensive tactical algorithms, expandable data processing. These holograms have the ability to learn and adapt."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "spaceborne pathogens",
+      "creature_type": "microorganism",
+      "context": "The EMH mentions a Symposium on spaceborne pathogens, referencing disease-causing microorganisms as a topic of medical study.",
+      "description": "Pathogens that could be carried in space; used as a medical research topic.",
+      "lines": [
+        "EMH: They just asked me to speak at a Symposium on spaceborne pathogens."
+      ],
+      "is_simile": false
+    }
+  ]
+}

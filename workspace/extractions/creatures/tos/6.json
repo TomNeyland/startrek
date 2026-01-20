@@ -1,0 +1,54 @@
+{
+  "episode_num": "6",
+  "episode_title": "The Man Trap",
+  "creatures": [
+    {
+      "name": "The creature",
+      "creature_type": "monster",
+      "context": "An alien shapeshifter that can assume any form and drain salt from living beings; encountered after Nancy Crater turns into a lifelike disguise and becomes dangerous.",
+      "description": "Shapeshifting alien life form that feeds on salt and can imitate any person; intelligent and capable of paralyzing victims. It is implied to be the last of its kind.",
+      "lines": [
+        "KIRK: It's definite, Mister Sulu. The intruder can assume any shape.",
+        "MCCOY: The creature leading you a merry chase, Mister Sulu?",
+        "SPOCK [OC]: Crater knows the creature. If we could take him alive.",
+        "CRATER: The creature was trying to survive. It has that right, doesn't it?",
+        "KIRK: There's one, Professor. Your creature is killing my people.",
+        "CRATER: The creature is not dangerous when fed.",
+        "SPOCK [OC]: It wasn't McCoy. It was the creature. It hit me."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Buffalo",
+      "creature_type": "animal",
+      "context": "Crater discusses Earth wildlife as a simile for the alien and mentions that buffaloes were once plentiful and are now gone.",
+      "description": "Earth mammal known for its large herds and significant historical impact; used as a comparison to the alien's past and its last of its kind status.",
+      "lines": [
+        "CRATER: The last of its kind. Earth history, remember? Like the passenger pigeon or buffalo.",
+        "CRATER: Once there were millions of them prairies black with them. One herd covered three whole states, and when they moved they were like thunder.",
+        "SPOCK: The Earth buffalo. What about it?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Passenger pigeon",
+      "creature_type": "animal",
+      "context": "The passenger pigeon is cited in Crater's comparison alongside buffalo to illustrate extinction.",
+      "description": "Extinct North American bird once numbered in the billions; referenced as part of Crater's example of past life.",
+      "lines": [
+        "CRATER: The last of its kind. Earth history, remember? Like the passenger pigeon or buffalo."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Chameleon",
+      "creature_type": "animal",
+      "context": "Crater uses the chameleon as an example of protective coloring to illustrate the creature's ability to blend in.",
+      "description": "Earth reptile known for changing color to blend with its surroundings; used as a metaphor for the alien's camouflage abilities.",
+      "lines": [
+        "CRATER: The way the chameleon uses its protective colouring, an ability retained no doubt from its primitive state, the way we have retained our incisor teeth."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "episode_num": "276",
+  "episode_title": "Preemptive Strike",
+  "creatures": [
+    {
+      "name": "crickets",
+      "creature_type": "animal",
+      "context": "In the Settlement scene, the narration notes that it’s evening and the crickets are singing, establishing atmosphere.",
+      "description": "Crickets are nocturnal insects; used to set the rural/settlement ambiance.",
+      "lines": [
+        "(it's evening and the crickets are singing)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "monsters",
+      "creature_type": "monster",
+      "context": "Ro recalls childhood fear of monsters under the bed as a result of her father playing the klavion.",
+      "description": "Mythical creatures from Ro's childhood fears; referenced to illustrate memory and comfort through music.",
+      "lines": [
+        "MACIAS: My father played the klavion. When I was very young and afraid of monsters under my bed, he'd play for me. He said that the klavion had special powers. Monsters were afraid of it and when they heard it they would disappear. When I listened to that music he played for me I was never afraid to go to sleep. When he died I realised even he couldn't make all the monsters go away."
+      ],
+      "is_simile": false
+    }
+  ]
+}

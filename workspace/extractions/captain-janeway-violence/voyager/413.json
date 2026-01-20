@@ -1,0 +1,24 @@
+{
+  "episode_num": "413",
+  "episode_title": "Hunters",
+  "moments": [
+    {
+      "lines": [
+        "We don't run."
+      ],
+      "context": "Janeway refuses to retreat during the Hirogen standoff after Alpha threatens to take two of Voyager's crew; she asserts the ship will stand its ground.",
+      "target": "Hirogen Alpha (and the Hirogen ship crew)",
+      "reason": "To prevent the capture of her crew and to demonstrate resolve in the face of threat.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Then get ready for a fight. Red alert."
+      ],
+      "context": "Janeway escalates the confrontation, signaling willingness to engage in violence and deploy defenses against the Hirogen.",
+      "target": "Hirogen Alpha (and the Hirogen ships)",
+      "reason": "To deter the Hirogen and coerce them into backing off by threatening force.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

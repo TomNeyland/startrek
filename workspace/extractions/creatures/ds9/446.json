@@ -1,0 +1,36 @@
+{
+  "episode_num": "446",
+  "episode_title": "The Jem'Hadar",
+  "creatures": [
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "During the Gamma Quadrant forest sequence, Sisko notes the environment is similar to Earth and mentions life forms including fish.",
+      "description": "Fish are listed as part of the life forms present in the environment.",
+      "lines": [
+        "SISKO: Our preliminary surveys suggest it's a lot like Earth during the early Devonian period. A lot of plant life, fish, some insects, but no predators or large animals. Pretty, isn't it?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "During the same forest sequence, the environment is described as including insects.",
+      "description": "Insects are listed as part of the life forms present in the environment.",
+      "lines": [
+        "SISKO: Our preliminary surveys suggest it's a lot like Earth during the early Devonian period. A lot of plant life, fish, some insects, but no predators or large animals. Pretty, isn't it?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bugs",
+      "creature_type": "animal",
+      "context": "At the campsite, Quark complains about bugs at dinner.",
+      "description": "Quark comments on bugs in the camp environment; implies they are numerous and bothersome.",
+      "lines": [
+        "QUARK: I still say there's some dirt in the sauce. And these bugs. Look at this. They get into everything. It's disgusting."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "722",
+  "episode_title": "Endgame",
+  "creatures": [
+    {
+      "name": "spider",
+      "creature_type": "animal",
+      "context": "Descriptive narration during the nebula encounter mentions a black spider's web nearby, illustrating the scene.",
+      "description": "A spider is referenced indirectly via the phrase 'a black spider's web nearby' in the nebula description.",
+      "lines": [
+        "(They arrive at a massive ball of energy with a black spider's web near by.)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bug",
+      "creature_type": "animal",
+      "context": "Admiral Paris (as Admiral) describes the potential destruction of Voyager in a simile used during strategy discussion.",
+      "description": "Voyager would be crushed as though by a bug, used as a simile to describe the fate of Voyager if the hub is destroyed.",
+      "lines": [
+        "ADMIRAL: Voyager would be crushed like a bug."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "neurolytic pathogen",
+      "creature_type": "microorganism",
+      "context": "In the Borg Queen’s chamber, the Queen claims authorization details and interactions involve an infection with a neurolytic pathogen.",
+      "description": "A neurolytic pathogen is referenced as the organism infecting the Borg/Queen and connected to the confrontation.",
+      "lines": [
+        "QUEEN: You've infected us with an neurolytic pathogen."
+      ],
+      "is_simile": false
+    }
+  ]
+}

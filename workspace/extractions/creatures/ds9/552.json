@@ -1,0 +1,38 @@
+{
+  "episode_num": "552",
+  "episode_title": "Shadows And Symbols",
+  "creatures": [
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "Sisko experiences visions from the Bajoran wormhole inhabitants, the Prophets, who guide and speak to him during his mission.",
+      "description": "Non-corporeal beings residing in the Bajoran wormhole, revered as prophets by Bajorans; they influence Sisko's path and communications.",
+      "lines": [
+        "SISKO: I had a vision from the Prophets. I was on Tyree, in the desert, and I uncovered a face. The face of a woman.",
+        "J AKE: The Prophets have spoken.",
+        "SISKO: I know it's out there someplace. That's why the Prophets sent me here."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pah wraith",
+      "creature_type": "mythological",
+      "context": "The Pah wraith is referenced as a demonic entity linked to Dukat and the wormhole; it is discussed in relation to its departure from Dukat and the wormhole.",
+      "description": "A malevolent non-corporeal demon (the Pah wraith) associated with Bajoran mythos and the Emissary storyline; tied to the wormhole and Dukat.",
+      "lines": [
+        "SISKO: You mean the Pah wraith? It's no longer in the wormhole?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kosst Amojan",
+      "creature_type": "mythological",
+      "context": "A demon named Kosst Amojan is referenced in dialogue as no longer threatening their reality.",
+      "description": "Demon encountered in Sisko’s visions; identified by name as Kosst Amojan and described as a threat that has been cast out.",
+      "lines": [
+        "SARAH: The Kosst Amojan no longer threatens us."
+      ],
+      "is_simile": false
+    }
+  ]
+}

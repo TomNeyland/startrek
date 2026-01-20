@@ -1,0 +1,47 @@
+{
+  "episode_num": "311",
+  "episode_title": "Coda",
+  "creatures": [
+    {
+      "name": "spider",
+      "creature_type": "animal",
+      "context": "Chakotay uses a spider metaphor in the Ready Room to describe the predatory nature of the alien inhabiting Janeway's Matrix.",
+      "description": "A spider is used as a metaphor for the alien’s predatory behavior; no actual spider is described.",
+      "lines": [
+        "That alien, his Matrix. He was like the spider that has to lure a fly into his web."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fly",
+      "creature_type": "animal",
+      "context": "Referenced as the prey in the spider’s web metaphor in the Ready Room.",
+      "description": "A real Earth insect mentioned as the prey in the spider metaphor.",
+      "lines": [
+        "That alien, his Matrix. He was like the spider that has to lure a fly into his web."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "vulture",
+      "creature_type": "animal",
+      "context": "Admiring Janeway’s earlier predatory behavior, the Admiral uses a vulture simile during the Matrix sequence.",
+      "description": "A predator bird used as a simile to describe Janeway’s adversary in the Matrix.",
+      "lines": [
+        "You're more like a vulture, preying on people at the moment of their death when they're at their most vulnerable."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Vidiian Phage",
+      "creature_type": "microorganism",
+      "context": "In Sickbay, EMH identifies the disease as the Vidiian Phage, which mutates and causes dementia and hallucinations.",
+      "description": "A virus (phage) associated with Vidiians; mutates to become more infectious and spreads rapidly.",
+      "lines": [
+        "EMH: You have contracted a disease. The Vidiian Phage.",
+        "EMH: The Phage virus has mutated to become more infectious."
+      ],
+      "is_simile": false
+    }
+  ]
+}

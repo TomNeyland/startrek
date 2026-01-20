@@ -1,0 +1,28 @@
+{
+  "episode_num": "259",
+  "episode_title": "Dark Page",
+  "creatures": [
+    {
+      "name": "Wolf",
+      "creature_type": "animal",
+      "context": "During Deanna Troi's journey through her mother's memories, a wolf appears in the corridor as part of the mind-projected imagery and blocks her path, later snarling and pursuing her.",
+      "description": "A wolf-like predator encountered in the Betazoid mind projection; used to symbolize danger and fear within the memory sequence.",
+      "lines": [
+        "(Troi walks on down the corridor until a wolf blocks her way)",
+        "(but when it snarls, she turns and runs, and the wolf follows. Troi gets into a room just before it catches her)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dog",
+      "creature_type": "animal",
+      "context": "The dog appears in Hedril/Lwaxana memory sequences and is connected to Kestra's death memory, appearing by the pond and later implicated in the moment Kestra dies after pursuit.",
+      "description": "Domestic dog mentioned in memory scenes; shown playing by the pond and later involved in the memory where Kestra dies after pursuing the dog.",
+      "lines": [
+        "LWAXANA: The dog got away. She ran after him. We didn't notice.",
+        "(Hedril and Ian are playing with a small dog by the pond, while a baby is sitting nearby)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

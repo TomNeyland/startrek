@@ -1,0 +1,31 @@
+{
+  "episode_num": "432",
+  "episode_title": "The Alternate",
+  "creatures": [
+    {
+      "name": "alien metamorphic lifeform",
+      "creature_type": "monster",
+      "context": "A shapeless, metamorphic lifeform encountered on a planet; later shown to be connected to Odo as a separate lifeform that inhabits him and reacts to volcanic gas.",
+      "description": "Shapeless, viscous mass capable of metamorphosis and reproduction; interacts with the crew on the station, radiating energy and causing environmental/structural effects; ultimately becomes Odo after the gas is neutralized.",
+      "lines": [
+        "MORA: The creature you're after is",
+        "Odo. There must have been some kind of metamorphic reaction to the",
+        "volcanic gas that we encountered on the planet.",
+        "ODO: The lifeform sample is gone.",
+        "MORA: Gone?",
+        "ODO: We're not sure how or why yet.",
+        "MORA: I don't know. It's not Odo really. It's separate and independent",
+        "from the Odo we know, and yet, at the very least, it's aware of me.",
+        "MORA: The incident in the science lab. I believe that was an attempt to",
+        "rescue the lifeforms I placed in containment. The second encounter",
+        "occurred in the Infirmary where I was asleep. The third happened just a",
+        "couple of minutes ago when we got into a heated discussion in Security.",
+        "I think that even the Constable himself would arrive at the same",
+        "conclusions given the evidence. On some instinctual level, this",
+        "creature is familiar with me.",
+        "MORA: It had occurred to me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

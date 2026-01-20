@@ -1,0 +1,30 @@
+{
+  "episode_num": "478",
+  "episode_title": "Rejoined",
+  "creatures": [
+    {
+      "name": "rabbit",
+      "creature_type": "animal",
+      "context": "In a scene where Bashir jokes about performing a trick, he mentions pulling a rabbit out of someone’s ear as part of a comical aside about sleight of hand.",
+      "description": "A real Earth mammal referenced only as part of a metaphorical joke; no physical description is given.",
+      "lines": [
+        "BASHIR: Next time I'm going to pull a rabbit out of his ear."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kahn symbiont",
+      "creature_type": "parasite",
+      "context": "The Kahn symbiont is Lenara’s joined Trill symbiont. The dialogue recounts its history (previously joined to Nilani, then Lenara) and its role in the lovers’ past-life relationship, highlighting the concept of reassociation.",
+      "description": "Kahn is the name of Lenara's Trill symbiont. It has moved from host to host (Nilani to Lenara, and previously involved with Torias Dax). Its life persists beyond any single host, encapsulated by the idea that when Jadzia dies, Dax dies.",
+      "lines": [
+        "QUARK: The Kahn symbiont which is now joined to Lenara used to be joined to a woman named Nilani, and it was Nilani who married Torias Dax.",
+        "QUARK: And now Nilani is Lenara, and Torias is Jadzia. So that makes Lenara Jadzia's ex-wife.",
+        "SISKO: If you're exiled from Trill, there will be no further hosts for your symbiont. When Jadzia dies, Dax dies.",
+        "SISKO: That goes against everything you were taught during your initiate training. You've told me again and again that each host is only a link in a chain and that the life of the symbiont, no matter what happens, must go on.",
+        "SISKO: If you're exiled from Trill, there will be no further hosts for your symbiont. When Jadzia dies, Dax dies."
+      ],
+      "is_simile": false
+    }
+  ]
+}

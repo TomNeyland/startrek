@@ -1,0 +1,57 @@
+{
+  "episode_num": "130",
+  "episode_title": "The Outrageous Okona",
+  "creatures": [
+    {
+      "name": "glob fly",
+      "creature_type": "animal",
+      "context": "Worf notes an insect-like life form near the incoming ship and uses the term 'glob fly' to reference it.",
+      "description": "An insect-like life form described as a Klingon fly, very small and buzzing, observed by the crew.",
+      "lines": [
+        "WORF: Another glob fly.",
+        "DATA: A Klingon fly, half the size of an Earth mosquito, with no sting and a buzzing sound like this."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Earth mosquito",
+      "creature_type": "animal",
+      "context": "Data uses the Earth mosquito as the size reference when describing the Klingon fly.",
+      "description": "Earth mosquito referenced for size comparison; no further details provided.",
+      "lines": [
+        "DATA: A Klingon fly, half the size of an Earth mosquito, with no sting and a buzzing sound like this."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "canaries",
+      "creature_type": "animal",
+      "context": "Okona uses canaries in a cargo-loading metaphor to illustrate keeping them aloft.",
+      "description": "Canaries used in a simile about cargo weight and flight.",
+      "lines": [
+        "OKONA: Life is like loading twice your cargo weight onto your spacecraft. If it's canaries and you can keep half of them flying all the time, you're all right."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Data tells a joke that involves a dog, used as a humorous comparison.",
+      "description": "A dog is mentioned in a joke: a pork chop is hung around the narrator's neck so the dog would play with him.",
+      "lines": [
+        "I was so ugly as a child they hung a pork chop around my neck so the dog would play with me."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "A comic mentions 'weird bird calls' as potential humor material.",
+      "description": "Birds are referenced in the comedian's routine as a source of humorous material.",
+      "lines": [
+        "COMIC: did you consider juggling, weird bird calls, stuff like that?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

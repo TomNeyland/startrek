@@ -1,0 +1,26 @@
+{
+  "episode_num": "520",
+  "episode_title": "Children of Time",
+  "creatures": [
+    {
+      "name": "yarbear",
+      "creature_type": "monster",
+      "context": "Brota recounts Klingon warrior lore in Gaia's settlement and mentions a yarbear to illustrate a fearsome creature he battled.",
+      "description": "A large bear-like predator; Brota says he slew one three metres tall and it maimed him.",
+      "lines": [
+        "BROTA: Last year, I slew a yarbear three metres tall. Your mek'leth was my only weapon. The beast maimed me, and for a time it seemed I would die from my wounds. Now I wish I had. It would have been a warrior's death."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "torga",
+      "creature_type": "animal",
+      "context": "Gabriel expresses a Klingon youth's dream of becoming a hunter, mentioning a wild torga as a creature to ride.",
+      "description": "A wild hunting animal; referenced as something Gabriel wants to ride and hunt.",
+      "lines": [
+        "GABRIEL: I'm going to be one of them someday. I'll ride a wild torga and go hunting, and only come to the settlement to trade furs for the things I need."
+      ],
+      "is_simile": false
+    }
+  ]
+}

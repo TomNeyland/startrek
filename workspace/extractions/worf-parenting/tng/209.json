@@ -1,0 +1,17 @@
+{
+  "episode_num": "209",
+  "episode_title": "A Matter of Time",
+  "moments": [
+    {
+      "description": "Worf’s suspicious, security-first posture toward Rasmussen is validated, but he escalates to a threat of forced entry ‘with explosives’ in a tense confrontation in the shuttlebay—an aggressive, intimidation-forward approach that models violence as the go-to solution.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After multiple objects go missing, Picard confronts Rasmussen in the shuttlebay and orders an inspection of the time vessel. Rasmussen refuses to open it, tries to control access, and stalls. Worf responds with a blunt threat of breaching the craft by force.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security imperative / duty: if a suspect refuses compliance, Worf will use force to ensure access and protect the ship.",
+      "lines": [
+        "WORF: If you will not open the vessel, I will. With explosives, if necessary."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "714",
+  "episode_title": "Workforce",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Come on, shut off that damn alarm and I promise I'll never violate you again."
+      ],
+      "context": "In the Power Distribution Plant, an alarm is sounding due to an input error; Janeway is urging the system (via the alarm/control console) to stop the alarm and avoid triggering further action.",
+      "target": "alarm system / control console",
+      "reason": "To stop the alarm and prevent further disruption or risk.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "JANEWAY: Come on, do it."
+      ],
+      "context": "In the Power Distribution Plant, Janeway urges Jaffen to take decisive action that could cause the core to overload and trigger an automatic shutdown of the main power.",
+      "target": "power core / main power grid / central computer",
+      "reason": "To force a dangerous system shutdown that would disable the plant and allow escape.",
+      "violence_type": "other"
+    }
+  ]
+}

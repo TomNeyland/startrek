@@ -1,0 +1,48 @@
+{
+  "episode_num": "257",
+  "episode_title": "Gambit part 2",
+  "moments": [
+    {
+      "description": "As acting First Officer under Data, Worf repeatedly pushes for aggressive, unilateral action (disable the mercenaries before they can escape; later, seize and interrogate a Klingon shuttle pilot) and frames restraint as a mistake, modeling a hair-trigger, coercive approach to conflict resolution.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the bridge after the mercenary ship tries to flee, and later when a Klingon shuttle (Koral) is encountered en route to the Hyralan Sector. Worf argues for disabling/boarding actions even when Data cites treaty limits.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Tactical necessity; preventing escape; exploiting a treaty loophole (\"health and safety inspection\") to justify a search/interrogation.",
+      "lines": [
+        "WORF: \"Sir, we cannot be able to track them with our sensors if they go to warp. I can still disable them\"",
+        "WORF: \"If we had not let them to escape, this would not be necessary.\"",
+        "WORF: \"Sir, may I recommend that we bring the shuttle aboard with our tractor beam, search it, and interrogate Koral.\"",
+        "WORF: \"Yes, sir. However, the Treaty does give us the right to conduct health and safety inspections of any ship in our space.\""
+      ]
+    },
+    {
+      "description": "Data formally reprimands Worf for undermining command authority in front of the crew—Worf’s public irritation and repeated second-guessing demonstrates poor emotional discipline and judgment, the kind of rigid, confrontational behavior that would be a toxic example for a child learning how to handle disagreement and authority.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Data’s ready room, Data confronts Worf about repeatedly questioning orders publicly while serving as First Officer.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty to provide alternatives; prior norm as Security Chief to voice dissent openly even against Picard/Riker.",
+      "lines": [
+        "DATA: \"Lieutenant, I am dissatisfied with your performance as First Officer.\"",
+        "DATA: \"You continually question my orders in front of the crew. I do not believe this is appropriate behaviour.\"",
+        "WORF: \"But is it not my duty to offer you alternatives?\"",
+        "DATA: \"Yes. But once I have made a decision, it is your job to carry it out regardless of how you may personally feel.\""
+      ]
+    },
+    {
+      "description": "During the dubious ‘health and safety inspection’ of Koral’s shuttle, Worf escalates into advocating deception and rights violations (downloading computer memory; fabricating radiation anomalies) and dismisses Crusher’s ethical concerns—modeling exactly the kind of ends-justify-the-means mindset and coerciveness that would be damaging if Alexander were watching Worf treat rules and consent as obstacles.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "In the shuttlebay while inspecting Koral’s shuttle, Crusher reports nothing abnormal; Worf insists Koral is hiding something and proposes expanding the inspection into an invasive search using a pretext.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Suspicion that Koral is hiding something; willingness to manufacture a justification to proceed.",
+      "lines": [
+        "WORF: \"He must be hiding something. We should download his computer memory and analyse it.\"",
+        "CRUSHER: \"I'd have a hard time defending that as part of a safety inspection.\"",
+        "WORF: \"We could claim that the computer was generating abnormal radiation signatures.\"",
+        "CRUSHER: \"Worf, we're on pretty shaky ground as it is.\""
+      ]
+    }
+  ]
+}

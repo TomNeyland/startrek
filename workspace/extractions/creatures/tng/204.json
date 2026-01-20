@@ -1,0 +1,51 @@
+{
+  "episode_num": "204",
+  "episode_title": "Silicon Avatar",
+  "creatures": [
+    {
+      "name": "Crystalline Entity",
+      "creature_type": "monster",
+      "context": "The Crystalline Entity is the alien life form responsible for the Melona Four attack; the crew discuss its nature and pursue a way to communicate with it.",
+      "description": "A gigantic crystalline life form that strips life from worlds and converts it into energy; described as an electromagnetic collector.",
+      "lines": [
+        "RIKER: The Crystalline Entity paid us a visit. We lost two colonists, but we got the rest in here.",
+        "RIKER: Data we've only seen the Crystalline Entity once before. How do you know these metals will protect us?",
+        "MARR: The Crystalline Entity seems to function like a gigantic electromagnetic collector. It needs a lot of power to keep going so it strips every form of life from the worlds it encounters and converts it all into energy.",
+        "DATA: The Crystalline Entity is moving away, sir.",
+        "Captain's log, stardate 45122.3. We have notified Starfleet Command of our intention to pursue and investigate the Crystalline Entity.",
+        "PICARD: I would argue that the Crystalline Entity has as much right to be here as we do."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sperm whale",
+      "creature_type": "animal",
+      "context": "Picard uses a natural example of a large predator to argue that predatory behavior is not inherently evil and may reflect natural feeding needs.",
+      "description": "A large toothed whale that eats squid; used in a simile to compare the Entity’s behavior to natural predation.",
+      "lines": [
+        "PICARD: Doctor, the sperm whale on Earth devours millions of cuttlefish as it roams the oceans. It is not evil. It is feeding. The same may be true of the Crystalline Entity."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "cuttlefish",
+      "creature_type": "animal",
+      "context": "Appears in the same simile as the sperm whale to illustrate natural predation.",
+      "description": "A mollusk-like sea creature; cited as the prey consumed by the sperm whale in the simile.",
+      "lines": [
+        "PICARD: Doctor, the sperm whale on Earth devours millions of cuttlefish as it roams the oceans. It is not evil. It is feeding. The same may be true of the Crystalline Entity."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "soil bacteria",
+      "creature_type": "microorganism",
+      "context": "Describing the extent of devastation, noting that nothing remains including soil bacteria.",
+      "description": "Microorganisms in soil; mentioned as absent from the devastated environment.",
+      "lines": [
+        "RIKER: There's no vegetation, no insects, not even soil bacteria. It left nothing."
+      ],
+      "is_simile": false
+    }
+  ]
+}

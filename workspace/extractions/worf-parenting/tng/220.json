@@ -1,0 +1,99 @@
+{
+  "episode_num": "220",
+  "episode_title": "Cost of Living",
+  "moments": [
+    {
+      "description": "Worf escalates a minor housekeeping issue into a hostile confrontation, insisting his version of the rules is self-evident and arguing over technicalities rather than connecting with Alexander.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "In Troi's office, Worf brings a dispute about Alexander not putting soiled clothing in the garment reprocessor before playing. Troi notes the hostility and tries to mediate.",
+      "alexander_reaction": "Argues back defensively, insisting he wasn't told today; the conflict is tense and adversarial.",
+      "worf_justification": "Rules/duty-oriented parenting; assumes Klingon-style discipline is required and that rules automatically carry over day to day.",
+      "lines": [
+        "WORF: My instructions were clear.",
+        "ALEXANDER: They were not!",
+        "WORF: You were specifically told that.",
+        "ALEXANDER: You told me that yesterday, not today!",
+        "TROI: I sense a touch of hostility here, gentlemen."
+      ]
+    },
+    {
+      "description": "Worf denies Alexander’s complaint about being yelled at, minimizing Alexander’s emotional experience instead of acknowledging it and adjusting his behavior.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "Troi proposes a parent-child ‘contract’ including responsibilities on both sides; Alexander asks for 'No yelling' as Worf’s promise.",
+      "alexander_reaction": "Asks for a clear emotional boundary (‘No yelling’), implying he feels intimidated or unheard at home.",
+      "worf_justification": "Self-image/denial; insists his intensity isn’t 'yelling' and avoids engaging with the underlying feeling.",
+      "lines": [
+        "ALEXANDER: No yelling.",
+        "WORF: I do (softer) I do not yell."
+      ]
+    },
+    {
+      "description": "Worf characterizes Alexander as unreasonable (“the boy is unreasonable”) to other adults, framing the child as the problem rather than treating the conflict as a relationship issue requiring parental leadership and empathy.",
+      "fail_type": "disappointment",
+      "severity": "mild",
+      "context": "In Ten Forward, Worf seeks Troi’s help because they can’t agree on the ‘contract.’ Lwaxana comments on children being unreasonable.",
+      "alexander_reaction": "Complains ‘He’s not fair!’ reinforcing that he feels powerless and judged.",
+      "worf_justification": "Authority-first parenting; expects compliance and interprets pushback as irrationality.",
+      "lines": [
+        "ALEXANDER: He's not fair!",
+        "WORF: The boy is unreasonable."
+      ]
+    },
+    {
+      "description": "Alexander explicitly states Worf is emotionally unreachable and rule-obsessed; this is presented as a consequence of Worf’s cold, rigid parenting style.",
+      "fail_type": "emotional_neglect",
+      "severity": "severe",
+      "context": "Alexander confides in Lwaxana while trying to avoid returning to his quarters before Worf arrives.",
+      "alexander_reaction": "Openly expresses hatred and grief; indicates he’s overwhelmed and doesn’t know how to meet expectations.",
+      "worf_justification": "Not present (but Alexander attributes Worf’s motivations to rules/constant correctness).",
+      "lines": [
+        "ALEXANDER: I wanted to leave before my father got back.",
+        "ALEXANDER: I hate him. I wish my mother was here. But she died.",
+        "ALEXANDER: All he cares about are rules. I'm supposed to do everything right all the time. I don't know how."
+      ]
+    },
+    {
+      "description": "Worf responds to Alexander copying ‘laughing hour’ by shutting it down and ordering obedience, treating Alexander’s attempt at joy/connection as misbehavior; he prioritizes control and routine over understanding why Alexander is acting out.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "At dinner, Alexander is laughing as taught on the holodeck; Worf orders him to stop and eat, dismissing Alexander’s promised meeting.",
+      "alexander_reaction": "Uses Worf’s own words and Klingon framing back at him; becomes confused and leaves.",
+      "worf_justification": "Discipline and schedule (‘dinner hour’); dismisses ‘wisdom’/feelings as secondary to eating and compliance.",
+      "lines": [
+        "WORF: What are you doing? What is that noise?",
+        "WORF: That is enough, please. It is your dinner hour. Eat.",
+        "WORF: Wisdom will wait, I assure you."
+      ]
+    },
+    {
+      "description": "Worf gives an absolute Klingon moral rule (“A Klingon ever breaks his word”), then immediately tries to revoke it when it becomes inconvenient—modeling hypocrisy and confusing values-based guidance.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Alexander says he promised Lwaxana another ‘lesson’ and asks if he should break his promise. Worf first reinforces a rigid honor rule, then backtracks to force dinner compliance.",
+      "alexander_reaction": "Takes Worf literally, attempts to act with ‘honor,’ then states directly that Worf is confusing him and leaves.",
+      "worf_justification": "Klingon honor rhetoric used instrumentally; when it conflicts with Worf’s immediate authority needs, he changes the rule.",
+      "lines": [
+        "ALEXANDER: I promised. Should I break my promise, Father?",
+        "WORF: A Klingon ever breaks his word.",
+        "ALEXANDER: You said no Klingon ever breaks his word.",
+        "WORF: I did not mean now.",
+        "ALEXANDER: I don't understand, Father. You're confusing me."
+      ]
+    },
+    {
+      "description": "Worf frames Alexander’s choices entirely through obedience and ‘dinner hour’ duty, ignoring the emotional/relational issue driving Alexander’s behavior (seeking warmth and permission to be a kid).",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "In Lwaxana’s quarters, Worf arrives to retrieve Alexander and emphasizes schedule/authority, while Troi points out Lwaxana is undermining the parenting plan.",
+      "alexander_reaction": "Protests and tries to continue the enjoyable activity (‘we’re going to go to the holodeck’).",
+      "worf_justification": "Parental authority and routine; household order as paramount.",
+      "lines": [
+        "WORF: Mrs. Troi, it is Alexander's dinner hour.",
+        "WORF: Alexander, you will return to our quarters and have dinner.",
+        "ALEXANDER: But we're going to go to the holodeck."
+      ]
+    }
+  ]
+}

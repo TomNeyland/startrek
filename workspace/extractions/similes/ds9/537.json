@@ -1,0 +1,15 @@
+{
+  "episode_num": "537",
+  "episode_title": "One Little Ship",
+  "series": "ds9",
+  "similes": [
+    {
+      "line": "O'BRIEN: He looked as tall as a Seltan carnosaur. We were so close, you",
+      "speaker": "O'BRIEN",
+      "adjective": "tall",
+      "referent": "Seltan carnosaur",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

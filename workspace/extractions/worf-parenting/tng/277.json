@@ -1,0 +1,59 @@
+{
+  "episode_num": "277",
+  "episode_title": "All Good Things",
+  "moments": [
+    {
+      "description": "Future-timeline Worf refuses Picard/Crusher’s request to cross into Klingon-controlled space, citing his duty to the Empire and adherence to regulations over personal loyalty (and the humanitarian/urgent nature of the mission). This models rigid, duty-first thinking and emotional distance—exactly the kind of prioritization that would be damaging if Alexander were looking for warmth or flexibility from him.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Future timeline: Picard and crew aboard the Pasteur need permission to cross the Klingon border into the former Neutral Zone/Devron system. They contact Worf, now a Klingon governor near the border.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty to the Empire; adherence to regulations; safety concerns about the Neutral Zone.",
+      "lines": [
+        "WORF [on viewscreen]: \"Yes. But you must realise I am no longer a member of the High Council.\"",
+        "WORF [on viewscreen]: \"I must refuse. It is for your own safety.\"",
+        "WORF [on viewscreen]: \"I am sorry. My first duty is to the Empire. I must adhere to regulations.\""
+      ]
+    },
+    {
+      "description": "Worf is goaded into granting permission only after Picard challenges his Klingon honor and accuses him of not being the Worf he once knew. This shows how easily Worf’s sense of identity can be manipulated via ‘honour’ language—an unhealthy, pride-driven trigger that undercuts good judgment and would be a terrible example for a child learning how to make decisions under pressure.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Future timeline: Picard emotionally pressures Worf by invoking Klingon honor/loyalty and accusing him of being rule-bound rather than honorable; Worf erupts, then relents on the condition he comes along.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/trust/loyalty; refusal to be shamed; agrees only if he can control the risk by accompanying them.",
+      "lines": [
+        "PICARD: \"...the Worf that I remember was more concerned with things like honour and loyalty than rules and regulations.\"",
+        "WORF [on viewscreen]: \"Dor sHo GHA! You have always used your knowledge of Klingon honour and tradition to get what you want from me.\"",
+        "PICARD: \"Because it always works, Worf.\"",
+        "WORF [on viewscreen]: \"Very well. You may cross the border. But only if I come with you.\""
+      ]
+    },
+    {
+      "description": "When the Pasteur is attacked by Klingon ships, Worf immediately uses a Klingon surrender declaration—framing the moment in warrior-code terms rather than any empathetic or de-escalatory appeal. It’s not ‘wrong’ tactically, but it underlines how Worf defaults to martial identity and ritualized honor-language in crises, reinforcing the warrior-obsession persona that would be a damaging role model for Alexander.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Future timeline: The Pasteur (a medical ship) is attacked; shields collapse; Crusher orders Worf to signal surrender.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon protocol/warrior custom in a combat crisis; following Crusher’s order to surrender.",
+      "lines": [
+        "CRUSHER: \"Worf, signal our surrender.\"",
+        "WORF: \"Tos Vah'cha Worf, do'lo jegh!\"",
+        "WORF: \"Our shields have collapsed. We are defenceless.\""
+      ]
+    },
+    {
+      "description": "Worf escalates a long-running feud with Riker into a moralistic ‘honour’ indictment, implying Riker lacks honor/loyalty. This is classic Worf: personal grievance reframed as moral superiority. As a role model, it teaches rigid, punitive thinking and emotional immaturity—especially corrosive in a family context where repair and accountability matter.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Future timeline: After Riker rescues the Pasteur crew, he criticizes Worf for accompanying Picard on the mission. Worf fires back by attacking Riker’s honor and loyalty rather than focusing on the shared emergency.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor and loyalty as higher virtues than pragmatism; blaming Riker’s refusal for the crisis.",
+      "lines": [
+        "RIKER: \"...I thought you had more sense than to send a defenceless ship across the border into hostile territory with no escort.\"",
+        "WORF: \"If you had not turned down the Captain when he came to you for help, none of this would have happened.\"",
+        "WORF: \"Unlike you, I still have a sense of honour and loyalty.\""
+      ]
+    }
+  ]
+}

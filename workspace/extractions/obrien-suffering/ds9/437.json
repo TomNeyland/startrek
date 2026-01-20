@@ -1,0 +1,64 @@
+{
+  "episode_num": "437",
+  "episode_title": "Playing God",
+  "moments": [
+    {
+      "description": "O'Brien is tasked with dealing with an out-of-control Cardassian vole infestation spreading into newly-accessed station areas; the pests chew through critical cabling and later even eat through security field energy lines, undermining station safety and directly causing a containment breach that lets a dangerous energy mass escape.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In Ops and the science lab, O'Brien is repeatedly pulled into damage control and vermin-control engineering, culminating in the voles compromising the lab forcefield lines and making it impossible to keep the proto-universe secured.",
+      "inflicted_by": "Cardassian vole infestation (a Cardassian legacy of DS9’s infrastructure)",
+      "obrien_reaction": "Keeps working the problem pragmatically (proposes EM lures/sonic generator), reports the bad news bluntly, and pivots to emergency containment/repair work when the infestation directly causes a breach.",
+      "lines": [
+        "O'BRIEN: \"They weren't bothering us until we started moving into areas of the station that they've been hiding in. Now they're spreading out all over the place.\"",
+        "O'BRIEN: \"They seem to be attracted to electromagnetic fields.\"",
+        "O'BRIEN: \"I can't, and it would take days to round them all up. We'd have to evacuate the station.\"",
+        "O'BRIEN: \"Voles have eaten through the security field energy lines. No telling how long it'll take me to set up another field.\""
+      ]
+    },
+    {
+      "description": "O'Brien accidentally blasts Quark with the prototype directional sonic generator at point-blank range, causing immediate intense pain and panic—an avoidable mishap that reflects back on O'Brien as a stressful, error-prone situation while he’s under pressure to solve the infestation fast.",
+      "suffering_type": "professional_indignity",
+      "severity": "minor",
+      "context": "In Ops, while demonstrating/explaining the new vole-control device to Quark, O'Brien turns it on while it’s pointed at him.",
+      "inflicted_by": "O'Brien’s own mistake with the sonic generator (under time pressure)",
+      "obrien_reaction": "Immediately shuts it off and checks on Quark, embarrassed and concerned.",
+      "lines": [
+        "O'BRIEN: \"Relax, Quark. We're working on something new that ought to make the voles beg for mercy.\"",
+        "QUARK: \"ARGH! Stop! Stop!\"",
+        "O'BRIEN: \"You all right? Are you all right?\""
+      ]
+    },
+    {
+      "description": "O'Brien is put on emergency duty to construct a high-strength containment field for a rapidly-expanding proto-universe that threatens to destroy the lab and ultimately the station; he has to race the clock, pull crews out ahead of expansions, and then respond to an actual hull breach with sealing/repair operations.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "After Dax identifies the mass as a proto-universe, Sisko orders O'Brien to prepare containment and later to seal off and repair section fourteen after a violent expansion breaches the hull.",
+      "inflicted_by": "Proto-universe energy mass + time pressure + station damage cascade",
+      "obrien_reaction": "Executes orders quickly, warns about timing, and coordinates crew safety while continuing technical work despite escalating risk.",
+      "lines": [
+        "O'BRIEN: \"Yes, sir.\"",
+        "O'BRIEN [OC]: \"Commander, if we're going to implement that containment field, we'd better do it now. In two minutes, this thing's going to expand.\"",
+        "SISKO [OC]: \"Get your people out of there, Chief.\"",
+        "COMPUTER: \"Warning. Hull breach, level twenty two section fourteen.\"",
+        "SISKO: \"Sisko to O'Brien. Seal off section fourteen. Move your repair crews in.\"",
+        "O'BRIEN [OC]: \"Aye, sir.\""
+      ]
+    },
+    {
+      "description": "O'Brien operates the transporter to move the unstable containment field enclosing the proto-universe onto the runabout, fighting dangerous phase variation/energy fluctuation interference that nearly prevents transport—failure would mean catastrophic release or loss of the only viable option.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In Ops during the final plan to take the proto-universe back through the wormhole, O'Brien locks onto and energizes the containment field while the fluctuations disrupt transporter stability.",
+      "inflicted_by": "Energy fluctuations from the proto-universe interacting with the transporter systems",
+      "obrien_reaction": "Stays calm, stabilizes the lock, and switches the transporter to secure mode until readings hold.",
+      "lines": [
+        "O'BRIEN: \"Locking on to the containment field.\"",
+        "DAX: \"Chief, we're getting a phase variation here.\"",
+        "O'BRIEN: \"Stand by. The energy fluctuations are driving the transporter crazy.\"",
+        "O'BRIEN: \"Switching your transporter to secure mode. Readings are stable.\"",
+        "O'BRIEN [OC]: \"Energy readings from the containment field are holding.\""
+      ]
+    }
+  ]
+}

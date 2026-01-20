@@ -1,0 +1,37 @@
+{
+  "episode_num": "237",
+  "episode_title": "Chain of Command, Part",
+  "creatures": [
+    {
+      "name": "wompat",
+      "creature_type": "animal",
+      "context": "In the interrogation scene aboard the Cardassian facility, Madred mentions his daughter's pet, a wompat, addressing Picard's potential feelings about life under Cardassian rule.",
+      "description": "A pet owned by Jil Orra; kept in a cage; the term wompat is used; not much detail given about its species.",
+      "lines": [
+        "MADRED: I want you to be very careful with your wompat from now on, Jil Orra."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gettle",
+      "creature_type": "animal",
+      "context": "Mentioned as part of Madred's childhood memory while he describes living in poverty and war, used in a simile about warmth.",
+      "description": "A wild animal used by Madred's family; referenced in a simile about sleeping in doorways for warmth.",
+      "lines": [
+        "we slept together in doorways, like packs of wild gettles, for warmth."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "taspar",
+      "creature_type": "animal",
+      "context": "Madred recounts his past, describing taspar as a creature whose eggs he found and whose live specimen he later consumed; used to illustrate cruelty and memory.",
+      "description": "Taspar is a creature whose eggs were found; live taspar and taspar eggs are described; boiled taspar egg is eaten; the story recounts a nest and eggs.",
+      "lines": [
+        "MADRED: Oh, you're awake. Have something to eat. I insist. Boiled taspar egg. It's a delicacy I'm happy to share with you.",
+        "MADRED: Wonderful. Wonderful. I like you, human. Most people become ill at the sight of live taspar. I remember the first time I ate a live taspar. I was six years old and living on the streets of Lakat. There was a band of children, four, five, six years old, some even smaller, desperately trying to survive. We were thin, scrawny little animals, constantly hungry, always cold. We slept together in doorways, like packs of wild gettles, for warmth. Once, I found a nest. Taspars had mated and built a nest in the eave of a burnt-out building and I found three eggs in it. It was like finding treasure. I cracked one open on the spot and ate it, very much as you just did. I planned to save the other two. They would keep me alive for another week. But of course, an older boy saw them and wanted them, and he got them. But he had to break my arm to do it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

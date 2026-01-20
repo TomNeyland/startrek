@@ -1,0 +1,57 @@
+{
+  "episode_num": "130",
+  "episode_title": "The Outrageous Okona",
+  "moments": [
+    {
+      "description": "Worf reflexively urges restricting Okona’s access to the ship, defaulting to suspicion/control rather than openness—an example of the rigid, guarded demeanor that would model emotional distance and distrust as ‘strength.’",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Bridge, the Enterprise prepares to render assistance to Okona’s disabled vessel; Riker suggests bringing him aboard.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security-first caution; implied duty to protect the ship.",
+      "lines": [
+        "WORF: Sir, recommend limited access to our ship.",
+        "PICARD: Agreed."
+      ]
+    },
+    {
+      "description": "Worf performs a stern, intimidating security intake (demanding weapons, rejecting Okona’s minimization of a concealed knife). It’s professional, but the hardline, humorless posture reinforces the ‘force/compliance’ version of authority—poor role-model energy if a child were watching.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Transporter room arrival; Okona beams aboard and is processed by security.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security protocol and enforcement of orders.",
+      "lines": [
+        "WORF: Your weapons, please.",
+        "OKONA: It's more of a piece of jewellry than a weapon. A remembrance."
+      ]
+    },
+    {
+      "description": "Worf uses a dismissive Klingon insult (‘glob fly’) in a tense diplomatic situation, showing contempt rather than restraint—modeling petty aggression and cultural chauvinism.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Bridge, a second ship appears and tensions rise as two parties demand Okona.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Derision framed as Klingon toughness; no explicit justification given.",
+      "lines": [
+        "WORF: Another glob fly.",
+        "DATA: A Klingon fly, half the size of an Earth mosquito, with no sting and a buzzing sound like this.",
+        "PICARD: Data."
+      ]
+    },
+    {
+      "description": "Worf barges into crew quarters and physically dominates the situation to seize Okona, interrupting an intimate moment and escalating with a barked command (“Now!”). It’s an unnecessarily forceful, confrontational approach that models impulsive intimidation as problem-solving.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Picard orders Okona located; Worf finds him in a crew member’s quarters and drags him to the Bridge.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Following orders; urgency of a ship-level crisis.",
+      "lines": [
+        "WORF: You will come with me to the main Bridge.",
+        "OKONA: I'm sure it can wait a few minutes.",
+        "WORF: Now!",
+        "WORF: I'd like that. But I have my orders."
+      ]
+    }
+  ]
+}

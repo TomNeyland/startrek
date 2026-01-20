@@ -1,0 +1,57 @@
+{
+  "episode_num": "525",
+  "episode_title": "A Time To Stand",
+  "moments": [
+    {
+      "description": "O'Brien is visibly exhausted and emotionally fraying after months of continuous Dominion War retreat-and-engage fighting, snapping in front of Sisko and expressing bitterness and hopelessness about the slaughter and lack of progress.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "On the bridge after the battered fleet escapes pursuit; the crew is running on almost no sleep and morale is collapsing.",
+      "inflicted_by": "Dominion War (prolonged combat stress, sleep deprivation, cumulative losses)",
+      "obrien_reaction": "Vents angrily and sarcastically, then immediately apologises and minimises it as lack of sleep.",
+      "lines": [
+        "O'BRIEN: \"I guess they got tired of looking at our backs. Three months of bloody slaughter and what have we got to show for it? Not a damn thing. Engage, retreat, engage, retreat.\"",
+        "O'BRIEN: \"Just once I would've liked to have gotten a look at their backs.\"",
+        "SISKO: \"Chief, that's enough.\"",
+        "O'BRIEN: \"Sorry, sir. Nothing a little sleep won't cure.\""
+      ]
+    },
+    {
+      "description": "O'Brien is caught in a sudden friendly-fire engagement when the USS Centaur mistakenly attacks their captured Jem'Hadar ship; the ship takes hits, systems are damaged, and they are forced into a risky border-crossing and return-fire situation while comms are down.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "En route into Cardassian/Dominion space on a covert mission; the Centaur fires repeatedly, and the crew cannot immediately communicate or safely retaliate.",
+      "inflicted_by": "USS Centaur (mistaken identity) and the inherent danger of operating a disguised enemy vessel with comms failure",
+      "obrien_reaction": "Pushes for action under fire, then carries out weapons return-fire/defensive actions and worries about what Reynolds is doing as Dominion ships arrive.",
+      "lines": [
+        "(BOOM)",
+        "SISKO: \"Cadet, open a channel to the Centaur.\"",
+        "NOG: \"I can't. Our comm. system's down.\"",
+        "(BOOM)",
+        "O'BRIEN: \"We better do something.\"",
+        "O'BRIEN: \"I hope he knows what he's doing.\"",
+        "DAX: \"Captain, that last hit damaged one of our guidance thrusters.\"",
+        "GARAK: \"Nice work, Chief.\"",
+        "O'BRIEN: \"I didn't know I'd scored a direct hit.\""
+      ]
+    },
+    {
+      "description": "During the sabotage run on the ketracel-white depot, the bomb detonates early, slamming the ship with the edge of the blast; immediately afterward O'Brien reports catastrophic systems failure including loss of warp drive, effectively stranding them deep in enemy space with a projected seventeen-year sublight journey home.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "The ship is trapped inside a security net with seconds to spare; they attempt a precisely-timed escape but the explosion occurs ahead of schedule, causing major damage and leaving them unable to flee at warp.",
+      "inflicted_by": "Premature detonation/shockwave damage from their own explosive; enemy security net and hostile territory constraints",
+      "obrien_reaction": "Goes straight into damage-control mode, delivers a grim assessment, and begins emergency life-support measures.",
+      "lines": [
+        "DAX: \"Twenty two seconds until the explosion.\"",
+        "O'BRIEN: \"See, Cadet? There was nothing to worry about.\"",
+        "(KaBOOM! goes the installation.)",
+        "O'BRIEN: \"It must've gone off early.\"",
+        "SISKO: \"How bad is it, Chief?\"",
+        "O'BRIEN: \"It doesn't look good. I'm going to have to switch to auxiliary life support. Deflectors are down, guidance system's shot, and\"",
+        "O'BRIEN: \"The core matrix is fried. We don't have warp drive.\"",
+        "BASHIR: \"Seventeen years, two months, and three days. Give or take an hour.\""
+      ]
+    }
+  ]
+}

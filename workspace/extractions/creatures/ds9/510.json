@@ -1,0 +1,62 @@
+{
+  "episode_num": "510",
+  "episode_title": "The Begotten",
+  "creatures": [
+    {
+      "name": "Tarkalean hawk",
+      "creature_type": "animal",
+      "context": "Odo explains to the baby changeling the kinds of forms it could take, using a Tarkalean hawk as an example.",
+      "description": "A Tarkalean hawk, a bird of prey from the Tarkale system, used as an example of a potential shapeshifted form.",
+      "lines": [
+        "You can be anything. A Tarkalean hawk soaring through the sky, or a Filian python burrowing deep beneath the ground.",
+        "I was going to teach you how to become a Tarkalean hawk, remember?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Filian python",
+      "creature_type": "animal",
+      "context": "Odo explains the changeling could become many forms, including a Filian python.",
+      "description": "Filian python, a burrowing snake from Filia—used as a potential form for the changeling.",
+      "lines": [
+        "You can be anything. A Tarkalean hawk soaring through the sky, or a Filian python burrowing deep beneath the ground."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "algae",
+      "creature_type": "microorganism",
+      "context": "Mora suggests exposing the changeling to simple life-forms to test its mimicry, starting with algae.",
+      "description": "Algae are simple, photosynthetic microorganisms used to test mimicry.",
+      "lines": [
+        "Tomorrow, we can expose the changeling to simple life-forms so it can mimic them. Some algae, some fungus. In a few more days, maybe even an invertebrate."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "invertebrate",
+      "creature_type": "animal",
+      "context": "Part of the plan to expose the changeling to life-forms for mimicry, alongside algae and other invertebrates.",
+      "description": "A generic invertebrate life-form to mimic.",
+      "lines": [
+        "Tomorrow, we can expose the changeling to simple life-forms so it can mimic them. Some algae, some fungus. In a few more days, maybe even an invertebrate."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "changeling (baby)",
+      "creature_type": "other",
+      "context": "The baby changeling is discovered, studied, and interacted with by Odo, Mora, and Starfleet personnel.",
+      "description": "A shapeshifting life form created by the Founders; a baby that can learn to mimic others.",
+      "lines": [
+        "It's a changeling. Or it was, anyway. Since it's dead I'll let you have it for five slips of latinum.",
+        "If that is a changeling, maybe we should get it into a security field.",
+        "A baby changeling?",
+        "Odo, the changeling won't respond to anything less than six millivolts.",
+        "The changeling is developing far faster than you did.",
+        "You formed a connection with this changeling. That is something I was never able to do with you."
+      ],
+      "is_simile": false
+    }
+  ]
+}

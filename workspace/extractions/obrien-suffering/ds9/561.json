@@ -1,0 +1,55 @@
+{
+  "episode_num": "561",
+  "episode_title": "Prodigal Daughter",
+  "moments": [
+    {
+      "description": "O'Brien goes missing on New Sydney while trying to track down Morica Bilby. He is found being beaten by Nausicaans and brought in wearing handcuffs, visibly injured (bruised/beaten, jaw hit).",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "Sisko learns O'Brien has been out of contact for days; local police finally locate him during his unauthorized investigation into Morica Bilby's disappearance/death.",
+      "inflicted_by": "Orion Syndicate enforcers (Nausicaans) and rough handling by local police (Fuchida hits him in the jaw; he is cuffed).",
+      "obrien_reaction": "Irritated and defiant; immediately resumes the investigation and argues with the police about the Syndicate and Morica's death rather than backing down.",
+      "lines": [
+        "SISKO: \"He's not a detective. He's an engineer. He is my Chief Engineer and now he's missing!\"",
+        "(Enter O'Brien beaten and in handcuffs...)",
+        "EZRI: \"Miles!\"",
+        "FUCHIDA: \"He wasn't very friendly when we located him.\"",
+        "FUCHIDA: \"Just the one on the jaw. The rest he got thanks to the Orion Syndicate.\"",
+        "O'BRIEN: \"Neither were you.\"",
+        "FUCHIDA: \"We found him being beaten up by a pair of Nausicaans.\"",
+        "O'BRIEN: \"They were just trying to scare me.\""
+      ]
+    },
+    {
+      "description": "O'Brien discovers Morica Bilby is dead and personally handles the grim details: he finds her partially decomposed body in an industrially polluted river and confirms her identity via DNA scan, concluding she was murdered by the Orion Syndicate.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After being recovered by police, O'Brien recounts his investigation: following a tip to the riverbank, searching for hours, then locating and identifying Morica's corpse.",
+      "inflicted_by": "Orion Syndicate violence (implied murder) and the traumatic circumstances of the discovery (corpse in solvent-contaminated river).",
+      "obrien_reaction": "Blunt, grim, and angry; refuses to accept the 'accident' narrative and argues aggressively with the police.",
+      "lines": [
+        "O'BRIEN: \"I found her. She's dead.\"",
+        "O'BRIEN: \"The DNA scan confirmed that the body was Morica's. She'd been dead at least six weeks.\"",
+        "O'BRIEN: \"The cause of death was the Orion Syndicate.\"",
+        "O'BRIEN: \"Oh yeah. She accidently hit herself in the head and accidently threw herself in the river, huh?\"",
+        "O'BRIEN: \"I searched the south bank for about three hours before I found her. The organic solvents in the water had partially decomposed the body, but it was her.\""
+      ]
+    },
+    {
+      "description": "O'Brien is put into a no-win situation: he tries to investigate Morica's death without jurisdiction on a non-Federation world, is physically attacked for it, and is warned by an Orion Syndicate agent (Bokar) to leave the system 'before something happens to him.'",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "While helping at the Tigan mines, O'Brien recognizes extortion tactics and draws Syndicate attention; Bokar explicitly signals O'Brien is in danger because of what he knows about Morica Bilby.",
+      "inflicted_by": "Orion Syndicate influence and New Sydney's limited/hostile law enforcement environment.",
+      "obrien_reaction": "Keeps pushing anyway; tries to build a case via financial records and urges reporting to authorities, despite risk and Ezri's order to wait.",
+      "lines": [
+        "BASHIR: \"...the authorities on New Sydney weren't very cooperative... and since it isn't a Federation world, Starfleet doesn't have any jurisdiction.\"",
+        "BOKAR: \"...I heard they recently rescued a Starfleet Chief named O'Brien from an unpleasant situation.\"",
+        "BOKAR: \"...Chief O'Brien should leave this system, quickly, before something happens to him.\"",
+        "O'BRIEN: \"Lieutenant, we have to show this to the authorities on New Sydney.\"",
+        "EZRI: \"Not yet. Not until I find out what's happened. That's an order.\"",
+        "O'BRIEN: \"Yes, sir.\""
+      ]
+    }
+  ]
+}

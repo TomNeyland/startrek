@@ -1,0 +1,16 @@
+{
+  "episode_num": "169",
+  "episode_title": "Hollow Pursuits",
+  "creatures": [
+    {
+      "name": "white parakeet",
+      "creature_type": "animal",
+      "context": "Mentioned as part of the Gainsborough tableau Reg Barclay encounters in holodeck Glade; the scene includes Beverly and Wesley with a white parakeet in a cane cage.",
+      "description": "A white parakeet in a cane cage, part of the Gainsborough tableau on the holodeck.",
+      "lines": [
+        "(He comes upon a Gainsborough tableau - Beverly on a floral swing and Wesley in blue, eating cake. There's a white parakeet in a cane cage too)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

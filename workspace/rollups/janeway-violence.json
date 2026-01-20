@@ -1,0 +1,3205 @@
+{
+  "total_episodes": 160,
+  "episodes_with_violence": 116,
+  "total_moments": 350,
+  "by_type": {
+    "order_to_fire": 118,
+    "ultimatum": 77,
+    "intimidation": 64,
+    "verbal_threat": 38,
+    "other": 20,
+    "physical": 20,
+    "implied_threat": 13
+  },
+  "moments": [
+    {
+      "episode": "101",
+      "title": "Caretaker",
+      "target": "Maquis infiltrators aboard Voyager (Chakotay, Tuvok, Ayala)",
+      "type": "intimidation",
+      "lines": [
+        "Put down your weapons. You won't need those here. It's good to have you back, Mister Tuvok."
+      ]
+    },
+    {
+      "episode": "101",
+      "title": "Caretaker",
+      "target": "Maquis infiltrators aboard Voyager (Chakotay, Tuvok, Ayala)",
+      "type": "intimidation",
+      "lines": [
+        "Break out the compression phaser rifles. Meet us in Transporter Room two. We're going back. We'll divide into teams. Mister Tuvok, while Chakotay and I are looking for Torres and Kim, your job is to find out as much about this array. It brought us here. We have to assume it can send us home. Agreed?"
+      ]
+    },
+    {
+      "episode": "101",
+      "title": "Caretaker",
+      "target": "Kazon ships",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire phasers. Evasive pattern, delta four."
+      ]
+    },
+    {
+      "episode": "101",
+      "title": "Caretaker",
+      "target": "Caretaker's Array",
+      "type": "verbal_threat",
+      "lines": [
+        "I intend to destroy the Array."
+      ]
+    },
+    {
+      "episode": "101",
+      "title": "Caretaker",
+      "target": "Caretaker's Array",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire."
+      ]
+    },
+    {
+      "episode": "102",
+      "title": "Parallax",
+      "target": "The spatial distortion/rupture in the event horizon",
+      "type": "implied_threat",
+      "lines": [
+        "In command school, they taught us to always remember that manoeuvring a starship is a very delicate process. But over the years I've learned that sometimes you just have to punch your way through."
+      ]
+    },
+    {
+      "episode": "103",
+      "title": "Time and Again",
+      "target": "Kalto inhabitants (local population)",
+      "type": "intimidation",
+      "lines": [
+        "You're not to warn these people. That's an order."
+      ]
+    },
+    {
+      "episode": "103",
+      "title": "Time and Again",
+      "target": "Tom Paris",
+      "type": "intimidation",
+      "lines": [
+        "Don't even think about it, Tom. The Prime Directive is clear. We cannot allow our presence to alter this planet's natural course of events."
+      ]
+    },
+    {
+      "episode": "103",
+      "title": "Time and Again",
+      "target": "Makull",
+      "type": "ultimatum",
+      "lines": [
+        "Everybody on this planet has less than three minutes to live if you go through with this, Makull. Don't!"
+      ]
+    },
+    {
+      "episode": "103",
+      "title": "Time and Again",
+      "target": "polaric subspace fracture (wormhole)",
+      "type": "intimidation",
+      "lines": [
+        "My weapon may be able to seal that hole. It's our only chance."
+      ]
+    },
+    {
+      "episode": "103",
+      "title": "Time and Again",
+      "target": "Tom Paris",
+      "type": "implied_threat",
+      "lines": [
+        "You have no idea what the consequences might be once you involve yourself."
+      ]
+    },
+    {
+      "episode": "104",
+      "title": "Phage",
+      "target": "rock face in planetoid cavern",
+      "type": "order_to_fire",
+      "lines": [
+        "Let's make a little heat of our own."
+      ]
+    },
+    {
+      "episode": "104",
+      "title": "Phage",
+      "target": "Dereth and Motura (Vidiians)",
+      "type": "ultimatum",
+      "lines": [
+        "I can't begin to understand what your people have gone through. They may have found a way to ignore the moral implications of what you are doing, but I have no such luxury. I don't have the freedom to kill you to save another. My culture finds that to be a reprehensible and entirely unacceptable act. If we were closer to home I would lock you up and turn you over to my authorities for trial, but I don't even have that ability here, and I am not prepared to carry you forever in our brig. So I see no other alternative but to let you go.",
+        "Take a message to your people. If I ever encounter your kind again, I will do whatever is necessary to protect my people from this harvesting of yours. Any aggressive actions against this ship or it's crew will be met by the deadliest force. Is that clear?"
+      ]
+    },
+    {
+      "episode": "104",
+      "title": "Phage",
+      "target": "alien ship (Vidiians\u2019 vessel)",
+      "type": "other",
+      "lines": [
+        "Tractor them."
+      ]
+    },
+    {
+      "episode": "105",
+      "title": "The Cloud",
+      "target": "Neelix",
+      "type": "intimidation",
+      "lines": [
+        "All our crews are busy preparing for this mission. I'm not pulling them off their duties to prepare your ship for launch. And I'm not going drop you off on the side of the road every time we hit a bump. When we finished, if you want to leave that's your business, but for the moment, find yourself a seat with a good view, because just like Jonah and the whale, you're going in."
+      ]
+    },
+    {
+      "episode": "105",
+      "title": "The Cloud",
+      "target": "life form's energy barrier (and life form)",
+      "type": "order_to_fire",
+      "lines": [
+        "Give me a two second blast from the forward phaser bank."
+      ]
+    },
+    {
+      "episode": "107",
+      "title": "Ex Post Facto",
+      "target": "Numiri captain/ship (shuttle seizure)",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: This is Captain Kathryn Janeway of the Federation Starship Voyager. You have illegally seized one of our shuttlecraft.",
+        "JANEWAY: The shuttle is carrying forty tons of thalmerite explosives. Enough to destroy your ship."
+      ]
+    },
+    {
+      "episode": "107",
+      "title": "Ex Post Facto",
+      "target": "Numiri (general)",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: The stakes are too high to send a shuttlecraft this time. I want to show our flag to make it clear we mean business."
+      ]
+    },
+    {
+      "episode": "109",
+      "title": "Prime Factors",
+      "target": "Lieutenant B'Elanna Torres",
+      "type": "ultimatum",
+      "lines": [
+        "I don't have the luxury of throwing you in the brig for the rest of this voyage. I need you. I need every person on this ship. But I want you to know how very deeply you have disappointed me. If there are any further transgressions, even a minor one, you will no longer be an officer on this crew. Is that clear?"
+      ]
+    },
+    {
+      "episode": "109",
+      "title": "Prime Factors",
+      "target": "Gathhorel Labin (Gath)",
+      "type": "verbal_threat",
+      "lines": [
+        "I understand your reluctance to share your technology with us. We have similar restrictions. But I wondered, would it make any difference if I gave you my word that we would destroy the trajector matrix as soon as we'd used it?"
+      ]
+    },
+    {
+      "episode": "110",
+      "title": "State of Flux",
+      "target": "Culluh (First Maje of the Kazon-Nistrim)",
+      "type": "verbal_threat",
+      "lines": [
+        "You know, I'm really easy to get along with most of the time.",
+        "But I don't like bullies, and I don't like threats, and I don't like you, Culluh."
+      ]
+    },
+    {
+      "episode": "111",
+      "title": "Heroes and Demons",
+      "target": "Photonic beings capturing crew on the holodeck",
+      "type": "implied_threat",
+      "lines": [
+        "If my people were taken like that, I know what my response would be.",
+        "I would do whatever was necessary to get them back."
+      ]
+    },
+    {
+      "episode": "112",
+      "title": "Cathexis",
+      "target": "Harry Kim",
+      "type": "intimidation",
+      "lines": [
+        "I want you all to be aware of something that has happened, something I must assume was due to the alien.",
+        "The Doctor has been deactivated, and we can't get him back online."
+      ]
+    },
+    {
+      "episode": "112",
+      "title": "Cathexis",
+      "target": "Tuvok",
+      "type": "physical",
+      "lines": [
+        "I want you all to be aware of something that has happened, something I must assume was due to the alien.",
+        "The Doctor has been deactivated, and we can't get him back online."
+      ]
+    },
+    {
+      "episode": "113",
+      "title": "Faces",
+      "target": "Vidiians' forcefield blocking the tunnel",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister Ayala, scan for any alien vessels in the sector. Commander, we know from past experience that our phasers can disrupt that forcefield. I want to find out what's in there."
+      ]
+    },
+    {
+      "episode": "116",
+      "title": "Projections",
+      "target": "Emergency Medical Hologram (Doctor)",
+      "type": "other",
+      "lines": [
+        "JANEWAY: Doctor, I am ordering you to take care of these wounded crewmembers."
+      ]
+    },
+    {
+      "episode": "116",
+      "title": "Projections",
+      "target": "Barclay and Kim (holographic representations)",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: Enough! I don't know what this is all about, but clearly you're involved. Take them to the brig. I'll question them later.",
+        "JANEWAY: Jarvis, Parsons, put these men under arrest."
+      ]
+    },
+    {
+      "episode": "117",
+      "title": "Elogium",
+      "target": "The large space-dwelling creature (the space whale) and its swarm",
+      "type": "order_to_fire",
+      "lines": [
+        "Detonate a field of photon charges between Voyager and the creature. Maybe the shock wave will let him know we mean business."
+      ]
+    },
+    {
+      "episode": "117",
+      "title": "Elogium",
+      "target": "The large space-dwelling creature",
+      "type": "physical",
+      "lines": [
+        "We ram him."
+      ]
+    },
+    {
+      "episode": "117",
+      "title": "Elogium",
+      "target": "The large space-dwelling creature",
+      "type": "physical",
+      "lines": [
+        "Mister Paris, use manoeuvring thrusters. Set a course toward the creature. Give him a bump to get his attention."
+      ]
+    },
+    {
+      "episode": "119",
+      "title": "The 37's",
+      "target": "Attackers (Briori)",
+      "type": "ultimatum",
+      "lines": [
+        "Hold your fire. Drop your weapons. Turn around slowly."
+      ]
+    },
+    {
+      "episode": "203",
+      "title": "Parturition",
+      "target": "Alien vessel (unknown origin)",
+      "type": "order_to_fire",
+      "lines": [
+        "Arm photons."
+      ]
+    },
+    {
+      "episode": "204",
+      "title": "Persistence of Vision",
+      "target": "Bothan government/Their vessel",
+      "type": "intimidation",
+      "lines": [
+        "I suspect it was a calculated move. An attempt to intimidate us."
+      ]
+    },
+    {
+      "episode": "204",
+      "title": "Persistence of Vision",
+      "target": "Bothan telepath/telepathic technology",
+      "type": "verbal_threat",
+      "lines": [
+        "We could destroy your technology. Or adjust your brain wave patterns to prevent telepathy. And then we could turn you over to the government of Mithren. We could even keep you confined in our brig behind a force field."
+      ]
+    },
+    {
+      "episode": "204",
+      "title": "Persistence of Vision",
+      "target": "Mark (the man in the holodeck/vision)",
+      "type": "implied_threat",
+      "lines": [
+        "I won't let you touch me."
+      ]
+    },
+    {
+      "episode": "205",
+      "title": "Tattoo",
+      "target": "The polyferranide crust / planetary surface environment at the excavation site",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister Kim believes if we bombard the crust with antithoron radiation, we can decontaminate it before excavation begins."
+      ]
+    },
+    {
+      "episode": "206",
+      "title": "Cold Fire",
+      "target": "Suspiria",
+      "type": "physical",
+      "lines": [
+        "No. I told you we didn't kill him. Please try to understand. We don't want to hurt you. We don't want to hurt anyone. We just want to get home.",
+        "Tuvok, release the forcefield."
+      ]
+    },
+    {
+      "episode": "207",
+      "title": "Maneuvers",
+      "target": "Kazon raider",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Mister Tuvok, return fire."
+      ]
+    },
+    {
+      "episode": "207",
+      "title": "Maneuvers",
+      "target": "Kazon ship",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Mister Paris, evasive pattern Delta four. Mister Tuvok, return fire."
+      ]
+    },
+    {
+      "episode": "207",
+      "title": "Maneuvers",
+      "target": "Kazon ships",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: We'll try to hold them off, but we don't have long. Mister Tuvok, phasers to maximum. Let's give them a little distraction."
+      ]
+    },
+    {
+      "episode": "208",
+      "title": "Resistance",
+      "target": "Mokra forces / market crowd",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: They want a fight. Don't give them one."
+      ]
+    },
+    {
+      "episode": "208",
+      "title": "Resistance",
+      "target": "Darod (Mokra associate) / Mokra authorities",
+      "type": "implied_threat",
+      "lines": [
+        "JANEWAY: I won't get killed if you tell me what you know."
+      ]
+    },
+    {
+      "episode": "209",
+      "title": "Prototype",
+      "target": "Pralor vessel (Pralor automated units aboard the ship)",
+      "type": "ultimatum",
+      "lines": [
+        "Your abduction of our crewmember is a clear act of aggression.",
+        "If you do not return her immediately, we will be forced to retaliate."
+      ]
+    },
+    {
+      "episode": "209",
+      "title": "Prototype",
+      "target": "Pralor vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister Kim, power the forward phaser banks.",
+        "Fire."
+      ]
+    },
+    {
+      "episode": "209",
+      "title": "Prototype",
+      "target": "Pralor vessel",
+      "type": "other",
+      "lines": [
+        "Mister Tuvok, I don't want you to hit their ship, but I do want you to open a hole in their shielding wide enough to transport through."
+      ]
+    },
+    {
+      "episode": "210",
+      "title": "Death Wish",
+      "target": "Q Continuum (Q)",
+      "type": "intimidation",
+      "lines": [
+        "The hell you will.",
+        "The vaunted Q Continuum. Self-anointed guardians of the universe."
+      ]
+    },
+    {
+      "episode": "210",
+      "title": "Death Wish",
+      "target": "Attacking protons / energy attack against Voyager",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister Tuvok, see if you can release a positive ion charge to repel them."
+      ]
+    },
+    {
+      "episode": "210",
+      "title": "Death Wish",
+      "target": "Quinn (Q) / Q Continuum",
+      "type": "verbal_threat",
+      "lines": [
+        "Look, I don't know what you want here, but I know who you are. Every captain in Starfleet has been briefed about your appearances on the Enterprise, and I warn you"
+      ]
+    },
+    {
+      "episode": "211",
+      "title": "Alliances",
+      "target": "Voyager (the ship)",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: I appreciate your concerns, crewman, but let me make it absolutely clear. I'll destroy this ship before I turn any part of it over to the Kazon. So that's how the Maquis would do it, hmm?"
+      ]
+    },
+    {
+      "episode": "211",
+      "title": "Alliances",
+      "target": "Mabus (Trabe envoy aboard Voyager)",
+      "type": "physical",
+      "lines": [
+        "JANEWAY: Energise."
+      ]
+    },
+    {
+      "episode": "213",
+      "title": "Meld",
+      "target": "Crewman Suder",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: If we don't get home soon, he'll be in that room a long time, Mister Tuvok."
+      ]
+    },
+    {
+      "episode": "213",
+      "title": "Meld",
+      "target": "Crewman Suder",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: I don't. I prefer to rehabilitate him, not to end his life.",
+        "JANEWAY: We'll confine him to quarters. Work with Kim to install maximum security containment."
+      ]
+    },
+    {
+      "episode": "214",
+      "title": "Dreadnought",
+      "target": "Dreadnought (Cardassian missile)",
+      "type": "order_to_fire",
+      "lines": [
+        "Move us into weapons range, Mister Paris."
+      ]
+    },
+    {
+      "episode": "214",
+      "title": "Dreadnought",
+      "target": "Dreadnought",
+      "type": "order_to_fire",
+      "lines": [
+        "Give them some cover fire. Red alert."
+      ]
+    },
+    {
+      "episode": "214",
+      "title": "Dreadnought",
+      "target": "Dreadnought",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire."
+      ]
+    },
+    {
+      "episode": "214",
+      "title": "Dreadnought",
+      "target": "Rakosan missile warhead",
+      "type": "ultimatum",
+      "lines": [
+        "I'm prepared to use this ship to detonate the warhead before it reaches you."
+      ]
+    },
+    {
+      "episode": "214",
+      "title": "Dreadnought",
+      "target": "Dreadnought",
+      "type": "ultimatum",
+      "lines": [
+        "You stand down your weapons and I'll stand down mine."
+      ]
+    },
+    {
+      "episode": "215",
+      "title": "Investigations",
+      "target": "The spy aboard Voyager (likely Tom Paris)",
+      "type": "intimidation",
+      "lines": [
+        "The spy may be a little cosy now, since you took the bait and pointed the finger at Tom Paris.",
+        "But we don't want him cosy."
+      ]
+    },
+    {
+      "episode": "215",
+      "title": "Investigations",
+      "target": "Kazon ship",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire at will."
+      ]
+    },
+    {
+      "episode": "215",
+      "title": "Investigations",
+      "target": "Kazon ship",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "216",
+      "title": "Lifesigns",
+      "target": "Mister Paris",
+      "type": "intimidation",
+      "lines": [
+        "Please escort Mister Paris to the brig."
+      ]
+    },
+    {
+      "episode": "217",
+      "title": "Deadlock",
+      "target": "Vidiians (hostile aliens)",
+      "type": "intimidation",
+      "lines": [
+        "And I'm in no mood to donate any organs today. Options, Mister Paris?"
+      ]
+    },
+    {
+      "episode": "217",
+      "title": "Deadlock",
+      "target": "Captain Janeway of the other Voyager (JANEWAY 2)",
+      "type": "ultimatum",
+      "lines": [
+        "I've made my decision! Please don't make me call security and have you escorted off my ship, because you know I'll do it."
+      ]
+    },
+    {
+      "episode": "217",
+      "title": "Deadlock",
+      "target": "Original Voyager (Captain Janeway's ship)",
+      "type": "verbal_threat",
+      "lines": [
+        "I'm not about to let that happen. I'll destroy this ship."
+      ]
+    },
+    {
+      "episode": "217",
+      "title": "Deadlock",
+      "target": "Original Voyager (Captain Janeway's ship)",
+      "type": "verbal_threat",
+      "lines": [
+        "You're going to self-destruct your ship."
+      ]
+    },
+    {
+      "episode": "217",
+      "title": "Deadlock",
+      "target": "Ensign Kim (and crew under her)",
+      "type": "other",
+      "lines": [
+        "Move it, Ensign! That's an order!"
+      ]
+    },
+    {
+      "episode": "217",
+      "title": "Deadlock",
+      "target": "Both Voyagers / both crews",
+      "type": "implied_threat",
+      "lines": [
+        "Mutual annihilation."
+      ]
+    },
+    {
+      "episode": "218",
+      "title": "Innocence",
+      "target": "Drayan shuttle/Drayan crew",
+      "type": "order_to_fire",
+      "lines": [
+        "Raise shields to maximum and stand ready to power the weapons."
+      ]
+    },
+    {
+      "episode": "220",
+      "title": "Tuvix",
+      "target": "Tuvix",
+      "type": "ultimatum",
+      "lines": [
+        "I'm ordering you to come with me. Security to the Bridge."
+      ]
+    },
+    {
+      "episode": "220",
+      "title": "Tuvix",
+      "target": "The Doctor (EMH)",
+      "type": "intimidation",
+      "lines": [
+        "Very well, Doctor. Please step aside."
+      ]
+    },
+    {
+      "episode": "220",
+      "title": "Tuvix",
+      "target": "Tuvix",
+      "type": "other",
+      "lines": [
+        "Locking surgical targeting scanners onto the isotope probe. Initiating separation sequence. Energising."
+      ]
+    },
+    {
+      "episode": "222",
+      "title": "Basics",
+      "target": "Kazon vessels (attackers)",
+      "type": "other",
+      "lines": [
+        "Battle stations. Time to intercept."
+      ]
+    },
+    {
+      "episode": "222",
+      "title": "Basics",
+      "target": "Kazon ship (fourth in formation)",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire photon number one. Full starboard roll, evasive manoeuvres lambda sequence. Fire."
+      ]
+    },
+    {
+      "episode": "222",
+      "title": "Basics",
+      "target": "Kazon ships attacking the shuttle/evading Paris",
+      "type": "order_to_fire",
+      "lines": [
+        "Give him as much cover fire as you can, Tuvok."
+      ]
+    },
+    {
+      "episode": "222",
+      "title": "Basics",
+      "target": "the Kazon attackers (and Voyager as a last resort)",
+      "type": "ultimatum",
+      "lines": [
+        "Initiate self-destruct sequence. Authorisation, Janeway pi one one zero. Set at ten minutes."
+      ]
+    },
+    {
+      "episode": "222",
+      "title": "Basics",
+      "target": "Kazon attackers (and potential threats on the planet)",
+      "type": "intimidation",
+      "lines": [
+        "Kes, see to it that everyone knows the tunnels are off-limits. I want clear safety protocols established. Mister Tuvok, we need weapons."
+      ]
+    },
+    {
+      "episode": "224",
+      "title": "False Profits",
+      "target": "Arridor and Kol (Ferengi leaders)",
+      "type": "ultimatum",
+      "lines": [
+        "One way or another, you're coming with us."
+      ]
+    },
+    {
+      "episode": "224",
+      "title": "False Profits",
+      "target": "Away team on the planet (Chakotay and Paris; Neelix in disguise not sure; the immediate target is Chakotay and Paris)",
+      "type": "order_to_fire",
+      "lines": [
+        "Stand by to initiate the photon burst, Mister Kim."
+      ]
+    },
+    {
+      "episode": "224",
+      "title": "False Profits",
+      "target": "Arridor and Kol (Ferengi) aboard Voyager shuttle/ship",
+      "type": "physical",
+      "lines": [
+        "Beam those men back now, Mister Kim."
+      ]
+    },
+    {
+      "episode": "301",
+      "title": "The Chute",
+      "target": "Akritirian boarding party / Akritirian ships",
+      "type": "verbal_threat",
+      "lines": [
+        "JANEWAY: Mister Tuvok, raise shields.",
+        "JANEWAY: Mister Chakotay, take the conn."
+      ]
+    },
+    {
+      "episode": "301",
+      "title": "The Chute",
+      "target": "Vel and Vel's sister",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: No, as a matter of fact. But I suspect you will.",
+        "JANEWAY: I don't think you understand the way this works. You tell me what I want to know, and after I get my people back, I let you and your sister go."
+      ]
+    },
+    {
+      "episode": "301",
+      "title": "The Chute",
+      "target": "Two Akritirian inmates/prisoners",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Do it! Now!"
+      ]
+    },
+    {
+      "episode": "303",
+      "title": "The Swarm",
+      "target": "Swarm of alien ships",
+      "type": "order_to_fire",
+      "lines": [
+        "All right, that's enough. Tuvok, give them a phaser sweep with the forward array. Don't destroy any of them, just let them know we're not going to sit here like ducks."
+      ]
+    },
+    {
+      "episode": "303",
+      "title": "The Swarm",
+      "target": "Nearest swarm ship",
+      "type": "order_to_fire",
+      "lines": [
+        "Turn those pulses right back on them. Tuvok, lock phasers on their nearest ship. If we can destroy one of them, there's every chance the interferometric pulse that links them together will cause a chain reaction."
+      ]
+    },
+    {
+      "episode": "303",
+      "title": "The Swarm",
+      "target": "Swarm ships",
+      "type": "order_to_fire",
+      "lines": [
+        "Arm all phaser banks."
+      ]
+    },
+    {
+      "episode": "304",
+      "title": "Future's End",
+      "target": "Braxton\u2019s timeship Aeon (attacking vessel)",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "304",
+      "title": "Future's End",
+      "target": "Henry Starling / Chronowerx building",
+      "type": "verbal_threat",
+      "lines": [
+        "If you don't give us that ship, we'll take it by force.",
+        "Not for long. I've got a starship in orbit that can vaporise this entire building in the blink of an eye."
+      ]
+    },
+    {
+      "episode": "305",
+      "title": "Warlord",
+      "target": "Kes (Tieran's consciousness inhabiting Kes)",
+      "type": "physical",
+      "lines": []
+    },
+    {
+      "episode": "307",
+      "title": "Macrocosm",
+      "target": "Tak Tak Ambassador (alien entourage on Voyager)",
+      "type": "intimidation",
+      "lines": [
+        "Grab a phaser, Ambassador. We're going to get some answers."
+      ]
+    },
+    {
+      "episode": "307",
+      "title": "Macrocosm",
+      "target": "Tak Tak Consul",
+      "type": "verbal_threat",
+      "lines": [
+        "Purifying? You're trying to destroy us."
+      ]
+    },
+    {
+      "episode": "307",
+      "title": "Macrocosm",
+      "target": "Tak Tak Consul",
+      "type": "ultimatum",
+      "lines": [
+        "Yes. A synthetic antigen. We've tested it and it works. I can prove it to you, and I'd be willing to share the antigen with your people, but first you've got to stop attacking my ship. Give me a chance to save my crew."
+      ]
+    },
+    {
+      "episode": "307",
+      "title": "Macrocosm",
+      "target": "Macroviruses (on Holodeck/Voyager)",
+      "type": "other",
+      "lines": [
+        "I've put together what you might call an antigen bomb. Now all I have to do is drop it."
+      ]
+    },
+    {
+      "episode": "308",
+      "title": "Alter Ego",
+      "target": "Marayna (holo-character threatening Voyager)",
+      "type": "ultimatum",
+      "lines": [
+        "I can't allow her to gain any further control over my ship.",
+        "Tuvok, Paris, Torres, get down to holodeck one."
+      ]
+    },
+    {
+      "episode": "311",
+      "title": "Coda",
+      "target": "Vidiians",
+      "type": "verbal_threat",
+      "lines": [
+        "Back off now. We'll fire if we have to. Back off!"
+      ]
+    },
+    {
+      "episode": "311",
+      "title": "Coda",
+      "target": "Vidiians (enemy ships)",
+      "type": "order_to_fire",
+      "lines": [
+        "They're powering weapons. Shields up! Stand by all phaser arrays."
+      ]
+    },
+    {
+      "episode": "311",
+      "title": "Coda",
+      "target": "Vidiians ships",
+      "type": "order_to_fire",
+      "lines": [
+        "Returning fire."
+      ]
+    },
+    {
+      "episode": "311",
+      "title": "Coda",
+      "target": "Vidiians",
+      "type": "implied_threat",
+      "lines": [
+        "Let's take cover. We'll have to fight."
+      ]
+    },
+    {
+      "episode": "311",
+      "title": "Coda",
+      "target": "Admiral (the hallucination of her father)",
+      "type": "intimidation",
+      "lines": [
+        "Go back to hell, coward."
+      ]
+    },
+    {
+      "episode": "312",
+      "title": "Unity",
+      "target": "Borg Cube (Borg ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Red Alert! All stop, shields to maximum, standby all weapons."
+      ]
+    },
+    {
+      "episode": "312",
+      "title": "Unity",
+      "target": "Borg Cube (Borg ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister McKenzie, full power to the shields. Arm all phaser banks and prepare to fire."
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "the asteroid",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire!"
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "asteroid fragments",
+      "type": "order_to_fire",
+      "lines": [
+        "Target the fragments. Destroy them."
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "Etanian Order ship (potential hostiles)",
+      "type": "order_to_fire",
+      "lines": [
+        "Battle stations."
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "Etanian Order ship",
+      "type": "ultimatum",
+      "lines": [
+        "I'm not going anywhere until you've lowered your weapons."
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "Etanian vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "Etanian vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire at will."
+      ]
+    },
+    {
+      "episode": "313",
+      "title": "Rise",
+      "target": "Etanian vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their weapons array. Fire!"
+      ]
+    },
+    {
+      "episode": "315",
+      "title": "Favorite son",
+      "target": "Narada (Alben's ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their weapons array and fire."
+      ]
+    },
+    {
+      "episode": "315",
+      "title": "Favorite son",
+      "target": "Nasari ships attacking Voyager",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "317",
+      "title": "Real Life",
+      "target": "astral eddy / subspace disturbance",
+      "type": "order_to_fire",
+      "lines": [
+        "Ready weapons. We're going to disperse it."
+      ]
+    },
+    {
+      "episode": "318",
+      "title": "Distant Origin",
+      "target": "Two Voth lifeforms onboard Voyager (intruders on the bridge)",
+      "type": "intimidation",
+      "lines": [
+        "All stop. Intruder alert."
+      ]
+    },
+    {
+      "episode": "318",
+      "title": "Distant Origin",
+      "target": "Two Voth lifeforms on deck two (intruders)",
+      "type": "intimidation",
+      "lines": [
+        "Show yourselves."
+      ]
+    },
+    {
+      "episode": "318",
+      "title": "Distant Origin",
+      "target": "Voth intruders (on Voyager)",
+      "type": "order_to_fire",
+      "lines": [
+        "Adjust hand phasers to a dispersion frequency of one point eight five gigahertz. That should disrupt their cloaking technology."
+      ]
+    },
+    {
+      "episode": "318",
+      "title": "Distant Origin",
+      "target": "Voyager crew/any intruders on board",
+      "type": "order_to_fire",
+      "lines": [
+        "Arm yourselves."
+      ]
+    },
+    {
+      "episode": "318",
+      "title": "Distant Origin",
+      "target": "The alien/Voth vessel attacking Voyager",
+      "type": "order_to_fire",
+      "lines": [
+        "Lieutenant Paris, fire."
+      ]
+    },
+    {
+      "episode": "319",
+      "title": "Displaced",
+      "target": "Nyrians (translocation system/control of their people)",
+      "type": "verbal_threat",
+      "lines": [
+        "I've taken control of your translocation system. My tactical officer is standing by, waiting for my next order."
+      ]
+    },
+    {
+      "episode": "319",
+      "title": "Displaced",
+      "target": "Nyrians",
+      "type": "ultimatum",
+      "lines": [
+        "That depends on you. Surrender my ship and release all the prisoners here."
+      ]
+    },
+    {
+      "episode": "319",
+      "title": "Displaced",
+      "target": "Nyrians",
+      "type": "ultimatum",
+      "lines": [
+        "All right. You can stay where you are and greet your fellow crewmembers as we translocate them here to join you."
+      ]
+    },
+    {
+      "episode": "319",
+      "title": "Displaced",
+      "target": "Nyrians",
+      "type": "ultimatum",
+      "lines": [
+        "We'll find you a nice warm habitat where you'll be comfortable while we contact the native worlds of your prisoners and arrange for their return.",
+        "And once we've disabled your translocator, you'll be free to go."
+      ]
+    },
+    {
+      "episode": "321",
+      "title": "Scorpion",
+      "target": "Borg vessel (Borg)",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Borg vessel. What you're receiving is a sample of the knowledge we possess. If you don't disengage your tractor beam immediately, I will have that data destroyed. You have ten seconds to comply."
+      ]
+    },
+    {
+      "episode": "321",
+      "title": "Scorpion",
+      "target": "EMH (Doctor) and his holomatrix/program",
+      "type": "verbal_threat",
+      "lines": [
+        "JANEWAY: You're my guarantee. If the Borg threaten us in any way, we'll simply erase your programme."
+      ]
+    },
+    {
+      "episode": "321",
+      "title": "Scorpion",
+      "target": "Species 8472 bioships",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Tell them we have a weapon. A devastating weapon that can destroy them at the cellular level. If they don't stop their attacks on the Delta Quadrant, we'll be forced to use it."
+      ]
+    },
+    {
+      "episode": "321",
+      "title": "Scorpion",
+      "target": "Bioships (Species 8472)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Fire."
+      ]
+    },
+    {
+      "episode": "401",
+      "title": "The Gift",
+      "target": "Subspace transmitter / Borg contact",
+      "type": "other",
+      "lines": [
+        "Disable the transmitter."
+      ]
+    },
+    {
+      "episode": "403",
+      "title": "Day of Honor",
+      "target": "Caatati ships",
+      "type": "intimidation",
+      "lines": [
+        "We'll have to shut down non-essential systems. Reroute power to the shields. We're going to fight."
+      ]
+    },
+    {
+      "episode": "405",
+      "title": "The Raven",
+      "target": "B'omar vessels' weapons systems",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their weapons array."
+      ]
+    },
+    {
+      "episode": "405",
+      "title": "The Raven",
+      "target": "Chancellor Gauman (B'omar Sovereignty)",
+      "type": "ultimatum",
+      "lines": [
+        "You've left me no choice, Chancellor."
+      ]
+    },
+    {
+      "episode": "405",
+      "title": "The Raven",
+      "target": "Seven of Nine",
+      "type": "ultimatum",
+      "lines": [
+        "If it fails and you're unable to reason with her, you have my authorisation to stop her with any force necessary."
+      ]
+    },
+    {
+      "episode": "406",
+      "title": "Scientific",
+      "target": "Alzen (alien scientist monitoring Voyager)",
+      "type": "physical",
+      "lines": [
+        "JANEWAY: Not much.",
+        "JANEWAY: Sorry. These lab rats are fighting back."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim forces (warships)",
+      "type": "order_to_fire",
+      "lines": [
+        "All hands, battle stations. This is turning into the Week of Hell."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim forces",
+      "type": "order_to_fire",
+      "lines": [
+        "Tom, I need your finesse. Let the Krenim get within five thousand metres of us."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim vessels",
+      "type": "order_to_fire",
+      "lines": [
+        "Arm four of them. Stand by to open the launch doors. We're going to deploy them like mines."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim vessels",
+      "type": "ultimatum",
+      "lines": [
+        "Krenim vessels, you may have noticed we have a defence against your torpedoes now. I suggest you stand down."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim forces",
+      "type": "intimidation",
+      "lines": [
+        "Bring the ship about. We're going through their space whether they like it or not."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim forces",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim weapon ship (and associated vessels)",
+      "type": "order_to_fire",
+      "lines": [
+        "Attack pattern Omega. Engage."
+      ]
+    },
+    {
+      "episode": "407",
+      "title": "Year of Hell",
+      "target": "Krenim timeship",
+      "type": "physical",
+      "lines": [
+        "Time's up."
+      ]
+    },
+    {
+      "episode": "408",
+      "title": "Random Thoughts",
+      "target": "B'Elanna Torres (mind) threatened by the engrammatic purge (Nimira's actions).",
+      "type": "intimidation",
+      "lines": [
+        "Well, I'm sure their intentions are admirable, but I'm not about to let them scramble B'Elanna's brain without a fight."
+      ]
+    },
+    {
+      "episode": "409",
+      "title": "Concerning Flight",
+      "target": "Unknown attacker ships",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Fire at will."
+      ]
+    },
+    {
+      "episode": "409",
+      "title": "Concerning Flight",
+      "target": "Attacking ships",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Full phasers, manual targeting. Keep firing until you hit something."
+      ]
+    },
+    {
+      "episode": "409",
+      "title": "Concerning Flight",
+      "target": "Tau and his associates",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: My engineers have developed a defence against your transporter, so I suggest that you return what you took from us and let me go."
+      ]
+    },
+    {
+      "episode": "409",
+      "title": "Concerning Flight",
+      "target": "The facility's computer system",
+      "type": "other",
+      "lines": [
+        "JANEWAY: Initiate a level four induction relay overload."
+      ]
+    },
+    {
+      "episode": "409",
+      "title": "Concerning Flight",
+      "target": "Tau",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: The only ones who will bargain will be your crew and it will cost them a great deal to get their captain back."
+      ]
+    },
+    {
+      "episode": "410",
+      "title": "Mortal Coil",
+      "target": "Neelix",
+      "type": "other",
+      "lines": [
+        "Neelix, I order you to disengage transport."
+      ]
+    },
+    {
+      "episode": "412",
+      "title": "Waking Moments",
+      "target": "Dream-dwelling alien ships (the attacking aliens)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Auxiliary power to the shields. Return fire.",
+        "JANEWAY: Arm photon torpedoes. We seem to have a knack for provoking strangers these days."
+      ]
+    },
+    {
+      "episode": "412",
+      "title": "Waking Moments",
+      "target": "Dream aliens",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: Then we turn this dream world of theirs into a nightmare."
+      ]
+    },
+    {
+      "episode": "412",
+      "title": "Waking Moments",
+      "target": "Dream aliens",
+      "type": "other",
+      "lines": [
+        "JANEWAY: Red alert. All hands to battle stations."
+      ]
+    },
+    {
+      "episode": "412",
+      "title": "Waking Moments",
+      "target": "Alien attackers",
+      "type": "other",
+      "lines": [
+        "JANEWAY: Janeway to the crew. We're under attack. Implement defence procedure omega."
+      ]
+    },
+    {
+      "episode": "413",
+      "title": "Hunters",
+      "target": "Hirogen Alpha (and the Hirogen ship crew)",
+      "type": "intimidation",
+      "lines": [
+        "We don't run."
+      ]
+    },
+    {
+      "episode": "413",
+      "title": "Hunters",
+      "target": "Hirogen Alpha (and the Hirogen ships)",
+      "type": "ultimatum",
+      "lines": [
+        "Then get ready for a fight. Red alert."
+      ]
+    },
+    {
+      "episode": "414",
+      "title": "Prey",
+      "target": "ALPHA (Hirogen leader)",
+      "type": "ultimatum",
+      "lines": [
+        "Surrender the creature to me and you will not be harmed."
+      ]
+    },
+    {
+      "episode": "414",
+      "title": "Prey",
+      "target": "Hirogen (hunter party)",
+      "type": "ultimatum",
+      "lines": [
+        "It's time we convince them otherwise, or like any other cornered animal, we'll show our teeth."
+      ]
+    },
+    {
+      "episode": "414",
+      "title": "Prey",
+      "target": "Seven of Nine",
+      "type": "ultimatum",
+      "lines": [
+        "If you attempt to circumvent me, I'll throw you in the Brig."
+      ]
+    },
+    {
+      "episode": "414",
+      "title": "Prey",
+      "target": "Seven of Nine",
+      "type": "ultimatum",
+      "lines": [
+        "From this point forward, you will no longer have access to any primary systems on this ship. Not without my direct authorisation.",
+        "If you attempt to circumvent me, I'll throw you in the Brig."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "P'tahk (Klingon warrior) and, more broadly, the Klingon combatants",
+      "type": "verbal_threat",
+      "lines": [
+        "P'tahk! Prepare to meet your ancestors!"
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "House of Mo'kai (Klingon adversaries)",
+      "type": "verbal_threat",
+      "lines": [
+        "This battle is yours today,",
+        "but the House of Mo'kai will never yield."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Seven of Nine",
+      "type": "verbal_threat",
+      "lines": [
+        "Step away, or I'll kill you."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Seven of Nine",
+      "type": "ultimatum",
+      "lines": [
+        "I told you no more mistakes.",
+        "You've just made your last one."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "German soldiers/Hirogen-involved combatants in the corridor",
+      "type": "other",
+      "lines": [
+        "Looks like the Hirogen have been busy."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Turanj (Hirogen commander) and hunters",
+      "type": "ultimatum",
+      "lines": [
+        "This hunt is over. Tell your hunters to stand down. I'll use this if you force me to."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Seven of Nine",
+      "type": "intimidation",
+      "lines": [
+        "If something goes wrong and I don't succeed, you'll be the only one left who knows what's really going on."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Captain Chakotay / Allied command audience",
+      "type": "verbal_threat",
+      "lines": [
+        "I've seen technology in there you can't begin to imagine. Warheads powerful enough to destroy this entire valley if they're accidentally detonated. Call for an air strike, it may be the last call you make."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Hirogen and opposing forces in the vicinity",
+      "type": "order_to_fire",
+      "lines": [
+        "Hold your fire."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Turanj and Hirogen hunters",
+      "type": "verbal_threat",
+      "lines": [
+        "This hunt is over. Tell your hunters to stand down. I'll use this if you force me to."
+      ]
+    },
+    {
+      "episode": "416",
+      "title": "The Killing Game",
+      "target": "Seven of Nine",
+      "type": "intimidation",
+      "lines": [
+        "I am not sure you understand. You're not to harm her. Is that understood?"
+      ]
+    },
+    {
+      "episode": "417",
+      "title": "Vis A Vis",
+      "target": "Steth\u2019s ship and the alien inhabiting Tom Paris\u2019 body",
+      "type": "ultimatum",
+      "lines": [
+        "Maintain your position while we consider your request. End transmission. Hold them in a tractor beam until you hear from me."
+      ]
+    },
+    {
+      "episode": "417",
+      "title": "Vis A Vis",
+      "target": "The alien intruder occupying the host body (the one being contained)",
+      "type": "intimidation",
+      "lines": [
+        "A security team will escort you to your ship and erect a forcefield to contain her."
+      ]
+    },
+    {
+      "episode": "417",
+      "title": "Vis A Vis",
+      "target": "Seven of Nine (in the borrowed body)",
+      "type": "physical",
+      "lines": []
+    },
+    {
+      "episode": "418",
+      "title": "The Omega Directive",
+      "target": "Omega molecules (Omega threat)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Mister Kim, you ask too many questions. Change of plans, gentlemen. Increase the charge to eighty isotons."
+      ]
+    },
+    {
+      "episode": "418",
+      "title": "The Omega Directive",
+      "target": "Omega threat (Omega molecule)",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Not to me, not to my crew, and not to the people who live in this quadrant. I'm going to neutralise this threat, Seven, with or without your help."
+      ]
+    },
+    {
+      "episode": "418",
+      "title": "The Omega Directive",
+      "target": "Omega molecules",
+      "type": "implied_threat",
+      "lines": [
+        "JANEWAY: I'm afraid so. I've been authorised to use whatever means necessary to destroy it.",
+        "JANEWAY: Tom, I've calculated the location of the molecules. I'll transfer the coordinates to the helm. Take us there at full impulse."
+      ]
+    },
+    {
+      "episode": "418",
+      "title": "The Omega Directive",
+      "target": "Omega molecules",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Tuvok, load the gravimetric torpedo. Once we've jettisoned the chamber, fire."
+      ]
+    },
+    {
+      "episode": "418",
+      "title": "The Omega Directive",
+      "target": "Omega",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: Omega's too dangerous. I won't risk half the quadrant to satisfy our curiosity. It's arrogant, and it's irresponsible. The final frontier has some boundaries that shouldn't be crossed, and we're looking at one."
+      ]
+    },
+    {
+      "episode": "419",
+      "title": "Unforgettable",
+      "target": "Tracer ships (the cloaked attackers) (and Kellin as the potential bargaining chip)",
+      "type": "ultimatum",
+      "lines": [
+        "Do it. This is the moment, Chakotay. Either we give her up or we fire back. Which one is it?"
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrians (leadership/people)",
+      "type": "verbal_threat",
+      "lines": [
+        "When diplomacy fails there's only one alternative. Violence. Force must be applied without apology. It's the Starfleet way."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrian warships/forces",
+      "type": "order_to_fire",
+      "lines": [
+        "Arm the assault probes. Fire at will. Hail them."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrian ships/forces",
+      "type": "ultimatum",
+      "lines": [
+        "This is Captain Janeway of the warship Voyager. Break off your attack, or I'll destroy you."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrian city",
+      "type": "order_to_fire",
+      "lines": [
+        "Target the first city. And fire."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrians",
+      "type": "order_to_fire",
+      "lines": [
+        "Double the yield,"
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Ambassador Daleth",
+      "type": "physical",
+      "lines": [
+        "Ensign, confine this gentleman to the brig."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Ambassador Daleth",
+      "type": "intimidation",
+      "lines": [
+        "This is no time for half-measures. You wanted victory. You're going to get it."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Tedran",
+      "type": "order_to_fire",
+      "lines": [
+        "Chakotay, you and Tuvok take an assault team and find Tedran. Make sure he's escorted safely to Voyager."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Tedran's Kyrian forces",
+      "type": "ultimatum",
+      "lines": [
+        "Tell your forces to stand down, and I'll call off my attack."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrians in the mess hall",
+      "type": "order_to_fire",
+      "lines": [
+        "The Kyrians are in the mess hall. We're going in."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Kyrians (civilian population)",
+      "type": "intimidation",
+      "lines": [
+        "Gentlemen. Gentlemen!",
+        "Save it for the holodeck. We've got a war to fight. We've only been attacking the Kyrian military installations. A mistake. We should target the general population."
+      ]
+    },
+    {
+      "episode": "420",
+      "title": "Living Witness",
+      "target": "Ambassador Daleth",
+      "type": "intimidation",
+      "lines": [
+        "Don't look so shocked, Ambassador. This is what you wanted, isn't it?"
+      ]
+    },
+    {
+      "episode": "421",
+      "title": "Demon",
+      "target": "Demon Kim (the replicated crew member) and the demon collective",
+      "type": "ultimatum",
+      "lines": [
+        "Release Voyager and I'll speak to my crew. And if they're willing, I'll let you duplicate the rest of us."
+      ]
+    },
+    {
+      "episode": "421",
+      "title": "Demon",
+      "target": "Demon Kim (the replicate threatening Voyager)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Janeway to Tuvok. Fire.",
+        "JANEWAY: I'll fire again."
+      ]
+    },
+    {
+      "episode": "423",
+      "title": "Hope and Fear",
+      "target": "Arturis",
+      "type": "intimidation",
+      "lines": [
+        "Take him to Voyager. Throw him the brig."
+      ]
+    },
+    {
+      "episode": "423",
+      "title": "Hope and Fear",
+      "target": "Arturis",
+      "type": "intimidation",
+      "lines": [
+        "I'll be there with a full security team within minutes."
+      ]
+    },
+    {
+      "episode": "423",
+      "title": "Hope and Fear",
+      "target": "Arturis",
+      "type": "order_to_fire",
+      "lines": [
+        "Let's get weapons."
+      ]
+    },
+    {
+      "episode": "423",
+      "title": "Hope and Fear",
+      "target": "Arturis",
+      "type": "ultimatum",
+      "lines": [
+        "End this."
+      ]
+    },
+    {
+      "episode": "501",
+      "title": "Night",
+      "target": "Alien vessel off Voyager's port bow (one of the attacking ships)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Tuvok, target the ship off our port bow. Fire a few warning shots."
+      ]
+    },
+    {
+      "episode": "501",
+      "title": "Night",
+      "target": "Attacking alien vessels",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Return fire. Hit them with everything we've got."
+      ]
+    },
+    {
+      "episode": "501",
+      "title": "Night",
+      "target": "Alien vessels under attack",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Open a channel. This is Voyager. Stand down your weapons and fall back. (Whumph!) I'll take that as a no."
+      ]
+    },
+    {
+      "episode": "501",
+      "title": "Night",
+      "target": "Malon freighter's cargo hold",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Target their cargo hold. Time to take out the garbage."
+      ]
+    },
+    {
+      "episode": "501",
+      "title": "Night",
+      "target": "Malon freighter and the vortex",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Your orders are to proceed to the vortex. Use whatever means necessary to fight your way past the Malon freighter. I'll stay behind in a shuttlecraft and destroy the vortex. Tuvok, I'll need a class two shuttle armed with photon torpedoes. Tom, set a course for..."
+      ]
+    },
+    {
+      "episode": "501",
+      "title": "Night",
+      "target": "Bridge crew",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: You realise you could all be hanged for mutiny. Looks like we need another option."
+      ]
+    },
+    {
+      "episode": "502",
+      "title": "Drone",
+      "target": "The Borg drone One (the maturation drone)",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: What I'm proposing is the only defence we have against that possibility, short of murder, and that's an order I'd prefer not to give. As I recall, Seven, there were a few crew members who had similar doubts about you."
+      ]
+    },
+    {
+      "episode": "503",
+      "title": "Extreme Risk",
+      "target": "Malon freighter (ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Starship Voyager to the Malon vessel. That probe belongs to us. Release it immediately.",
+        "Tom, how fast can you get us there?"
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "Boothby\u2019s re-creation of Earth / Boothby",
+      "type": "verbal_threat",
+      "lines": [
+        "I'm not going anywhere."
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "Boothby / his Earth-recreation",
+      "type": "verbal_threat",
+      "lines": [
+        "Not until you return my First Officer and give me a damn good explanation for what you're doing in our galaxy."
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "Boothby\u2019s re-creation of Earth / Boothby",
+      "type": "verbal_threat",
+      "lines": [
+        "I've targeted your re-creation with Borg nanoprobes, and we're willing to use them if you force us to."
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "8472 habitat/forces",
+      "type": "order_to_fire",
+      "lines": [
+        "Shields to maximum. Charge weapons. All hands, this is the bridge. Tactical alert. Report to your posts and stand by to engage the enemy."
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "8472 weapons array",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their weapons array."
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "All participants in the standoff (Federation crew and 8472 participants)",
+      "type": "ultimatum",
+      "lines": [
+        "One of us has to take our finger off the trigger. It might as well be me."
+      ]
+    },
+    {
+      "episode": "504",
+      "title": "In The Flesh",
+      "target": "8472 warheads/weapons within the habitat",
+      "type": "other",
+      "lines": [
+        "Seven, disarm the warheads. Do it.",
+        "Do it."
+      ]
+    },
+    {
+      "episode": "505",
+      "title": "Once Upon A Time",
+      "target": "Neelix",
+      "type": "ultimatum",
+      "lines": [
+        "If you can't do it, I will."
+      ]
+    },
+    {
+      "episode": "505",
+      "title": "Once Upon A Time",
+      "target": "Planetoid environment and Neelix",
+      "type": "verbal_threat",
+      "lines": [
+        "We'll turn that planetoid inside out if we have to, but I think we have to be prepared for the worst.",
+        "Maybe it's time you told Naomi."
+      ]
+    },
+    {
+      "episode": "506",
+      "title": "Nothing Human",
+      "target": "Commander Chakotay",
+      "type": "ultimatum",
+      "lines": [
+        "Definitely grounds for court martial."
+      ]
+    },
+    {
+      "episode": "506",
+      "title": "Nothing Human",
+      "target": "alien lifeform attached to B'Elanna",
+      "type": "other",
+      "lines": [
+        "Beam the alien lifeform",
+        "Back to it's vessel. Now!"
+      ]
+    },
+    {
+      "episode": "508",
+      "title": "Thirty Days",
+      "target": "Ensign Thomas Eugene Paris (the prisoner in the brig)",
+      "type": "intimidation",
+      "lines": [
+        "JANEWAY: Lieutenant Thomas Eugene Paris. I hereby reduce you to the rank of Ensign, and I sentence you to thirty days solitary confinement. Take Ensign Paris to the brig."
+      ]
+    },
+    {
+      "episode": "508",
+      "title": "Thirty Days",
+      "target": "Lead Monean ship",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Target the lead ship and take out their weapons."
+      ]
+    },
+    {
+      "episode": "508",
+      "title": "Thirty Days",
+      "target": "Mister Paris (Delta Flyer crew)",
+      "type": "verbal_threat",
+      "lines": [
+        "JANEWAY: Stand down, Mister Paris.",
+        "JANEWAY: Or I will open fire."
+      ]
+    },
+    {
+      "episode": "508",
+      "title": "Thirty Days",
+      "target": "Delta Flyer",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Do it."
+      ]
+    },
+    {
+      "episode": "508",
+      "title": "Thirty Days",
+      "target": "Delta Flyer (Paris and crew on board)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Fire."
+      ]
+    },
+    {
+      "episode": "508",
+      "title": "Thirty Days",
+      "target": "Delta Flyer (and Paris)",
+      "type": "verbal_threat",
+      "lines": [
+        "JANEWAY: You nearly caused an armed conflict with the Moneans. And frankly, you're lucky to be standing here right now. I would have destroyed your shuttle if necessary."
+      ]
+    },
+    {
+      "episode": "509",
+      "title": "Infinite Regress",
+      "target": "Vinculum (Borg processing device)",
+      "type": "other",
+      "lines": [
+        "Lock onto the damn thing. Beam it into space."
+      ]
+    },
+    {
+      "episode": "509",
+      "title": "Infinite Regress",
+      "target": "Ven (alien commander)",
+      "type": "verbal_threat",
+      "lines": [
+        "You could undoubtedly do significant damage to Voyager, and to the Vinculum. Is that what you want?"
+      ]
+    },
+    {
+      "episode": "509",
+      "title": "Infinite Regress",
+      "target": "Vinculum (Borg processing device)",
+      "type": "implied_threat",
+      "lines": [
+        "The moment it poses a threat, send it back into space."
+      ]
+    },
+    {
+      "episode": "510",
+      "title": "Counterpoint",
+      "target": "Devore warships",
+      "type": "verbal_threat",
+      "lines": [
+        "If I have to."
+      ]
+    },
+    {
+      "episode": "510",
+      "title": "Counterpoint",
+      "target": "Devore warships",
+      "type": "verbal_threat",
+      "lines": [
+        "You may stand a chance against one of our warships, but not against two.",
+        "If I stay your best chance of escape will be lost."
+      ]
+    },
+    {
+      "episode": "510",
+      "title": "Counterpoint",
+      "target": "Kashyk",
+      "type": "intimidation",
+      "lines": [
+        "I could confine you to quarters. I was planning on asking you to stay with us once we got through the wormhole."
+      ]
+    },
+    {
+      "episode": "510",
+      "title": "Counterpoint",
+      "target": "Kashyk",
+      "type": "intimidation",
+      "lines": [
+        "I'll have to insist you remain under guard. No hard feelings."
+      ]
+    },
+    {
+      "episode": "513",
+      "title": "Bride of Chaotica!",
+      "target": "Chaotica (Lightning Shield controller)",
+      "type": "ultimatum",
+      "lines": [
+        "Tell me how to deactivate the Lightning Shield, or I'll show you just how impetuous I can be."
+      ]
+    },
+    {
+      "episode": "513",
+      "title": "Bride of Chaotica!",
+      "target": "Chaotica",
+      "type": "physical",
+      "lines": [
+        "I don't know how to tell you this (she shoots him) but the wedding's off."
+      ]
+    },
+    {
+      "episode": "513",
+      "title": "Bride of Chaotica!",
+      "target": "Chaotica's minion at the Death Ray controls",
+      "type": "physical",
+      "lines": []
+    },
+    {
+      "episode": "515",
+      "title": "Bliss",
+      "target": "Seven of Nine",
+      "type": "ultimatum",
+      "lines": [
+        "I'm sending an EM surge to that station. Seven's going into stasis whether she likes it or not."
+      ]
+    },
+    {
+      "episode": "516",
+      "title": "The Disease",
+      "target": "Harry Kim",
+      "type": "physical",
+      "lines": [
+        "You've got thirty seconds before I have Tuvok drag you to Sickbay."
+      ]
+    },
+    {
+      "episode": "516",
+      "title": "The Disease",
+      "target": "Harry Kim",
+      "type": "intimidation",
+      "lines": [
+        "Stow it, Ensign.",
+        "Right now the only thing standing between you and the Brig is this report."
+      ]
+    },
+    {
+      "episode": "516",
+      "title": "The Disease",
+      "target": "Harry Kim",
+      "type": "ultimatum",
+      "lines": [
+        "I'm ordering you to break off this relationship. Do you understand?"
+      ]
+    },
+    {
+      "episode": "517",
+      "title": "Dark Frontier",
+      "target": "Borg vessel (Unimatrix Borg pursuit vessel)",
+      "type": "verbal_threat",
+      "lines": [
+        "Break off your pursuit or we'll open fire."
+      ]
+    },
+    {
+      "episode": "517",
+      "title": "Dark Frontier",
+      "target": "Seven of Nine",
+      "type": "ultimatum",
+      "lines": [
+        "Don't listen to her. She's irrelevant. Call them off or I'll destroy you."
+      ]
+    },
+    {
+      "episode": "517",
+      "title": "Dark Frontier",
+      "target": "Borg drones holding Seven / Borg Sphere projected captors",
+      "type": "ultimatum",
+      "lines": [
+        "Let her go, or I'll give the order to fire."
+      ]
+    },
+    {
+      "episode": "517",
+      "title": "Dark Frontier",
+      "target": "Borg Sphere and associated drones",
+      "type": "order_to_fire",
+      "lines": [
+        "Tom, high-yield torpedoes, full spread. Fire on my command."
+      ]
+    },
+    {
+      "episode": "517",
+      "title": "Dark Frontier",
+      "target": "Chamber within Borg Queen's chamber",
+      "type": "order_to_fire",
+      "lines": [
+        "Time for the bio-dampeners. Tom, hold our position. Target that chamber with full weapons. Stand by to fire on my command."
+      ]
+    },
+    {
+      "episode": "517",
+      "title": "Dark Frontier",
+      "target": "Borg drone",
+      "type": "physical",
+      "lines": [
+        "They've adapted. This way."
+      ]
+    },
+    {
+      "episode": "518",
+      "title": "Course: Oblivion",
+      "target": "Alien vessel's weapons systems",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their weapons systems. Fire."
+      ]
+    },
+    {
+      "episode": "519",
+      "title": "Think Tank",
+      "target": "Hazari vessel",
+      "type": "intimidation",
+      "lines": [
+        "We're far from defenceless. Why don't you save yourself some trouble."
+      ]
+    },
+    {
+      "episode": "519",
+      "title": "Think Tank",
+      "target": "Hazari vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Charge phaser banks to full power."
+      ]
+    },
+    {
+      "episode": "519",
+      "title": "Think Tank",
+      "target": "Hazari vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Go to warp one on my command. Fire."
+      ]
+    },
+    {
+      "episode": "519",
+      "title": "Think Tank",
+      "target": "Hazari vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Detonate the spatial charges."
+      ]
+    },
+    {
+      "episode": "519",
+      "title": "Think Tank",
+      "target": "Hazari vessel",
+      "type": "ultimatum",
+      "lines": [
+        "You've left me no choice. I suggest you back off if you want to save your own ship. End transmission."
+      ]
+    },
+    {
+      "episode": "520",
+      "title": "Juggernaut",
+      "target": "FESEK and the Malon crew aboard the freighter",
+      "type": "ultimatum",
+      "lines": [
+        "You can either stay and help us or I'll send you back to your escape pod. Your choice."
+      ]
+    },
+    {
+      "episode": "520",
+      "title": "Juggernaut",
+      "target": "Malon freighter (FESEK's vessel)",
+      "type": "implied_threat",
+      "lines": [
+        "If we can't outrun your ship, maybe we can disable it."
+      ]
+    },
+    {
+      "episode": "523",
+      "title": "Relativity",
+      "target": "Space-time fracture/saboteur threatening Voyager (unnamed at this moment)",
+      "type": "order_to_fire",
+      "lines": [
+        "Go ahead, fire."
+      ]
+    },
+    {
+      "episode": "523",
+      "title": "Relativity",
+      "target": "Kazon ships attacking Voyager",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "523",
+      "title": "Relativity",
+      "target": "Captain Braxton (the saboteur)",
+      "type": "physical",
+      "lines": [
+        "Come here often?"
+      ]
+    },
+    {
+      "episode": "524",
+      "title": "Warhead",
+      "target": "Voyager's Sickbay/deck five section",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Get a transporter lock on our people. We'll jettison the whole damn section if we have to."
+      ]
+    },
+    {
+      "episode": "524",
+      "title": "Warhead",
+      "target": "BOMB/EMH and its companion unit",
+      "type": "verbal_threat",
+      "lines": [
+        "JANEWAY: If you detonate now, you'll destroy yourself and your companions. Is that what you want?"
+      ]
+    },
+    {
+      "episode": "525",
+      "title": "Equinox",
+      "target": "Equinox (Captain Ransom and his ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "If you don't stop what you're doing, we'll both be destroyed.",
+        "I'll open fire if I have to."
+      ]
+    },
+    {
+      "episode": "525",
+      "title": "Equinox",
+      "target": "Lessing (crewman)",
+      "type": "intimidation",
+      "lines": [
+        "I'll drop the shields around this room and let your little friends come pay you a visit."
+      ]
+    },
+    {
+      "episode": "525",
+      "title": "Equinox",
+      "target": "Captain Ransom",
+      "type": "verbal_threat",
+      "lines": [
+        "I'm damned angry. He's a Starfleet Captain, and he's decided to abandon everything this uniform stands for. He's out there right now, torturing and murdering innocent lifeforms just to get home a little quicker.",
+        "I'm not going to stand for it."
+      ]
+    },
+    {
+      "episode": "604",
+      "title": "Dragon's Teeth",
+      "target": "Lead Turei vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "Triangulate. Fire."
+      ]
+    },
+    {
+      "episode": "604",
+      "title": "Dragon's Teeth",
+      "target": "Gaul and the Vaadwaur assault fleet",
+      "type": "ultimatum",
+      "lines": [
+        "I need to inform you about a change of plan. I want you to deactivate the particle cannons on all but ten of your assault vessels. Then we'll proceed on schedule."
+      ]
+    },
+    {
+      "episode": "604",
+      "title": "Dragon's Teeth",
+      "target": "Gaul and the Vaadwaur",
+      "type": "ultimatum",
+      "lines": [
+        "I'm going to leave this planet in one hour, with or without you."
+      ]
+    },
+    {
+      "episode": "604",
+      "title": "Dragon's Teeth",
+      "target": "Gaul (and by extension Vaadwaur forces aligned with Voyager)",
+      "type": "ultimatum",
+      "lines": [
+        "What's more important to you? Deleting the records of a Federation ship that means you no harm, or defending yourselves against hundreds of Vaadwaur fighters who are determined to invade your underspace?",
+        "I suggest you pick your enemy."
+      ]
+    },
+    {
+      "episode": "604",
+      "title": "Dragon's Teeth",
+      "target": "Vaadwaur boarders",
+      "type": "physical",
+      "lines": [
+        "If the Vaadwaur board this ship, we'll fight them hand to hand if we have to."
+      ]
+    },
+    {
+      "episode": "605",
+      "title": "Alice",
+      "target": "Tom Paris",
+      "type": "intimidation",
+      "lines": [
+        "Tom, listen to me. The neurogenic interface is affecting your judgment. Drop your shields"
+      ]
+    },
+    {
+      "episode": "605",
+      "title": "Alice",
+      "target": "Tom Paris",
+      "type": "ultimatum",
+      "lines": [
+        "Janeway to Paris. Stand down and return to Voyager immediately."
+      ]
+    },
+    {
+      "episode": "605",
+      "title": "Alice",
+      "target": "Tom Paris's vessel (Alice's ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Target his propulsion systems and fire."
+      ]
+    },
+    {
+      "episode": "605",
+      "title": "Alice",
+      "target": "Tom Paris's vessel (Alice's ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire."
+      ]
+    },
+    {
+      "episode": "606",
+      "title": "Riddles",
+      "target": "Ba'Neth outpost (Ba'Neth vessels/armed outpost)",
+      "type": "order_to_fire",
+      "lines": [
+        "All right, Seven. Light them up."
+      ]
+    },
+    {
+      "episode": "606",
+      "title": "Riddles",
+      "target": "Ba'Neth outpost",
+      "type": "ultimatum",
+      "lines": [
+        "Cease fire immediately, or I'll transmit the coordinates of this outpost to the Kesat homeworld."
+      ]
+    },
+    {
+      "episode": "606",
+      "title": "Riddles",
+      "target": "Ba'Neth",
+      "type": "intimidation",
+      "lines": [
+        "It would be a shame if you forced me to hail them."
+      ]
+    },
+    {
+      "episode": "608",
+      "title": "The Voyager Conspiracy",
+      "target": "Seven of Nine (Delta Flyer)",
+      "type": "intimidation",
+      "lines": [
+        "Turn this ship around. That's an order."
+      ]
+    },
+    {
+      "episode": "608",
+      "title": "The Voyager Conspiracy",
+      "target": "Seven of Nine (Delta Flyer)",
+      "type": "order_to_fire",
+      "lines": [
+        "Target her propulsion and weapons. Fire."
+      ]
+    },
+    {
+      "episode": "609",
+      "title": "Pathfinder",
+      "target": "Lieutenant Harry Kim",
+      "type": "other",
+      "lines": [
+        "Harry, get down to Engineering. Seal that breach."
+      ]
+    },
+    {
+      "episode": "609",
+      "title": "Pathfinder",
+      "target": "Crew of Voyager (all hands)",
+      "type": "ultimatum",
+      "lines": [
+        "Captain to all hands. Abandon ship."
+      ]
+    },
+    {
+      "episode": "612",
+      "title": "Blink Of An Eye",
+      "target": "Voyager crew (the ship)",
+      "type": "implied_threat",
+      "lines": [
+        "Unless we want to live our lives in the blink of an eye, I suggest we find a way out of here."
+      ]
+    },
+    {
+      "episode": "612",
+      "title": "Blink Of An Eye",
+      "target": "Central Protectorate/ Sky Ship inhabitants (the attackers)",
+      "type": "ultimatum",
+      "lines": [
+        "You've got to go back. It's the only way. Make them understand who we are. You have the specifications of this ship. Your scientists might be able to use them to help free us. At the very least, get them to hold their fire."
+      ]
+    },
+    {
+      "episode": "614",
+      "title": "Collective",
+      "target": "Borg cube (weapons array)",
+      "type": "order_to_fire",
+      "lines": [
+        "Return fire. Aim for their weapons array."
+      ]
+    },
+    {
+      "episode": "614",
+      "title": "Collective",
+      "target": "Borg Leader",
+      "type": "ultimatum",
+      "lines": [
+        "Not today, and not by you. Agree, or I'll resume firing."
+      ]
+    },
+    {
+      "episode": "614",
+      "title": "Collective",
+      "target": "Borg drones",
+      "type": "verbal_threat",
+      "lines": [
+        "I want that pathogen as an option, Doctor, but I won't consider using it until I've seen these drones for myself. Think you can arrange that? Then you're with me."
+      ]
+    },
+    {
+      "episode": "614",
+      "title": "Collective",
+      "target": "Borg (drones/collective)",
+      "type": "verbal_threat",
+      "lines": [
+        "If I have to. Let's just hope your brothers and sisters don't force my hand."
+      ]
+    },
+    {
+      "episode": "614",
+      "title": "Collective",
+      "target": "Ensign Harry Kim",
+      "type": "order_to_fire",
+      "lines": [
+        "If you destroy it, you won't have to make the trip back."
+      ]
+    },
+    {
+      "episode": "616",
+      "title": "Spirit Folk",
+      "target": "Emergency Medical Hologram (EMH)",
+      "type": "physical",
+      "lines": [
+        "Beam him out of there."
+      ]
+    },
+    {
+      "episode": "617",
+      "title": "Ashes to Ashes",
+      "target": "Lead Kobali ship's weapons array",
+      "type": "order_to_fire",
+      "lines": [
+        "Target the lead ship's weapons array."
+      ]
+    },
+    {
+      "episode": "618",
+      "title": "Child's Play",
+      "target": "Borg Sphere's tractor beam generator",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their tractor beam generator.",
+        "Fire."
+      ]
+    },
+    {
+      "episode": "618",
+      "title": "Child's Play",
+      "target": "Borg Sphere",
+      "type": "ultimatum",
+      "lines": [
+        "End transmission. Red alert. Battle stations."
+      ]
+    },
+    {
+      "episode": "619",
+      "title": "Good Shepherd",
+      "target": "dark-matter lifeform / proto-comet",
+      "type": "order_to_fire",
+      "lines": [
+        "I'm firing a photon torpedo. There's enough antimatter in the detonation chamber to draw that proto-comet, if that's what it is."
+      ]
+    },
+    {
+      "episode": "619",
+      "title": "Good Shepherd",
+      "target": "alien lifeform inhabiting Telfer / Harren's actions",
+      "type": "other",
+      "lines": [
+        "Hold your fire!"
+      ]
+    },
+    {
+      "episode": "619",
+      "title": "Good Shepherd",
+      "target": "pursuers (unknown alien lifeforms)",
+      "type": "order_to_fire",
+      "lines": [
+        "I'm going to fire a phaser volley and hopefully set off a chain reaction of the radiogenic particles."
+      ]
+    },
+    {
+      "episode": "619",
+      "title": "Good Shepherd",
+      "target": "pursuers",
+      "type": "order_to_fire",
+      "lines": [
+        "Charge phaser banks. Stand by to divert all power to thrusters."
+      ]
+    },
+    {
+      "episode": "619",
+      "title": "Good Shepherd",
+      "target": "pursuers",
+      "type": "order_to_fire",
+      "lines": [
+        "Stand by to fire."
+      ]
+    },
+    {
+      "episode": "619",
+      "title": "Good Shepherd",
+      "target": "ring fragments / pursuing attackers",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire."
+      ]
+    },
+    {
+      "episode": "620",
+      "title": "Fury",
+      "target": "Kes",
+      "type": "verbal_threat",
+      "lines": [
+        "It's set to kill, Kes."
+      ]
+    },
+    {
+      "episode": "621",
+      "title": "Live Fast And Prosper",
+      "target": "DALA",
+      "type": "ultimatum",
+      "lines": [
+        "Because if you don't, I'm turning you over to Telsian security."
+      ]
+    },
+    {
+      "episode": "621",
+      "title": "Live Fast And Prosper",
+      "target": "Impostor vessel (Varn\u2019s ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "Lock onto them."
+      ]
+    },
+    {
+      "episode": "621",
+      "title": "Live Fast And Prosper",
+      "target": "Crew of the impostor vessel",
+      "type": "intimidation",
+      "lines": [
+        "Seven, transport everyone on that vessel directly to the Brig."
+      ]
+    },
+    {
+      "episode": "624",
+      "title": "The Haunting of Deck Twelve",
+      "target": "electromagnetic lifeform / alien lifeform",
+      "type": "verbal_threat",
+      "lines": [
+        "You're going to kill everyone on this ship. Do you understand what that means?",
+        "Yes, and if you extinguish us, you'll be extinguishing yourself. You need this crew."
+      ]
+    },
+    {
+      "episode": "624",
+      "title": "The Haunting of Deck Twelve",
+      "target": "electromagnetic lifeform",
+      "type": "ultimatum",
+      "lines": [
+        "Not until you restore life-support and give me back control of my ship.",
+        "Then we'll die here together. I'm guessing I've got about two more minutes and then you're on your own."
+      ]
+    },
+    {
+      "episode": "624",
+      "title": "The Haunting of Deck Twelve",
+      "target": "electromagnetic lifeform",
+      "type": "ultimatum",
+      "lines": [
+        "I told you. The only way I'm helping is if you return control of my ship."
+      ]
+    },
+    {
+      "episode": "625",
+      "title": "Unimatrix Zero",
+      "target": "Commander Tuvok",
+      "type": "intimidation",
+      "lines": [
+        "You're Commander Tuvok, Tactical Officer of the starship Voyager. I'm your captain. Step aside, that's an order."
+      ]
+    },
+    {
+      "episode": "701",
+      "title": "Imperfection",
+      "target": "Salvage alien",
+      "type": "physical",
+      "lines": [
+        "A cortical node. We need it to save one of my crew.",
+        "Put down your weapons and I'll consider not activating this laser scalpel."
+      ]
+    },
+    {
+      "episode": "702",
+      "title": "Drive",
+      "target": "Racers in the Antarian Trans-Stellar Rally (Delta Flyer and other competing ships).",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister Tuvok, fire."
+      ]
+    },
+    {
+      "episode": "703",
+      "title": "Critical Care",
+      "target": "Gar",
+      "type": "intimidation",
+      "lines": [
+        "Don't bother, Harry. Just beam him to the brig."
+      ]
+    },
+    {
+      "episode": "704",
+      "title": "Repression",
+      "target": "Tuvok (mind-controlled)",
+      "type": "intimidation",
+      "lines": [
+        "Commander, lower your weapon."
+      ]
+    },
+    {
+      "episode": "704",
+      "title": "Repression",
+      "target": "Tuvok (mind-controlled)",
+      "type": "intimidation",
+      "lines": [
+        "Don't do this."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Hirogen ship/crew",
+      "type": "ultimatum",
+      "lines": [
+        "Stand down, or we will retaliate."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Hirogen ship",
+      "type": "order_to_fire",
+      "lines": [
+        "Chakotay's right. Return fire."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Hirogen vessel(s)",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Iden and holograms",
+      "type": "verbal_threat",
+      "lines": [
+        "We have the means to deactivate you by force, but I'd rather not do that."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Hirogen holograms (Beta group)",
+      "type": "ultimatum",
+      "lines": [
+        "If you don't like the way I do things, I can leave you on the nearest habitable planet. Then I'll assume we're in agreement. Until this is over you and your men are restricted to this mess hall."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Holograms",
+      "type": "intimidation",
+      "lines": [
+        "We're going to find a way to take them offline from a safe distance."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Hirogen (Donik and Beta)",
+      "type": "intimidation",
+      "lines": [
+        "Not to mention a Tactical Officer who I'm sure will execute a precision strike."
+      ]
+    },
+    {
+      "episode": "706",
+      "title": "Flesh and Blood",
+      "target": "Hirogen and holograms",
+      "type": "implied_threat",
+      "lines": [
+        "When the Hirogen arrive, there's going to be more bloodshed.",
+        "The best way to avoid that is to shut the holograms down."
+      ]
+    },
+    {
+      "episode": "707",
+      "title": "Body and Soul",
+      "target": "Lokirrim weaponry systems / Lokirrim ship",
+      "type": "order_to_fire",
+      "lines": [
+        "Target their weapons array and fire."
+      ]
+    },
+    {
+      "episode": "707",
+      "title": "Body and Soul",
+      "target": "Lokirrim ship",
+      "type": "ultimatum",
+      "lines": [
+        "The other alternative is, we destroy your ship."
+      ]
+    },
+    {
+      "episode": "707",
+      "title": "Body and Soul",
+      "target": "Lokirrim Captain / Lokirrim vessel",
+      "type": "intimidation",
+      "lines": [
+        "Sometimes diplomacy requires a little sabre rattling. Begin long range scans."
+      ]
+    },
+    {
+      "episode": "707",
+      "title": "Body and Soul",
+      "target": "Lokirrim Captain",
+      "type": "ultimatum",
+      "lines": [
+        "We don't want a fight. Return my people and we'll be on our way."
+      ]
+    },
+    {
+      "episode": "707",
+      "title": "Body and Soul",
+      "target": "Lokirrim Captain",
+      "type": "intimidation",
+      "lines": [
+        "You're not in a position to be making demands."
+      ]
+    },
+    {
+      "episode": "707",
+      "title": "Body and Soul",
+      "target": "Lokirrim Captain",
+      "type": "ultimatum",
+      "lines": [
+        "We don't want to disable your ship, but we will if we have to."
+      ]
+    },
+    {
+      "episode": "709",
+      "title": "Shattered",
+      "target": "Chakotay",
+      "type": "intimidation",
+      "lines": [
+        "Take him into custody. How did you get aboard this ship?"
+      ]
+    },
+    {
+      "episode": "709",
+      "title": "Shattered",
+      "target": "Chakotay",
+      "type": "intimidation",
+      "lines": [
+        "Then I suppose I don't need you anymore."
+      ]
+    },
+    {
+      "episode": "711",
+      "title": "Repentance",
+      "target": "Nygean vessel",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Evasive manoeuvres. Target their weapons."
+      ]
+    },
+    {
+      "episode": "711",
+      "title": "Repentance",
+      "target": "Nygean transporter array",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Target their transporter array."
+      ]
+    },
+    {
+      "episode": "711",
+      "title": "Repentance",
+      "target": "Warden Yediq and Nygean guards aboard Voyager",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Not as long as you're aboard my ship. I won't risk any more violence."
+      ]
+    },
+    {
+      "episode": "712",
+      "title": "Prophecy",
+      "target": "Klingon cruiser commanded by Kohlar",
+      "type": "order_to_fire",
+      "lines": [
+        "Fire phasers."
+      ]
+    },
+    {
+      "episode": "712",
+      "title": "Prophecy",
+      "target": "Klingon cruiser commanded by Kohlar",
+      "type": "ultimatum",
+      "lines": [
+        "Not without your assurance that you won't fire on my ship again."
+      ]
+    },
+    {
+      "episode": "712",
+      "title": "Prophecy",
+      "target": "Kohlar and T'Greth (Klingon participants in the challenge)",
+      "type": "ultimatum",
+      "lines": [
+        "Gentlemen, I'm afraid Lieutenant Paris had no authority to accept this challenge. There will be no death matches aboard my ship."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Vaadwaur attacker(s) on the first ship",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Return fire. Can you identify them?"
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Vaadwaur attacker(s)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Reroute power to the auxiliary emitters and return fire."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Vaadwaur ship",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Disable their engines."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Unknown aggressors",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Charge weapons."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Valen's ship",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Target Valen's shields and fire.",
+        "JANEWAY: Lock onto whatever belongs to us and transport it to the cargo bay."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Valen's ship (and the new ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Take his weapons out.",
+        "JANEWAY: Hail the new ship."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Enemy ships (Valen's fleet and allied vessel)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Fire torpedoes."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Valen",
+      "type": "ultimatum",
+      "lines": [
+        "JANEWAY: Either you give it back, or we'll take it."
+      ]
+    },
+    {
+      "episode": "713",
+      "title": "The Void",
+      "target": "Mister Garon (his ship)",
+      "type": "order_to_fire",
+      "lines": [
+        "JANEWAY: Get a weapons lock on him. We've been fooled by unexpected allies before."
+      ]
+    },
+    {
+      "episode": "714",
+      "title": "Workforce",
+      "target": "alarm system / control console",
+      "type": "verbal_threat",
+      "lines": [
+        "JANEWAY: Come on, shut off that damn alarm and I promise I'll never violate you again."
+      ]
+    },
+    {
+      "episode": "714",
+      "title": "Workforce",
+      "target": "power core / main power grid / central computer",
+      "type": "other",
+      "lines": [
+        "JANEWAY: Come on, do it."
+      ]
+    },
+    {
+      "episode": "715",
+      "title": "Human Error",
+      "target": "Incoming subspace warhead(s) threatening Voyager",
+      "type": "order_to_fire",
+      "lines": [
+        "Photon torpedoes, full spread."
+      ]
+    },
+    {
+      "episode": "715",
+      "title": "Human Error",
+      "target": "The warhead",
+      "type": "order_to_fire",
+      "lines": [
+        "Do it."
+      ]
+    },
+    {
+      "episode": "716",
+      "title": "Q2",
+      "target": "Q Continuum crew / Q",
+      "type": "implied_threat",
+      "lines": [
+        "Don't bother. I trapped your crew in a temporal loop. They keep experiencing the last thirty seconds over and over."
+      ]
+    },
+    {
+      "episode": "716",
+      "title": "Q2",
+      "target": "Borg vessel(s)",
+      "type": "order_to_fire",
+      "lines": [
+        "Reroute power to aft shields and return fire."
+      ]
+    },
+    {
+      "episode": "716",
+      "title": "Q2",
+      "target": "Q (the Continuum\u2019s representative, Junior\u2019s father)",
+      "type": "ultimatum",
+      "lines": [
+        "What you no longer have, Q, is unlimited control of space and time. Which means I give the orders around here. Do I make myself clear? Your quarters."
+      ]
+    },
+    {
+      "episode": "716",
+      "title": "Q2",
+      "target": "Junior (the young Q)",
+      "type": "ultimatum",
+      "lines": [
+        "But step out of line again and I'm through with you. Understood?"
+      ]
+    },
+    {
+      "episode": "718",
+      "title": "Friendship One",
+      "target": "Planetary atmosphere / environmental radiation hazard",
+      "type": "order_to_fire",
+      "lines": [
+        "Tom, take us down.",
+        "Fire the first sequence."
+      ]
+    },
+    {
+      "episode": "718",
+      "title": "Friendship One",
+      "target": "Verin",
+      "type": "intimidation",
+      "lines": [
+        "Listen, I don't respond well to threats."
+      ]
+    },
+    {
+      "episode": "718",
+      "title": "Friendship One",
+      "target": "Verin and his group (the murderers)",
+      "type": "intimidation",
+      "lines": [
+        "I'm not about to risk any more lives to help murderers."
+      ]
+    },
+    {
+      "episode": "719",
+      "title": "Natural Law",
+      "target": "Energy barrier around Ventu territory",
+      "type": "order_to_fire",
+      "lines": [
+        "Cease fire. I'm open to suggestions.",
+        "Do it."
+      ]
+    },
+    {
+      "episode": "719",
+      "title": "Natural Law",
+      "target": "Ledosian vessel/ambassador",
+      "type": "verbal_threat",
+      "lines": [
+        "I don't find weapons fire of any kind restrained."
+      ]
+    },
+    {
+      "episode": "720",
+      "title": "Homestead",
+      "target": "Commander Tuvok",
+      "type": "intimidation",
+      "lines": [
+        "This is an official ship function, Commander. Don't make me order you to dance."
+      ]
+    },
+    {
+      "episode": "721",
+      "title": "Renaissance Man",
+      "target": "Chakotay",
+      "type": "physical",
+      "lines": [
+        "I've erected a dampening field around these quarters. I'm sorry, Commander."
+      ]
+    },
+    {
+      "episode": "721",
+      "title": "Renaissance Man",
+      "target": "Overlooker's crew (ZET and Nar)",
+      "type": "intimidation",
+      "lines": [
+        "Let the Doctor go. I'm the more valuable hostage."
+      ]
+    },
+    {
+      "episode": "721",
+      "title": "Renaissance Man",
+      "target": "EMH (the Doctor hologram)",
+      "type": "intimidation",
+      "lines": [
+        "I'm giving you a direct order. Stop what you're doing."
+      ]
+    },
+    {
+      "episode": "722",
+      "title": "Endgame",
+      "target": "Crew of Voyager (senior officers present in the briefing room)",
+      "type": "intimidation",
+      "lines": [
+        "I know I could order you to carry out this plan and none of you would hesitate for a second, but I'm not going to do that."
+      ]
+    },
+    {
+      "episode": "722",
+      "title": "Endgame",
+      "target": "Lead Borg Cube",
+      "type": "order_to_fire",
+      "lines": [
+        "Mister Paris, attack pattern alpha one. Target the lead Cube and fire transphasic torpedoes."
+      ]
+    },
+    {
+      "episode": "722",
+      "title": "Endgame",
+      "target": "Shuttlecraft (the vessel carrying Janeway)",
+      "type": "other",
+      "lines": [
+        "Computer, deploy armour."
+      ]
+    }
+  ]
+}

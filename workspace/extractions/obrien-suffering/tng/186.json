@@ -1,0 +1,54 @@
+{
+  "episode_num": "186",
+  "episode_title": "The Wounded",
+  "moments": [
+    {
+      "description": "O'Brien is forced to relive and confess a formative wartime trauma: during the Setlik III massacre aftermath he killed a Cardassian soldier at maximum phaser setting, watching him be incinerated in front of terrified civilians. He frames it as losing a part of himself—\"what I became because of you\"—showing lasting psychological damage and moral injury.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "In Ten Forward, O'Brien talks privately with Cardassian Glinn Daro about the war, Setlik III, and why he carries hatred/trauma despite peace.",
+      "inflicted_by": "The Cardassian-Federation war and the Setlik III raid; the immediate trigger is combat with Cardassian soldiers and civilian massacre conditions.",
+      "obrien_reaction": "Initially guarded and defensive; then opens up, vividly recounts the killing and admits enduring hatred—not of Daro personally, but of the person war forced him to become.",
+      "lines": [
+        "\"I was on Setlik three with Captain Maxwell the morning after the massacre. We were too late, of course. Almost everyone was dead.\"",
+        "\"I was with a group of women and children when two Cardassian soldiers burst in.\"",
+        "\"We struggled. One of the women threw me a phaser, and I fired. The phaser was set at maximum. The man just incinerated, there before my eyes.\"",
+        "\"I'd never killed anything before. When I was a kid, I'd worry about swatting a mosquito.\"",
+        "\"It's not you I hate, Cardassian. I hate what I became because of you.\""
+      ]
+    },
+    {
+      "description": "O'Brien is pulled back into wartime grief and survivor memory when Maxwell quizzes him about Setlik—confirming the death of their comrade Will 'Stompie' Kayden—and has O'Brien sing their war song with him. This forces O'Brien to re-engage with loss and the emotional residue of the massacre-era fighting.",
+      "suffering_type": "loss_and_grief",
+      "severity": "moderate",
+      "context": "Aboard the Phoenix in Maxwell's ready room, O'Brien tries to talk Maxwell down while Maxwell fixates on the war and what the Cardassians did at Setlik.",
+      "inflicted_by": "Maxwell's obsession with the past and the Setlik III trauma; the underlying cause is the war and the death of comrades.",
+      "obrien_reaction": "Keeps a steady, loyal tone to reach Maxwell, but answers painfully direct questions about a dead friend and joins in the song, using shared grief to bring Maxwell back from the brink.",
+      "lines": [
+        "\"You were with me on Setlick. You saw what they did.\"",
+        "\"What was the name of the fellow who always hung around you like a puppy?\"",
+        "\"Will Kayden. Stompie.\"",
+        "\"He died at Setlick, didn't he?\"",
+        "\"Yes, sir.\"",
+        "\"(sings) The minstrel boy to the war has gone. In the ranks of death you will find him.\""
+      ]
+    },
+    {
+      "description": "O'Brien is placed in an impossible, high-stakes position: to prevent a firefight that could spark a war, he volunteers to beam through the Phoenix's shield cycle window and boards Maxwell's ship unarmed, immediately facing Maxwell at phaser-point. His life is at risk and he must emotionally de-escalate his former captain under extreme pressure.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "On the Enterprise bridge, the Phoenix powers weapons against a Cardassian ship; Picard prepares to fire on a Federation starship. O'Brien proposes a risky transport insertion to talk Maxwell down and executes it.",
+      "inflicted_by": "Maxwell's mutiny/escalation; the broader Federation-Cardassian crisis; immediate threat is Maxwell holding him at gunpoint.",
+      "obrien_reaction": "Steps forward voluntarily, insists he can penetrate the shield window, beams over, stays calm while threatened, and uses personal history to convince Maxwell to stand down.",
+      "lines": [
+        "\"Mister O'Brien, your former Commander... is about to place me in the position of firing on his ship.\"",
+        "\"Sir, let me beam over. Try to talk to him.\"",
+        "\"Between cycles there's a window of a fiftieth of a second. Trust me, I can get through.\"",
+        "\"(O'Brien enters and Maxwell grabs a phaser)\"",
+        "\"MAXWELL: Not now!\"",
+        "\"O'BRIEN: I'm not armed.\"",
+        "\"O'BRIEN: He will. Count on it.\""
+      ]
+    }
+  ]
+}

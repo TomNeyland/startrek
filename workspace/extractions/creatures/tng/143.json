@@ -1,0 +1,14 @@
+{
+  "episode_num": "143",
+  "episode_title": "Samaritan Snare",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Picard references an old adage about not keeping a dog and barking yourself during the shuttle sequence, using a dog as part of a proverb.",
+      "description": "No specific dog is described; the dog reference is used as a proverb.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

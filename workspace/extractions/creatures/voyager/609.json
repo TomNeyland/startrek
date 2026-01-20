@@ -1,0 +1,39 @@
+{
+  "episode_num": "609",
+  "episode_title": "Pathfinder",
+  "creatures": [
+    {
+      "name": "Neelix",
+      "creature_type": "animal",
+      "context": "A white cat enters Barclay's apartment and licks the ice cream; Neelix is later described as Barclay's cat and is present during his discussions and sleeplessness.",
+      "description": "A white domestic cat belonging to Barclay, named Neelix.",
+      "lines": [
+        "TROI: Neelix. That's an unusual name.",
+        "BARCLAY: Neelix! He's not used to company.",
+        "HARKINS: Correct me if I'm wrong, Reg, but Neelix is your cat.",
+        "BARCLAY: I'm sorry, Neelix. I have to leave. No, no, you can't talk me out of it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "TROI references Data's cat Spot while commenting on Neelix's name, linking Data's cat Spot to the discussion.",
+      "description": "Data's cat Spot (mentioned in dialogue).",
+      "lines": [
+        "TROI: Neelix. That's an unusual name. Maybe we should introduce him to Data's cat, Spot."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Shark",
+      "creature_type": "animal",
+      "context": "In the Voyager holodeck poker game, Chakotay warns that a predatory opponent (the shark) is circling.",
+      "description": "The shark is used as a metaphor for a predatory poker opponent.",
+      "lines": [
+        "CHAKOTAY: Warning. The shark is circling."
+      ],
+      "is_simile": true
+    }
+  ]
+}

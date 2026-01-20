@@ -1,0 +1,22 @@
+{
+  "episode_num": "608",
+  "episode_title": "The Voyager Conspiracy",
+  "creatures": [
+    {
+      "name": "photonic fleas",
+      "creature_type": "parasite",
+      "context": "Seven explains that anomalies in Voyager's sensor grid are caused by alien photonic fleas inhabiting the ship's systems, noting a mating pair and possibly their offspring. She links their life cycle to events surrounding the amber spice and the sensor grid access.",
+      "description": "Alien parasitic insects that inhabit Voyager's sensor grid and conduits. They feed on plasma particles; larvae hatch and mature, tapping into conduits and disrupting sensor resolution.",
+      "lines": [
+        "SEVEN: A mating pair of photonic fleas, to be more accurate, and possibly their offspring.",
+        "SEVEN: No doubt made with the amber spice, which contained the larvae of the photonic fleas.",
+        "SEVEN: Because I also downloaded data regarding their life cycles. The larvae flew out of the spice jar in search of their primary source of nourishment, plasma particles.",
+        "SEVEN: The conduits within the nearby sensor grid contain an unlimited supply of these particles.",
+        "SEVEN: Ensign Kim had unwittingly given the creatures access by exposing the grid.",
+        "SEVEN: The now mature creatures periodically tap into the conduit for nourishment.",
+        "SEVEN: When they do, the sensor emitters momentarily lose their resolution."
+      ],
+      "is_simile": false
+    }
+  ]
+}

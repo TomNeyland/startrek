@@ -1,0 +1,37 @@
+{
+  "episode_num": "416",
+  "episode_title": "The Killing Game",
+  "creatures": [
+    {
+      "name": "targ",
+      "creature_type": "monster",
+      "context": "In the Klingon holodeck Klingon simulation, Neelix identifies a targ as a threat beyond a ridge.",
+      "description": "A large predatory beast (targ); no physical description is provided in dialogue.",
+      "lines": [
+        "NEELIX: Listen. A targ, just beyond that ridge."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snails",
+      "creature_type": "animal",
+      "context": "During the Le Coeur de Lion sequence, Chakotay jokes about Paris's past in Sainte Claire.",
+      "description": "Earth snail; referenced as part of a memory of Paris’s youth in Sainte Claire; no further details given.",
+      "lines": [
+        "CHAKOTAY: Let me guess. You ate a few snails, fell in love with a local girl and became an expert on the city?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pigs",
+      "creature_type": "animal",
+      "context": "Seven critiques the Nazis and argues for aiding the Allies, referring to Nazis as pigs.",
+      "description": "Nazis described as pigs by Seven; used as a dehumanizing term.",
+      "lines": [
+        "SEVEN: I'm tired of lighting the Nazi's cigarettes and laughing at their jokes.",
+        "SEVEN: We should be helping the Allies by assassinating these pigs."
+      ],
+      "is_simile": false
+    }
+  ]
+}

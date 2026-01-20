@@ -1,0 +1,16 @@
+{
+  "episode_num": "268",
+  "episode_title": "Thine Own Self",
+  "creatures": [
+    {
+      "name": "Ferocious creatures of the Vellorian Mountains",
+      "creature_type": "monster",
+      "context": "Talur mentions that the village’s people would need to fight off ferocious creatures that live in the Vellorian Mountains during a discussion about the illness in Garvin's village.",
+      "description": "Ferocious creatures living in the Vellorian Mountains; no specific attributes are given.",
+      "lines": [
+        "It's perfectly understandable. Your people probably all have great strength. It will allow them to fight off the ferocious creatures that live in the Vellorian Mountains."
+      ],
+      "is_simile": false
+    }
+  ]
+}

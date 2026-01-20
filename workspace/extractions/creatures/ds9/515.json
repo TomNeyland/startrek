@@ -1,0 +1,17 @@
+{
+  "episode_num": "515",
+  "episode_title": "A Simple Investigation",
+  "creatures": [
+    {
+      "name": "gagh",
+      "creature_type": "parasite",
+      "context": "Mentioned during a cargo-bay sequence when Kira is inspecting crates and a tentacle grabs her hand; Odo identifies the creature as gagh and notes Klingons have regular shipments of it.",
+      "description": "A tentacled worm-like creature that Klingons eat; regular shipments to the station are mentioned.",
+      "lines": [
+        "Gagh. The Klingons have been getting regular shipments of it since the day they were posted here.",
+        "I can't believe they eat that stuff."
+      ],
+      "is_simile": false
+    }
+  ]
+}

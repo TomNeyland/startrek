@@ -1,0 +1,56 @@
+{
+  "episode_num": "304",
+  "episode_title": "Future's End",
+  "creatures": [
+    {
+      "name": "geese",
+      "creature_type": "animal",
+      "context": "Starling mentions the possibility of an extraterrestrial encounter by joking it could be a flock of geese.",
+      "description": "A flock of geese referenced as a possible explanation for the strange phenomenon.",
+      "lines": [
+        "STARLING: Rain, that's a little premature, don't you think? This could be a close encounter, but then again, it could be a flock of geese."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "birds",
+      "creature_type": "animal",
+      "context": "CHAKOTAY warns to watch out for birds while they are scoping the area.",
+      "description": "General reference to birds encountered on the set or shore, used as a potential hazard.",
+      "lines": [
+        "CHAKOTAY: Watch out for birds."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Chakotay uses a bearskins reference in a simile about ancient technology.",
+      "description": "Bear skins referenced in a simile comparing modern technology to primitive tools.",
+      "lines": [
+        "CHAKOTAY: This is like stone knives and bearskins."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Beast",
+      "creature_type": "monster",
+      "context": "Porter refers to a mysterious, multi-headed force as 'The Beast.'",
+      "description": "Metaphorical reference to a powerful, multi-headed entity; not a literal animal.",
+      "lines": [
+        "PORTER: The Beast has many heads and I'm looking at two of them."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "freakosaurus",
+      "creature_type": "monster",
+      "context": "Rain teases Tuvok with a humorous insult referring to him as a dinosaur-like creature.",
+      "description": "A playful, invented dinosaur-like creature used as an insult.",
+      "lines": [
+        "RAIN: You're a real freakosaurus."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "267",
+  "episode_title": "Lower Decks",
+  "creatures": [
+    {
+      "name": "puppy",
+      "creature_type": "animal",
+      "context": "Sito mentions using sensors to locate a lost puppy while describing tasks at Ten Forward.",
+      "description": "A domestic dog puppy; no further details.",
+      "lines": [
+        "Sito: I had to degauss the main deflector dish, recalibrate the navigation grid, and use internal sensors to find a lost puppy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "spider",
+      "creature_type": "animal",
+      "context": "Sito uses the idea of being a spider under the table in a conversation about the Argaya rendezvous.",
+      "description": "An arachnid; used in a metaphorical sense.",
+      "lines": [
+        "Sito: How'd you like to be a spider under that table?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fly",
+      "creature_type": "animal",
+      "context": "Lavelle replies to the spider metaphor with a question about being a 'fly on the wall'.",
+      "description": "An insect; used in a metaphorical sense.",
+      "lines": [
+        "LAVELLE: Is that like a fly on the wall?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

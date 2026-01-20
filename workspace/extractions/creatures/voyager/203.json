@@ -1,0 +1,79 @@
+{
+  "episode_num": "203",
+  "episode_title": "Parturition",
+  "creatures": [
+    {
+      "name": "alien hatchling",
+      "creature_type": "animal",
+      "context": "An alien reptilian hatchling is discovered in a cave on an unidentified planet; the crew discusses its embryonic state and potential need for parental care.",
+      "description": "Alien reptilian hatchling; baby form of an unknown species with humanoid-leaning skeletal structure, cold-blooded, with reptilian epidermis; later shown to be in need of care and potentially sentient.",
+      "lines": [
+        "PARIS: This creature's going to have the ability to stand upright. It has the skeletal system of a humanoid. It's cold-blooded, has reptilian epidermis. Its brain is significantly larger than most reptilian species. I'd say we're dealing with a sentient life form here, Neelix.",
+        "NEELIX: If this species is sentient, wouldn't that suggest that its parents might return to care for it?",
+        "PARIS: This creature is our responsibility.",
+        "NEELIX: The moment we came in here, it became our responsibility.",
+        "PARIS: And you expect to take care of this thing until what? It graduates from high school, college? And what if Mom doesn't come back? Are you planning to bring this with us back on the ship?",
+        "NEELIX: Look, if she does return and accepts the hatchling, it'll solve everything. I don't know how it is in your quadrant, but in mine we don't abandon a new-born thing.",
+        "PARIS: Fine. Fine. You made your point. I officially designate you its godfather.",
+        "NEELIX: It's stopped crying.",
+        "PARIS: It's shivering. That's normal, isn't it? I mean, new born life forms do shiver, don't they?",
+        "NEELIX: To be honest, I haven't been around many new borns.",
+        "PARIS: Me neither.",
+        "NEELIX: Oh, look at this, Paris. It's stopped shivering.",
+        "PARIS: It's asleep. Forget what I said, Neelix. You're not its godfather. You're its godmother.",
+        "JANEWAY [OC]: We found a nest, and one of the creatures hatched.",
+        "NEELIX: There's nothing like a family reunion.",
+        "The approaching adult sees them and growls. Then it turns its attention to the baby."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "reptilian eggs",
+      "creature_type": "animal",
+      "context": "Three large eggs are found in a cave; the crew senses embryonic life within them and discusses their formation.",
+      "description": "Three large reptilian eggs containing embryonic life forms; two appear half-formed, one almost formed.",
+      "lines": [
+        "PARIS: This is where the life signs are coming from. They're embryonic life forms. These two are half formed. This one almost seems to be",
+        "The egg hatches, and the baby reptile starts mewling."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien mother",
+      "creature_type": "animal",
+      "context": "The hatchling's potential mother is discussed as a possibility outside the cave; the crew considers leaving the hatchling with its mother if she returns.",
+      "description": "Adult alien life form presumed to be the hatchling's mother; shown as a potential caregiver and defender.",
+      "lines": [
+        "NEELIX: The mother might have been trapped outside.",
+        "PARIS: We'll leave the door open for her when we go, okay?",
+        "NEELIX: Look. It's not that simple. What if she can sense we were here? She, she might be able to smell that faux lime aftershave of yours. I'm sure you realise many species won't return to a nest after it's been tampered with.",
+        "PARIS: There's not much we can do about that now, is there? We should just leave all this the way we found it.",
+        "NEELIX: No.",
+        "PARIS: Neelix!",
+        "NEELIX: This creature is our responsibility."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "baby bird",
+      "creature_type": "animal",
+      "context": "Paris recalls feeding a baby bird with an eyedropper during childhood.",
+      "description": "Earth bird chick; a baby bird that required manual feeding with water via an eyedropper.",
+      "lines": [
+        "PARIS: When I was a kid, a baby bird fell out of a nest and landed on the windowsill next to my bed. We had to feed it water with an eyedropper to keep it alive."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dunghill bird",
+      "creature_type": "animal",
+      "context": "Neelix mentions a rare ingredient for Potak Three as coming from a dunghill bird.",
+      "description": "Earth bird; adult dunghill bird used as source of glandular secretions for a rare beverage on Potak Three; noted as being very rare.",
+      "lines": [
+        "NEELIX: No. It's actually made from the glandular secretions of an adult dunghill bird, found only on Potak Three. It's very rare. Very exquisite. There are, I believe, only twenty seven bottles in existence at this time.",
+        "NEELIX: It has a rather smoky flavour, going well with strong, meaty dishes. But I prefer it for sipping in the company of good friends."
+      ],
+      "is_simile": false
+    }
+  ]
+}

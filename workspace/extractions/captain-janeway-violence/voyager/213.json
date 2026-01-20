@@ -1,0 +1,25 @@
+{
+  "episode_num": "213",
+  "episode_title": "Meld",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: If we don't get home soon, he'll be in that room a long time, Mister Tuvok."
+      ],
+      "context": "Following talk of potential execution, Janeway asserts confinement as the alternative and indicates Suder would remain in a room (quarters) for an extended period if the journey continues.",
+      "target": "Crewman Suder",
+      "reason": "To deter violence by threatening prolonged confinement rather than execution; maintain safety and pursue rehabilitation.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "JANEWAY: I don't. I prefer to rehabilitate him, not to end his life.",
+        "JANEWAY: We'll confine him to quarters. Work with Kim to install maximum security containment."
+      ],
+      "context": "In the Ready Room, Janeway rejects execution and directs Suder to be confined to quarters with maximum-security containment.",
+      "target": "Crewman Suder",
+      "reason": "To avoid capital punishment and ensure safe, secure confinement while exploring rehabilitation.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

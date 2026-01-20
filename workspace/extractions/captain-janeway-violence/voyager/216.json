@@ -1,0 +1,15 @@
+{
+  "episode_num": "216",
+  "episode_title": "Lifesigns",
+  "moments": [
+    {
+      "lines": [
+        "Please escort Mister Paris to the brig."
+      ],
+      "context": "Paris assaults Chakotay during a disagreement about his duties; Janeway orders Tuvok to remove Paris from the bridge to restore order and discipline.",
+      "target": "Mister Paris",
+      "reason": "Disciplining Paris for insubordination and disruptive behavior on the bridge.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

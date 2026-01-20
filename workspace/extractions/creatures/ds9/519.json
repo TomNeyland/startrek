@@ -1,0 +1,26 @@
+{
+  "episode_num": "519",
+  "episode_title": "Soldiers of the Empire",
+  "creatures": [
+    {
+      "name": "bok-rat",
+      "creature_type": "animal",
+      "context": "In the Klingon Mess hall, Tavana asks whether a dish is acceptable by saying, 'Stewed bok-rat liver?'.",
+      "description": "Bok-rat is a creature whose liver is used in a Klingon dish; referenced here as a meal item.",
+      "lines": [
+        "Stewed bok-rat liver?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "One-eyed giant",
+      "creature_type": "mythological",
+      "context": "Leskit refers to Worf as 'the one-eyed giant' in the Klingon Mess hall, implying a Cyclops-like figure.",
+      "description": "A mythological creature (Cyclops-like) used as a metaphor to describe Worf's appearance.",
+      "lines": [
+        "You mean the one-eyed giant?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

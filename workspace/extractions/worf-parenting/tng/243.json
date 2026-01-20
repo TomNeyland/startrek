@@ -1,0 +1,101 @@
+{
+  "episode_num": "243",
+  "episode_title": "Birthright part 2",
+  "moments": [
+    {
+      "description": "Worf harshly judges the Khitomer prisoners for being captured and insists there is 'no honour' in remaining prisoners, framing survival/trauma as dishonour and implying death would be preferable. This models the same lethal, honor-first value system that later poisons his relationship with Alexander (love/acceptance conditional on warrior ideals).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the meeting hall, Worf confronts L'Kor and Gi'Ral about their past as captives and their choice to stay in the Romulan-run colony to avoid dishonouring their families.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honour ideology: capture is dishonour; remaining a prisoner is dishonourable; warrior identity supersedes personal well-being.",
+      "lines": [
+        "WORF: \"Why did you allow it to happen?\"",
+        "WORF: \"I understand your desire to preserve your family's honour. But what of your own? There is no honour in remaining prisoners.\"",
+        "L'KOR: \"I can only hope that if my son came here, he would be Klingon enough to kill me.\""
+      ]
+    },
+    {
+      "description": "Worf grabs a farming tool from Toq and scolds him for using a weapon as a tool, then pushes militant warrior identity onto the younger generation—contempt for peaceful labor and fixation on combat. This is exactly the kind of 'warrior-or-nothing' messaging that later becomes an impossible standard for Alexander.",
+      "fail_type": "impossible_expectations",
+      "severity": "moderate",
+      "context": "Morning in the compound: Toq is hoeing a vegetable plot using a gin'tak spear; Worf intervenes and berates him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon cultural purity: weapons are for battle; peaceful life is viewed as ignorance/weakness.",
+      "lines": [
+        "WORF: \"This is a gin'tak spear.\"",
+        "WORF: \"Have your parents taught you nothing? This is used for battle, not tilling soil.\"",
+        "TOQ: \"We have no need for weapons here. The war is far away.\""
+      ]
+    },
+    {
+      "description": "Worf openly guides and radicalizes the teenagers into warrior culture (combat forms, weapons, heroic myths), explicitly telling them they have been denied what makes them 'truly alive.' As a role model, he valorizes blood-and-death identity over stability and peace—an attitude that, applied to fatherhood, translates into pressuring a child to perform Klingon-ness rather than meeting them where they are.",
+      "fail_type": "cultural_pressure",
+      "severity": "severe",
+      "context": "Inside the compound, Worf teaches mok'bara, encourages Toq to learn combat basics, and later enthralls the teenagers with Klingon legends around a fire.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Identity/heritage imperative: they must know 'who they are'; warrior practices are presented as essential truth.",
+      "lines": [
+        "WORF: \"This is the mok'bara. The form clears the mind and centres the body.\"",
+        "WORF: \"These forms are the basis for Klingon combat. You would be wise to learn them. I will teach you.\"",
+        "WORF: \"These are our stories. They tell us who we are.\"",
+        "WORF: \"There is much you were never taught.\""
+      ]
+    },
+    {
+      "description": "Worf turns a children's activity into a martial exercise, corrects Toq with condescension ('Perhaps you are too young'), and reframes play as 'ritual hunt.' This is harsh, masculinity-coded conditioning: dismissing ordinary childhood behavior and steering a young person toward warrior ritual as the only legitimate expression of self.",
+      "fail_type": "impossible_expectations",
+      "severity": "moderate",
+      "context": "Daytime: children roll a hoop game (qa'vak). Worf intervenes, demonstrates a combat-style throw, and pushes it as hunting practice rather than a game.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon tradition: hunting is ritual; skills must be honed; warrior upbringing is 'proper.'",
+      "lines": [
+        "WORF: \"The qa'vak is not a game. It hones the skills of the hunt.\"",
+        "WORF: \"Klingons do not hunt because they need food. The hunt is a ritual that reminds us of where we come from.\"",
+        "WORF: \"It is a difficult skill to master. Perhaps you are too young.\""
+      ]
+    },
+    {
+      "description": "Worf takes Toq outside the compound on a hunt, intoxicating him with predator/prey language ('life and death meet') and explicitly defining identity as 'warriors.' This is dangerous role-modeling for youth: glamorizing violence and tying self-worth to killing and adrenaline.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Worf persuades leaders to let him leave with Toq; in the jungle he trains Toq to track and kill prey, emphasizing blood, scent, and the 'moment where life and death meet.'",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior pedagogy: hunting is formative; awakening warrior blood is necessary truth.",
+      "lines": [
+        "WORF: \"Remember the scent. More than anything else, it will guide you.\"",
+        "WORF: \"Let it work its way into your blood.\"",
+        "WORF: \"Yes. This is the moment where life and death meet. This is what we are. Warriors.\"",
+        "WORF: \"There is much you were never taught.\""
+      ]
+    },
+    {
+      "description": "Worf frames his own execution as a positive teaching tool for 'the young people'—explicitly treating his death as a lesson in Klingon-ness. This is a stark example of prioritizing honour spectacle over relational responsibility and emotional impact on youth (the exact pathology that later harms Alexander: duty/ideology first, child's feelings last).",
+      "fail_type": "prioritizing_honor",
+      "severity": "devastating",
+      "context": "Tokath offers Worf a choice: live their peaceful way or be executed. Worf refuses and emphasizes that dying will be 'honourable' and instructive for the young.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Martyrdom-as-honour: a Klingon must not flee; death is preferable to compromising warrior identity; death educates others.",
+      "lines": [
+        "TOKATH: \"I offer you a choice. Live with us as one of us\"",
+        "WORF: \"Then that is what you will have to do.\"",
+        "WORF: \"That death will be honourable. The young people will see what it is to die as a Klingon.\""
+      ]
+    },
+    {
+      "description": "Worf rejects Ba'el's attempt to save him and doubles down on 'a Klingon does not run away,' dismissing her emotional plea and the effect his death would have on the youths he influenced. It's emotional rigidity presented as virtue—an archetypal Worf pattern that makes him a cold, unreachable parent.",
+      "fail_type": "emotional_neglect",
+      "severity": "severe",
+      "context": "In Worf's room, Ba'el offers to remove his tracking device and help him escape over the wall; she begs him to choose life and love.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/duty absolutism: refusing escape; insisting on facing death to avoid 'defeat.'",
+      "lines": [
+        "BA'EL: \"They will kill you.\"",
+        "WORF: \"Yes. But they will not defeat me.\"",
+        "WORF: \"A Klingon does not run away from his battles.\"",
+        "BA'EL: \"Is that really the lesson you want us to learn?\"",
+        "WORF: \"Then you do not yet understand what it is to be Klingon.\""
+      ]
+    }
+  ]
+}

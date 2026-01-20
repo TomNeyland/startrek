@@ -1,0 +1,37 @@
+{
+  "episode_num": "138",
+  "episode_title": "The Royale",
+  "creatures": [
+    {
+      "name": "turkey",
+      "creature_type": "animal",
+      "context": "In the casino scene, characters discuss luck and gambling, with turkey used as a slang/phrase referring to a failed outcome or bad luck.",
+      "description": "An ordinary domestic bird; used idiomatically, no actual animal appears.",
+      "lines": [
+        "TEXAS: Maybe this turkey'll bring us some luck.",
+        "VANESSA: So much for your new turkey."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "During the casino scenes, a comparison is made to horse racing to illustrate gambling odds and probabilities.",
+      "description": "Reference to horse racing as an analogy for gambling; no actual horse shown.",
+      "lines": [
+        "TEXAS: That's what horse racing's about. Roll 'em, boy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien life form",
+      "creature_type": "microorganism",
+      "context": "A diary reveals that the shuttle was contaminated by an alien life form which infected and killed all personnel except the writer, hinting at the origin of the Royale.",
+      "description": "An alien life form responsible for infection and death among a crew; no species name given.",
+      "lines": [
+        "RIKER: Yes. I write this in the hope that it will someday be read by human eyes. I can only surmise at this point, but apparently our exploratory shuttle was contaminated by an alien life form which infected and killed all personnel except myself."
+      ],
+      "is_simile": false
+    }
+  ]
+}

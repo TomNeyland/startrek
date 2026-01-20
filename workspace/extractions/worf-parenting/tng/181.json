@@ -1,0 +1,136 @@
+{
+  "episode_num": "181",
+  "episode_title": "Reunion",
+  "moments": [
+    {
+      "description": "Worf tries to avoid meeting K'Ehleyr by asking Picard to send someone else, framing his dishonour as a reason to withdraw rather than face a complicated personal situation (which includes the imminent reveal of his son).",
+      "fail_type": "absence",
+      "severity": "mild",
+      "context": "K'Ehleyr hails the Enterprise and requests to come aboard. Picard orders Worf to receive her; Worf requests another officer instead.",
+      "alexander_reaction": "not present",
+      "worf_justification": "His discommendation/dishonour among Klingons; fear of causing offense.",
+      "lines": [
+        "WORF: Captain, I must request permission to send another officer.",
+        "PICARD: May I know your reason?",
+        "WORF: My dishonour among Klingons may offend Ambassador K'Ehleyr."
+      ]
+    },
+    {
+      "description": "Immediately imposes Klingon honor/strength rules on Alexander in a schoolroom conflict, emphasizing warrior morality over age-appropriate empathy and emotional coaching.",
+      "fail_type": "impossible_expectations",
+      "severity": "moderate",
+      "context": "Alexander plays roughly and doesn’t share; Worf intervenes with Klingon honor framing rather than guidance suited to a small child.",
+      "alexander_reaction": "Defiant and competitive; insists he “would have won.”",
+      "worf_justification": "Klingon honor code; victory must be “earned.”",
+      "lines": [
+        "WORF: There is no honour in attacking the weak.",
+        "ALEXANDER: I would have won.",
+        "WORF: No. You must earn victory."
+      ]
+    },
+    {
+      "description": "Shuts down Alexander’s curiosity and self-expression with authoritarian ‘warrior’ messaging, then dismisses Alexander’s stated preference (‘I don't want to be a warrior’). This is cold, culturally coercive, and blocks connection.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Alexander asks why there are no other Klingons on the ship; Worf gives brief answers and then reprimands him for asking questions.",
+      "alexander_reaction": "States clearly: “I don't want to be a warrior.”",
+      "worf_justification": "Idealized Klingon warrior identity; ‘a warrior does not ask so many questions.’",
+      "lines": [
+        "ALEXANDER: Why?",
+        "WORF: A warrior does not ask so many questions.",
+        "ALEXANDER: I don't want to be a warrior."
+      ]
+    },
+    {
+      "description": "K'Ehleyr calls out that Worf won’t acknowledge Alexander as his son. Worf prioritizes his status/honor over parenting and refuses to claim Alexander, which is explicit emotional and social abandonment.",
+      "fail_type": "denial",
+      "severity": "severe",
+      "context": "After Worf sends Alexander away from him (“He made me leave”), K'Ehleyr confronts Worf about his sudden interest and refusal to acknowledge paternity.",
+      "alexander_reaction": "Not present in the confrontation (he’s sent to his room), but previously complains: “He made me leave.”",
+      "worf_justification": "Believes acknowledging Alexander would ‘harm him’ by passing on Worf’s disgrace/outcast status within Klingon society.",
+      "lines": [
+        "K'EHLEYR: Why the sudden concern? You won't even acknowledge that he's yours.",
+        "WORF: I cannot acknowledge my relationship to the boy. It would only harm him.",
+        "WORF: As my son, he would also bear my disgrace, as would his children."
+      ]
+    },
+    {
+      "description": "Refuses to ‘claim your son’ even after K'Ehleyr pleads for basic emotional presence (‘at least be his friend’). This is direct emotional neglect framed as honor-protection.",
+      "fail_type": "emotional_neglect",
+      "severity": "severe",
+      "context": "Worf and K'Ehleyr discuss rekindling their relationship; Worf rejects the oath and rejects acknowledging Alexander.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protecting Alexander from being an outcast/‘traitor’ in Klingon society due to Worf’s discommendation.",
+      "lines": [
+        "WORF: Respect my wishes in this matter. I cannot take the oath with you. Nor can I claim your son.",
+        "K'EHLEYR: If you cannot be his father, at least be his friend."
+      ]
+    },
+    {
+      "description": "Introduces Alexander to the bat'leth and explicitly instructs him to integrate it into his body identity (‘Make it part of you’), glorifying weaponization as selfhood—poor role modeling for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Worf’s quarters, Alexander is fascinated by the family bat'leth; Worf coaches him in intimate, embodied weapon familiarity.",
+      "alexander_reaction": "Eager; asks to hold it and instinctively swings it in ‘curving motions.’",
+      "worf_justification": "Klingon warrior heritage; family legacy over child safety/age-appropriateness.",
+      "lines": [
+        "ALEXANDER: Let me hold it.",
+        "WORF: No, no, no. Do not think of it as a weapon. Make it part of your hand. Part of your arm. Make it part of you."
+      ]
+    },
+    {
+      "description": "After K'Ehleyr is murdered, Worf forces young Alexander to look at a corpse and uses it as a traumatic ‘lesson’ (‘Then look. And always remember.’), followed by a death roar that frightens him—devastating emotional harm.",
+      "fail_type": "harsh_criticism",
+      "severity": "devastating",
+      "context": "Worf and Alexander find K'Ehleyr dying. She dies, placing Alexander’s hand into Worf’s. Worf performs a Klingon death roar and orders Alexander to look at death.",
+      "alexander_reaction": "Frightened by the death roar; subjected to shock/trauma exposure at close range.",
+      "worf_justification": "Klingon cultural framing of death and remembrance; treating trauma as character-building.",
+      "lines": [
+        "(He does the death roar, which frightens Alexander)",
+        "WORF: You have never seen death. Then look. And always remember."
+      ]
+    },
+    {
+      "description": "Worf abandons Alexander immediately after his mother’s death to pursue personal vengeance, leaving the child with a doctor in the chaos. This prioritizes honor/revenge over parenting in the moment of greatest need.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Right after K'Ehleyr dies, Crusher arrives; Worf orders Alexander to stay and then disappears to go after Duras.",
+      "alexander_reaction": "Left behind moments after witnessing his mother die; no comfort beyond the brief handoff.",
+      "worf_justification": "Klingon vengeance/right of vengeance; duty/honor response to mate’s murder.",
+      "lines": [
+        "WORF: Stay with the doctor.",
+        "CRUSHER: Worf, when did you",
+        "(But he has already left)"
+      ]
+    },
+    {
+      "description": "Commits vigilante revenge killing of Duras, demonstrating bloodlust/‘vengeance over consequences’ behavior that would be a catastrophic model for a child (even though Alexander doesn’t witness it).",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Worf transports to the Klingon ship, claims the right of vengeance, and kills Duras despite Riker arriving to stop him; explicitly accepts permanent traitor status to get revenge.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon law/tradition; vengeance for his mate; ‘Then that is how it shall be.’",
+      "lines": [
+        "KLINGON: He has claimed the right of vengeance.",
+        "DURAS: Kill me and you're a traitor for ever.",
+        "WORF: Then that is how it shall be.",
+        "(Worf deals the killing blow anyway)"
+      ]
+    },
+    {
+      "description": "Sends Alexander away to be raised by the Rozhenkos because he ‘cannot’ provide a home—an explicit abandonment at the moment Alexander is newly orphaned, despite Alexander begging to stay.",
+      "fail_type": "abandonment",
+      "severity": "devastating",
+      "context": "Final scene in Worf’s quarters: Worf informs Alexander his human grandparents will raise him; Alexander asks to stay with Worf and seeks confirmation of paternity.",
+      "alexander_reaction": "Protests and pleads: “Why can't I stay with you?” and asks “Are you my father?”",
+      "worf_justification": "Claims Alexander ‘deserves a home, a family’ that Worf cannot provide; frames it as what’s best for the child rather than taking responsibility.",
+      "lines": [
+        "WORF: My parents, my human parents, will meet us at Starbase seventy three. They will care for you.",
+        "ALEXANDER: Why can't I stay with you?",
+        "WORF: You deserve a home, a family. They can provide that I cannot.",
+        "ALEXANDER: Are you my father?",
+        "WORF: Yes. I am your father."
+      ]
+    }
+  ]
+}

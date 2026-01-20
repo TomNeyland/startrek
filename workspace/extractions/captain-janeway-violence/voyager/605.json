@@ -1,0 +1,42 @@
+{
+  "episode_num": "605",
+  "episode_title": "Alice",
+  "moments": [
+    {
+      "lines": [
+        "Tom, listen to me. The neurogenic interface is affecting your judgment. Drop your shields"
+      ],
+      "context": "Captain Janeway intervenes as Paris is under Alice's neurogenic control and is about to engage in dangerous actions; she urges him to lower defenses to prevent further harm.",
+      "target": "Tom Paris",
+      "reason": "To stop the influence of the neurogenic interface from causing destructive actions and to regain control of Paris.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Janeway to Paris. Stand down and return to Voyager immediately."
+      ],
+      "context": "As the situation escalates and Paris/Alice attempt to depart with the shuttle, Janeway issues a firm command to halt and return.",
+      "target": "Tom Paris",
+      "reason": "To prevent Paris from leaving with Alice and continuing the threat to Voyager.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Target his propulsion systems and fire."
+      ],
+      "context": "On the Bridge, Voyager starts to take aggressive action against Paris and Alice as they approach the particle fountain.",
+      "target": "Tom Paris's vessel (Alice's ship)",
+      "reason": "To stop Paris/Alice from escaping and to neutralize the threat to Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "Following Janeway's directive to disable Paris/Alice, Voyager fires on the pursuing vessel to halt the threat.",
+      "target": "Tom Paris's vessel (Alice's ship)",
+      "reason": "To neutralize the threat and prevent Paris from continuing toward the particle fountain.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

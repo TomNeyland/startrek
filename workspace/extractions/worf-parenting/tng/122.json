@@ -1,0 +1,35 @@
+{
+  "episode_num": "122",
+  "episode_title": "Skin of Evil",
+  "moments": [
+    {
+      "description": "Worf encourages and participates in shipboard betting on a martial arts competition, treating violence/combat prowess as casual recreation and social currency.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Bridge banter before the shuttle emergency; Worf asks Yar about preparing for the martial arts competition and mentions the ship's betting pool.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as reasonable confidence and friendly competition; implicitly normalizes combat as status and entertainment.",
+      "lines": [
+        "WORF: The martial arts competition is in three days. Are you prepared?",
+        "TASHA: I need your help on the Mishiama wrist-lock and break. If it works on you, I can use it on anyone.",
+        "WORF: A valid assumption.",
+        "WORF: You are favoured in the ship's pool.",
+        "TASHA: You bet on me?",
+        "WORF: A sure thing."
+      ]
+    },
+    {
+      "description": "Worf opts out of the follow-up away mission after a crewmember is killed, emphasizing tactical/mission objectives over personally facing the threat; he frames it as not being about battle despite the obvious violence involved.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the observation lounge after Yar’s death; Picard orders a second away team to negotiate with Armus.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Claims remaining at Tactical is the best way to achieve the 'goal' (retrieving Troi and Prieto) and that the mission is not to engage in battle.",
+      "lines": [
+        "PICARD: Agreed. Prepare your away team, Number One.",
+        "RIKER: Lieutenant Worf?",
+        "WORF: I will remain on the ship. The object here is not to engage the creature in battle. The goal is the safe return of Counsellor Troi and Lieutenant Prieto. I can best accomplish this at the Tactical Station."
+      ]
+    }
+  ]
+}

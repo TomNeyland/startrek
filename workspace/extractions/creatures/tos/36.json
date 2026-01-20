@@ -1,0 +1,77 @@
+{
+  "episode_num": "36",
+  "episode_title": "Wolf In The Fold",
+  "creatures": [
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "Mentioned in a simile describing Argelians as peaceful compared to ordinary Earth sheep.",
+      "description": "Real Earth animal; used as a metaphor for the Argelians' peaceful nature.",
+      "lines": [
+        "SPOCK: An entity which feeds on fear and terror would find a perfect hunting ground on Argelius, a planet without violence, where the inhabitants are as peaceful as sheep."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": "Mentioned in the same simile describing the entity as a potential predator.",
+      "description": "Real Earth animal; used as a metaphorical comparison for the predator-like killer.",
+      "lines": [
+        "SPOCK: An entity which feeds on fear and terror would find a perfect hunting ground on Argelius, a planet without violence, where the inhabitants are as peaceful as sheep. The entity would be as a hungry wolf in that fold."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Redjac",
+      "creature_type": "monster",
+      "context": "Name given to the unidentified mass murderer of women; discussed as a non-human, fear-feeding entity.",
+      "description": "Unidentified mass murderer of women; later described as an energy-based life form capable of assuming physical form.",
+      "lines": [
+        "JARIS: It has a name. Beratis, Kesla, Redjac! Devouring all life, all light. A hunger that will never die!",
+        "VOICE [OC]: Redjac! Redjac! Redjac! Redjac! Redjac! (maniacal laughter)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Drella",
+      "creature_type": "monster",
+      "context": "A life form listed as an example of an entity that nourishes itself on love.",
+      "description": "Name of an alien life form; described as deriving nourishment from the emotion of love.",
+      "lines": [
+        "COMPUTER: The Drella of Alpha Carinae Five derives nourishment from the emotion of love."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Mellitus",
+      "creature_type": "monster",
+      "context": "Another example of an alien life form that could exist, described as a cloud creature.",
+      "description": "Cloud creature from Alpha Majoris One; cited as a possible form of the entity.",
+      "lines": [
+        "COMPUTER: Precedent, mellitus, cloud creature of Alpha Majoris One."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ghost",
+      "creature_type": "mythological",
+      "context": "Referenced in a line about mythological beings during the investigation.",
+      "description": "Mythological or supernatural being mentioned as part of run-of-the-mill fairy tales.",
+      "lines": [
+        "HENGIST: Fairy tales. Ghosts and goblins."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "goblin",
+      "creature_type": "mythological",
+      "context": "Mentioned together with ghosts as mythological beings.",
+      "description": "Mythological creature referenced in the same line as ghosts.",
+      "lines": [
+        "HENGIST: Fairy tales. Ghosts and goblins."
+      ],
+      "is_simile": false
+    }
+  ]
+}

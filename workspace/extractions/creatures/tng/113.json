@@ -1,0 +1,36 @@
+{
+  "episode_num": "113",
+  "episode_title": "The Big Goodbye",
+  "creatures": [
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "In the Dixon Hill holodeck world, Bell greets Dix with the line, using the animal as part of a common idiom about someone entering. It occurs as Dix Picard enters Hill's waiting room in the 1941 detective fiction setting.",
+      "description": "An idiomatic reference to a cat; not an actual animal being discussed, used to comment on Dix's arrival.",
+      "lines": [
+        "BELL: Well, well, look what the cat dragged in."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "goose",
+      "creature_type": "animal",
+      "context": "Bell taunts Dix with the line 'Your goose is cooked but good' in the Dixon Hill scene, implying trouble for the character.",
+      "description": "Part of the idiom 'your goose is cooked'; no real goose present.",
+      "lines": [
+        "BELL: Your goose is cooked but good."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "Crusher asks in the police station portion of the Dixon Hill world, 'What is he, a fish?', using 'fish' as a metaphor for a suspect or target.",
+      "description": "Metaphorical use of 'fish' to describe someone in a figurative sense; not literal fish.",
+      "lines": [
+        "CRUSHER: What is he, a fish?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

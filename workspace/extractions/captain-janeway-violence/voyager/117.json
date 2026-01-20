@@ -1,0 +1,33 @@
+{
+  "episode_num": "117",
+  "episode_title": "Elogium",
+  "moments": [
+    {
+      "lines": [
+        "Detonate a field of photon charges between Voyager and the creature. Maybe the shock wave will let him know we mean business."
+      ],
+      "context": "During the encounter with the space-dwelling swarm, Janeway suggests using weapons to deter the creature and create space for escape.",
+      "target": "The large space-dwelling creature (the space whale) and its swarm",
+      "reason": "To intimidate the creature and gain time/space to escape the swarm.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "We ram him."
+      ],
+      "context": "After failed evasive maneuvers, Janeway authorizes a direct physical confrontation with the creature.",
+      "target": "The large space-dwelling creature",
+      "reason": "To physically deter and potentially destroy/drive away the attacker and allow escape.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [
+        "Mister Paris, use manoeuvring thrusters. Set a course toward the creature. Give him a bump to get his attention."
+      ],
+      "context": "Janeway orders the ship to collide with the creature to provoke a response and regain control of the situation.",
+      "target": "The large space-dwelling creature",
+      "reason": "To provoke a reaction from the creature and facilitate escape.",
+      "violence_type": "physical"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "196",
+  "episode_title": "Half A Life",
+  "creatures": [
+    {
+      "name": "Mantickian",
+      "creature_type": "animal",
+      "context": "Mentioned as a dish when Lwaxana brags about Mantickian pate during a meal scene.",
+      "description": "Mantickian is the source creature for Mantickian pate, a Betazed delicacy.",
+      "lines": [
+        "I've made some perfectly marvellous Mantickian pate."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Oskoids",
+      "creature_type": "animal",
+      "context": "Referenced as a Betazed delicacy during a dining moment.",
+      "description": "Oskoids are an edible Betazed delicacy.",
+      "lines": [
+        "But why the hell not? (to the replicator) Oskoids."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Tiny caged animals",
+      "creature_type": "animal",
+      "context": "Betazed fashion history mentions wigs with holes for tiny caged animals.",
+      "description": "Reference to small animals kept in cages as part of Betazed fashion culture.",
+      "lines": [
+        "The women of Betazed used to wear these enormous wigs with large holes in the cenre for tiny caged animals."
+      ],
+      "is_simile": false
+    }
+  ]
+}

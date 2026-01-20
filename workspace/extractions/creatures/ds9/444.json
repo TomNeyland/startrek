@@ -1,0 +1,16 @@
+{
+  "episode_num": "444",
+  "episode_title": "The Collaborator",
+  "creatures": [
+    {
+      "name": "snake",
+      "creature_type": "animal",
+      "context": "During an Orb Shrine vision, Bareil receives a box from Prylar Bek; when he opens it, a snake hisses, signaling a test or omen.",
+      "description": "A snake (venomous) hisses from the box; the scene notes its venom would make you stronger.",
+      "lines": [
+        "(Bareil opens the offered box. A snake hisses.)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

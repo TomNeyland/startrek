@@ -1,0 +1,61 @@
+{
+  "episode_num": "449",
+  "episode_title": "The House of Quark",
+  "moments": [
+    {
+      "description": "Keiko is forced to close her school due to families leaving DS9 out of fear of the Dominion, effectively ending her teaching job and leaving her dispirited. O'Brien is distressed watching her pretend she's fine and feeling responsible for her sacrifices.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "At home, Keiko tells Miles she closed the school because only Jake and Nog remain. She insists she's fine, but her behavior shows she isn't. Miles later seeks Sisko's help because he can't reach her emotionally.",
+      "inflicted_by": "Dominion tensions causing depopulation of the station; the resulting loss of Keiko's work/purpose",
+      "obrien_reaction": "Tries to support her emotionally; apologizes though it isn't his fault; escalates to romantic gestures and reorganizing his work; privately asks Sisko for help because he's worried and stuck.",
+      "lines": [
+        "KEIKO: I closed it.",
+        "O'BRIEN: You closed the school? Why? What happened?",
+        "KEIKO: My last two Bajoran students left today... That left Jake, Nog, and a lot of empty chairs.",
+        "O'BRIEN: I'm really sorry, Keiko.",
+        "KEIKO: Everyone's just afraid of the Dominion... That means no more children, which means no more school. Don't look so upset.",
+        "(She sits on the settee, sadly, and he leaves.)",
+        "O'BRIEN: She's acting like she doesn't care, like there's nothing's wrong.",
+        "O'BRIEN: I've tried to lift her spirits a bit... Nothing seemed to make a difference.",
+        "O'BRIEN: She sacrificed her entire career to be here with me. I owe her."
+      ]
+    },
+    {
+      "description": "O'Brien experiences ongoing emotional strain and helplessness trying to \"fix\" Keiko's unhappiness with grand gestures (romantic dinner, holosuite walks, changing his work schedule, planning an arboretum), only to be told it's a temporary band-aid and that her underlying loss of professional identity won't be solved that way.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Miles seeks permission to build an arboretum for Keiko, then discusses it with Bashir, who bluntly tells him it will only work temporarily because Keiko needs real scientific work, not a hobby. Miles is confronted with the limits of what he can do.",
+      "inflicted_by": "Circumstances removing Keiko's career outlet; Miles' inability to resolve it alone; Bashir's frank assessment",
+      "obrien_reaction": "Throws himself into problem-solving; doubts himself (\"Do you think it'll work?\"); listens and absorbs criticism; continues searching for a real solution for Keiko.",
+      "lines": [
+        "O'BRIEN: I'd like permission to convert one of the empty cargo bays into an arboretum.",
+        "SISKO: Listen, there's nothing harder than knowing that the person you love is unhappy...",
+        "O'BRIEN: So do I. She sacrificed her entire career to be here with me. I owe her.",
+        "BASHIR: An arboretum... Absolutely. For about two months. Then you'll be right back where you started.",
+        "O'BRIEN: Two months?",
+        "BASHIR: ...in the end, you still have to solve the underlying problem.",
+        "BASHIR: You can't ask her to turn her profession into a hobby."
+      ]
+    },
+    {
+      "description": "Miles faces a serious marriage/work-life dilemma: he proposes Keiko leave DS9 for six months to take a Bajoran agrobiology expedition job, accepting prolonged separation and re-negotiating their agreement to stay together on the station. It's a painful acknowledgment that DS9 is making her unhappy and that their family life must bend or break.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "At Quark's, Miles presents Keiko with a concrete escape back into her profession—an expedition on Bajor. Keiko resists because of their promise and the family implications; Miles insists it's about her happiness, not guilt, and volunteers to manage distance and logistics.",
+      "inflicted_by": "Station circumstances limiting Keiko's career; the couple's prior agreement; necessity of separation to preserve Keiko's wellbeing",
+      "obrien_reaction": "Prioritizes Keiko's fulfillment over his comfort; calmly but firmly pushes for her to take the job; accepts personal cost and potential loneliness.",
+      "lines": [
+        "O'BRIEN: Keiko, there's an agrobiology expedition leaving for the Janitza mountains on Bajor in two weeks. They need a chief botanist.",
+        "KEIKO: How long is this expedition supposed to last?",
+        "O'BRIEN: Six months.",
+        "KEIKO: I can't leave you and Molly for six months.",
+        "O'BRIEN: You can take Molly with you... Bajor's only three hours away in a runabout. We can manage.",
+        "KEIKO: When we moved here, we made an agreement.",
+        "O'BRIEN: I know.",
+        "O'BRIEN: This isn't about guilt. This is about you being happy and me knowing that you're not.",
+        "O'BRIEN: But you're a botanist... Be the best damned botanist in the galaxy."
+      ]
+    }
+  ]
+}

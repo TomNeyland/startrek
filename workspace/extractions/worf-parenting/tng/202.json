@@ -1,0 +1,67 @@
+{
+  "episode_num": "202",
+  "episode_title": "Darmok",
+  "moments": [
+    {
+      "description": "Worf immediately frames Picard’s forced abduction/stranding as a ritualized ‘contest’ between champions, leaning into warrior-culture assumptions instead of considering diplomatic/hostage possibilities. This reflex normalizes dangerous, honor-based thinking as the default lens for conflict.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "On the bridge after Picard and Dathon are transported to the planet; Riker demands an explanation.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Interprets events through Klingon-style challenge/duel traditions (champions/warrior framing).",
+      "lines": [
+        "RIKER: ...Analysis, Mister Worf. What the hell is going on?",
+        "WORF: A contest, perhaps. Between champions. Our captain against theirs.",
+        "RIKER: Theirs was armed."
+      ]
+    },
+    {
+      "description": "Worf expresses eager satisfaction at cutting off communications, signaling impatience and aggression rather than restraint—an example of the brusque, combative affect that would be a poor model for a child learning diplomacy and emotional regulation.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Riker ends a failed attempt to communicate with the Tamarian ship.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit: frustration with incomprehensible aliens; preference for decisive action.",
+      "lines": [
+        "RIKER: Close the channel, Mister Worf.",
+        "WORF: Gladly, sir."
+      ]
+    },
+    {
+      "description": "Worf treats Picard’s survival as a matter of ‘victory’ in a warrior trial, minimizing the real possibility of death and reinforcing a toxic, honor-by-combat worldview over empathy or practical rescue urgency.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the observation lounge, Troi worries Picard could be dead while the crew debates options.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior ethos: confidence in Picard as a ‘warrior’ who will prevail.",
+      "lines": [
+        "TROI: Captain Picard could be dead by then.",
+        "WORF: I do not believe so. I have confidence in his ability as a warrior. He will be victorious."
+      ]
+    },
+    {
+      "description": "Worf repeatedly advocates escalating to violence—attacking the Tamarian ship—to break the stalemate, prioritizing decisive force over diplomatic de-escalation and the broader consequences (potential war). This is a clear example of poor judgment and aggression as default problem-solving.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Observation lounge planning session; Geordi needs time for transporter modifications; Riker resists starting a war.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Ends stalemate; force as the clean solution when understanding/communication fails.",
+      "lines": [
+        "WORF: Then why do we wait? If we attack the ship now, they will not be able to maintain their scattering field.",
+        "RIKER: Which might start a shooting match, and for all we know, a war...",
+        "WORF: It would end this stalemate."
+      ]
+    },
+    {
+      "description": "Worf again pushes the ‘attack the ship’ solution as the primary alternative, reinforcing that when confused or threatened, his instinct is to reach for violence. As role-model behavior, it demonstrates inflexibility and a short fuse rather than patience, curiosity, or empathy.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Later observation lounge update: transporter is impossible; options narrow; discussion turns to disabling the scattering field.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Pragmatic-violent calculus: disabling the field via attack is presented as the only workable route.",
+      "lines": [
+        "WORF: Unless we attack the ship itself."
+      ]
+    }
+  ]
+}

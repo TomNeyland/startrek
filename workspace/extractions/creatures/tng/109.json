@@ -1,0 +1,37 @@
+{
+  "episode_num": "109",
+  "episode_title": "Justice",
+  "creatures": [
+    {
+      "name": "God",
+      "creature_type": "mythological",
+      "context": "The Edo reference a deity, calling it God, and the crew debates its role in justice and non-interference.",
+      "description": "A deity mentioned by the Edo as existing in the sky and capable of influencing events; central to their moral framework and punishment.",
+      "lines": [
+        "LIATOR: Do you mean God?",
+        "PICARD: God?",
+        "LIATOR: God is said to be somewhere up there, protecting us.",
+        "PICARD: Exactly, exactly how would you describe God?",
+        "LIATOR: But when God wants to show its power, it can make itself felt most fully.",
+        "RIVAN: Captain Picard. I saw you share the sky with God. You must be Gods.",
+        "PICARD: No, no, we're not gods.",
+        "MEDIATOR: No, it is God who will punish you.",
+        "PICARD: That thought has crossed our minds. Your god up there may insist that we obey our non-interference directive.",
+        "MEDIATOR: God has prevented your escape.",
+        "CRUSHER: Then your god is unfair. My son had no warning that his act was criminal.",
+        "RIKER: Agreed, sir. Short and sweet. God-like efficiency."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bat",
+      "creature_type": "other",
+      "context": "Wesley and others discuss playing ball; Wesley asks about a bat, distinguishing it from a stick or branch.",
+      "description": "A bat, i.e., a baseball bat used to hit balls; mentioned as an option for playing with the ball.",
+      "lines": [
+        "WESLEY: A bat? A stick or branch, about this thick, this long."
+      ],
+      "is_simile": false
+    }
+  ]
+}

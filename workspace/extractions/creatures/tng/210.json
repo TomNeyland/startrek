@@ -1,0 +1,38 @@
+{
+  "episode_num": "210",
+  "episode_title": "New Ground",
+  "creatures": [
+    {
+      "name": "Corvan gilvos",
+      "creature_type": "animal",
+      "context": "Kyle introduces a pair of Corvan Two gilvos and explains they are being saved from extinction.",
+      "description": "Corvan gilvos are native to Corvan Two; two individuals are being transplanted to Brentalia to prevent extinction; described as shy and part of a conservation effort.",
+      "lines": [
+        "KYLE: As the value of their horns increased, the number of white rhinos in the wild kept falling, until they finally became extinct about two centuries ago. Now, I'd like to show you a pair of animals we're trying to save from extinction. Would you follow me? They're from Corvan Two, where their homes in the rainforests are being threatened by industrial pollutants. They're called Corvan gilvos. They're a little shy.",
+        "KYLE: The eating habits of gilvos are very similar to those of Earth's Draco lizards, which died out over three hundred years ago. There are only fourteen gilvos left on Corvan Two. We're transplanting these two to the protected planet Brentalia, where they should thrive.",
+        "ALEXANDER: The gilvos!"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Draco lizards",
+      "creature_type": "animal",
+      "context": "Mentioned as the Earth reptiles to compare gilvos' eating habits; used to illustrate conservation concept.",
+      "description": "Earth lizards (Draco lizards) that died out over three hundred years ago; used in a comparison with the Corvan gilvos to illustrate feeding habits.",
+      "lines": [
+        "KYLE: The eating habits of gilvos are very similar to those of Earth's Draco lizards, which died out over three hundred years ago."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "White rhinos",
+      "creature_type": "animal",
+      "context": "Mentioned in the rhino context about extinction and poaching to illustrate conservation theme.",
+      "description": "White rhinoceroses; their horns' value led to poaching and extinction in the wild around two centuries ago.",
+      "lines": [
+        "KYLE: As the value of their horns increased, the number of white rhinos in the wild kept falling, until they finally became extinct about two centuries ago."
+      ],
+      "is_simile": false
+    }
+  ]
+}

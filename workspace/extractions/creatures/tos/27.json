@@ -1,0 +1,61 @@
+{
+  "episode_num": "27",
+  "episode_title": "Errand of Mercy",
+  "creatures": [
+    {
+      "name": "Organian",
+      "creature_type": "other",
+      "context": "The Organians are the incorporeal alien life forms who intervene to stop the Klingon war on Organia and later reveal themselves as energy beings.",
+      "description": "Energy beings that appear incorporeal; can alter reality and halt conflict. Initially encountered as seemingly humanoid, later revealed as non-physical beings.",
+      "lines": [
+        "Captain, stardate 3201.7. Mister Spock and I are trapped on the planet Organia, which is in the process of being occupied by the forces of the Klingon Empire. The Organians have provided us with native clothing in the hopes we may be taken for Organian.",
+        "AYELBORNE: I'm sorry, Captain. I cannot do that. Were you armed, you might be tempted to use violence, and that we cannot permit. You, Captain, will pass as an Organian, and Mister Spock. Mister Spock presents a problem. He doesn't look like an Organian.",
+        "SPOCK: Fascinating. Pure energy. Pure thought. Totally incorporeal. Not life as we know it at all.",
+        "SPOCK: We have seen it with our own eyes. I should say the Organians are as far above us on the evolutionary scale as we are above the amoeba.",
+        "KIRK: Oh, no, no, no, Mister Spock, We didn't beat the odds. We didn't have a chance. The Organians raided the game."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Sheep",
+      "creature_type": "animal",
+      "context": "Klingon commander Kor describes Organia’s inhabitants as sheep in a brutal metaphor while asserting his dominance.",
+      "description": "Earth domesticated sheep; used metaphorically to describe Organian population as passive or sheep-like.",
+      "lines": [
+        "KOR: You are now on a planet of sheep. Two tigers, predators, hunters, and killers, and it is precisely that which makes us great. And there is a universe to be taken.",
+        "KOR: Well, have we a ram among the sheep? Do you object to us taking him?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Tiger",
+      "creature_type": "animal",
+      "context": "The Klingons are compared to predatory tigers in a metaphor about their ruthlessness.",
+      "description": "Large predatory cat; used metaphorically to describe Klingons as dangerous and aggressive.",
+      "lines": [
+        "KOR: You are now on a planet of sheep. Two tigers, predators, hunters, and killers, and it is precisely that which makes us great."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Amoeba",
+      "creature_type": "microorganism",
+      "context": "Spock uses an evolutionary comparison to relate Organians to amoebae.",
+      "description": "Amoeba, a single-celled microorganism; used as a baseline for evolutionary scale.",
+      "lines": [
+        "SPOCK: We have seen it with our own eyes. I should say the Organians are as far above us on the evolutionary scale as we are above the amoeba."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Gods",
+      "creature_type": "mythological",
+      "context": "Spock references mythological beings to discuss evolution and the creation of life.",
+      "description": "Mythological deities; referenced in a philosophical remark about the origins of divine beings.",
+      "lines": [
+        "SPOCK: Captain, it took millions of years for the Organians to evolve into what they are. Even the gods did not spring into being overnight."
+      ],
+      "is_simile": true
+    }
+  ]
+}

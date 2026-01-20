@@ -1,0 +1,35 @@
+{
+  "episode_num": "215",
+  "episode_title": "Investigations",
+  "moments": [
+    {
+      "lines": [
+        "The spy may be a little cosy now, since you took the bait and pointed the finger at Tom Paris.",
+        "But we don't want him cosy.",
+        "I'd rather he feel some pressure."
+      ],
+      "context": "In the Briefing Room, Janeway discusses using Tom Paris as part of a sting to flush out a spy aboard Voyager and signals that the spy should be pressured.",
+      "target": "The spy aboard Voyager (likely Tom Paris)",
+      "reason": "To apply psychological pressure on the spy to reveal information as part of the investigation.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Fire at will."
+      ],
+      "context": "Bridge sequence after Voyager regains weapons; they proceed to attack the Kazon ship to disable it and rescue Paris.",
+      "target": "Kazon ship",
+      "reason": "To disable the enemy vessel and protect Voyager and Paris.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Return fire."
+      ],
+      "context": "During the Kazon shuttle attack, Voyager responds to the assault by firing back at the attackers.",
+      "target": "Kazon ship",
+      "reason": "To defend against the shuttle attack and protect the crew and Paris.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "616",
+  "episode_title": "Spirit Folk",
+  "moments": [
+    {
+      "lines": [
+        "Beam him out of there."
+      ],
+      "context": "On the Bridge, during the Fair Haven crisis, the Doctor (EMH) is in danger as the mob and the malfunctioning holodeck threaten him; Janeway orders him beamed out to safety.",
+      "target": "Emergency Medical Hologram (EMH)",
+      "reason": "To rescue the EMH from danger and extricate him from the compromised holodeck situation.",
+      "violence_type": "physical"
+    }
+  ]
+}

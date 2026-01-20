@@ -1,0 +1,72 @@
+{
+  "episode_num": "453",
+  "episode_title": "Civil Defense",
+  "moments": [
+    {
+      "description": "O'Brien accidentally triggers an automated Cardassian 'worker revolt' security program, trapping him (with Sisko and Jake) in Ore Processing. The doors seal, they are treated as insurgents, and the system threatens to kill them (and later everyone on the station).",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "While deleting old Cardassian ore-processing files, an unnamed file activates a lockdown; Cardassian countermeasures begin and recorded Dukat messages announce escalating punishments.",
+      "inflicted_by": "Cardassian occupation-era automated security program (Dukat’s counterinsurgency routines) triggered by O'Brien’s computer access attempt",
+      "obrien_reaction": "Immediately tries to override/disable the magnetic seals; stays focused, grimly skeptical of Dukat’s 'word,' and pivots to improvised escape plans with Sisko.",
+      "lines": [
+        "COMPUTER: Unauthorised computer entry detected in Ore Processing unit five. Enter access code.",
+        "(An alarm sounds and the doors are sealed.)",
+        "COMPUTER: Worker revolt in progress in Ore Processing unit five. Security countermeasures initiated.",
+        "O'BRIEN: The computer's engaged the magnetic seal. I can't override it.",
+        "DUKAT [on monitor]: ...You have eight minutes to make your decision.",
+        "DUKAT [on monitor]: ...I will be forced to release neurocine gas into the ore processing facility.",
+        "O'BRIEN: Whatever that's worth."
+      ]
+    },
+    {
+      "description": "O'Brien is forced to endure a near-immediate lethal threat when neurocine gas begins venting into the ore processing area; he has to trust a dangerous, claustrophobic escape via industrial chutes while the gas spreads.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Dukat’s program counts down to punishment; Jake crawls inside the ore chute in darkness to open the hatch from within while gas starts to pour in.",
+      "inflicted_by": "Cardassian security program deploying neurocine gas",
+      "obrien_reaction": "Keeps giving Jake precise technical guidance under pressure; scrambles into the chute at the last moment to avoid being gassed.",
+      "lines": [
+        "DUKAT [on monitor]: ...I will be forced to release neurocine gas into the ore processing facility.",
+        "DUKAT [on monitor]: I'm sorry, but your time has run out.",
+        "(The gas starts to come in.)",
+        "O'BRIEN: You have to pull the handle down, Jake. It's the release for the hatch.",
+        "JAKE [OC]: I got it.",
+        "(Jake opens the door on the upper level and the two men up scramble then into the chute)"
+      ]
+    },
+    {
+      "description": "O'Brien helps improvise an explosive breach using unstable raw uridium and a scavenged power cable—risking detonation, collapse, and injury—to escape a sealed loading bay.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Trapped behind a locked door and cut off from comms, Sisko and O'Brien decide to electrically detonate uridium as a shaped blast to blow a hole through the door.",
+      "inflicted_by": "Station lockdown and sealed doors forcing dangerous improvisation; unstable uridium",
+      "obrien_reaction": "Explains the detonation conditions, rigs the charge with limited tools, and warns about structural collapse risk; stays methodical.",
+      "lines": [
+        "O'BRIEN: That's true, but in it's raw form you'd need a strong electrical charge to detonate it.",
+        "O'BRIEN: Okay we have the power cable. Now we need to pack the uridium around the door.",
+        "O'BRIEN: Okay, that should do it. If we use much more we run the risk of bringing the whole room down around our ears.",
+        "(Sizzle, sizzle, boom! There's a hole in the door.)"
+      ]
+    },
+    {
+      "description": "During the race to stop the station's imminent reactor overload, O'Brien enters a maintenance conduit filled with active plasma fire and violent discharges; he is knocked down by an explosion/impact and loses consciousness, nearly left behind as Sisko continues alone under the 'keep going' rule.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "With minutes left before reactor overload, debris blocks the corridor; O'Brien and Sisko choose a hazardous conduit bypass despite visible plasma fire and repeated blasts.",
+      "inflicted_by": "Station damage from power surges/plasma conduit failure during the counterinsurgency crisis",
+      "obrien_reaction": "Pushes forward despite obvious danger; after being knocked out, briefly comes to and passes out again; later reassures Sisko he’s alive once recovered.",
+      "lines": [
+        "O'BRIEN: I can feel heat through the door.",
+        "O'BRIEN: See for yourself.",
+        "(There's a green plasma fire in the conduit walls.)",
+        "SISKO: ...If one of us runs into trouble in here",
+        "O'BRIEN: I know, I know. The other one keeps on going.",
+        "(Flashes and bangs are all around them. One knocks O'Brien down.)",
+        "SISKO: O'Brien!",
+        "(O'Brien is out cold. Sisko goes on. O'Brien wakes briefly then passes out again.)",
+        "O'BRIEN: Yeah, looks like we all are."
+      ]
+    }
+  ]
+}

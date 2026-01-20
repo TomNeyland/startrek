@@ -1,0 +1,78 @@
+{
+  "episode_num": "547",
+  "episode_title": "Profit And Lace",
+  "creatures": [
+    {
+      "name": "tube grub",
+      "creature_type": "animal",
+      "context": "Mentioned during a tense moment at Quark's quarters when Ishka comments on stress eating; tube grubs are discussed as a snack.",
+      "description": "A larval insect used as Ferengi food; discussed by Ishka and Quark in a stress-filled scene.",
+      "lines": [
+        "ISHKA: Any fresh tube grubs around?",
+        "QUARK: You want tube grubs? Fine.",
+        "ISHKA: These are minced. I wanted fresh.",
+        "QUARK: I told you. She said she was hungry. I gave her some",
+        "tube grubs. She thanked me, and then she collapsed. I wish you'd stop making me",
+        "relive it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "eel",
+      "creature_type": "animal",
+      "context": "In a Ferengi bar scene, Brunt orders an eel-based drink, illustrating Ferengi tastes.",
+      "description": "An eel; referenced through the order of Eelwasser, highlighting Ferengi quirks.",
+      "lines": [
+        "BRUNT: I'll take an Eelwasser. No ice."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "slug",
+      "creature_type": "animal",
+      "context": "Slug is the basis for Slug-o-Cola, a marketing scheme to exploit female consumers.",
+      "description": "A mollusk; Slug-o-Cola is the product name and is marketed with slogans about slimes.",
+      "lines": [
+        "NILVA: Here, have a Slug-o-Cola.",
+        "ALL: The slimiest cola in the galaxy.",
+        "QUARK: Slug-o-Cola contains forty three percent live algae, right?",
+        "NILVA: Drink Slug-o-Cola.",
+        "QUARK: I hate Slug-o-Cola.",
+        "NILVA: So do I."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snail",
+      "creature_type": "animal",
+      "context": "Snail steaks are proposed as a dinner option for Nilva; part of the plan to entice him.",
+      "description": "A gastropod; mentioned as a luxury food item (snail steaks) during negotiations.",
+      "lines": [
+        "ZEK: Well, why don't you and I have dinner tonight and try to figure it out. We can go to Quark's and get some nice, juicy snail steaks. You can meet with Lumba tomorrow.",
+        "NILVA: Oh, those snail steaks do sound tempting. I know. Why don't I have dinner with Lumba?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beetle",
+      "creature_type": "animal",
+      "context": "Beetle snuff referenced during a confrontation; beetle is part of Ferengi slang/property.",
+      "description": "An insect used as a snuff; referenced as beetle snuff in dialogue.",
+      "lines": [
+        "ZEK: And where's my beetle snuff?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "live algae",
+      "creature_type": "microorganism",
+      "context": "Live algae content used in the Slug-o-Cola marketing pitch to entice female consumers.",
+      "description": "Algae used as an ingredient in Slug-o-Cola; mentioned as 43 percent live algae in the beverage.",
+      "lines": [
+        "QUARK: Slug-o-Cola contains forty three percent live algae, right?",
+        "NILVA: In every bottle."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "episode_num": "67",
+  "episode_title": "Plato's Stepchildren",
+  "creatures": [
+    {
+      "name": "Great Pan",
+      "creature_type": "mythological",
+      "context": "Alexander entertains the room with a lyre and a mythological reference during the scene, mentioning Pan as part of the performance.",
+      "description": "Mythological god Pan, associated with the wild and with horns; invoked during a musical moment in the episode.",
+      "lines": [
+        "ALEXANDER: Great Pan sounds his horn. Marking time to the rhyme with his hoof, with his hoof. Forward, forward in our plan. We proceed as we began."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cupid",
+      "creature_type": "mythological",
+      "context": "During the staged revels, a reference to Cupid is made as part of the mythological backdrop of the Platonians’ performance.",
+      "description": "Mythological god of love; Cupid is invoked in a line about his arrow, used here as a cultural reference within the play within the episode.",
+      "lines": [
+        "ERACLITUS: Remember, Cupid's arrow kills Vulcans. (general laughter)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Platonius bacteria",
+      "creature_type": "microorganism",
+      "context": "McCoy discusses infection and how to combat it, mentioning Platonius bacteria as the organism involved.",
+      "description": "Bacteria from Platonius involved in the infection; referenced in the medical dialogue to diagnose and treat the illness.",
+      "lines": [
+        "MCCOY: How do I knock out an infection when the tricorder doesn't show any information on Platonius bacteria?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

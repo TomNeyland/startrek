@@ -1,0 +1,21 @@
+{
+  "episode_num": "461",
+  "episode_title": "Destiny",
+  "moments": [
+    {
+      "description": "O'Brien is professionally humiliated and emotionally rattled when his phaser modifications apparently catastrophically fail during the attempt to destroy the rogue comet—he believes he made an absurd, rookie-level mistake that endangers the wormhole and everyone on board.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "On the Defiant, under extreme time pressure to stop comet fragments from collapsing the Bajoran wormhole, O'Brien reports his phaser modifications are ready. When they fire, the weapons relay blows, defensive systems go down, and the comet shatters into multiple deadly fragments. O'Brien then diagnoses the fault and blames himself before sabotage is revealed.",
+      "inflicted_by": "Dejar’s sabotage (Obsidian Order), compounded by the high-stakes crisis and O'Brien initially thinking it was his own error",
+      "obrien_reaction": "Immediate confusion and alarm, then self-blame and shame; later relief/validation when Gilora reveals sabotage and he’s exonerated.",
+      "lines": [
+        "O'BRIEN: \"I don't know, sir. The entire weapons relay just blew. All defensive systems are down.\"",
+        "DAX: \"...we fired a standard burst and it shattered the comet instead of vapourising it.\"",
+        "O'BRIEN: \"There's no way they should have misfired like that. I modified the systems myself.\"",
+        "O'BRIEN: \"I must have accidentally inverted the power flow when I tried to modify the phaser array. I can't believe it. A first year Engineering student wouldn't make a mistake like that.\"",
+        "GILORA: \"This wasn't your fault, Mister O'Brien. And it wasn't an accident.\""
+      ]
+    }
+  ]
+}

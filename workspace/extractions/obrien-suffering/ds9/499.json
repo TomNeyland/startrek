@@ -1,0 +1,47 @@
+{
+  "episode_num": "499",
+  "episode_title": "Apocalypse Rising",
+  "moments": [
+    {
+      "description": "O'Brien undergoes surgical alteration to pass as a Klingon for an extremely high-risk infiltration into Ty'Gokor, putting him in a prolonged life-or-death situation behind enemy lines.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Starfleet orders Sisko’s team to infiltrate Klingon military headquarters; Bashir surgically modifies Sisko, Odo, and O'Brien to look Klingon so they can attend the Order of the Bat'leth ceremony where Gowron will appear.",
+      "inflicted_by": "Starfleet orders / wartime circumstances; required surgical disguise",
+      "obrien_reaction": "Apprehensive, sardonic, and openly pessimistic about their chances, but commits to the mission.",
+      "lines": [
+        "O'BRIEN: I hate prototypes.",
+        "O'BRIEN: So let me get this straight. All we have to do is get past an enemy fleet, avoid a tachyon detection grid, beam into the middle of Klingon headquarters and avoid the Brotherhood of the Sword long enough to set these things up and activate them in front of Gowron.",
+        "O'BRIEN: Let's hope we're there to hear them.",
+        "(Sisko, Odo and O'Brien have been surgically to look like Klingons.)",
+        "O'BRIEN: It's not easy being funny wearing these teeth."
+      ]
+    },
+    {
+      "description": "O'Brien is physically roughed up during the Klingon initiation revelry at Ty'Gokor (headbutted on entry), adding to his physical discomfort while undercover.",
+      "suffering_type": "physical_injury",
+      "severity": "minor",
+      "context": "The team enters the Hall of Warriors to blend in; a Klingon headbutts O'Brien as part of the aggressive celebration atmosphere.",
+      "inflicted_by": "Random Klingon reveler / hostile environment",
+      "obrien_reaction": "Downplays it but shows discomfort (ringing in ears).",
+      "lines": [
+        "(One headbutts O'Brien as the group enters.)",
+        "ODO: You all right?",
+        "O'BRIEN: I'm fine. I just wish they'd stop ringing that bell."
+      ]
+    },
+    {
+      "description": "O'Brien is exposed when the team is discovered; he is captured, thrown into a Klingon prison cell, and faces imminent execution as a failed infiltrator/accused spy.",
+      "suffering_type": "false_accusation",
+      "severity": "severe",
+      "context": "Martok exposes Sisko and the team and has them imprisoned; he declares their mission a failure and says they deserve to die.",
+      "inflicted_by": "Martok (later revealed as a Changeling) and Klingon security apparatus",
+      "obrien_reaction": "Argues the logic of the situation and points out the obvious sabotage motive, but is powerless while imprisoned.",
+      "lines": [
+        "(Sisko, Odo, O'Brien and Worf are in the same cell)",
+        "MARTOK: Captain, your mission was a failure. For that, you deserve to die.",
+        "O'BRIEN: Of course he did. He had to make sure he couldn't be tested."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "episode_num": "531",
+  "episode_title": "You Are Cordially",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Mentioned during Alexander's hydrostatic mishap when he flooded the deck; later he notes the deck smells of burnt dog hair.",
+      "description": "Earth dog; burnt dog hair smell mentioned after cleanup.",
+      "lines": [
+        "I flooded the entire deck with superheated hydraulic fluid. It took me three days to clean it up, but I swear it still smells like burnt dog hair in there."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "targ",
+      "creature_type": "animal",
+      "context": "Dax describes traveling to Kronos, capturing three targs in the Hamar Mountains for ritual purposes (candles from their shoulders).",
+      "description": "Klingon wild boar-like beast; used for ritual sacrifice and candle-making (shoulder tallow).",
+      "lines": [
+        "I travelled to Kronos, I captured three targs in the Hamar Mountains, made the ritual sacrifice at dawn, came back to the station, asked Quark to boil their shoulders into tallow."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Used in a simile to describe a Ferengi dance as being like cats pouncing.",
+      "description": "Earth feline; used in comparison to describe dancing.",
+      "lines": [
+        "Kira and Nog are doing a Ferengi dance which is like cats pouncing."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "gods",
+      "creature_type": "mythological",
+      "context": "Mythological beings invoked during the Klingon wedding ritual; references to gods forging the Klingon heart.",
+      "description": "Mythological beings referenced in the origin myth of Klingon heart.",
+      "lines": [
+        "With fire and steel did the gods forge the Klingon heart. So fiercely did it beat, so loud was the sound, that the gods cried out, 'On this day we have brought forth the strongest heart in all the heavens. None can stand before it without trembling at its strength.'",
+        "But then the Klingon heart weakened, its steady rhythm faltered and the gods said, 'Why have you weakened so? We have made you the strongest in all of creation. And the heart said'",
+        "SIRELLA: And the gods knew that they had erred. So they went back to their forge and brought forth another heart."
+      ],
+      "is_simile": false
+    }
+  ]
+}

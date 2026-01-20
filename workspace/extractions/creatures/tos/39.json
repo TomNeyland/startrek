@@ -1,0 +1,16 @@
+{
+  "episode_num": "39",
+  "episode_title": "Mirror, Mirror",
+  "creatures": [
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Sulu utters the phrase 'When the cat's away' on the Bridge, implying that with the captain away, the crew's behavior changes.",
+      "description": "A domestic cat referenced as a proverb, used as a simile to illustrate how leadership absence may affect behavior.",
+      "lines": [
+        "SULU: Is the captain here? Is Spock here? When the cat's away"
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "220",
+  "episode_title": "Tuvix",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "occurring in a species as complex as a humanoid.",
+      "speaker": "The Doctor",
+      "adjective": "complex",
+      "referent": "humanoid",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

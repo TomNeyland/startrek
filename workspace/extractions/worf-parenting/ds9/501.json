@@ -1,0 +1,96 @@
+{
+  "episode_num": "501",
+  "episode_title": "Looking for Par'Mach",
+  "moments": [
+    {
+      "description": "Worf violently throws Morn out of his seat in Quark’s and immediately escalates into aggressive, insulting confrontation with Thopok (\"rotting forshak\" smell, demanding he stand, accusing him of finding it funny). This is gratuitous public aggression and intimidation over personal irritation/jealousy, modeling volatile behavior.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Quark’s, Worf is upset seeing Grilka with Quark and reacts with possessive jealousy and Klingon posturing. He uses physical force on a bystander (Morn) and tries to provoke Thopok.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit Klingon dominance/honor posture; treating the seat and respect rituals as justification for violence and insults.",
+      "lines": [
+        "WORF: I will apologize for this at another time. You are in my seat!",
+        "(Worf throws Morn off his seat and sits down)",
+        "WORF: Bartender! Bloodwine! What is that smell? Is there a pile of rotting forshak in here?",
+        "WORF: Or is it you. Stand when I talk to you. Do you think it is funny?"
+      ]
+    },
+    {
+      "description": "Worf dismisses Quark’s agency and worth and frames Grilka as a 'prize' to be possessed, showing toxic, objectifying, honor-obsessed attitudes rather than empathy or respect. This is poor role-model masculinity: entitlement, contempt, and status-thinking.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Talking with Dax and Sisko about Grilka/Quark’s past marriage; Worf is fixated on Grilka and contemptuous that a Ferengi could have been married to her.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon status hierarchy; 'worthiness' as a moral measure.",
+      "lines": [
+        "WORF: His opinion is of no consequence. He is unworthy of such a prize as she."
+      ]
+    },
+    {
+      "description": "Worf accepts and reinforces Klingon shaming of his identity (raised by Humans, wears their uniform, accepts their values) instead of pushing back; it’s an example of his chronic cultural insecurity and honor fixation. As a role model, it’s the kind of rigidity/self-loathing that would teach a child to equate belonging with 'purity' and to internalize shame.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "Tumek lectures Worf that he can’t know Klingon women because he was raised by humans; Grilka requests Worf leave and not return. Worf responds with wounded pride and self-reproach rather than emotional maturity.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/shame framework: being seen as a 'traitor' or culturally impure makes him unfit.",
+      "lines": [
+        "TUMEK: You were raised by Humans, you wear their uniform, you accept their values. How could you know anything about our women?",
+        "WORF: I am a fool.",
+        "WORF: There is no flattery in a great lady being courted by a traitor."
+      ]
+    },
+    {
+      "description": "Worf trains Quark for Klingon courtship by centering violence, blood, and warrior-romance mythology (corpses, blood-soaked hall, bat’leth fighting) as the correct emotional register for intimacy. This glamorizes brutality as 'passion'—exactly the kind of violent romantic ideal that would be damaging for a child to learn.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Holosuite coaching session: Worf is drilling Quark on Kahless/Lukara lines and insisting he must have 'feeling' and 'passion' while immersed in a massacre setting.",
+      "alexander_reaction": "not present",
+      "worf_justification": "‘It is the Klingon way’ of passion/romance; belief that authentic feeling is tied to warrior myth and bloodshed.",
+      "lines": [
+        "WORF: Enough. You say the words, but there is no feeling behind them, no passion.",
+        "WORF: ...five hundred warriors storm the Great Hall... I'm surrounded by corpses, my shoes are dripping with blood, and you want me to feel romantic?"
+      ]
+    },
+    {
+      "description": "Worf physically puppeteers Quark in a lethal duel through VR control, effectively putting Quark’s life in danger while indulging Klingon ritual violence—and then a moment of showboating damages the device, almost leaving Quark to be killed. It’s reckless, ego-driven judgment under 'honor' rules.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Holosuite duel with Thopok: Worf is remotely controlling Quark’s body to fight. Worf’s fancy twirl breaks the optronic relay; Quark is suddenly on his own against a trained Klingon.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/ritual necessity (duel must proceed; no interference) and belief his warrior skill can/should solve it.",
+      "lines": [
+        "TUMEK: The challenge has been given and accepted. Let no one interfere.",
+        "(But as he does some fancy twirling, the tip of Worf's bat'leth catches an eyepiece on his device and it breaks.)",
+        "QUARK: No! Wait!",
+        "DAX: You damaged the optronic relay.",
+        "WORF: You must work faster."
+      ]
+    },
+    {
+      "description": "When Thopok is disarmed and offers 'End it!', Worf cannot deliver the killing blow—then immediately pivots back into violent sexualized aggression by grabbing Grilka by the throat as part of Klingon 'mating' signaling. This mix of lethal force norms and intimacy-through-choking is a deeply unhealthy model of relationships and emotional regulation.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Holosuite: Worf regains control during the duel, gets Thopok helpless, hesitates to kill. Immediately after, Grilka challenges 'Quark' with a mating phrase; 'Quark/Worf' grabs her throat, and she responds similarly.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon tradition around duels and aggressive courtship/mating behavior.",
+      "lines": [
+        "THOPOK: End it!",
+        "(But Worf can't make the kill)",
+        "GRILKA: Do-MACH ah chee ghos eh-PAGH?",
+        "(Quark/Worf grabs her throat. She starts to throttle him in return.)"
+      ]
+    },
+    {
+      "description": "Worf frames Quark as a 'parasite' out of jealousy and contempt, showing petty, dehumanizing judgment rather than self-reflection. It’s a small but telling role-model failure: resentment and status-disgust instead of emotional honesty.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "After Quark 'wins' Grilka’s favor, Worf complains to Dax about what Grilka sees in him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Status/honor disgust: Quark is seen as inherently unworthy, so Worf treats him as less-than.",
+      "lines": [
+        "WORF: What does she see in that parasite?"
+      ]
+    }
+  ]
+}

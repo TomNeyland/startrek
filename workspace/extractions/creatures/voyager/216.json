@@ -1,0 +1,27 @@
+{
+  "episode_num": "216",
+  "episode_title": "Lifesigns",
+  "creatures": [
+    {
+      "name": "Phage",
+      "creature_type": "microorganism",
+      "context": "Denara Pel mentions she treated an outbreak of the Phage on Fina Prime; the EMH discusses the Phage as the disease being treated.",
+      "description": "A disease outbreak (Phage) affecting Denara Pel; the crew works to slow its progression by grafting Klingon neural tissue and transferring synaptic patterns.",
+      "lines": [
+        "DENARA: I was helping to treat an outbreak of the Phage on Fina Prime.",
+        "EMH: It won't cure the Phage, but it should prolong her life considerably. Please, change into a surgical gown and lie down on biobed number one."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Flamingoes",
+      "creature_type": "animal",
+      "context": "In a Mars date scene, the radio is playing music originally by the Flamingoes, referencing the real animal-framed band name.",
+      "description": "The Flamingoes are a real Earth bird; here they are the source of a recorded song title in the dialogue as the band whose music is played.",
+      "lines": [
+        "He turns on the radio. Originally it played I Only Have Eyes For You by the Flamingoes, but on the DVD you hear My Prayer, which is out of copyright."
+      ],
+      "is_simile": false
+    }
+  ]
+}

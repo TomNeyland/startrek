@@ -1,0 +1,31 @@
+{
+  "episode_num": "513",
+  "episode_title": "Bride of Chaotica!",
+  "moments": [
+    {
+      "lines": [
+        "Tell me how to deactivate the Lightning Shield, or I'll show you just how impetuous I can be."
+      ],
+      "context": "On Fortress of Doom, Captain Janeway is in her Arachnia persona and confronts Chaotica to obtain the switch for the Lightning Shield.",
+      "target": "Chaotica (Lightning Shield controller)",
+      "reason": "To compel Chaotica to reveal how to deactivate the Lightning Shield.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I don't know how to tell you this (she shoots him) but the wedding's off."
+      ],
+      "context": "Janeway, playing Arachnia, shoots Chaotica to prevent the wedding and stop his plan.",
+      "target": "Chaotica",
+      "reason": "To end Chaotica's threat and the planned wedding to Arachnia.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [],
+      "context": "Janeway uses physical force to knock out a minion at the Death Ray controls and seize his ray gun to access the weapon.",
+      "target": "Chaotica's minion at the Death Ray controls",
+      "reason": "To access and control the Death Ray.",
+      "violence_type": "physical"
+    }
+  ]
+}

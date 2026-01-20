@@ -1,0 +1,74 @@
+{
+  "episode_num": "610",
+  "episode_title": "Fair Haven",
+  "creatures": [
+    {
+      "name": "trout",
+      "creature_type": "animal",
+      "context": "Seamus mentions trout fishing while describing places around Dooleen and Kilkee.",
+      "description": "Fine trout fishing to be had in Kilkee this time of year.",
+      "lines": [
+        "There's some fine trout fishing to be had in Kilkee this time of year."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "leprechauns",
+      "creature_type": "mythological",
+      "context": "KIM comments that Fair Haven lacks leprechauns in the town's authenticity.",
+      "description": "Mythical Irish fairies; referenced as part of authenticity.",
+      "lines": [
+        "KIM: Tommy boy, you forgot the leprechauns."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "King of the Faeries",
+      "creature_type": "mythological",
+      "context": "Michael Sullivan mentions fairy legends of Castle O'Dell; the sun goes down and the King of the Faeries reclaims the castle.",
+      "description": "Mythological ruler of the Faeries; part of fairy folklore.",
+      "lines": [
+        "MICHAEL: They say when the sun goes down the King of the Faeries reclaims the castle."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pig",
+      "creature_type": "animal",
+      "context": "Pig appears in Fair Haven as 'talking pig' in the Holodeck and is referenced in Sickbay as part of a 'pig farmer' subplot.",
+      "description": "Animal; 'talking pig' appears as a holographic pig in the Fair Haven montage.",
+      "lines": [
+        "Mossie Donegan's promised to bring his talking pig.",
+        "Maybe it was the talking pig.",
+        "A word to the wise. Stay away from Maggie O'Halloran. She's promised to a pig farmer with a very large rake."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lamb",
+      "creature_type": "animal",
+      "context": "Inn named the Ox and Lamb; referenced when describing the Holodeck Fair Haven setting.",
+      "description": "Lamb is a young sheep; mentioned as part of the inn's name.",
+      "lines": [
+        "There’s a charming little inn called the Ox and Lamb. The owner offered to share some of his recipes."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "Stage directions describe sheep being driven down the street as part of the town setting.",
+      "description": "Sheep observed in town.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "pony",
+      "creature_type": "animal",
+      "context": "Stage directions describe a pony carriage passing by.",
+      "description": "A pony used to pull a small two-wheeled carriage.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

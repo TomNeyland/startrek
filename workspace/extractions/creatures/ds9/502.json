@@ -1,0 +1,16 @@
+{
+  "episode_num": "502",
+  "episode_title": "Nor The Battle To The",
+  "creatures": [
+    {
+      "name": "Tarkalean condor",
+      "creature_type": "animal",
+      "context": "In a discussion with Sisko, Odo mentions planning to change form in mid-air and become a Tarkalean condor, illustrating the changeling's shapeshifting abilities.",
+      "description": "A Tarkalean condor, an alien condor form used by Odo to illustrate his shapeshifting ability.",
+      "lines": [
+        "ODO: I was planning to change form in mid-air and become a Tarkalean condor."
+      ],
+      "is_simile": false
+    }
+  ]
+}

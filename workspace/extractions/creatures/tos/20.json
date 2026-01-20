@@ -1,0 +1,57 @@
+{
+  "episode_num": "20",
+  "episode_title": "The Alternative Factor",
+  "creatures": [
+    {
+      "name": "the beast",
+      "creature_type": "monster",
+      "context": "Lazarus refers to the humanoid foe as 'the beast' in a briefing about his enemy and the crystals.",
+      "description": "Unnamed humanoid foe described as a murdering monster; Lazarus is pursuing him across the universe.",
+      "lines": [
+        "LAZARUS: And fact, Captain. I didn't take the crystals. I'm not the one. Find my enemy, find the beast, and you'll find the crystals."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "the thing",
+      "creature_type": "monster",
+      "context": "Lazarus describes the pursued foe as 'the thing' after calling him a spawn.",
+      "description": "Humanoid life form described as a hideous, murdering monster by Lazarus; also referred to as 'the thing'.",
+      "lines": [
+        "LAZARUS: That's how I came to be down there, Captain, pursuing the devil's own spawn, a thing I've chased across the universe. He's humanoid outside, but inside, he's a hideous, murdering monster. I'll get him, Captain. I swear it.",
+        "LAZARUS: The thing, the thing."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "humanoid",
+      "creature_type": "other",
+      "context": "Kirk notes there is a 'creature of some sort down here, a humanoid' on the planet surface.",
+      "description": "A humanoid life form, unnamed in the dialogue.",
+      "lines": [
+        "KIRK: According to him, there's a creature of some sort down here, a humanoid."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bull",
+      "creature_type": "animal",
+      "context": "Simile describing Lazarus as strong as a bull.",
+      "description": "Earth animal used in a simile.",
+      "lines": [
+        "KIRK: Take a look at Lazarus. One minute he's at the point of death, the next he's alive, well, strong as a bull."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "devil",
+      "creature_type": "mythological",
+      "context": "Lazarus references the devil as a mythological figure in 'devil's own spawn' describing his adversary.",
+      "description": "Mythological figure referenced as the devil; the foe's spawn.",
+      "lines": [
+        "LAZARUS: That's how I came to be down there, Captain, pursuing the devil's own spawn, a thing I've chased across the universe. He's humanoid outside, but inside, he's a hideous, murdering monster. I'll get him, Captain. I swear it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

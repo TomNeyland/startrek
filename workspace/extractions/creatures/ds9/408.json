@@ -1,0 +1,22 @@
+{
+  "episode_num": "408",
+  "episode_title": "Dax",
+  "creatures": [
+    {
+      "name": "Dax (symbiont)",
+      "creature_type": "parasite",
+      "context": "Introduced during the extradition hearing as the Trill symbiont Dax that passes from host to host, central to the case and the investigation of Dax’s identity.",
+      "description": "A Trill symbiont that resides in hosts and carries memories across hosts; it is biologically interdependent with its hosts.",
+      "lines": [
+        "TANDRO: This creature is a Trill. The symbiont known as Dax has progressed from one host to the next.",
+        "SISKO: Exactly. From one host to the next. A different host, a different person.",
+        "PEERS: The symbiont within me has survived through the adult lifetimes of seven hosts.",
+        "DAX: I am Jadzia Dax now. That was Curzon Dax you knew for twenty years.",
+        "DAX: There\\'s much of Curzon that\\'s still a part of me, that still remembers what you had together.",
+        "RENORA: The symbiont and the host are biologically interdependent.",
+        "Ninety three hours after they\\'ve joined, neither can survive without the other."
+      ],
+      "is_simile": false
+    }
+  ]
+}

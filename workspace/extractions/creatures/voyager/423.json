@@ -1,0 +1,14 @@
+{
+  "episode_num": "423",
+  "episode_title": "Hope and Fear",
+  "creatures": [
+    {
+      "name": "jellyfish",
+      "creature_type": "animal",
+      "context": "In the cargo bay, a crewmate holds up a jellyfish while Neelix discusses bringing a local aboard Voyager.",
+      "description": "A jellyfish, a non-sentient marine invertebrate observed by the Voyager crew.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

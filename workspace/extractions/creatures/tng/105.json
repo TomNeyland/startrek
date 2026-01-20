@@ -1,0 +1,33 @@
+{
+  "episode_num": "105",
+  "episode_title": "Haven",
+  "creatures": [
+    {
+      "name": "beasts",
+      "creature_type": "animal",
+      "context": "Riker uses the phrase 'habit of the beasts' while discussing Earth's customs; it's a metaphorical reference rather than an actual creature.",
+      "description": "Generic reference to animals; used as a metaphor.",
+      "lines": [
+        "RIKER: The problem is, Imzadi, I couldn't. Not now. Call it an old Earth tradition, habit of the beasts, whatever."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "Discussion of a deadly infectious virus unleashed as a biological weapon by the Tarellians and its spread to other worlds.",
+      "description": "Deadly infectious virus used as a biological weapon by the Tarellians; capable of infecting other populations.",
+      "lines": [
+        "DATA: Between the inhabitants of their two land masses, resulting in",
+        "one group unleashing a deadly biological weapon on the other.",
+        "CRUSHER: And in the end the other became infected as well. Makes one",
+        "question the sanity of humanoid forms.",
+        "CRUSHER: The Tarellians had reached Earth's late twentieth century",
+        "level of knowledge. That's all you need if you're a damned fool. A",
+        "deadly, infectious virus which at that modest level of knowledge is not",
+        "difficult to grow."
+      ],
+      "is_simile": false
+    }
+  ]
+}

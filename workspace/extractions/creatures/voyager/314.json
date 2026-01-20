@@ -1,0 +1,17 @@
+{
+  "episode_num": "314",
+  "episode_title": "Darkling",
+  "creatures": [
+    {
+      "name": "Moon-sized creature",
+      "creature_type": "monster",
+      "context": "Nakahn first mentions a moon-sized creature when describing their discovery and the massive being that generated its own gravitational field; later Zahir references the moon-sized creature in the same system.",
+      "description": "A moon-sized living being with its own gravitational field and ecosystem.",
+      "lines": [
+        "NAKAHN: A creature. A living being so massive it generated it's own gravitational field. So immense it supported it's own ecosystem.",
+        "ZAHIR: Moon sized creature or not, the asteroids in that particular system are rich in vorilium."
+      ],
+      "is_simile": false
+    }
+  ]
+}

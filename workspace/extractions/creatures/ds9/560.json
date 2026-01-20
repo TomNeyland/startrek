@@ -1,0 +1,16 @@
+{
+  "episode_num": "560",
+  "episode_title": "It's Only A Paper Moon",
+  "creatures": [
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Vic Fontaine uses a bear as a metaphor to describe himself when discussing Nog's holosuite involvement.",
+      "description": "A reference to a bear used in a simile/metaphor (quoting the common saying about bears).",
+      "lines": [
+        "VIC: So, now that the Chief's told you I'm smarter than the average bear, will you stop messing around with my holosuite?"
+      ],
+      "is_simile": true
+    }
+  ]
+}

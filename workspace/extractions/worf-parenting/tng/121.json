@@ -1,0 +1,24 @@
+{
+  "episode_num": "121",
+  "episode_title": "The Arsenal Of Freedom",
+  "moments": [
+    {
+      "description": "On the Bridge during the ship’s combat sequence, Worf’s primary contributions are aggressive combat readiness calls (phasers/torpedoes ready, urging tactical solutions). While appropriate to his security role, the scene foregrounds Worf as a highly militarized, violence-forward figure—exactly the sort of demeanor that would be a poor influence if Alexander were present (normalizing lethal force as the default tool).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Enterprise is under attack by a cloaked/adaptive weapons platform while the away team is stranded; La Forge is in command and Worf is manning tactical.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/tactical necessity; standard security posture (combat readiness in defense of the ship).",
+      "lines": [
+        "WORF: Phasers ready. Photon torpedoes standing by.",
+        "WORF: Object is firing.",
+        "LAFORGE: Return fire!",
+        "WORF: Programme laid in. Phasers and photon torpedoes ready.",
+        "WORF: Phasers at full readiness.",
+        "WORF: Weapons locked.",
+        "LAFORGE: Fire!",
+        "WORF: Got him!"
+      ]
+    }
+  ]
+}

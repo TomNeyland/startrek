@@ -1,0 +1,18 @@
+{
+  "episode_num": "203",
+  "episode_title": "Ensign Ro",
+  "creatures": [
+    {
+      "name": "Cardassian virus",
+      "creature_type": "microorganism",
+      "context": "Mentioned in dialogue as a virus associated with the Cardassians; Admiral Kennelly states he’s been sickened by it, and Picard later references it when discussing the broader political-military situation.",
+      "description": "A Cardassian-origin virus referenced as having affected Admiral Kennelly and used as part of the ongoing political intrigue surrounding Solarion Four and the Bajoran situation.",
+      "lines": [
+        "KENNELLY: Common, hell. I picked this up from the Cardassian liaison last weekend. It's some damn virus they've sicked on me.",
+        "PICARD: I see the Cardassian liaison, with his Cardassian virus, coming to meet with you after the attack on Solarion Four. Now we have a common enemy, he says. The Bajoran terrorists. The Cardassians can't find them, but maybe the Federation can. I'm beginning to see that our mission has, in fact, been to expose Orta so that the Cardassians can move in and destroy him.",
+        "PICARD: Acknowledged. How's that Cardassian virus, Admiral?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "episode_num": "507",
+  "episode_title": "The Ascent",
+  "creatures": [
+    {
+      "name": "beetle",
+      "creature_type": "animal",
+      "context": "During the mountain ascent, Quark laments the lack of insects and expresses a desire for a beetle as a source of meat.",
+      "description": "A beetle, an Earth insect; mentioned as a potential source of meat.",
+      "lines": [
+        "I can't believe it. I've been walking for three days and I haven't seen a single beetle.",
+        "I could really go for a beetle right now.",
+        "Any kind of beetle, just as long as it had a little meat on it.",
+        "There are no beetles, Quark.",
+        "No slugs, no beetles, no worms, no snails."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "slug",
+      "creature_type": "animal",
+      "context": "In the same mountain forest moment, Quark suggests a slug could satisfy his appetite.",
+      "description": "A slug, a small terrestrial mollusk; requested as edible meat.",
+      "lines": [
+        "A nice slug would do.",
+        "No slugs, no beetles, no worms, no snails."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "worm",
+      "creature_type": "animal",
+      "context": "Part of the inventory of creatures Quark notes are unavailable.",
+      "description": "A worm; mentioned as not present.",
+      "lines": [
+        "No slugs, no beetles, no worms, no snails."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snail",
+      "creature_type": "animal",
+      "context": "Same mountain forest moment; lack of food extends to snails.",
+      "description": "A snail; mentioned in the list of absent creatures.",
+      "lines": [
+        "No slugs, no beetles, no worms, no snails."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Vorian pterodactyl",
+      "creature_type": "animal",
+      "context": "Quark muses that if he were a changeling, he could shapeshift into a Vorian pterodactyl to fly the transmitter to the mountain's top.",
+      "description": "A Vorian pterodactyl, a fictional creature referenced as a shapeshift form.",
+      "lines": [
+        "f I were still a changeling, I could've shapeshifted into a Vorian pterodactyl and flown that damn transmitter to the top of the mountain hours ago."
+      ],
+      "is_simile": false
+    }
+  ]
+}

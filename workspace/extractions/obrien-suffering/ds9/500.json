@@ -1,0 +1,90 @@
+{
+  "episode_num": "500",
+  "episode_title": "The Ship",
+  "moments": [
+    {
+      "description": "O'Brien is attacked at close quarters inside the crashed Jem'Hadar ship; a Jem'Hadar infiltrator ambushes him and Dax, knocks Dax unconscious, and is about to stab O'Brien before Muniz shoots the attacker.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "While trying to restore power and assess an unfamiliar Jem'Hadar vessel under siege, O'Brien discovers an unfamiliar device on the corridor wall; moments later a Jem'Hadar boards/appears and attacks.",
+      "inflicted_by": "A Jem'Hadar infiltrator (Dominion)",
+      "obrien_reaction": "Stays in the fight, survives the knife attack, then immediately analyzes the device and the intent behind the infiltration, trying to keep the team focused.",
+      "lines": [
+        "DAX: \"What's that?\"",
+        "O'BRIEN: \"That wasn't here before.\"",
+        "O'BRIEN: \"Whatever it is, it doesn't look too friendly.\"",
+        "(The Jem'Hadar attacks them.)",
+        "(The Jem'Hadar finally knocks out Dax and is about to stab O'Brien when he gets shot)"
+      ]
+    },
+    {
+      "description": "O'Brien is forced into an impossible triage situation with Muniz: he tries to stop Muniz's catastrophic bleeding without proper medical supplies, using his own clothing as bandages, while simultaneously being ordered to abandon bedside care to restore the ship's power/defenses.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Pinned inside the wreck by Jem'Hadar, with the medkit lost (T'Lor killed), Muniz is gut-shot and deteriorating. O'Brien attempts field care, but Sisko orders him back to engineering work because survival depends on getting systems online.",
+      "inflicted_by": "Jem'Hadar attack; lack of medical resources; Sisko's command necessity under siege",
+      "obrien_reaction": "Works desperately to keep Muniz alive, lies/encourages to keep him fighting, then reluctantly obeys orders to leave him, visibly anguished and worried.",
+      "lines": [
+        "MUNIZ: \"Where's the medkit?\"",
+        "DAX: \"T'lor had it.\"",
+        "O'BRIEN: \"I'll take care of that.\"",
+        "O'BRIEN: \"Please, stop bleeding before I run out of clothes.\"",
+        "O'BRIEN: \"I'm worried about him, Captain. I can't stop the bleeding.\"",
+        "SISKO: \"None of us are going to make it if we don't get this ship operational... You're the only one who can do that. I'll take care of Muniz.\"",
+        "O'BRIEN: \"Captain\"",
+        "SISKO: \"You have your orders.\"",
+        "O'BRIEN: \"Yes, sir.\""
+      ]
+    },
+    {
+      "description": "O'Brien experiences acute emotional distress and anger as Worf advocates letting Muniz \"prepare for death\" and even suggests killing Muniz as a mercy; the argument escalates until O'Brien takes a swing at Worf.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "With Muniz dying and the bombardment continuing, tensions break. Worf insists Muniz will die and implies an 'honourable' mercy-killing; O'Brien, refusing to give up on his friend, snaps under pressure.",
+      "inflicted_by": "Worf's fatalism/advocacy of mercy killing under siege stress",
+      "obrien_reaction": "Defiant and protective; refuses to entertain surrender, then lashes out physically in anger before Sisko intervenes.",
+      "lines": [
+        "WORF: \"No, he will not. He will not see tomorrow.\"",
+        "O'BRIEN: \"You keep that to yourself. I don't want him to hear that kind of talk.\"",
+        "WORF: \"Let him prepare for death.\"",
+        "O'BRIEN: \"The hell I will.\"",
+        "WORF: \"If you truly are his friend, you would consider that option.\"",
+        "O'BRIEN: \"I'm not some bloodthirsty Klingon looking for an excuse to murder my friend.\"",
+        "WORF: \"No. You're just another weak human afraid to face death.\"",
+        "(O'Brien takes a swing at Worf which is easily stopped)",
+        "SISKO: \"I said, that's enough!\""
+      ]
+    },
+    {
+      "description": "O'Brien participates in a dangerous, high-stakes attempt to launch the wrecked Jem'Hadar ship; systems destabilize, a console explodes, and O'Brien has to call for an emergency shutdown to avoid a core breach, leaving them trapped again and scrambling under time pressure.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Under sustained Jem'Hadar bombardment, O'Brien rushes to bring alien propulsion/energy systems online; the ship shakes violently, power systems overload, and catastrophic failure is imminent.",
+      "inflicted_by": "Damaged alien systems; bombardment pressure forcing rushed repairs/operation",
+      "obrien_reaction": "Keeps working under fire and fatigue, makes the hard call to abort when it becomes life-threatening, then reports the grim system failures.",
+      "lines": [
+        "O'BRIEN: \"I could use a couple more hours... but under the circumstances, now's as good a time as any.\"",
+        "DAX: \"Dampers are at maximum.\"",
+        "O'BRIEN: \"Induction dampers disintegrating. Captain, if we don't cut power now we'll have a core breach.\"",
+        "(A console explodes.)",
+        "O'BRIEN: \"Main power grid is completely fused. Structural integrity field has collapsed.\""
+      ]
+    },
+    {
+      "description": "Muniz dies despite O'Brien's efforts; afterward O'Brien privately grieves, talking to Muniz's body/torpedo casing and performing a vigil-like farewell, conveying loss and survivor's guilt.",
+      "suffering_type": "loss_and_grief",
+      "severity": "severe",
+      "context": "After days of siege and improvised care, Muniz finally dies. Later in the Defiant cargo bay, O'Brien sits with Muniz's remains (or coffin/torpedo casing) and speaks to him, recounting how they recovered the ship and that Muniz would have loved it.",
+      "inflicted_by": "Fatal Jem'Hadar wound and prolonged lack of medical treatment",
+      "obrien_reaction": "Quiet, intimate mourning; keeps watch and speaks to his friend as if he can hear him; accepts Worf's companionship in the vigil.",
+      "lines": [
+        "O'BRIEN: \"I could really use your help now, Quique.\"",
+        "(But Muniz has died.)",
+        "O'BRIEN: \"You would've loved it, Quique\"",
+        "WORF: \"You are performing ak'voh for your friend.\"",
+        "WORF: \"We will both keep the predators away.\"",
+        "O'BRIEN: \"I'm sure Quique would like that.\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "episode_num": "494",
+  "episode_title": "For The Cause",
+  "creatures": [
+    {
+      "name": "Kavarian tiger-bat",
+      "creature_type": "animal",
+      "context": "Jake asks Kasidy what a Kavarian tiger-bat smells like for a story, noting the database has pictures but no olfactory information.",
+      "description": "A Kavarian tiger-bat, a bat-like creature from Kavaria; mentioned as a source for olfactory information.",
+      "lines": [
+        "JAKE: What does Kavarian tiger-bat smells like? It's for a story I'm working on. The computer database has plenty of pictures, but no olfactory information."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Temecklian virus",
+      "creature_type": "microorganism",
+      "context": "During health/safety briefing in Captain's office, 'Temecklian virus' is cited as the reason for scanning cargo.",
+      "description": "A named virus (Temecklian) causing concern about outbreaks; used to justify health inspections.",
+      "lines": [
+        "ODO: Temecklian virus. There've been some reports of an outbreak on Bajor, so we're scanning all ships and cargo before they leave the system."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "viral infection",
+      "creature_type": "microorganism",
+      "context": "Kasidy mentions a viral infection on a colony while discussing a run, highlighting health risks.",
+      "description": "A generic reference to a viral infection affecting a colony; no specific virus named.",
+      "lines": [
+        "KASIDY: They've got some kind of viral infection on one of their colonies."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lady lizard",
+      "creature_type": "animal",
+      "context": "In a holosuite Cardassian sauna, a holographic figure described as a 'lady lizard' is present on the rocks.",
+      "description": "A holographic depiction of a lizard-woman lounging on hot rocks inside a holosuite.",
+      "lines": [
+        "(Holosuite - Cardassian sauna)",
+        "(A lady lizard is basking fully clothed on the hot rocks when the door opens.) ZIYAL: Garak."
+      ],
+      "is_simile": false
+    }
+  ]
+}

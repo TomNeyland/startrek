@@ -1,0 +1,39 @@
+{
+  "episode_num": "557",
+  "episode_title": "Once More Unto The",
+  "creatures": [
+    {
+      "name": "Horse",
+      "creature_type": "animal",
+      "context": "Sisko references a cavalry tactic from Ancient Earth history to illustrate a potential approach during the battle.",
+      "description": "Equine used by humans for riding; referenced here as a historical example of mounted warfare.",
+      "lines": [
+        "SISKO: A cavalry raid. Ancient Earth soldiers mounted on horseback.",
+        "SISKO: They had the speed to charge behind enemy lines to stir up trouble, and the mobility to keep from being caught.",
+        "SISKO: How many ships will you take?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bird of Prey",
+      "creature_type": "animal",
+      "context": "Martok uses the phrase Five birds of prey to describe Klingon ships, invoking predatory imagery.",
+      "description": "A predatory bird; in-universe, used as a metaphor for Klingon ships (Bird-of-Prey class).",
+      "lines": [
+        "MARTOK: Five birds of prey. Battle cruisers are too slow, too unwieldy for a mission like this.",
+        "WORF: A single bird of prey could do it by diverting warp power to the main deflector."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Kahless",
+      "creature_type": "mythological",
+      "context": "A Klingon mythological figure is invoked during a tense moment, reflecting Klingon cultural lore.",
+      "description": "Klingon legendary hero/god; invoked by Martok in battle.",
+      "lines": [
+        "MARTOK: By Kahless, get us out of here!"
+      ],
+      "is_simile": false
+    }
+  ]
+}

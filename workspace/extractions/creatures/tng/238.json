@@ -1,0 +1,26 @@
+{
+  "episode_num": "238",
+  "episode_title": "Ship in a Bottle",
+  "creatures": [
+    {
+      "name": "tsetse fly",
+      "creature_type": "animal",
+      "context": "Countess recounts a safari in Africa; her mother feared she would be bitten by a tsetse fly.",
+      "description": "An insect known for biting; mentioned in a safari anecdote.",
+      "lines": [
+        "COUNTESS: When I was seventeen I went on safari with my uncle. My mother took to her bed in terror I'd be bitten by tsetse fly, but I had a marvellous time."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "rat",
+      "creature_type": "animal",
+      "context": "Moriarty uses a simile to describe others on the Enterprise as behaving like rats in a maze.",
+      "description": "Used in a metaphorical comparison; no actual rats described.",
+      "lines": [
+        "MORIARTY: I have them running around like rats in a maze."
+      ],
+      "is_simile": true
+    }
+  ]
+}

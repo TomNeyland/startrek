@@ -1,0 +1,32 @@
+{
+  "episode_num": "529",
+  "episode_title": "Favour The Bold",
+  "moments": [
+    {
+      "description": "O'Brien is on the Defiant while it is adrift, heavily damaged, venting plasma, with shields failing and weapons offline, making them a sitting duck as Jem'Hadar ships close to weapons range. He’s forced to report how helpless they are seconds before an attack.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Early battle sequence: Defiant is damaged and broadcasting distress unintentionally; Dominion ships approach and attack while the crew scrambles to survive until rescue arrives.",
+      "inflicted_by": "Dominion/Jem'Hadar attack and catastrophic ship damage",
+      "obrien_reaction": "Stays focused and clinical under pressure, calling out the ship’s critical status and time-to-impact, then immediately executes Dax’s combat orders when the opportunity to counterattack appears.",
+      "lines": [
+        "O'BRIEN: We're still venting plasma. Any ship within a hundred million kilometres will know we're here and that we're not going anywhere.",
+        "O'BRIEN: They'll have us in weapons range in twenty two seconds.",
+        "O'BRIEN: The entire weapons array is offline."
+      ]
+    },
+    {
+      "description": "O'Brien identifies an overwhelming Dominion fleet (1,254 ships) closing in—confirming they are badly outnumbered and heading into a likely slaughter. This is a classic no-win setup where he has to be the bearer of terrifying odds.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "On the Federation warship bridge as Sisko’s task force moves to retake DS9; ships are already dropping out of formation with mechanical problems when O'Brien detects the incoming Dominion armada.",
+      "inflicted_by": "Dominion war fleet / strategic situation of the war",
+      "obrien_reaction": "Reports the contact and numbers immediately and precisely, maintaining composure despite the grim implications.",
+      "lines": [
+        "O'BRIEN: I'm picking something up. It's a large Dominion fleet bearing zero zero four mark zero zero nine.",
+        "SISKO: How large?",
+        "O'BRIEN: Twelve hundred and fifty four ships."
+      ]
+    }
+  ]
+}

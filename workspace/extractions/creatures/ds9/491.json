@@ -1,0 +1,16 @@
+{
+  "episode_num": "491",
+  "episode_title": "Hard Time",
+  "creatures": [
+    {
+      "name": "reeta-hawk",
+      "creature_type": "animal",
+      "context": "Mentioned during the Argrathi prison memory when Ee'Char comments on Miles O'Brien's appearance.",
+      "description": "A hawk-like creature used in a simile to describe the character's appearance.",
+      "lines": [
+        "EE'CHAR: You look like a reeta-hawk picking at a corpse. Awk! Awk!"
+      ],
+      "is_simile": true
+    }
+  ]
+}

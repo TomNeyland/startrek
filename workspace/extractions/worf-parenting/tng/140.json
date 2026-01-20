@@ -1,0 +1,64 @@
+{
+  "episode_num": "140",
+  "episode_title": "The Icarus Factor",
+  "moments": [
+    {
+      "description": "Worf shuts down Wesley’s attempt to empathize about fathers, refusing emotional vulnerability and reacting with hostility.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In the corridor, Wesley brings up Riker being surprised by his father and asks Worf to imagine it with his own father. Worf dismisses the topic as pointless and then snaps at Wesley.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Avoidance/stoicism; treating reflection on family and grief as a 'waste of time.'",
+      "lines": [
+        "WESLEY: Can you imagine if it was your father?",
+        "WORF: I never knew my father.",
+        "WESLEY: And I didn't have a father long enough to know him.",
+        "WORF: It is a waste of time to think of such things.",
+        "WESLEY: I wasn't thinking about it, but everybody needs somebody.",
+        "WORF: Enough!"
+      ]
+    },
+    {
+      "description": "Worf’s extreme warrior fixation: he pushes Riker toward a dangerous posting primarily for the chance at combat and a ‘hero’s death,’ modeling a death-wish/violence-as-purpose mindset.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In Riker’s quarters, Worf asks to transfer with Riker, emphasizing the mission’s potential for combat even after Riker clarifies that combat is not the purpose.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior ideology—valorizing death in battle and framing it as ‘the right thing.’",
+      "lines": [
+        "WORF: I would like to join you.",
+        "WORF: But sir, it could be a dangerous mission. There may be the potential for combat.",
+        "RIKER: That is not the purpose of the mission.",
+        "WORF: Still, to die a true hero",
+        "RIKER: Worf, you've made your point.",
+        "WORF: Then I know you will do the right thing."
+      ]
+    },
+    {
+      "description": "Worf responds with outright aggression to a friendly emotional check-in, reinforcing that he cannot tolerate intimacy or support—an emotionally unsafe pattern for anyone close to him.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In Ten Forward, Data attempts to reassure Worf that he has friends who care about him. Worf brusquely commands him to leave.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Demand for solitude; rejection of vulnerability as inappropriate (especially on the Ascension anniversary).",
+      "lines": [
+        "DATA: You seem to have lost the will to communicate with others. You have friends here. We, we care about you.",
+        "WORF: With all due respect, be gone! Sir."
+      ]
+    },
+    {
+      "description": "Worf’s Ascension rite includes graphic bloodthirsty declarations (‘crave only the blood of the enemy,’ ‘bile of the vanquished’) and public endurance of pain as ‘spiritual attainment,’ normalizing brutality and repression as virtue.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On the holodeck, Worf participates in a simulated Klingon Rite of Ascension anniversary ceremony where he is shocked with painstiks while reciting violent, glory-focused statements.",
+      "alexander_reaction": "not present",
+      "worf_justification": "‘It is the Klingon way’: pain endurance and violent warrior rhetoric framed as sacred tradition and proof of strength.",
+      "lines": [
+        "DATA: The true test of Klingon strength is to admit one's most profound feelings while under extreme duress.",
+        "WORF: Today I am a Warrior. I must show you my heart. I travel the river of blood.",
+        "WORF: The battle is mine. I crave only the blood of the enemy.",
+        "WORF: The bile of the vanquished flows over my hands."
+      ]
+    }
+  ]
+}

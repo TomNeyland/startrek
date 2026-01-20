@@ -1,0 +1,82 @@
+{
+  "episode_num": "222",
+  "episode_title": "Imaginary Friend",
+  "creatures": [
+    {
+      "name": "Tarkassian razor beast",
+      "creature_type": "monster",
+      "context": "Guinan describes her childhood imaginary friend in Ten Forward, explaining how the Tarkassian razor beast shaped her imagination and comforted her. Later, Clara discovers that Isabella’s friend is modeled after this creature.",
+      "description": "A fictional alien predator-like creature with dark brown fur, gold eyes, and huge spiny wings; it could fly so fast that observers could not see it, and it was a comforting companion with a soft purr.",
+      "lines": [
+        "GUINAN: It was a Tarkassian razor beast. It had dark brown fur and gold eyes and huge spiny wings, and it would fly so fast nobody could see it except me.",
+        "GUINAN: Oh, it was, especially when he smiled. But the best thing about him was I could curl up on his furry belly, and he had the softest purr you ever heard. It put me right to sleep every night. I tell you, that razorbeast was a good friend."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Samarian coral fish",
+      "creature_type": "animal",
+      "context": "Guinan notes that nebula patterns resemble a Samarian coral fish during a Ten Forward observatory moment.",
+      "description": "A nebula pattern that Guinan identifies as a Samarian coral fish with its fin unfolded.",
+      "lines": [
+        "GUINAN: It's a Samarian coral fish with its fin unfolded."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bunny rabbit",
+      "creature_type": "animal",
+      "context": "Data points out patterns in the nebula and mentions that the perceived image looks like a bunny rabbit.",
+      "description": "A perceived image in the nebula that resembles a bunny rabbit.",
+      "lines": [
+        "DATA: Besides, it is clearly a bunny rabbit."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kryonian Tigers",
+      "creature_type": "animal",
+      "context": "Alexander Rozhenko tells Clara about Kryonian Tigers as part of a zoo memory on Brentalia.",
+      "description": "Tigers from Kryonia; a zoo memory, including a tiger that licked his hand and smelled funny.",
+      "lines": [
+        "ALEXANDER: Kryonian Tigers aren't so scary. I saw one once.",
+        "ALEXANDER: My father took me to the zoo on Brentalia. All the tiger did was lick my hand. And he smelled funny."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Isabella",
+      "creature_type": "other",
+      "context": "Isabella is Clara’s imaginary friend who manifests as an alien energy life form; she converses with Clara, Guinan, Troi, and the crew and ultimately interacts with the ship’s systems.",
+      "description": "An alien energy life form that manifests as a twelve-year-old girl. Isabella claims to be Clara’s friend and later reveals herself as a separate entity connected to energy sources aboard the Enterprise.",
+      "lines": [
+        "ISABELLA: Hello.",
+        "ISABELLA: The grown-ups don't believe I'm real. When they're around, I have to be invisible. Wait here.",
+        "ISABELLA: Can we go now?",
+        "ISABELLA: You're my best friend, Clara.",
+        "ISABELLA: Clara, why are grown-ups so mean?",
+        "ISABELLA: Sometimes I wish they would just go away.",
+        "ISABELLA: I thought we were best friends.",
+        "ISABELLA: Then why won't you play with me?",
+        "ISABELLA: You always listen to the grown-ups. You don't care about me.",
+        "ISABELLA: I thought we'd have fun together, once you could really see me. I thought you'd like me. Let's go to Engineering, Clara. Just for a little while. No one will know. It'll be our secret. And if they find us, we'll tell them we got lost.",
+        "ISABELLA: I came here to determine whether you were a threat to us, and to examine the purity of your energy sources.",
+        "ISABELLA: Yes. The emissions from your graviton field generators are far richer than our normal sources of energy.",
+        "ISABELLA: You should be destroyed. You are cruel, uncaring creatures.",
+        "ISABELLA: The way you treat Clara.",
+        "ISABELLA: You wouldn't let her do what she wanted to, or go where she wanted to.",
+        "ISABELLA: I wouldn't have let anything happen to her.",
+        "ISABELLA: When Clara grows up, she will make rules for her children to protect them, as we protect her.",
+        "ISABELLA: Please don't hurt us. If you still want to be my best friend, I'd like that very much.",
+        "ISABELLA: You were taking her to places that were inappropriate, even dangerous.",
+        "ISABELLA: I came to say I'm sorry I frightened you.",
+        "ISABELLA: And I misled you. I wasn't really your Isabella.",
+        "ISABELLA: I never had a friend before.",
+        "ISABELLA: Do you think you'll ever come back?",
+        "ISABELLA: So do I.",
+        "ISABELLA: You're scaring me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

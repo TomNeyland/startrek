@@ -1,0 +1,48 @@
+{
+  "episode_num": "113",
+  "episode_title": "Faces",
+  "creatures": [
+    {
+      "name": "phage",
+      "creature_type": "microorganism",
+      "context": "The Vidiians’ disease phage is discussed during the encounter; B'Elanna asks whether Klingons are immune.",
+      "description": "A disease affecting Klingon genetic material; phage used to infect and modify biology; referenced as a disease in the Vidiians' organ-harvesting plot.",
+      "lines": [
+        "And you think Klingons are immune to this phage?",
+        "One of the symptoms of the early stages of the phage is excruciating joint pain.",
+        "Your body's successfully fighting off the phage."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Vidiian leeches",
+      "creature_type": "parasite",
+      "context": "A Talaxian describes Vidiians as leeches who can yank out a heart, illustrating their predatory nature.",
+      "description": "Vidiian \"leech\" metaphor; implies Vidiians drain life and extract organs.",
+      "lines": [
+        "Nobody ever escapes from this place. Those Vidiiian leeches can yank the beating heart out of you in a heartbeat. Heart out of you in a heartbeat. Now that's funny."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "rodent",
+      "creature_type": "animal",
+      "context": "In the cave/barracks sequence, B'Elanna mentions having killed a rodent while cooking for nourishment.",
+      "description": "A generic rodent; referenced as meat for food.",
+      "lines": [
+        "B'ELANNA: Some rodent I killed."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tik'kah cats",
+      "creature_type": "animal",
+      "context": "B'Elanna uses a simile, comparing their fear to frightened tik'kah cats doing nothing.",
+      "description": "A fictional feline-like creature (tik'kah cats) used in a simile to describe fear.",
+      "lines": [
+        "Maybe not. Maybe we'll die in the attempt. But that's better than sitting here like frightened tik'kah cats doing nothing."
+      ],
+      "is_simile": true
+    }
+  ]
+}

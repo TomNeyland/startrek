@@ -1,0 +1,43 @@
+{
+  "episode_num": "319",
+  "episode_title": "Displaced",
+  "moments": [
+    {
+      "lines": [
+        "I've taken control of your translocation system. My tactical officer is standing by, waiting for my next order."
+      ],
+      "context": "Janeway has gained control of the Nyrians' translocation system and is signaling readiness to use it against their people to force compliance.",
+      "target": "Nyrians (translocation system/control of their people)",
+      "reason": "To coerce the Nyrians into surrender and to secure the safety and return of Voyager crew.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "That depends on you. Surrender my ship and release all the prisoners here."
+      ],
+      "context": "Janeway issues a direct ultimatum to the Nyrians.",
+      "target": "Nyrians",
+      "reason": "To compel surrender and release of Voyager personnel held as prisoners.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "All right. You can stay where you are and greet your fellow crewmembers as we translocate them here to join you."
+      ],
+      "context": "Janeway warns that Voyager crew will be translocated to join the Nyrians if they do not surrender.",
+      "target": "Nyrians",
+      "reason": "To coerce surrender by threatening to relocate Voyager crew.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "We'll find you a nice warm habitat where you'll be comfortable while we contact the native worlds of your prisoners and arrange for their return.",
+        "And once we've disabled your translocator, you'll be free to go."
+      ],
+      "context": "Janeway outlines terms and threats tied to disabling the Nyrian translocator and relocating prisoners.",
+      "target": "Nyrians",
+      "reason": "To secure the prisoners' return and end the standoff under favorable terms.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

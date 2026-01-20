@@ -1,0 +1,26 @@
+{
+  "episode_num": "244",
+  "episode_title": "Starship Mine",
+  "creatures": [
+    {
+      "name": "Arkarian horn fowl",
+      "creature_type": "animal",
+      "context": "Hutch mentions ornithology and introduces the Arkarian horn fowl while describing sights on Arkaria.",
+      "description": "A bird native to Arkaria; referenced in a discussion about natural history and nesting grounds.",
+      "lines": [
+        "HUTCH: The mating habits of the Arkarian horn fowl are quite interesting. If the weather were better, we could take horses to the southern promontory and visit the nesting grounds."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Mentioned together with the Arkarian horn fowl during Hutch's remarks about Arkaria's wildlife.",
+      "description": "Earth horse; referenced as a means to visit nesting grounds on Arkaria.",
+      "lines": [
+        "HUTCH: The mating habits of the Arkarian horn fowl are quite interesting. If the weather were better, we could take horses to the southern promontory and visit the nesting grounds."
+      ],
+      "is_simile": false
+    }
+  ]
+}

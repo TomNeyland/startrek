@@ -1,0 +1,40 @@
+{
+  "episode_num": "38",
+  "episode_title": "The Apple",
+  "creatures": [
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Spock notes the observer behind them moves with a feline manner, comparing it to a cat.",
+      "description": "A reference to a cat used in a simile to describe the movement of an unseen observer.",
+      "lines": [
+        "KIRK: Whatever it is, it moves like a cat."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Vaal",
+      "creature_type": "mythological",
+      "context": "The Vaalians worship or refer to Vaal as the source of their power; the giant rock serpent head named Vaal acts as a central life-form/power source on the planet.",
+      "description": "Giant rock serpent head with green and yellow eyes, embedded in the landscape; described as the source of power emanations and connected to the Vaalians’ culture; implied to be a machine rather than a living being.",
+      "lines": [
+        "KIRK: Tell me about Vaal.",
+        "AKUTA: All the world knows about Vaal. He causes the rains to fall and the sun to shine. All good comes from Vaal.",
+        "KIRK: Take me to him. I wish to speak to him.",
+        "AKUTA: I shall take you to him, but he will not speak to you. He speaks only to me.",
+        "AKUTA: Vaal calls me. Only then.",
+        "AKUTA: We are close to Vaal so we may serve him. I shall take you there.",
+        "AKUTA: These are the people of Vaal.",
+        "AKUTA: Vaal sleeps now. When he is hungry, you may be able to speak with him, if he desires it.",
+        "SPOCK: Readings are getting weaker, Captain. Wide variation in energy transmissions, as though Vaal were trying to draw on other sources.",
+        "SPOCK: No power generation at all, Captain. Vaal is dead.",
+        "AKUTA: But it was Vaal who put the fruit on the trees, caused the rain to fall. Vaal cared for us.",
+        "AKUTA: Vaal speaks truly to me. He speaks only to me.",
+        "AKUTA: The law is plain. I have given you the words of Vaal. Do you beg the lightning to strike?",
+        "AKUTA: It is Vaal's own words.",
+        "AKUTA: Vaal calls to us. Let us go to him. He hungers. Please."
+      ],
+      "is_simile": false
+    }
+  ]
+}

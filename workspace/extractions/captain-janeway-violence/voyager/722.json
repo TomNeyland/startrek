@@ -1,0 +1,33 @@
+{
+  "episode_num": "722",
+  "episode_title": "Endgame",
+  "moments": [
+    {
+      "lines": [
+        "I know I could order you to carry out this plan and none of you would hesitate for a second, but I'm not going to do that."
+      ],
+      "context": "In the briefing room, Janeway discusses the plan to destroy the Borg transwarp hub and asserts she could compel the crew to act but will not coerce them.",
+      "target": "Crew of Voyager (senior officers present in the briefing room)",
+      "reason": "She wants voluntary consensus and to respect the crew’s autonomy rather than issuing a coercive order.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Mister Paris, attack pattern alpha one. Target the lead Cube and fire transphasic torpedoes."
+      ],
+      "context": "On the bridge during the nebula battle as Voyager engages Borg vessels, Janeway issues a direct battle instruction.",
+      "target": "Lead Borg Cube",
+      "reason": "To destroy or disable the lead Cube as part of the tactical objective to survive and progress against the Borg threat.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Computer, deploy armour."
+      ],
+      "context": "During the escape from Korath's base, Janeway orders defensive measures on her shuttlecraft.",
+      "target": "Shuttlecraft (the vessel carrying Janeway)",
+      "reason": "To protect against Klingon disruptor fire and facilitate a safe escape.",
+      "violence_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "episode_num": "442",
+  "episode_title": "The Wire",
+  "creatures": [
+    {
+      "name": "Algorian mammoth",
+      "creature_type": "animal",
+      "context": "In a medical exchange in the infirmary, Bashir uses the creature as a hyperbolic example to illustrate how potent the drug triptacederine is, saying that thirty cc's would anaesthetize an Algorian mammoth.",
+      "description": "A fictional large mammal from the Algorian world, used here as a dramatic example of drug potency.",
+      "lines": [
+        "BASHIR: Thirty cc's would anaesthetize an Algorian mammoth."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Leukocytes (Garak's leukocytes)",
+      "creature_type": "microorganism",
+      "context": "During the infirmary analysis following the deactivation of Garak's implant, Bashir discusses abnormalities in Garak's blood cells and the need to synthesise replacements.",
+      "description": "White blood cells; in Cardassian physiology, their molecular structure is described as being disrupted, affecting the patient's health.",
+      "lines": [
+        "BASHIR: The molecular structure of Garak's leukocytes has been disrupted. I need to synthesise replacements in order to stabilise his condition. Unfortunately, my knowledge of Cardassian biochemistry is severely limited."
+      ],
+      "is_simile": false
+    }
+  ]
+}

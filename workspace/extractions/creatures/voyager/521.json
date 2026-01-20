@@ -1,0 +1,18 @@
+{
+  "episode_num": "521",
+  "episode_title": "Someone To Watch Over Me",
+  "creatures": [
+    {
+      "name": "lobster",
+      "creature_type": "animal",
+      "context": "Mentioned during Seven and Chapman's Holodeck date in Sandrine's, where two lobsters are served as the main course and later discussed when Seven comments on the lobster's exoskeleton.",
+      "description": "Earth crustacean with an exoskeleton; a seafood delicacy.",
+      "lines": [
+        "CHAPMAN: Two whole lobsters.",
+        "SEVEN: This creature has an exoskeleton.",
+        "EMH: Nonsense. Even Romeo and Juliet hit a few snags at first. Besides, Lieutenant Chapman's not the only lobster in the sea."
+      ],
+      "is_simile": true
+    }
+  ]
+}

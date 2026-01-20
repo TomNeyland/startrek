@@ -1,0 +1,17 @@
+{
+  "episode_num": "436",
+  "episode_title": "Shadowplay",
+  "creatures": [
+    {
+      "name": "ghergher beast",
+      "creature_type": "mythological",
+      "context": "Mentioned in a children's story recounted by Taya about the great Minra and the evil changeling, listing possible forms including a 'ghergher beast'.",
+      "description": "A mythical beast referenced as a possible form a shapeshifting changeling might take in a tale within the episode.",
+      "lines": [
+        "And then the great Minra said to the evil changeling, 'maybe you can turn into a mountain, or a ghergher beast, or a tornado, but those are big things and big things are easy. I bet you can't turn into something small, like a loaf of greenbread.'",
+        "The great Minra gobbled him up."
+      ],
+      "is_simile": false
+    }
+  ]
+}

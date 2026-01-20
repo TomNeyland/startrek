@@ -1,0 +1,15 @@
+{
+  "episode_num": "620",
+  "episode_title": "Fury",
+  "moments": [
+    {
+      "lines": [
+        "It's set to kill, Kes."
+      ],
+      "context": "Climactic confrontation in the Airponics bay where Kes (the younger/alternate Kes) is threatening Voyager and Janeway intervenes with a phaser. Janeway warns Kes that her weapon is lethal as she attempts to stop Kes from harming her or taking over.",
+      "target": "Kes",
+      "reason": "To deter Kes from advancing and harming Janeway and the crew; Janeway is defending herself and the ship from Kes's hostile actions.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

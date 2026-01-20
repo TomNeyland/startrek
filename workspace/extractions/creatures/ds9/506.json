@@ -1,0 +1,16 @@
+{
+  "episode_num": "506",
+  "episode_title": "Things Past",
+  "creatures": [
+    {
+      "name": "animals",
+      "creature_type": "animal",
+      "context": "Belar, a Cardassian guard, remarks that Bajorans are treated as animals, highlighting dehumanization during the Occupation.",
+      "description": "A metaphor referring to Bajorans being considered animals by Cardassians during the Occupation.",
+      "lines": [
+        "No wonder the Cardassians think we're animals."
+      ],
+      "is_simile": true
+    }
+  ]
+}

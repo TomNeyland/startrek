@@ -1,0 +1,15 @@
+{
+  "episode_num": "527",
+  "episode_title": "Rocks And Shoals",
+  "series": "ds9",
+  "similes": [
+    {
+      "line": "as hard as a rock.",
+      "speaker": "UNKNOWN",
+      "adjective": "hard",
+      "referent": "rock",
+      "referent_type": "object",
+      "is_scifi": false
+    }
+  ]
+}

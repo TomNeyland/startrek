@@ -1,0 +1,67 @@
+{
+  "episode_num": "161",
+  "episode_title": "Déjà Q",
+  "creatures": [
+    {
+      "name": "ant",
+      "creature_type": "animal",
+      "context": "Used in a simile to convey the tiny chance of success in moving the moon with the tractor beam.",
+      "description": "Earth ant referenced in a simile describing effort as minuscule.",
+      "lines": [
+        "An ant pushing a tricycle. A slim",
+        "chance at best."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Markoffian sea lizard",
+      "creature_type": "animal",
+      "context": "Q mentions he could have chosen to exist as a Markoffian sea lizard as one of his possible forms.",
+      "description": "Sea-dwelling lizard form mentioned as a potential shape Q could take.",
+      "lines": [
+        "I could have chosen to exist as a Markoffian sea lizard or a Belzoidian flea."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Belzoidian flea",
+      "creature_type": "animal",
+      "context": "Q mentions a Belzoidian flea as another possible form.",
+      "description": "Flea form mentioned as a potential shape for Q.",
+      "lines": [
+        "I could have chosen to exist as a Markoffian sea lizard or a Belzoidian flea."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Klingon goat",
+      "creature_type": "animal",
+      "context": "Q uses the term as an insult in the Brig.",
+      "description": "Goat; invoked as a jab pairing Klingon with goat.",
+      "lines": [
+        "I should have said Romulan, that Klingon goat!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Calamarain",
+      "creature_type": "monster",
+      "context": "A hostile alien life form that attacks and interacts with the Enterprise; described as not hospitable and as swirls of ionised gas.",
+      "description": "Alien life form that attacks the ship; depicted as swirls of ionised gas.",
+      "lines": [
+        "The Calamarain are not very hospitable creatures. They exist as swirls of ionised gas."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "frightened animals",
+      "creature_type": "animal",
+      "context": "Guinan uses a simile referring to opponents as frightened animals.",
+      "description": "Generic reference to animals used in a simile.",
+      "lines": [
+        "Frightening one race after the other, teasing them like frightened animals, and you enjoying every moment of your victims fears."
+      ],
+      "is_simile": true
+    }
+  ]
+}

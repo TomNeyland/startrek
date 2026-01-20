@@ -1,0 +1,70 @@
+{
+  "episode_num": "568",
+  "episode_title": "Till Death Do Us Part",
+  "moments": [
+    {
+      "description": "In a Breen holding cell, Worf responds to captivity with rigid Klingon doctrine and escalating aggression (\"a Klingon would rather die\"), culminating in a futile attack on a Breen guard that gets him repeatedly shocked and leaves Ezri vulnerable and alone.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Worf and Ezri are imprisoned on a Breen ship. Ezri tries to keep Worf calm and practical, but he fixates on Klingon ideas of captivity and honor, dismisses her coping attempts, and then impulsively attacks a guard.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior ethos and duty: he frames captivity as intolerable dishonor and implies death/violent resistance is preferable; also earlier asserts \"The first duty of every captured officer is to attempt escape.\"",
+      "lines": [
+        "WORF: \"We must not give up. The first duty of every captured officer is to attempt escape.\"",
+        "WORF: \"This is intolerable! They have us caged up like animals!\"",
+        "WORF: \"A Klingon would rather die than be held captive!\"",
+        "EZRI: \"What are you going to do? Kill yourself and leave me here alone?\"",
+        "EZRI: \"It's no time for Klingon chest-thumping either.\"",
+        "(A Breen enters. Worf goes for him and gets zapped multiple times.)",
+        "EZRI: \"Stop it!\""
+      ]
+    },
+    {
+      "description": "After being taken for interrogation and implanted/probed, Worf expresses self-reproach for not resisting more and immediately reframes the situation as a question of the enemy's 'honor,' reinforcing his obsession with honor over emotional processing or safety.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Ezri tries to assess what happened during Worf's interrogation. Worf focuses on resisting, endurance, and the Breen being 'without honour,' rather than trauma, pragmatics, or protecting Ezri from repercussions.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Personal and cultural duty to resist interrogation; honor framework used to interpret abuse/captivity.",
+      "lines": [
+        "WORF: \"I should have tried harder to resist them.\"",
+        "WORF: \"These Breen are without honour.\""
+      ]
+    },
+    {
+      "description": "Worf has a nightmare during Breen captivity that includes combat exhortations and a direct reference to Alexander, suggesting unresolved guilt/trauma tied to his son and to 'dishonour,' but he does not address it openly afterward.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In the cell, Ezri hears Worf thrashing and shouting in his sleep after interrogation/memory probing; he cries out about dishonoring 'her' memory and calls out for Alexander, indicating deep family-related distress that remains unprocessed in the scene.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit: frames his distress in terms of honor and memory (\"dishonour her memory\") rather than emotional vulnerability or family connection.",
+      "lines": [
+        "WORF: \"Fight them! Sto'Vo'Kor!\"",
+        "WORF: \"No! No! I will not dishonour her memory.\"",
+        "WORF: \"Alexander!\"",
+        "EZRI: \"Worf, wake up. Please.\""
+      ]
+    },
+    {
+      "description": "Worf reacts to Ezri's involuntary dream-speech by accusing her of dishonor and infidelity, refusing to accept her explanation, and escalating into jealous, absolutist conclusions—cold, harsh, and controlling in tone.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "Ezri returns from Breen interrogation in a semi-delirious, dreamlike state and has said 'Kiss me, Julian' while unconscious. Later, Worf interrogates and condemns her for it, calling it dishonorable and insisting she is in love with Bashir despite her denial.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor-based moral framing and possessiveness: \"You dishonour me and yourself\"; distrust framed as a lesson learned about trusting his heart; uses Jadzia comparison as further 'evidence.'",
+      "lines": [
+        "WORF: \"I should not have trusted you with my heart.\"",
+        "WORF: \"You dishonour me and yourself.\"",
+        "WORF: \"How long have you had these feelings for him?\"",
+        "WORF: \"Doctor Bashir!\"",
+        "WORF: \"Do not try to deny it.\"",
+        "WORF: \"You are in love with him!\"",
+        "EZRI: \"I am not!\"",
+        "WORF: \"Then why do you dream about him?\"",
+        "EZRI: \"You're the one that said dreams don't mean anything.\"",
+        "WORF: \"I should have known. Jadzia had feelings for him as well.\"",
+        "EZRI: \"Would you stop comparing me to her!\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "episode_num": "511",
+  "episode_title": "Gravity",
+  "creatures": [
+    {
+      "name": "Large spiders",
+      "creature_type": "animal",
+      "context": "On a red, desert planet, Paris hunts large desert spiders while Noss is present and a tense encounter unfolds.",
+      "description": "Desert-dwelling spiders; Paris uses a gizmo on a rock to irritate them and then stabs one with a three-pronged knife. They are described as not poisonous by Noss, and the hunt is framed as challenging.",
+      "lines": [
+        "PARIS: Come back, you little bloodsucker.",
+        "PARIS: I don't know what's worse, catching them or eating them.",
+        "PARIS: Looks delicious.",
+        "NOSS: No poison.",
+        "PARIS: Well, hey may not be poisonous but they give me the creeps. Maybe I should have left the hunting to you and Tuvok.",
+        "NOSS: The hunt was good."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "245",
+  "episode_title": "Lessons",
+  "series": "tng",
+  "similes": [
+    {
+      "line": "NELLA: I may not be as precise as a computer, but I think you'll enjoy",
+      "speaker": "NELLA",
+      "adjective": "precise",
+      "referent": "computer",
+      "referent_type": "object",
+      "is_scifi": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "episode_num": "220",
+  "episode_title": "Tuvix",
+  "moments": [
+    {
+      "lines": [
+        "I'm ordering you to come with me. Security to the Bridge."
+      ],
+      "context": "Janeway decides to take Tuvix to Sickbay for the separation to restore Tuvok and Neelix; Tuvix resists and security is dispatched.",
+      "target": "Tuvix",
+      "reason": "To escort Tuvix to Sickbay for the separation that would restore two individual crew members.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Very well, Doctor. Please step aside."
+      ],
+      "context": "The Doctor objects to performing the separation; Janeway asserts control to proceed with the separation.",
+      "target": "The Doctor (EMH)",
+      "reason": "To authorize the surgical separation despite the Doctor's objection.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Locking surgical targeting scanners onto the isotope probe. Initiating separation sequence. Energising."
+      ],
+      "context": "Janeway orders the separation process to begin, which will result in the death of the merged Tuvix to restore Tuvok and Neelix.",
+      "target": "Tuvix",
+      "reason": "To restore the original two lives by separating the merged individual.",
+      "violence_type": "other"
+    }
+  ]
+}

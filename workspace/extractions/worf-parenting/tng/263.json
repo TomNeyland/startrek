@@ -1,0 +1,58 @@
+{
+  "episode_num": "263",
+  "episode_title": "Parallels",
+  "moments": [
+    {
+      "description": "Worf treats Alexander as a burden he can’t manage onboard and tries to formalize delegating Alexander’s emotional/parental care to Troi by asking her to become Alexander’s Klingon surrogate mother (Soh-chIm), implying Worf anticipates being unable to provide stability or continuity himself and leaning on a non-parent crewmate to fill the primary nurturing role.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In Ten Forward, Worf approaches Troi specifically to talk about Alexander. He says having Alexander aboard has never been easy, credits Troi’s help, says Alexander looks up to her and that she’s been like a mother to him, then asks her to formalize that as a Klingon surrogate-mother arrangement so she would be responsible for Alexander if anything happened to Worf.",
+      "alexander_reaction": "not present (Troi reports earlier that Alexander is proud of Worf and wished he could be there).",
+      "worf_justification": "Frames it as prudence and Klingon custom/duty planning for death: he previously asked her to watch Alexander if he died and now wants to formalize it; treats it as an honourable, responsible arrangement rather than confronting his own distance from Alexander.",
+      "lines": [
+        "WORF: \"It has never been easy for me having Alexander on board. I have always tried to be a good father, to give him guidance, but he seems to have his own mind about some things.\"",
+        "WORF: \"Alexander looks up to you. At times, I have felt that you are like a mother to him.\"",
+        "WORF: \"One time when I thought I was going to die, I asked you to watch over Alexander. I was wondering if you might consider formalising that arrangement. I want you to be Alexander's Soh-chIm.\"",
+        "WORF: \"You would become his surrogate mother. In case anything ever happened to me, you would be responsible for him.\""
+      ]
+    },
+    {
+      "description": "Alexander is not present for Worf’s birthday because he has been sent away to visit Worf’s (human) parents, reinforcing a pattern of physical separation/outsourcing Alexander rather than integrating him into Worf’s life and milestones.",
+      "fail_type": "abandonment",
+      "severity": "moderate",
+      "context": "At Worf’s surprise birthday gathering, Troi explains the cake is from Alexander and notes he ‘left to visit your parents.’ Worf is returning from shore leave, while Alexander is elsewhere, communicated through gifts/messages via Troi instead of direct father-son interaction.",
+      "alexander_reaction": "not present; Troi says Alexander was excited and proud of Worf, and sent gifts (cake and a forehead-ridge cast).",
+      "worf_justification": "Implicit practical convenience (Alexander is with the Rozhenkos; Troi is ‘watching him’)—Worf accepts this arrangement without questioning why Alexander is routinely offship/handled by others.",
+      "lines": [
+        "TROI: \"This is from Alexander. He gave it me just before he left to visit your parents.\"",
+        "TROI: \"He wished he could have been here when you got back from shore leave.\"",
+        "TROI: \"He stayed up all night talking about how proud he was of his father.\"",
+        "WORF: \"Thank you for watching him while I was away.\""
+      ]
+    },
+    {
+      "description": "Worf fixates on Alexander’s ‘warrior’ physical traits—treating a cast of Alexander’s forehead ridges as a prized symbol (‘ridges of a warrior’)—which models and reinforces Klingon warrior identity as the primary value Alexander should aspire to, rather than emphasizing emotional connection or Alexander’s own interests.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "During Worf’s birthday celebration, Worf opens Alexander’s gift: a plaster cast of Alexander’s forehead. Worf immediately interprets it through warrior identity and pride in Klingon martial heritage.",
+      "alexander_reaction": "not present; his affection is indirect via gift and Troi’s report that he’s proud of Worf.",
+      "worf_justification": "Klingon cultural framing—equating ridges/heritage with warrior destiny and pride; implies the ‘right’ way to see Alexander is as an embryonic warrior.",
+      "lines": [
+        "WORF: \"It is a cast of Alexander's forehead. The ridges of a warrior.\""
+      ]
+    },
+    {
+      "description": "In an alternate reality conversation, Worf refers to Alexander as ‘my son in another reality’ and shows no apparent emotional urgency or grief about a version of his life where Alexander exists; it highlights how easily Worf’s bond with Alexander can feel optional/compartmentalized compared to duty-driven concerns throughout the episode.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "In Worf’s quarters, Troi (as his wife in that reality) says they have two small children; Worf is surprised and then asks, ‘What about Alexander?’ Troi doesn’t know who Alexander is. Worf’s response is brief and detached: Alexander existed only in another reality.",
+      "alexander_reaction": "not present.",
+      "worf_justification": "Situational/logic-based: the episode’s quantum shifts make relationships contingent; Worf treats Alexander’s existence as a variable of timelines rather than grounding himself in paternal attachment.",
+      "lines": [
+        "WORF: \"What about Alexander?\"",
+        "TROI: \"Alexander?\"",
+        "WORF: \"He was my son in another reality.\""
+      ]
+    }
+  ]
+}

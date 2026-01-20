@@ -1,0 +1,15 @@
+{
+  "episode_num": "317",
+  "episode_title": "Real Life",
+  "moments": [
+    {
+      "lines": [
+        "Ready weapons. We're going to disperse it."
+      ],
+      "context": "Voyager faces a dangerous astral eddy/subspace disturbance that has damaged the ship; Janeway orders the weapons to be prepared to fire to disperse the disturbance.",
+      "target": "astral eddy / subspace disturbance",
+      "reason": "To disperse the dangerous disturbance and protect Voyager while allowing continued investigation.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

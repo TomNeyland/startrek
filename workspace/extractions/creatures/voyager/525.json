@@ -1,0 +1,76 @@
+{
+  "episode_num": "525",
+  "episode_title": "Equinox",
+  "creatures": [
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "In Astrometrics, Ransom describes the aliens’ behavior to Janeway, using a simile to illustrate their vulnerability and potential danger.",
+      "description": "Aliens described as 'fish out of water'—out of their element but capable of causing damage.",
+      "lines": [
+        "RANSOM: They're like fish out of water, but they can do a lot of damage in those seconds."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "ground squirrels",
+      "creature_type": "animal",
+      "context": "Lessing recalls a memory while surveying the planet, likening the environment to a prior home.",
+      "description": "A family of ground squirrels that Lessing recalls from a past memory.",
+      "lines": [
+        "LESSING: I'm reading a vein of ore. Azimuth one seventeen, thirty metres. It could run pretty deep. We might need to use phasers to excavate it. It's funny, this reminds me of McKinley Park. I used to take my sister there when we were kids. This place looks just like it. As I recall, there was a family of ground squirrels who lived right over there."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Rigellian bloodworm",
+      "creature_type": "parasite",
+      "context": "Lessing describes his past experience using a simile to illustrate a reaction.",
+      "description": "A worm-like parasite from Rigellia; referenced in a simile describing swelling.",
+      "lines": [
+        "LESSING: ... When I was ten, I walked right through it and I swelled up like a Rigellian bloodworm."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "ducklings",
+      "creature_type": "animal",
+      "context": "The EMH references the song Clementine, quoting lines about ducklings.",
+      "description": "Ducklings mentioned as part of the song lyrics recited by the EMH.",
+      "lines": [
+        "EMH: Drove she ducklings to the water"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Terrelian seapod",
+      "creature_type": "animal",
+      "context": "Chakotay mentions having previously spoken with a Terrelian seapod, implying familiarity with alien life forms.",
+      "description": "A Terrelian seapod, a life form capable of communication.",
+      "lines": [
+        "CHAKOTAY: I once figured out how to speak with a Terrelian seapod. This couldn't be that much harder, Once I get out of Sickbay, I'll lend him a hand."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "nucleogenic life forms",
+      "creature_type": "microorganism",
+      "context": "Ransom discusses the nature of the Ankari life forms and their energy-based existence.",
+      "description": "Nucleogenic life forms; energy-based life forms involved in antimatter production.",
+      "lines": [
+        "RANSOM [OC]: They weren't spirits, they were nucleogenic life forms."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Chakotay describes a past pursuit with Klingons using the idiom 'cat and mouse' ( predator/prey metaphor).",
+      "description": "Metaphorical reference to a predator-prey chase (cat and mouse).",
+      "lines": [
+        "CHAKOTAY: Played a game of cat and mouse for three days in a nebula before the Klingons finally gave up."
+      ],
+      "is_simile": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "715",
+  "episode_title": "Human Error",
+  "moments": [
+    {
+      "lines": [
+        "Photon torpedoes, full spread."
+      ],
+      "context": "On the Bridge, Voyager is under attack from subspace warheads. Janeway orders the weapons to be fired to defend the ship.",
+      "target": "Incoming subspace warhead(s) threatening Voyager",
+      "reason": "To destroy or disable the warhead weapons and protect Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Do it."
+      ],
+      "context": "After Tuvok proposes using an anti-resonance pulse to disarm the warhead, Janeway orders the action.",
+      "target": "The warhead",
+      "reason": "To disarm the weapon and prevent detonation.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

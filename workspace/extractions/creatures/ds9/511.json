@@ -1,0 +1,19 @@
+{
+  "episode_num": "511",
+  "episode_title": "For The Uniform",
+  "creatures": [
+    {
+      "name": "cascade virus",
+      "creature_type": "microorganism",
+      "context": "A cascade virus is introduced by Eddington to sabotage Defiant's computer systems, wiping memory cores and forcing a reload of the database.",
+      "description": "A computer virus that disables memory circuits; Eddington notes that 'these work remarkably well' and that they 'procured one'.",
+      "lines": [
+        "SISKO: You left a cascade virus in the Defiant's computers.",
+        "EDDINGTON: Before you waste a lot of time running around trying to restore computer control, let me save you some trouble. You can't. You'll find that your memory cores are completely wiped and will have to be reprogrammed from scratch. These work remarkably well. Glad we were able to procure one.",
+        "O'BRIEN: Eddington's cascade virus disabled every memory circuit on the Defiant. We have to reload and reprogramme the entire database.",
+        "ODO: I've removed two similar cascade viruses hidden on the station's main computer."
+      ],
+      "is_simile": false
+    }
+  ]
+}

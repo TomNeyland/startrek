@@ -1,0 +1,16 @@
+{
+  "episode_num": "263",
+  "episode_title": "Parallels",
+  "creatures": [
+    {
+      "name": "Dalvin hissing beetle",
+      "creature_type": "animal",
+      "context": "In the scenes at Worf's quarters, Troi mentions feeding Alexander's pet beetle, revealing a domestic animal aboard the Enterprise.",
+      "description": "A fictional Dalvin species beetle, kept as a pet by Alexander.",
+      "lines": [
+        "TROI: Welcome home, Worf. (he nearly has a heart attack) I hope you don't mind, I let myself in. I promised Alexander I'd feed his Dalvin hissing beetle while you were both away."
+      ],
+      "is_simile": false
+    }
+  ]
+}

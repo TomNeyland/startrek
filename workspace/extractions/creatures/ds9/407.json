@@ -1,0 +1,36 @@
+{
+  "episode_num": "407",
+  "episode_title": "Q-less",
+  "creatures": [
+    {
+      "name": "Insect",
+      "creature_type": "animal",
+      "context": "Q references a past insect bite Vash received on Erabus Prime to illustrate danger and memory of their relationship.",
+      "description": "An unnamed Earth insect referenced as having bitten Vash on Erabus Prime; no details about species.",
+      "lines": [
+        "Remember that tiny little insect bite you had on Erabus Prime? If I hadn't been there"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Parasites",
+      "creature_type": "parasite",
+      "context": "Bashir notes no sign of parasitic infections in Vash's condition.",
+      "description": "General mention of parasites; no specific species named.",
+      "lines": [
+        "It's sure to be a best-seller around here. Well, er, no sign of disease or malnutrition or parasitic infections."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Embryonic lifeform",
+      "creature_type": "monster",
+      "context": "During the Quark's auction, a golden space creature is born from the box containing the glowing stone and later escapes into the wormhole.",
+      "description": "Embryonic lifeform; appears as a golden space creature born from the item in the box and flies off toward the wormhole.",
+      "lines": [
+        "Station log, stardate 46532.3. With the embryonic lifeform off the station, graviton levels have returned to normal."
+      ],
+      "is_simile": false
+    }
+  ]
+}

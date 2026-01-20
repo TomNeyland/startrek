@@ -1,0 +1,90 @@
+{
+  "episode_num": "25",
+  "episode_title": "This Side of Paradise",
+  "creatures": [
+    {
+      "name": "spore",
+      "creature_type": "microorganism",
+      "context": "Spore-like microorganisms spread by the plant spores on Omicron Ceti Three and later spread throughout the Enterprise, influencing the crew.",
+      "description": "Microscopic spores released by the pink-plant ecosystem which can inhabit human bodies and affect behavior.",
+      "lines": [
+        "Captain's log, stardate 3417.5. The pod plants have spread spores throughout the ship, carried by the ventilation system. Under their influence, my crew is deserting to join the Omicron colony, and I can't stop them.",
+        "SPOCK: It's impossible to say. They drifted through space until they finally landed here. You see, they actually thrive on Berthold rays. The plants act as a repository for thousands of microscopic spores until they find a human body to inhabit.",
+        "KIRK: The spores. They're gone. I don't belong anymore.",
+        "KIRK: The Captain discovered that strong emotions and needs destroy the spore influence."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dragon",
+      "creature_type": "mythological",
+      "context": "Spock remarks on a cloud that resembles a dragon during a moment of distraction with Leila.",
+      "description": "A mythical fire-breathing dragon; used as a visual simile to describe a cloud.",
+      "lines": [
+        "SPOCK: That one looks like a dragon. You see the tail and the dorsal spines?",
+        "LEILA: I've never seen a dragon."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "Spock notes the absence of insects on the planet, highlighting the unusual ecology.",
+      "description": "Insects, the absence of which is noted on Omicron Three.",
+      "lines": [
+        "SPOCK: Nothing. Not even insects. Yet your plants grow, and you've survived exposure."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Kirk insults Spock with a reference to a dog-based insult during a confrontation.",
+      "description": "The animal dog is invoked in a metaphorical insult toward Spock (dog-faced boy).",
+      "lines": [
+        "KIRK: Right next to the dog-faced boy."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "cow",
+      "creature_type": "animal",
+      "context": "The group notes the absence of cows in the farm setting.",
+      "description": "Cows, a common barn animal, are not present on the planet's farm.",
+      "lines": [
+        "KELOWITZ: No cows."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "The group notes the absence of horses in the barn/farm area.",
+      "description": "Horses, a common barn animal, are not present on the planet.",
+      "lines": [
+        "SULU: No horses."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pig",
+      "creature_type": "animal",
+      "context": "The group notes the absence of pigs on the farm.",
+      "description": "Pigs, a common barn animal, are not present on Omicron Three.",
+      "lines": [
+        "SULU: No pigs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "butterfly",
+      "creature_type": "animal",
+      "context": "Captain McCoy jokes about using a butterfly net on Spock during a tense moment.",
+      "description": "A butterfly referenced in a humorous line; used to illustrate or mock handling of the situation.",
+      "lines": [
+        "MCCOY: Would you like to use a butterfly net on him, Captain?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

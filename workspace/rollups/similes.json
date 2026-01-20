@@ -1,0 +1,359 @@
+{
+  "total_similes": 30,
+  "scifi_similes": 13,
+  "by_type": {
+    "fauna": 10,
+    "object": 10,
+    "abstract": 5,
+    "event": 2,
+    "person": 2,
+    "place": 1
+  },
+  "by_adjective": {
+    "healthy": 3,
+    "complex": 2,
+    "elusive": 2,
+    "big": 2,
+    "clear": 1,
+    "hard": 1,
+    "tall": 1,
+    "simple": 1,
+    "blind": 1,
+    "friendly": 1,
+    "fragile": 1,
+    "precise": 1,
+    "small": 1,
+    "peaceful": 1,
+    "well": 1,
+    "bright": 1,
+    "thick": 1,
+    "real": 1,
+    "formulaic": 1,
+    "easy": 1,
+    "ruthless": 1,
+    "manoeuverable": 1,
+    "high": 1,
+    "innocuous": 1,
+    "quiet": 1
+  },
+  "by_series": {
+    "ds9": {
+      "episodes": 6,
+      "similes": 4
+    },
+    "tng": {
+      "episodes": 13,
+      "similes": 7
+    },
+    "tos": {
+      "episodes": 6,
+      "similes": 4
+    },
+    "voyager": {
+      "episodes": 17,
+      "similes": 15
+    }
+  },
+  "similes": [
+    {
+      "series": "ds9",
+      "episode": "401",
+      "speaker": "DAX",
+      "adjective": "clear",
+      "referent": "summer's day",
+      "referent_type": "event",
+      "is_scifi": false,
+      "line": "It's as clear as a summer's day."
+    },
+    {
+      "series": "ds9",
+      "episode": "452",
+      "speaker": "UNKNOWN",
+      "adjective": "complex",
+      "referent": "humanoid",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "anything as complex as a humanoid."
+    },
+    {
+      "series": "ds9",
+      "episode": "527",
+      "speaker": "UNKNOWN",
+      "adjective": "hard",
+      "referent": "rock",
+      "referent_type": "object",
+      "is_scifi": false,
+      "line": "as hard as a rock."
+    },
+    {
+      "series": "ds9",
+      "episode": "537",
+      "speaker": "O'BRIEN",
+      "adjective": "tall",
+      "referent": "Seltan carnosaur",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "O'BRIEN: He looked as tall as a Seltan carnosaur. We were so close, you"
+    },
+    {
+      "series": "tng",
+      "episode": "109",
+      "speaker": "RIKER",
+      "adjective": "simple",
+      "referent": "rulebook",
+      "referent_type": "object",
+      "is_scifi": false,
+      "line": "RIKER: When has justice ever been as simple as a rulebook?"
+    },
+    {
+      "series": "tng",
+      "episode": "131",
+      "speaker": "GRAVES",
+      "adjective": "healthy",
+      "referent": "Rigelian ox",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "Ridiculous! I'm as healthy as a Rigelian ox!"
+    },
+    {
+      "series": "tng",
+      "episode": "131",
+      "speaker": "DATA",
+      "adjective": "healthy",
+      "referent": "Rigelian ox",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "That is ridiculous. I am as healthy as a Rigelian ox."
+    },
+    {
+      "series": "tng",
+      "episode": "132",
+      "speaker": "Geordi La Forge",
+      "adjective": "blind",
+      "referent": "stump",
+      "referent_type": "object",
+      "is_scifi": false,
+      "line": "LAFORGE: Without it I'm as blind as a stump."
+    },
+    {
+      "series": "tng",
+      "episode": "190",
+      "speaker": "LAFORGE",
+      "adjective": "friendly",
+      "referent": "Circassian",
+      "referent_type": "person",
+      "is_scifi": false,
+      "line": "LAFORGE: Hoped? Guinan, the woman is about as friendly as a Circassian"
+    },
+    {
+      "series": "tng",
+      "episode": "213",
+      "speaker": "CONOR",
+      "adjective": "fragile",
+      "referent": "egg",
+      "referent_type": "object",
+      "is_scifi": false,
+      "line": "CONOR: We are every bit as fragile as an egg and as impossible to"
+    },
+    {
+      "series": "tng",
+      "episode": "245",
+      "speaker": "NELLA",
+      "adjective": "precise",
+      "referent": "computer",
+      "referent_type": "object",
+      "is_scifi": false,
+      "line": "NELLA: I may not be as precise as a computer, but I think you'll enjoy"
+    },
+    {
+      "series": "tos",
+      "episode": "21",
+      "speaker": "Dr. McCoy",
+      "adjective": "healthy",
+      "referent": "proverbial horse",
+      "referent_type": "fauna",
+      "is_scifi": false,
+      "line": "bruise or two, our Captain is as healthy as a proverbial horse. He'll"
+    },
+    {
+      "series": "tos",
+      "episode": "35",
+      "speaker": "SPOCK",
+      "adjective": "small",
+      "referent": "ship",
+      "referent_type": "object",
+      "is_scifi": true,
+      "line": "SPOCK: Evidently programmed to ignore anything as small as a ship"
+    },
+    {
+      "series": "tos",
+      "episode": "43",
+      "speaker": "Captain Kirk",
+      "adjective": "peaceful",
+      "referent": "bull",
+      "referent_type": "fauna",
+      "is_scifi": false,
+      "line": "Flavius, you're as peaceful as a bull."
+    },
+    {
+      "series": "tos",
+      "episode": "44",
+      "speaker": "Dr. McCoy",
+      "adjective": "well",
+      "referent": "Rigelian",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "the drug worked on the Vulcans as well as a Rigelian, which I'm"
+    },
+    {
+      "series": "voyager",
+      "episode": "101",
+      "speaker": "PARIS",
+      "adjective": "bright",
+      "referent": "Koladan",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "PARIS: (in uniform) Dazzling, aren't they? As bright as a Koladan"
+    },
+    {
+      "series": "voyager",
+      "episode": "105",
+      "speaker": "Captain Janeway",
+      "adjective": "thick",
+      "referent": "Toarian ice storm",
+      "referent_type": "event",
+      "is_scifi": true,
+      "line": "as thick as a Toarian ice storm out there."
+    },
+    {
+      "series": "voyager",
+      "episode": "219",
+      "speaker": "CLOWN",
+      "adjective": "real",
+      "referent": "a nightmare",
+      "referent_type": "abstract",
+      "is_scifi": false,
+      "line": "CLOWN: Of course it's real. As real as a nightmare."
+    },
+    {
+      "series": "voyager",
+      "episode": "220",
+      "speaker": "The Doctor",
+      "adjective": "complex",
+      "referent": "humanoid",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "occurring in a species as complex as a humanoid."
+    },
+    {
+      "series": "voyager",
+      "episode": "308",
+      "speaker": "The Doctor",
+      "adjective": "formulaic",
+      "referent": "mathematical",
+      "referent_type": "abstract",
+      "is_scifi": false,
+      "line": "As I predicted, your responses were as formulaic as a mathematical"
+    },
+    {
+      "series": "voyager",
+      "episode": "314",
+      "speaker": "ZAHIR",
+      "adjective": "elusive",
+      "referent": "shadow",
+      "referent_type": "abstract",
+      "is_scifi": false,
+      "line": "ZAHIR: We have a saying. My course is as elusive as a shadow across the"
+    },
+    {
+      "series": "voyager",
+      "episode": "314",
+      "speaker": "ZAHIR",
+      "adjective": "elusive",
+      "referent": "shadow",
+      "referent_type": "abstract",
+      "is_scifi": false,
+      "line": "ZAHIR: My course is as elusive as a shadow across the sky."
+    },
+    {
+      "series": "voyager",
+      "episode": "402",
+      "speaker": "UNKNOWN",
+      "adjective": "easy",
+      "referent": "long sleep",
+      "referent_type": "abstract",
+      "is_scifi": false,
+      "line": "sphere. That should be as easy as a long sleep."
+    },
+    {
+      "series": "voyager",
+      "episode": "409",
+      "speaker": "DA VINCI",
+      "adjective": "ruthless",
+      "referent": "Borgia",
+      "referent_type": "person",
+      "is_scifi": false,
+      "line": "And so you shall, this very evening, but I caution you. He is as ruthless as a Borgia."
+    },
+    {
+      "series": "voyager",
+      "episode": "417",
+      "speaker": "Captain Kathryn Janeway",
+      "adjective": "manoeuverable",
+      "referent": "a shuttle",
+      "referent_type": "object",
+      "is_scifi": true,
+      "line": "The ship's not nearly as manoeuverable as a shuttle."
+    },
+    {
+      "series": "voyager",
+      "episode": "523",
+      "speaker": "Unknown",
+      "adjective": "big",
+      "referent": "Galaxy class ship",
+      "referent_type": "object",
+      "is_scifi": true,
+      "line": "you'll be impressed. Voyager may not be as big as a Galaxy class ship"
+    },
+    {
+      "series": "voyager",
+      "episode": "523",
+      "speaker": "Unknown",
+      "adjective": "big",
+      "referent": "Galaxy class ship",
+      "referent_type": "object",
+      "is_scifi": true,
+      "line": "think you'll be impressed. Voyager may not be as big as a Galaxy class"
+    },
+    {
+      "series": "voyager",
+      "episode": "623",
+      "speaker": "CHORUS",
+      "adjective": "high",
+      "referent": "mountain",
+      "referent_type": "place",
+      "is_scifi": false,
+      "line": "CHORUS: A wave as high as a mountain struck the Delta Flyer."
+    },
+    {
+      "series": "voyager",
+      "episode": "624",
+      "speaker": "STAGE DIRECTION",
+      "adjective": "innocuous",
+      "referent": "cloud",
+      "referent_type": "object",
+      "is_scifi": false,
+      "line": "something as innocuous as a cloud."
+    },
+    {
+      "series": "voyager",
+      "episode": "716",
+      "speaker": "Q",
+      "adjective": "quiet",
+      "referent": "Zizznian church mouse",
+      "referent_type": "fauna",
+      "is_scifi": true,
+      "line": "Q: He's as quiet as a Zizznian church mouse. You'll forget he's even"
+    }
+  ]
+}

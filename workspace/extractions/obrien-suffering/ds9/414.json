@@ -1,0 +1,67 @@
+{
+  "episode_num": "414",
+  "episode_title": "The Storyteller",
+  "moments": [
+    {
+      "description": "O'Brien is publicly singled out as the Sirah’s 'successor' and becomes the village’s only hope against the Dal’Rok, leaving him trapped in a role he neither understands nor wants, under intense life-or-death pressure.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "After the Sirah collapses/dies during the Dal'Rok confrontation, he indicates O'Brien as successor; the village immediately transfers expectations and responsibility onto O'Brien for stopping the Dal'Rok that will return.",
+      "inflicted_by": "The Sirah’s choice and the villagers’ belief/pressure; the recurring Dal'Rok threat",
+      "obrien_reaction": "Confused and resistant; tries to disclaim the role, but is forced to repeat the ritual words and later scrambles to find a rational/technical way to 'destroy it.'",
+      "lines": [
+        "SIRAH: Where is my successor?",
+        "SIRAH: No, the one whom the prophets sent. Yes, you.",
+        "O'BRIEN: Wait a second. I think you've got the wrong guy.",
+        "O'BRIEN: I was sent by Commander Sisko. This Dal'Rok or whatever will be returning tonight and everybody's counting on me to be able to stop it. The only trouble is, I don't have the slightest idea how I'm supposed to do that."
+      ]
+    },
+    {
+      "description": "O'Brien is saddled with unwanted 'holy man' expectations (gifts, blessings, and even implied sexual/household arrangements), including villagers pressuring him to send for Keiko and Molly to permanently relocate to the village—threatening his family life and autonomy.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "As the presumed new Sirah, villagers bring tribute, ask for blessings, and insist his wife and child must come live there. O'Brien has to repeatedly assert he has a family and is not staying.",
+      "inflicted_by": "Faren and the villagers’ religious/cultural demands",
+      "obrien_reaction": "Embarrassed, frustrated, and adamant; repeatedly refuses, emphasizes he has a wife and daughter, and tries to escape the role.",
+      "lines": [
+        "FAREN: These gifts are for you, Sirah.",
+        "O'BRIEN: Well, tell them I don't want them.",
+        "O'BRIEN: Look, I have a wife and daughter back on DS Nine.",
+        "FAREN: You must send for them.",
+        "O'BRIEN: Why?",
+        "FAREN: So they can live here with you.",
+        "O'BRIEN: You're missing the point. I'm not staying."
+      ]
+    },
+    {
+      "description": "O'Brien is physically attacked with a dagger in the Sirah’s chamber when Hovath attempts to kill him for being a 'false' Sirah, forcing O'Brien into a close-quarters struggle and disarmament.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "While searching for clues about the Dal’Rok, O'Brien is ambushed from behind by Hovath. Bashir rushes in; they wrestle until O'Brien gets the dagger.",
+      "inflicted_by": "Hovath (the Sirah’s apprentice), driven by jealousy and belief O'Brien is illegitimate",
+      "obrien_reaction": "Fights him off, orders Bashir to be careful not to injure Hovath, disarms him, then demands an explanation.",
+      "lines": [
+        "(Hovath tries to creep up on O'Brien with a dagger, but O'Brien sees him in the mirror and they struggle)",
+        "BASHIR: Chief!",
+        "O'BRIEN: Careful, don't hurt him.",
+        "O'BRIEN: I said that's enough!",
+        "O'BRIEN: Now you mind explaining why you tried to kill me?",
+        "HOVATH: You are not the true Sirah."
+      ]
+    },
+    {
+      "description": "During the second Dal’Rok confrontation, O’Brien is struck by the entity’s energy and knocked down while trying (and failing) to rally the village—an immediate physical harm amid a potentially lethal supernatural event.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "O’Brien attempts to perform the storyteller role; the village fails to generate the defensive lights, and the Dal’Rok lashes out, flooring him before Hovath takes over with the orb fragment bracelet.",
+      "inflicted_by": "The Dal'Rok (fear-creature manifested by the village via the orb fragment catalyst)",
+      "obrien_reaction": "Keeps pushing through the ritual despite fear and frustration; after being hit, reacts with relieved impatience when Hovath finally intervenes.",
+      "lines": [
+        "O'BRIEN: All right now, let's really focus and send this one out, okay?",
+        "O'BRIEN: Where the hell are those lights?",
+        "(Energy from the Dal'Rok knocks O'Brien down.)",
+        "O'BRIEN: It's about time."
+      ]
+    }
+  ]
+}

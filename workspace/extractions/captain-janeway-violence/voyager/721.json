@@ -1,0 +1,33 @@
+{
+  "episode_num": "721",
+  "episode_title": "Renaissance Man",
+  "moments": [
+    {
+      "lines": [
+        "I've erected a dampening field around these quarters. I'm sorry, Commander."
+      ],
+      "context": "Chakotay confronts Janeway about her decisions; she uses a dampening field to constrain him and knocks him out with a hypospray, then beams him into the morgue.",
+      "target": "Chakotay",
+      "reason": "To subdue him and prevent interference with her plans while dealing with the crisis and the holographic threat.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [
+        "Let the Doctor go. I'm the more valuable hostage."
+      ],
+      "context": "On the Overlooker ship, Janeway negotiates with ZET and Nar during the hostage situation; she asserts she is the more valuable hostage to influence the standoff and the Doctor's fate.",
+      "target": "Overlooker's crew (ZET and Nar)",
+      "reason": "To secure the Doctor's release and leverage in the confrontation.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I'm giving you a direct order. Stop what you're doing."
+      ],
+      "context": "On the Overlooker ship, Janeway orders the Doctor hologram to halt his actions to prevent further harm during the confrontation.",
+      "target": "EMH (the Doctor hologram)",
+      "reason": "To stop the Doctor's actions that threaten Voyager and its crew.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

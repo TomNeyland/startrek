@@ -1,0 +1,15 @@
+{
+  "episode_num": "401",
+  "episode_title": "Emissary",
+  "series": "ds9",
+  "similes": [
+    {
+      "line": "It's as clear as a summer's day.",
+      "speaker": "DAX",
+      "adjective": "clear",
+      "referent": "summer's day",
+      "referent_type": "event",
+      "is_scifi": false
+    }
+  ]
+}

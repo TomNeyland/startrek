@@ -1,0 +1,16 @@
+{
+  "episode_num": "111",
+  "episode_title": "Heroes and Demons",
+  "moments": [
+    {
+      "lines": [
+        "If my people were taken like that, I know what my response would be.",
+        "I would do whatever was necessary to get them back."
+      ],
+      "context": "Janeway, discussing the photonic beings who captured crew on the holodeck, asserts she would use force if her people were taken and harmed.",
+      "target": "Photonic beings capturing crew on the holodeck",
+      "reason": "To express determination to recover captured crew and deter hostiles",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "episode_num": "205",
+  "episode_title": "Disaster",
+  "moments": [
+    {
+      "description": "O'Brien is on the Bridge when the Enterprise is struck by a quantum filament; primary life support fails, the ship goes dark, key systems go offline, and he immediately finds Lieutenant Monroe dead while the Bridge crew is trapped and cut off from the rest of the ship by automatic confinement/isolation bulkheads.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Right after the quantum filament impacts, the Bridge loses power/computer, turbolifts fail, and the emergency bulkheads seal them in with no clear command structure and limited ability to assess casualties.",
+      "inflicted_by": "Quantum filament impact; automated confinement/isolation protocols; cascading system failures",
+      "obrien_reaction": "Snaps into crisis-engineering mode (switches to secondary life support, attempts distress calls), then grimly assesses their isolation and helps establish emergency manual-override procedure under Troi’s command.",
+      "lines": [
+        "O'BRIEN: We've lost primary life support. Switching to secondary systems. Impulse and warp engines are offline.",
+        "O'BRIEN: The computer's down. It looks like we still have impulse power but not much else.",
+        "(Monroe's dead)",
+        "MANDEL: Chief O'Brien. The turbolifts aren't working. We're trapped up here.",
+        "O'BRIEN: If the computer senses a hull breach, it automatically closes emergency bulkheads to isolate the breach. Until we can clear those bulkheads, we'll be cut off from the rest of the ship."
+      ]
+    },
+    {
+      "description": "O'Brien is unable to determine whether Keiko survived the disaster and learns sensors can’t localize life signs to Ten Forward; he’s left in agonizing uncertainty about his heavily pregnant wife’s status.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "Bridge crew regains partial sensors but not enough resolution to check specific compartments; O’Brien’s first personal priority becomes Keiko in Ten Forward.",
+      "inflicted_by": "Shipwide sensor/computer failures caused by the quantum filament damage",
+      "obrien_reaction": "Voices urgent personal concern and is visibly shaken by the lack of information, then forces himself back into operational focus.",
+      "lines": [
+        "O'BRIEN: What about Ten Forward?",
+        "RO: Ten Forward?",
+        "O'BRIEN: My wife's there.",
+        "MANDEL: I'm sorry, Chief. The readings are not that specific."
+      ]
+    },
+    {
+      "description": "O'Brien faces a no-win ethical crisis as the antimatter containment field fails; Ensign Ro urges immediate saucer separation (effectively abandoning anyone in the drive section). O’Brien is forced to argue against sacrificing possible survivors—implicitly including colleagues—while knowing delay could kill everyone if the ship explodes.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In the Observation Lounge briefing, they debate separating the saucer to save the majority vs. attempting to warn/enable Engineering to stabilize the containment field.",
+      "inflicted_by": "Antimatter containment failure triggered by the quantum filament; command pressure from Ro’s utilitarian triage proposal",
+      "obrien_reaction": "Angrily rejects the cold-blooded option, personalizes the moral stakes, and pushes to give Engineering a chance by diverting power to their monitors.",
+      "lines": [
+        "RO: We should separate the saucer now, and put as much distance as possible between us and the drive section.",
+        "O'BRIEN: Excuse me, sir, but that's damn cold blooded. What about the people down there?",
+        "RO: There's no evidence that anyone is still alive in the drive section.",
+        "O'BRIEN: No evidence they're dead, either. If you were trapped down there, would you like us to just cut you loose and leave?",
+        "RO: By not separating the ship now, you may be responsible for all our deaths."
+      ]
+    },
+    {
+      "description": "O’Brien is on the knife-edge of imminent shipwide annihilation: he diagnoses and manually counters a thermal inversion/overheat in the power coupling as the antimatter containment field nears collapse—an 'any second now' scenario where failure means the Enterprise explodes.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "Back on the Bridge, field strength drops toward the 15% collapse threshold; Ro pushes to abandon the drive section; O’Brien spots a coupling anomaly and executes an emergency cross-connect.",
+      "inflicted_by": "Cascading containment/power coupling failure stemming from the filament-induced polarity shift",
+      "obrien_reaction": "Urgent, decisive technical action under intense time pressure; temporarily averts catastrophe.",
+      "lines": [
+        "RO: The field strength is down to twenty percent. We cannot run the risk of staying here any longer.",
+        "O'BRIEN: We're in no danger until it drops below fifteen percent.",
+        "O'BRIEN: Ensign there's a thermal inversion in the power coupling!",
+        "RO: Quick, cross-connect to the transfer coil. That was close.",
+        "RO: O'Brien's fixed it temporarily, but this could happen again at any moment...",
+        "RO: ...next time we might not be able to stop it."
+      ]
+    }
+  ]
+}

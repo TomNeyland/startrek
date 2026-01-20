@@ -1,0 +1,35 @@
+{
+  "episode_num": "473",
+  "episode_title": "The Way of the Warrior",
+  "moments": [
+    {
+      "description": "Worf reminisces about past glory with O'Brien, then reveals he plans to resign from Starfleet and, when asked about Alexander, dismisses his parental responsibility by claiming Alexander is better off with the Rozhenkos and treating leaving (and further absence) as obviously preferable.",
+      "fail_type": "abandonment",
+      "severity": "severe",
+      "context": "Quark's bar after Worf refuses Gowron and is politically ostracized; Worf is spiraling and planning to leave for the Nyberrite Alliance. O'Brien asks what Worf will do, and brings up his son.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Alexander is 'much happier' with his grandparents; Worf frames his departure as necessary to avoid being a liability and as consistent with his personal disgrace and exile.",
+      "lines": [
+        "O'BRIEN: ...And do what?",
+        "WORF: I do not know.",
+        "O'BRIEN: ...What about your son?",
+        "WORF: Alexander is much happier living with his grandparents on Earth than he ever was staying with me.",
+        "WORF: One thing is certain. The sooner I leave here, the better. My continued presence on Deep Space Nine would only be a liability to Captain Sisko in his dealings with the Klingons."
+      ]
+    },
+    {
+      "description": "Worf articulates a deeply militaristic value—\"nothing more honourable than victory\"—as a justification for not stopping to look for survivors in a field of wrecked Cardassian ships, modeling ruthlessness and ends-justify-the-means ethics that would be toxic for a child to internalize.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Aboard the Defiant en route to meet Dukat; they encounter debris from destroyed Cardassian vessels. Bashir raises the possibility of survivors; Worf warns against decloaking and argues for prioritizing mission success.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior pragmatism: survival/mission priority and victory as the highest 'honour' in war.",
+      "lines": [
+        "BASHIR: Well that doesn't sound very honourable to me.",
+        "WORF: In war, there is nothing more honourable than victory.",
+        "SISKO: ...if there are survivors",
+        "SISKO: I'm sorry, Doctor. We can't risk it. We have to reach Dukat."
+      ]
+    }
+  ]
+}

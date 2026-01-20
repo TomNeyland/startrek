@@ -1,0 +1,54 @@
+{
+  "episode_num": "233",
+  "episode_title": "Rascals",
+  "moments": [
+    {
+      "description": "O'Brien is unable to get a transporter pattern lock on the shuttle crew as the shuttle is coming apart, then successfully beams them out but reports a major mass discrepancy and fears he may have lost one of them (life-or-death, high-stakes transporter failure under extreme time pressure).",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "The shuttlecraft Fermi is trapped in an energy field; engines and life support fail and the shuttle begins to structurally fail. Riker orders an emergency beam-out while the shuttle is breaking up.",
+      "inflicted_by": "Energy field/molecular reversion field interference masking the transporter patterns; ticking clock as the shuttle disintegrates",
+      "obrien_reaction": "Struggles to obtain a lock, works the problem under pressure, then immediately reports the mass loss and that he may have lost someone.",
+      "lines": [
+        "O'BRIEN: I can't get a pattern lock.",
+        "RIKER [OC]: Coming apart, Chief. We've got to do it now.",
+        "O'BRIEN: I've got them. There's a forty percent drop in mass.",
+        "O'BRIEN [OC]: I may have lost one of them."
+      ]
+    },
+    {
+      "description": "Keiko is transformed into a child, creating acute marital strain and ethical/emotional distress for O'Brien: he cannot relate to her as a spouse in a child's body, pulls away from her physical affection, and they confront the possibility the change could be permanent, threatening their marriage and family stability (including parenting their daughter).",
+      "suffering_type": "relationship_strain",
+      "severity": "severe",
+      "context": "In O'Brien's quarters, Keiko (now physically ~10–12) tries to maintain normal intimacy and domestic routine; Miles recoils and the couple has a painful conversation about what their relationship means if she remains a child. Molly then rejects child-Keiko as 'Mommy,' compounding the family crisis.",
+      "inflicted_by": "Transporter accident caused by the reversion field eliminating key developmental sequences; the resulting de-aging",
+      "obrien_reaction": "Visibly uncomfortable; apologizes reflexively, withdraws from closeness, struggles to articulate why it feels wrong, tries to reassure Keiko and later comforts Molly while attempting to keep the family together.",
+      "lines": [
+        "KEIKO JR: Miles.",
+        "O'BRIEN: Sorry.",
+        "KEIKO JR: What's wrong?",
+        "O'BRIEN: It's. I don't know, but this feels wrong somehow.",
+        "KEIKO JR: Miles Edward O'Brien, I am still your wife.",
+        "O'BRIEN: Well technically, yes.",
+        "O'BRIEN: ...it's going hard for me to ignore the fact that you're a little girl.",
+        "KEIKO JR: What if they can't find a way? What if I'm like this the rest of my life? What does that mean for us, for our family?",
+        "MOLLY: Not you. I want Mommy.",
+        "O'BRIEN: Keiko. It's going to be all right. I promise. We'll work this out.",
+        "KEIKO JR: How?",
+        "O'BRIEN: I don't know."
+      ]
+    },
+    {
+      "description": "O'Brien is captured during the Ferengi takeover and held at phaser-point under guard in the transporter room, forced into compliance as the Ferengi commandeer the ship and begin transporting the adult crew to the surface as slave labor.",
+      "suffering_type": "false_accusation",
+      "severity": "moderate",
+      "context": "After the Enterprise is crippled and boarded, the Ferengi round up able-bodied adults. O'Brien is shown under armed guard as Geordi and others are marched in.",
+      "inflicted_by": "Ferengi raiders under DaiMon Lurin",
+      "obrien_reaction": "Complies under threat; no overt resistance shown in the excerpt.",
+      "lines": [
+        "[Transporter room] (O'Brien is under armed guard as Geordi and others are lead in)",
+        "FERENGI: Come on, get up there. Up, up."
+      ]
+    }
+  ]
+}

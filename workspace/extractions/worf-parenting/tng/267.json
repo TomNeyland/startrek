@@ -1,0 +1,27 @@
+{
+  "episode_num": "267",
+  "episode_title": "Lower Decks",
+  "moments": [
+    {
+      "description": "Worf uses a fake ‘very ancient Klingon ritual’ (gik'tal) to subject Ensign Sito to an unannounced, blindfolded beatdown, repeatedly throwing her and dismissing her objections as ‘excuses,’ then reveals it was not real—framing the bruises as a lesson in standing up to unfair judgment.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After teaching mok'bara, Worf privately tests Sito for an ‘advanced class’ by blindfolding her and attacking three times. He demands compliance, criticizes her, then retroactively praises her for refusing and admits the ritual doesn’t exist.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Invokes Klingon tradition/ritual language and ‘part of the ritual’ to enforce compliance; later justifies deception as a character-building lesson about protesting unfair treatment sooner.",
+      "lines": [
+        "WORF: \"I also teach an advanced class... before you can join the group, you must pass the gik'tal.\"",
+        "WORF: \"No. No practise. That is part of the ritual. The test must be unannounced.\"",
+        "WORF: \"Good. The gik'tal has begun. Defend yourself.\"",
+        "WORF: \"You must anticipate my attack.\"",
+        "WORF: \"Are you listening, Ensign?\"",
+        "SITO: \"How am I supposed to defend myself when I can't see a thing?\"",
+        "WORF: \"Stop making excuses. Replace the blindfold.\"",
+        "SITO: \"No. It's not a fair test.\"",
+        "WORF: \"Very good, Ensign. You have passed the challenge.\"",
+        "SITO: \"Sir, is there really such a thing as a gik'tal challenge?\"",
+        "WORF: \"No, there is not. But perhaps next time you are judged unfairly, it will not take so many bruises for you protest.\""
+      ]
+    }
+  ]
+}

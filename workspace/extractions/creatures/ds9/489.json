@@ -1,0 +1,47 @@
+{
+  "episode_num": "489",
+  "episode_title": "Accession",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Vedek Porta comments on Kira's attempt to sculpt a bird, and later Kira mentions she has flightless birds in her quarters.",
+      "description": "A generic bird referenced during a discussion of sculpture and in relation to Kira's quarters.",
+      "lines": [
+        "PORTA: A bird is a difficult thing to sculpt. Maybe you should have started with something simpler. Come in, come in. Services are about to begin.",
+        "KIRA: You have a flock of flightless birds in my quarters."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "flightless birds",
+      "creature_type": "animal",
+      "context": "Kira states she has a flock of flightless birds in her quarters.",
+      "description": "A flock of flightless birds mentioned by Kira in relation to her artistic surroundings.",
+      "lines": [
+        "KIRA: You have a flock of flightless birds in my quarters."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pony",
+      "creature_type": "animal",
+      "context": "Molly reveals she drew a pony.",
+      "description": "A pony drawn by Molly.",
+      "lines": [
+        "MOLLY: Look, I drew a pony."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Yridian yak",
+      "creature_type": "animal",
+      "context": "Bashir quips that Morn couldn't hit a Yridian yak at five paces.",
+      "description": "An alien yak referenced in a line about accuracy.",
+      "lines": [
+        "BASHIR: Morn couldn't hit a Yridian yak at five paces."
+      ],
+      "is_simile": false
+    }
+  ]
+}

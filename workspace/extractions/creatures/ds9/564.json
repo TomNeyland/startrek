@@ -1,0 +1,26 @@
+{
+  "episode_num": "564",
+  "episode_title": "Chimera",
+  "creatures": [
+    {
+      "name": "volg",
+      "creature_type": "animal",
+      "context": "Laas mentions migrating to the southern continent with a herd of volg on Varala, illustrating life on their world and the disruption caused by humanoids.",
+      "description": "An animal species referenced as a herd; used to show ecological balance and human impact.",
+      "lines": [
+        "LAAS: It's just the same as any other planet overrun with humanoids. Cities and farms everywhere, other lifeforms displaced from their habitats. Once I migrated to the southern continent with a herd of volg. When we returned to our breeding grounds the following summer, they had been fenced off. It's always that way where humanoids thrive. They disrupt the natural balance."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "snake",
+      "creature_type": "animal",
+      "context": "Quark uses a snake as an example of ancestral fear and evolution, describing how humans' ancestors learned to avoid danger.",
+      "description": "A snake; used as a counterexample illustrating primal fear and survival instincts; mentioned as the creature who taught ancestors to jump back.",
+      "lines": [
+        "QUARK: If she's anything like me, she'd rather you didn't. Don't you get it, Odo? We humanoids are a product of millions of years of evolution. Our ancestors learned the hard way that what you don't know might kill you. They wouldn't have survived if they hadn't have jumped back when they encountered a snake coiled in the muck. And now millions of years later, that instinct is still there. It's genetic. Our tolerance to other lifeforms doesn't extend beyond the two arm, two leg variety. I hate to break this to you, but when you're in your natural state, you're more than our poor old genes can handle."
+      ],
+      "is_simile": false
+    }
+  ]
+}

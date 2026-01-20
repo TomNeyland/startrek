@@ -1,0 +1,80 @@
+{
+  "episode_num": "236",
+  "episode_title": "Chain of Command, part",
+  "creatures": [
+    {
+      "name": "fish",
+      "creature_type": "animal",
+      "context": "In the ready room, Jellico orders that a fish be removed from the room, indicating it as an item present in the scene.",
+      "description": "A fish in the Ready Room; depicted as a pet or incidental creature.",
+      "lines": [
+        "Oh, and get that fish out of the ready room."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lynars",
+      "creature_type": "animal",
+      "context": "While examining Celtris Three caverns, Picard notes subspace signals and identifies lynars as Celtrine bats, remarking that they are harmless.",
+      "description": "Lynars are described as a kind of Celtrine bat; harmless.",
+      "lines": [
+        "PICARD: It's all right. They're called lynars, a kind of Celtrine bat. They're harmless."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bat",
+      "creature_type": "animal",
+      "context": "After mentioning lynars, Worf and Crusher discuss bats in the caverns.",
+      "description": "Bats are referenced in conversation; one line explicitly asks if Worf is afraid of bats.",
+      "lines": [
+        "WORF: Bats?",
+        "CRUSHER: You're not afraid of bats, are you, Worf?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "timber wolves",
+      "creature_type": "animal",
+      "context": "Jellico uses a simile comparing Cardassians to timber wolves to illustrate their behavior and approach to power.",
+      "description": "Timber wolves used in a simile to describe Cardassians.",
+      "lines": [
+        "JELLICO: Lemec is a Cardassian, and Cardassians are like timber wolves,",
+        "predators, bold in large numbers cautious by themselves, and with an",
+        "instinctive need to establish a dominant position in any social",
+        "gathering."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "elephant",
+      "creature_type": "animal",
+      "context": "Jellico shows drawings from his son in his Ready Room, one of which is identified as an elephant.",
+      "description": "A drawing of an elephant on Jellico's desk; mentioned as his son's artwork.",
+      "lines": [
+        "JELLICO: The latest masterpieces from my son. It's an elephant. I think.",
+        "TROI: Definitely an elephant."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "metagenic virus",
+      "creature_type": "microorganism",
+      "context": "In shuttlecraft Feynman, Picard discusses Cardassians developing a metagenic weapon and the nature of metagenics; Worf elaborates on the concept.",
+      "description": "Genetically engineered viruses designed to destroy ecosystems; discussed as a potential weapon.",
+      "lines": [
+        "PICARD: Starfleet Intelligence believes the Cardassians are developing a metagenic weapon.",
+        "WORF: I am not familiar with metagenics.",
+        "CRUSHER: They're genetically engineered viruses that are designed to destroy entire ecosystems.",
+        "CRUSHER: When metagenic toxins are released into a planet's atmosphere, they immediately begin to mutate.",
+        "CRUSHER: They seek out and destroy all forms of DNA they encounter.",
+        "In a few days, everything is dead.",
+        "PICARD: In a month, the metagenic agent itself breaks down and dissipates completely, leaving every city, every road, every piece of equipment perfectly intact.",
+        "PICARD: And because the subspace wave would appear simply as background radiation, no one would realise what was happening until it was too late.",
+        "PICARD: Starfleet Intelligence believes that the Cardassians are developing a new delivery system, one that would protect them from accidental exposure to the toxin.",
+        "CRUSHER: So they could activate the toxins after the launch, thereby preventing any accidental exposure."
+      ],
+      "is_simile": false
+    }
+  ]
+}

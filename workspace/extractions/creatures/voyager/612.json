@@ -1,0 +1,16 @@
+{
+  "episode_num": "612",
+  "episode_title": "Blink Of An Eye",
+  "creatures": [
+    {
+      "name": "Purple blob of protoplasm",
+      "creature_type": "microorganism",
+      "context": "In the transporter room, the Doctor suggests the inhabitants down there might be big purple blobs of protoplasm, a hypothetical life form. This remark is part of planning how to disguise the Doctor for the mission.",
+      "description": "A hypothetical alien life form described as large purple blobs of protoplasm; invoked as a possible local fauna.",
+      "lines": [
+        "EMH: What if they're big, purple blobs of protoplasm?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

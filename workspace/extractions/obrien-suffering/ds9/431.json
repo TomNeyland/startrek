@@ -1,0 +1,77 @@
+{
+  "episode_num": "431",
+  "episode_title": "Rivals",
+  "moments": [
+    {
+      "description": "O'Brien becomes obsessively determined to beat Bashir at racquetball after being badly outplayed, spiraling into humiliation, overexertion, and fixation on his aging/declining performance.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After building the racquetball court, O'Brien challenges Bashir, gets dominated, then ruminates at home about being slower/older and needing a rematch, taking it personally and training compulsively.",
+      "inflicted_by": "Bashir's superior play (unintentionally) and O'Brien's own pride/insecurity about aging",
+      "obrien_reaction": "Angry, defensive, and fixated; insists on more games and frames it as a personal challenge rather than recreation.",
+      "lines": [
+        "O'BRIEN: \"No, he had a game. I just kind of stumbled around the court for ninety minutes and made a complete ass of myself.\"",
+        "O'BRIEN: \"That smug look on his face. I guess you prefer old style rules. Like I was some kind of a fossil.\"",
+        "KEIKO: \"You're not a kid anymore... People just naturally slow down.\"",
+        "O'BRIEN: \"I'm out of shape, that's all. I just need to get my wind back.\""
+      ]
+    },
+    {
+      "description": "O'Brien overexerts himself in extended racquetball play to the point Bashir fears a cardiac event; later O'Brien suffers a painful fall during play (slipping/stepping on the ball).",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "Bashir recounts O'Brien pushing through multiple games and refusing to stop; later on-court O'Brien goes down hard and groans on the floor as Bashir checks him.",
+      "inflicted_by": "O'Brien's self-driven overtraining/competitiveness; accidental slip during the match",
+      "obrien_reaction": "Minimizes injury and immediately wants to continue; keeps pushing for the rematch.",
+      "lines": [
+        "BASHIR: \"I thought he was going to have a heart attack.\"",
+        "BASHIR: \"Otherwise there would have been an emergency. Chief O'Brien's coronary.\"",
+        "(O'Brien is on his back the floor, groaning.)",
+        "O'BRIEN: \"I slipped on the ball?\"",
+        "O'BRIEN: \"I'm fine. Serve.\""
+      ]
+    },
+    {
+      "description": "Relationship strain with Keiko as she bluntly confronts his aging and he reacts with sarcasm/irritation, feeling diminished and unsupported.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "At home after being outplayed, Keiko tries to reassure him that slowing down is normal; O'Brien takes it as a jab and gets snappish.",
+      "inflicted_by": "O'Brien's insecurity and Keiko's (well-meant) blunt realism",
+      "obrien_reaction": "Defensive, sarcastic, resentful; interprets reassurance as belittlement.",
+      "lines": [
+        "KEIKO: \"You're not a kid anymore. It's nothing to be ashamed of.\"",
+        "O'BRIEN: \"Like molasses in winter, huh? Thanks.\"",
+        "KEIKO: \"Miles, you're taking this way too seriously.\""
+      ]
+    },
+    {
+      "description": "O'Brien is publicly turned into a spectacle and pressured into a high-stakes rematch via Quark's gambling promotion, with emotional manipulation ('for the orphans') and unwanted attention.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "Quark hypes a public grudge match, announces it without consent, and uses the Bajoran orphan fund as leverage in front of a crowd, forcing O'Brien into the event.",
+      "inflicted_by": "Quark's exploitative promotion/pressure campaign",
+      "obrien_reaction": "Angry and resistant but gets boxed in by public pressure and the 'charity' framing.",
+      "lines": [
+        "QUARK: \"Ladies and gentlemen, Miles The Mechanic O'Brien!\"",
+        "O'BRIEN: \"What's this all about? I got an emergency call.\"",
+        "O'BRIEN: \"Orphans?\"",
+        "O'BRIEN: \"Forget it, Quark.\"",
+        "QUARK: \"Ah well, I'm sure the little ones can huddle together for warmth.\""
+      ]
+    },
+    {
+      "description": "Reality-bending 'luck' distortion makes O'Brien unnaturally perfect at racquetball, alarming him with an identity/agency crisis: he performs beyond his peak and cannot miss, suggesting something is wrong with reality rather than skill.",
+      "suffering_type": "wtf",
+      "severity": "severe",
+      "context": "During the match, improbable events favor O'Brien; he notices the impossibility, tests it by throwing the ball and watching it return to his hand repeatedly, then calls Ops to report the anomaly.",
+      "inflicted_by": "Probability distortion emanating from Martus' replicated gambling devices affecting the station",
+      "obrien_reaction": "Uneasy and suspicious; stops the broadcast, tests the phenomenon, reports it, and seeks an explanation rather than enjoying the advantage.",
+      "lines": [
+        "O'BRIEN: \"Something's wrong here.\"",
+        "O'BRIEN: \"The best I've played my entire life. I'm making shots I couldn't have made fifteen years ago... I can't miss.\"",
+        "BASHIR: \"Nobody can be that lucky. It's impossible.\"",
+        "O'BRIEN: \"I must have done it a dozen times by now. And I haven't missed once yet.\""
+      ]
+    }
+  ]
+}

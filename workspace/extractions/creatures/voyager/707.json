@@ -1,0 +1,38 @@
+{
+  "episode_num": "707",
+  "episode_title": "Body and Soul",
+  "creatures": [
+    {
+      "name": "spores",
+      "creature_type": "microorganism",
+      "context": "Mentioned during EMH-SEVEN's discussion of biogenic material; EMH notes that the Doctor was using these spores to synthesize medicines rather than weapons.",
+      "description": "Spores used by the Doctor to synthesize medicines; referenced as part of the biogenic material involved in the insurgent plot.",
+      "lines": [
+        "Our Doctor was using these spores to synthesise new medicines, not weapons."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "virus",
+      "creature_type": "microorganism",
+      "context": "Described by JARYN as the photonics' viral weapon attacking the cerebral cortex during the detention and medical scenes.",
+      "description": "A viral weapon associated with photonics, capable of attacking the cerebral cortex and causing synaptic failure.",
+      "lines": [
+        "The photonic's viral weapon attacks the cerebral cortex.",
+        "Within days,",
+        "the victim suffers complete synaptic failure."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Tarkalean Flu",
+      "creature_type": "microorganism",
+      "context": "Referenced by TUVOK when discussing medical conditions and the holodeck treatment; used to illustrate a prior illness.",
+      "description": "A disease known as the Tarkalean Flu, mentioned as a prior illness seven years earlier.",
+      "lines": [
+        "TUVOK: The last time you came down with the Tarkalean Flu was seven years ago."
+      ],
+      "is_simile": false
+    }
+  ]
+}

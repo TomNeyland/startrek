@@ -1,0 +1,26 @@
+{
+  "episode_num": "49",
+  "episode_title": "A Piece Of The Action",
+  "creatures": [
+    {
+      "name": "chicken",
+      "creature_type": "animal",
+      "context": "A street kid uses the animal as an insult toward Kirk, implying cowardice during the alley confrontation.",
+      "description": "A real Earth bird; used metaphorically to label someone as cowardly.",
+      "lines": [
+        "BOY: What are you, chicken?"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "kangaroo",
+      "creature_type": "animal",
+      "context": "Narration describes the car's movement down the street by using the verb form of the animal, creating a vivid metaphor.",
+      "description": "The verb 'kangaroos' is used to describe the car's hopping-like movement.",
+      "lines": [
+        "(The car kangaroos elegantly down the street and somehow makes it to JoJo's place.)"
+      ],
+      "is_simile": true
+    }
+  ]
+}

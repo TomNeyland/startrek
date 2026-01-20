@@ -1,0 +1,80 @@
+{
+  "episode_num": "457",
+  "episode_title": "Past Tense part 1",
+  "moments": [
+    {
+      "description": "As transporter chief, O'Brien initiates the beam-out of Sisko, Dax, and Bashir—then realizes they never arrive at their intended destination and are effectively 'gone,' leaving him responsible for a potentially catastrophic transporter incident.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "In the Defiant transporter room, O'Brien detects a power fluctuation in the annular confinement beam, stabilizes it, then discovers the away team did not materialize in San Francisco as planned.",
+      "inflicted_by": "A transporter anomaly involving chroniton particles and an unknown temporal energy surge (later linked to a microscopic singularity)",
+      "obrien_reaction": "Immediate alarm and confusion; starts technical troubleshooting and reports the loss, then digs into diagnostics to find what happened.",
+      "lines": [
+        "O'BRIEN: That's strange.",
+        "O'BRIEN: Oh, nothing serious. Just a power fluctuation in the annular confinement beam. Hold on, that's impossible.",
+        "O'BRIEN: I stabilised the beam, but according to our sensors they never materialised at their destination. They're just gone."
+      ]
+    },
+    {
+      "description": "O'Brien pieces together that the transporter beam was redirected through time (not space), meaning his ship stranded the command crew centuries in the past—an engineering nightmare with enormous personal and ethical stakes.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Working with Kira, O'Brien investigates the logs and identifies chroniton accumulation plus a temporal surge immediately before transport; he concludes the crew were time-displaced to 2024.",
+      "inflicted_by": "Microscopic singularity temporal surge + chroniton particle temporal polarization from the Defiant’s cloaking device residues",
+      "obrien_reaction": "Moves from uncertainty to grim clarity; explains the mechanism and the scale of the displacement.",
+      "lines": [
+        "O'BRIEN: The only thing unusual it recorded was the variance in the annular confinement beam.",
+        "O'BRIEN: Wait a minute. It looks like there was a surge in temporal energy seconds before the initiation of the transporter sequence.",
+        "O'BRIEN: Which means the transporter beam was redirected as it passed through the polarised particles.",
+        "O'BRIEN: Not where, when. The beam was redirected through time, not space. They arrived in San Francisco, just like they were supposed to.",
+        "O'BRIEN: But not when they were supposed to. How much time are we talking about? Days? Weeks?",
+        "O'BRIEN: More like centuries."
+      ]
+    },
+    {
+      "description": "O'Brien faces a no-win recovery scenario: he can theoretically send rescuers through time, but he doesn't know exactly when Sisko’s team landed, and they only have enough polarized chronitons for a handful of attempts—meaning a high chance of losing more people in time.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "On the bridge with Kira and Odo, O'Brien explains the constraints of using the polarized chroniton particles as a temporal focusing medium and the limited number of transporter 'shots.'",
+      "inflicted_by": "Limited supply of polarized chroniton particles + uncertainty of the target time period",
+      "obrien_reaction": "Cautious, problem-solving; acknowledges the danger and implies he knows who might volunteer anyway.",
+      "lines": [
+        "O'BRIEN: The problem is, we don't know where in time Sisko and the others are. I've narrowed it down to a dozen different possibilities.",
+        "O'BRIEN: But we only have enough polarised chronitons to make five or six attempts.",
+        "O'BRIEN: I think I know a few likely candidates."
+      ]
+    },
+    {
+      "description": "Starfleet blocks Kira and O'Brien’s rescue plan as 'too risky,' leaving O'Brien trapped watching the crisis escalate while higher command refuses action—then communications abruptly fail and the wider situation becomes far worse.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Kira and O'Brien prepare to attempt a time-transport recovery mission, but Starfleet orders them to stand down due to timeline contamination fears. Immediately afterward, O'Brien discovers they cannot reach Starfleet at all.",
+      "inflicted_by": "Starfleet command decision (standing down the rescue) followed by timeline alteration effects",
+      "obrien_reaction": "Frustrated resignation (“I had a feeling you'd say that”), then alarm as he realizes something is fundamentally wrong with reality outside the ship.",
+      "lines": [
+        "O'BRIEN: Too late, Major. It looks like Starfleet's changed our minds for us. Headquarters thinks our plan's too risky.",
+        "O'BRIEN: I had a feeling you'd say that. That's odd.",
+        "O'BRIEN: I'm not getting any response from Starfleet.",
+        "O'BRIEN: There's nothing wrong on our end. Everything checks out fine."
+      ]
+    },
+    {
+      "description": "O'Brien discovers evidence the timeline has been altered: Earth’s Federation infrastructure is gone (satellites, spacedocks, Utopia Planitia, Starfleet Headquarters), and the only signals are Romulan—forcing him to conclude Sisko’s team must have changed history and that the Defiant may be 'all that's left of Starfleet.'",
+      "suffering_type": "wtf",
+      "severity": "extreme",
+      "context": "After comms fail, O'Brien scans Earth orbit and the system for expected Federation assets and finds none; he hypothesizes the Defiant is isolated in a subspace bubble while the rest of the timeline has shifted.",
+      "inflicted_by": "Temporal alteration caused by events in the past (triggered by the transporter time displacement); possible subspace bubble isolating the Defiant",
+      "obrien_reaction": "Shock and escalating dread; tries technical workarounds, then delivers the devastating assessment that Starfleet may effectively no longer exist.",
+      "lines": [
+        "O'BRIEN: Maybe if I direct it toward one of the Federation communications satellites in Earth orbit.",
+        "ODO: What is it, Chief?",
+        "O'BRIEN: They're not there. The entire Earth satellite network is gone.",
+        "KIRA: The spacedocks? The orbital habitats?",
+        "O'BRIEN: All of it. The Utopia Planitia yards on Mars, the terraforming stations on Venus, Starfleet Headquarters. I'm not detecting a single sign of Starfleet activity anywhere in this sector.",
+        "O'BRIEN: The only subspace signals I'm detecting are coming from the vicinity of Alpha Centauri. And they're Romulan.",
+        "O'BRIEN: They must have.",
+        "O'BRIEN: One thing's for certain, right now this ship is all that's left of Starfleet."
+      ]
+    }
+  ]
+}

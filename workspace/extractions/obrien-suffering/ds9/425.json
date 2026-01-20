@@ -1,0 +1,36 @@
+{
+  "episode_num": "425",
+  "episode_title": "Cardassians",
+  "moments": [
+    {
+      "description": "O'Brien shows open prejudice toward Rugal as a Cardassian child, sparking a sharp marital rebuke from Keiko in their own home while they are hosting the boy.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "At dinner in the O'Briens' quarters, Miles reacts fearfully/hostilely to Keiko letting Molly play with Rugal and makes a bigoted remark about Cardassians; Keiko immediately calls him out for it, creating palpable tension.",
+      "inflicted_by": "O'Brien's own bias and stress; Keiko's confrontation",
+      "obrien_reaction": "Defensive and dismissive at first (“I only said”), then drops it as Keiko shuts the comment down.",
+      "lines": [
+        "O'BRIEN: You let them play together?",
+        "O'BRIEN: The boy almost bit somebody's hand off.",
+        "O'BRIEN: Gentle was bred out of these Cardassians a long time ago.",
+        "KEIKO: You know, that was a very ugly thing you just said.",
+        "O'BRIEN: I only said.",
+        "KEIKO: I don't need to hear it twice."
+      ]
+    },
+    {
+      "description": "O'Brien is put in the middle of a traumatized custody crisis: he hosts Kotan Pa'Dar in his quarters and witnesses Rugal savagely reject his biological father, forcing O'Brien to emotionally process a father/child rupture through the lens of his own daughter.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "Pa'Dar arrives to reclaim his son; O'Brien tries to prepare him and relates the situation to his own four-year-old daughter. Rugal then berates Pa'Dar as a ‘butcher’ and refuses him, an emotionally brutal scene occurring in O'Brien's home while he and Keiko are caring for the child.",
+      "inflicted_by": "The broader Cardassian/Bajoran occupation trauma externalized through Rugal; the custody confrontation",
+      "obrien_reaction": "Empathetic but visibly weighed down; he explicitly connects it to how he'd feel as a parent and later reports Pa'Dar’s heartbreak to Sisko.",
+      "lines": [
+        "O'BRIEN: I have a daughter myself. She's four, the same age your son was when you lost him.",
+        "O'BRIEN: I can only imagine how I'd feel in his shoes.",
+        "RUGAL: You are a Cardassian butcher! A butcher.",
+        "RUGAL: You are not my father! And I will never go back to Cardassia. Never."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "episode_num": "206",
+  "episode_title": "Cold Fire",
+  "creatures": [
+    {
+      "name": "sporocystian life form",
+      "creature_type": "microorganism",
+      "context": "The Voyager crew detects sporocystian life signs in the area and identifies a sporocystian life form connected to the Caretaker and Suspiria. They monitor and pursue it using sensors and energy readings.",
+      "description": "An energy-based alien life form associated with the Caretaker; described and tracked as a sporocystian life form and linked to Suspiria.",
+      "lines": [
+        "TORRES: I'm picking up life signs. They're sporocystian.",
+        "JANEWAY: Our readings indicated a sporocystian life form in this area. We've been looking for that life form for months.",
+        "TORRES: Again. It's definitely reacting to a sporocystian lifeform. And from what I can tell, that lifeform is right on top of us.",
+        "KIM: Aye Captain. Stand by. I've got it, Captain. A Sporocystian energy burst approximately ten light years distant. I can't get a precise fix on it's location.",
+        "OCAMPA: Our readings indicated a sporocystian life form in this area. We've been looking for that life form for months.",
+        "TANIS: Oh, nothing so corporeal as that. She exists as pure sporocystian energy. She only assumes physical form when we need to communicate with her.",
+        "TUVOK: It is a highly reactive sporocystian toxin."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Suspiria",
+      "creature_type": "monster",
+      "context": "Suspiria is the energy-based mate of the Caretaker; she manifests as sporocystian energy and becomes a dangerous presence aboard Voyager, culminating in a confrontation with the crew.",
+      "description": "An energy-based life form that can assume physical form; powerful and volatile; antagonist linked to the Caretaker and capable of threats against the crew.",
+      "lines": [
+        "SUSPIRIA: Suspiria.",
+        "SUSPIRIA: Is that why you killed him?",
+        "SUSPIRIA: You destroyed the Array and you took his remains.",
+        "SUSPIRIA: No!",
+        "SUSPIRIA: You killed him, and now I will kill you.",
+        "SUSPIRIA: Now you will know what frail, small creatures you truly are.",
+        "TANIS: Because Suspiria is your future. She's part of us, and we're a part of her. All the Ocampa here are connected in a way that can't be put into words. And if you develop your abilities far enough, Suspiria will invite you to go with her to Exotia."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Caretaker",
+      "creature_type": "monster",
+      "context": "The Caretaker is the powerful alien life form whose remains Voyager studies in Sickbay; his power and fate are central to the pursuit of Suspiria and the mystery surrounding the Ocampa.",
+      "description": "A highly powerful alien life form whose remains are described and discussed; his presence and power influence the events and the crew's actions.",
+      "lines": [
+        "JANEWAY: The Caretaker was a being of considerable power, and although his intent was not hostile, we were essentially at his mercy.",
+        "TORRES: The Caretaker's remains are resonating."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "episode_num": "491",
+  "episode_title": "Hard Time",
+  "moments": [
+    {
+      "description": "O'Brien is subjected to an Argrathi 'correction' that implants/creates twenty years of incarceration memories in only a few hours, including pain, deprivation, and psychological conditioning—leaving him with fully real trauma despite it being an artificial reality.",
+      "suffering_type": "wtf",
+      "severity": "extreme",
+      "context": "Argrathi authorities declare his correction complete; Kira explains it was a time-compressed prison simulation whose memories cannot be removed without erasing his mind.",
+      "inflicted_by": "Argrathi Authority ‘correction’ technology and penal system",
+      "obrien_reaction": "Disoriented and devastated; insists the experience is real to him and struggles to accept normal life has continued without him.",
+      "lines": [
+        "RINN: \"The crime of espionage requires a minimum of fifteen cycles of correction. You've been here for twenty.\"",
+        "KIRA: \"What you experienced was an artificial reality... memories of things that never actually happened.\"",
+        "O'BRIEN: \"It's real to me, Major. It's real to me.\""
+      ]
+    },
+    {
+      "description": "Severe post-incarceration trauma: hypervigilance, dissociation, sleep disruption, and institutionalized behavior (hoarding/saving food, sleeping on the floor), showing he cannot re-adapt to family life.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "Back on DS9, he cannot shake the expectation of waking up in the cell; at meals he saves food; at night he sleeps on the floor.",
+      "inflicted_by": "Aftereffects of Argrathi correction/implanted prison experience",
+      "obrien_reaction": "Withdrawn and numb; minimizes it as something you 'get used to,' while clearly unable to function normally.",
+      "lines": [
+        "O'BRIEN: \"Now I keep expecting to wake up and find myself back in the cell.\"",
+        "O'BRIEN: \"Sometimes they wouldn't deliver food for days, weeks even... I ate as little as possible and save the rest.\"",
+        "KEIKO: \"That's horrible.\"",
+        "O'BRIEN: \"You get used to it.\""
+      ]
+    },
+    {
+      "description": "Hallucinations/flashback intrusions of Ee'Char (his prison companion) in real life, indicating a break with reality and persistent trauma bonding.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "He repeatedly sees Ee'Char on the Promenade, in Quark's, and in his quarters—arguing with him and being pursued by him through corridors.",
+      "inflicted_by": "Psychological damage from the correction (PTSD with hallucinations)",
+      "obrien_reaction": "Fearful, angry, and avoidant; insists Ee'Char is not real and tries to drive the hallucination away.",
+      "lines": [
+        "O'BRIEN: \"I just thought I saw someone I used to know.\"",
+        "EE'CHAR: \"I've never really been gone, have I?\"",
+        "O'BRIEN: \"You're not real. You're just in my head.\"",
+        "EE'CHAR: \"You can't run from me forever.\""
+      ]
+    },
+    {
+      "description": "Relationships deteriorate under trauma: O'Brien lashes out at Bashir (rejecting help and friendship) and becomes increasingly isolated and hostile.",
+      "suffering_type": "relationship_strain",
+      "severity": "severe",
+      "context": "Bashir confronts him about skipping counseling; O'Brien verbally attacks Bashir and later escalates after being put on leave.",
+      "inflicted_by": "PTSD symptoms; institutional response (medical oversight) exacerbating his feeling of loss of control",
+      "obrien_reaction": "Explosive anger, rejection, and isolation; insists on being left alone.",
+      "lines": [
+        "O'BRIEN: \"I don't want to talk to a counsellor. I just want to forget...\"",
+        "O'BRIEN: \"If there's one thing I haven't missed... it's your smug, superior attitude.\"",
+        "O'BRIEN: \"Stay the hell away from me.\""
+      ]
+    },
+    {
+      "description": "Professional removal and loss of agency: Sisko relieves O'Brien of duty and threatens confinement to the infirmary unless he complies with daily counseling—deepening his shame and instability.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "Sisko responds to reports of violence and noncompliance by placing him on medical leave with mandatory counseling.",
+      "inflicted_by": "Command decision under medical advice; consequences of his trauma symptoms",
+      "obrien_reaction": "Pleads for one more chance, then submits, humiliated and resentful.",
+      "lines": [
+        "SISKO: \"As of now, you're relieved of duty.\"",
+        "SISKO: \"...you're unfit for duty.\"",
+        "SISKO: \"...I will have no choice but to have you confined to the infirmary.\"",
+        "O'BRIEN: \"Please, Captain... give me one more chance.\""
+      ]
+    },
+    {
+      "description": "Family endangered by O'Brien's instability: he nearly strikes Molly and frightens Keiko, demonstrating genuine risk of domestic harm from his trauma-driven rage.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "At home, Molly begs for attention; O'Brien snaps and yells, Keiko intervenes as Molly cries.",
+      "inflicted_by": "PTSD/anger dysregulation from correction",
+      "obrien_reaction": "Immediately remorseful and ashamed, apologizing but clearly terrified by his own behavior.",
+      "lines": [
+        "MOLLY: \"Daddy, come see what I drew.\"",
+        "O'BRIEN: \"Not now.\"",
+        "O'BRIEN: \"I said not now, right!\"",
+        "KEIKO: \"Miles, what are you doing?\"",
+        "O'BRIEN: \"I didn't mean to. I'm sorry.\""
+      ]
+    },
+    {
+      "description": "Suicidal crisis: O'Brien steals a phaser, sets it to maximum, and prepares to kill himself—framing it as protecting his family from him.",
+      "suffering_type": "psychological_trauma",
+      "severity": "extreme",
+      "context": "In a cargo bay he opens a weapons locker, puts a high-powered phaser under his chin; Bashir talks him down.",
+      "inflicted_by": "Severe depression, guilt, and fear stemming from the correction; access to station weapons",
+      "obrien_reaction": "Determined, despairing, self-loathing; sees suicide as necessary, then finally relents under Bashir’s intervention.",
+      "lines": [
+        "O'BRIEN: \"Get out of here, Julian.\"",
+        "O'BRIEN: \"I'm not doing this for me. I'm doing this to protect Keiko, and Molly...\"",
+        "O'BRIEN: \"I'm dangerous. I nearly hit Molly today.\""
+      ]
+    },
+    {
+      "description": "Traumatic guilt and moral injury: in prison memories, starvation and paranoia drive O'Brien to violently attack and accidentally kill Ee'Char—his best friend—then discovers Ee'Char was hiding food to share. The guilt persists as if it truly happened.",
+      "suffering_type": "psychological_trauma",
+      "severity": "extreme",
+      "context": "Flashback reveals O'Brien kills Ee'Char during a fight over a hidden food cache; in present, he confesses to Bashir and spirals into self-condemnation.",
+      "inflicted_by": "Argrathi correction scenario designed to break him; starvation/deprivation stress within the simulation",
+      "obrien_reaction": "Crushed by shame and grief; insists he intended it, labels himself an animal, and sees death as deserved.",
+      "lines": [
+        "O'BRIEN: \"You pretended to be my friend...\"",
+        "(\"we hear a cracking noise\")",
+        "O'BRIEN: \"You were saving it for both of us.\"",
+        "O'BRIEN: \"He was my best friend and I murdered him.\"",
+        "O'BRIEN: \"I repaid kindness with blood.\""
+      ]
+    },
+    {
+      "description": "Violent outbursts and loss of control: O'Brien manhandles Quark and threatens to break his bones, showing how prison conditioning has warped his behavior and relationships.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "At Quark's, when delayed getting a drink, O'Brien twists Quark’s wrist and issues a brutal threat; Odo observes.",
+      "inflicted_by": "Trauma-driven irritability and aggression; triggers in social environment",
+      "obrien_reaction": "Menacing and impulsive; later continues isolating rather than seeking help.",
+      "lines": [
+        "O'BRIEN: \"I'm in no mood for games, Quark... or I'll break every bone in your worthless little body.\"",
+        "QUARK: \"...your life's in shambles right now.\""
+      ]
+    },
+    {
+      "description": "After being talked down, O'Brien begins ongoing treatment with medication; the doctor explicitly states there is no cure and the memories and guilt will remain—only managed over time.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Bashir prescribes medication to reduce hallucinations and depression, emphasizing it won't remove memories/feelings.",
+      "inflicted_by": "Irreversible nature of the correction’s psychological damage",
+      "obrien_reaction": "Resigned but cooperative; accepts counseling and expresses gratitude, implying a fragile decision to keep living with the trauma.",
+      "lines": [
+        "BASHIR: \"It's a treatment, not a cure... It won't take away the memories or the feelings.\"",
+        "O'BRIEN: \"You mean the guilt.\"",
+        "BASHIR: \"Well, that'll take time.\""
+      ]
+    }
+  ]
+}

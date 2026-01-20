@@ -1,0 +1,58 @@
+{
+  "episode_num": "128",
+  "episode_title": "Where Silence Has Lease",
+  "creatures": [
+    {
+      "name": "Nagilum",
+      "creature_type": "monster",
+      "context": "A sentient alien life form inhabits the void in the Enterprise and engages the crew in dialogue, probing their understanding of death.",
+      "description": "A disembodied alien life form that resides in the void and seeks information about life and death.",
+      "lines": [
+        "NAGILUM [on viewscreen]: Nagilum.",
+        "NAGILUM [on viewscreen]: Data.",
+        "NAGILUM [on viewscreen]: The masculine and the feminine.",
+        "NAGILUM [on viewscreen]: Please, demonstrate how this is accomplished.",
+        "NAGILUM [on viewscreen]: You exist and then you cease to exist. Your minds call it death.",
+        "NAGILUM [on viewscreen]: How interesting.",
+        "NAGILUM [on viewscreen]: To understand death, I must amass information on every aspect of it. Every kind of dying. The experiments shouldn't take more than a third of your crew, maybe half.",
+        "NAGILUM [on monitor]: You have provided me with much more than I needed.",
+        "NAGILUM [on monitor]: It wasn't necessary. I have learned all I needed to know. Would you like me to share some of my conclusions?",
+        "NAGILUM [on monitor]: Oh?",
+        "NAGILUM [on monitor]: The point is well taken, Captain. Perhaps that is a trait we share.",
+        "NAGILUM [on monitor]: You are too inquisitive not to want to know. You seem to find no tranquillity in anything. You struggle against the inevitable. You thrive on conflict. You are selfish, yet you value loyalty. You are rash, quick to judge, slow to change. It's amazing you've survived. Be that as it may, as species, we have no common ground. You are too aggressive. Too hostile. Too militant."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gigantic black space creature",
+      "creature_type": "mythological",
+      "context": "Worf recalls a Klingon legend about a gigantic black space creature while pondering what the void might be.",
+      "description": "A legendary space creature from Klingon lore said to devour entire vessels.",
+      "lines": [
+        "WORF: My thoughts were of an old Klingon legend of a gigantic black space creature which was said to devour entire vessels."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dragon",
+      "creature_type": "mythological",
+      "context": "Picard and Riker discuss unknown dangers with a reference to dragons.",
+      "description": "Mythical creature referenced as a caution about unknown perils.",
+      "lines": [
+        "PICARD: Beyond this place there be dragons. It's even said that crews threatened to hang their captain from the yard arm if he refused to turn back."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "rat",
+      "creature_type": "animal",
+      "context": "Pulaski and La Forge use rat imagery/metaphor to describe being trapped and seeking escape.",
+      "description": "Common Earth rodent; used in idiomatic/metaphorical sense.",
+      "lines": [
+        "PULASKI: Rats in a maze.",
+        "LAFORGE: Like the rat said, 'Keep the cheese, I just want out of the trap.'"
+      ],
+      "is_simile": true
+    }
+  ]
+}

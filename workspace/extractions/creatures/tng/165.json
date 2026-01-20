@@ -1,0 +1,27 @@
+{
+  "episode_num": "165",
+  "episode_title": "Sins of the Father",
+  "creatures": [
+    {
+      "name": "roast turkey",
+      "creature_type": "animal",
+      "context": "During the Captain's Mess, Picard is carving a roast turkey for the buffet and Kurn questions the freshness of the bird in the conversation.",
+      "description": "A roast turkey served as part of the meal; referenced by Kurn as something that has been dead and possibly left out in the sun.",
+      "lines": [
+        "KURN: How long has the bird been dead? It appears to have been lying in the sun for quite some time."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "unhatched eggs of a large scaleless fish",
+      "creature_type": "animal",
+      "context": "Data mentions the unhatched eggs of a large scaleless fish while discussing the meal; Picard later identifies it as a Caspian Sea fish delicacy.",
+      "description": "Unhatched eggs of a large scaleless fish, described as a delicacy from the Caspian Sea; implies fish roe.",
+      "lines": [
+        "DATA: The unhatched eggs of a large scaleless",
+        "PICARD: Later, Data. A fish, Commander. A delicacy from the Caspian Sea on Earth It's a favourite of mine. Our replicator's never done it justice, but I managed to store a few cases for special occasions."
+      ],
+      "is_simile": false
+    }
+  ]
+}

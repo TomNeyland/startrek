@@ -1,0 +1,49 @@
+{
+  "episode_num": "303",
+  "episode_title": "The Swarm",
+  "creatures": [
+    {
+      "name": "donkey",
+      "creature_type": "animal",
+      "context": "In the holodeck scene, DIVA compares the EMH's pace to a tired donkey as a simile.",
+      "description": "A donkey referenced in a simile to illustrate slowness.",
+      "lines": [
+        "DIVA: I am not rushing, you are lagging behind like a tired donkey."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "duck",
+      "creature_type": "animal",
+      "context": "Janeway uses a simile involving ducks to urge not to sit idle while engaging the swarm.",
+      "description": "A duck referenced in a simile to describe not remaining passive.",
+      "lines": [
+        "JANEWAY: All right, that's enough. Tuvok, give them a phaser sweep with the forward array. Don't destroy any of them, just let them know we're not going to sit here like ducks."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "snake",
+      "creature_type": "animal",
+      "context": "KIM uses a simile comparing their evasion maneuver to a snake slithering through a tube.",
+      "description": "A snake referenced in a simile to describe their stealthy movement through the sensor net.",
+      "lines": [
+        "KIM: The net is registering as intact. If those vessels get the same reading they won't suspect a thing. I think we did it, Captain. Like a snake through the tube!"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "The Swarm",
+      "creature_type": "monster",
+      "context": "The alien life form attacking Voyager, described as a swarm of thousands of small ships that swarm, drain energy, and board freighters.",
+      "description": "An alien collective life form consisting of thousands of small ships acting as a swarm; they attack and drain energy from vessels.",
+      "lines": [
+        "Chardis: There were thousands of them, little ships, swarmed around my freighter, covered every square metre of the hull. Then they began extracting energy from all the ship's systems. We had no defence. Then they boarded us.",
+        "PARIS: Captain, the swarm is gaining on us.",
+        "CHAKOTAY: The swarm of ships has powered their engines and turned toward us. They are in pursuit.",
+        "JANEWAY: The swarm of ships has disbanded, Captain. They are moving away."
+      ],
+      "is_simile": false
+    }
+  ]
+}

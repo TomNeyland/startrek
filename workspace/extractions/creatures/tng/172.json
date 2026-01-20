@@ -1,0 +1,47 @@
+{
+  "episode_num": "172",
+  "episode_title": "Ménage à Troi",
+  "creatures": [
+    {
+      "name": "Zan Periculi",
+      "creature_type": "animal",
+      "context": "Lieutenant Foley discovers this species in the pond during the investigation of the Ferengi incident; Data notes it.",
+      "description": "An aquatic life form found in a pond; not indigenous to Betazed, originating from Lappa Four, a Ferengi world.",
+      "lines": [
+        "DATA: Lieutenant Foley discovered this in the pond.",
+        "(Tog's bouquet) The species is Zan Periculi. It is not indigenous to Betazed, but to Lappa Four. A Ferengi world."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Muktok",
+      "creature_type": "animal",
+      "context": "Riker mentions Muktok while describing the Betazed park and its inhabitants.",
+      "description": "A life form said to live for hundreds of years; part of Betazed's exotic wildlife.",
+      "lines": [
+        "RIKER: Muktok live for hundreds of years. Here it is."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "kitten",
+      "creature_type": "animal",
+      "context": "Lwaxana Troi uses a simile comparing DaiMon Tog to a kitten to describe him.",
+      "description": "A young cat; used in a simile to describe Tog's potential cuddliness or temperament.",
+      "lines": [
+        "LWAXANA: Little One, if Tog were a kitten, he'd be purring."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "oskoid",
+      "creature_type": "other",
+      "context": "Lwaxana offers oskoid to Will and Deanna at the Betazed picnic; described as delicious.",
+      "description": "A food item at a Betazed picnic; associated with accompanying sap reportedly keeping it warm.",
+      "lines": [
+        "LWAXANA: Here, Will, Deanna. Try an oskoid. They're delicious. That sap running through the veins helps keep it warm."
+      ],
+      "is_simile": false
+    }
+  ]
+}

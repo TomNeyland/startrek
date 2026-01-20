@@ -1,0 +1,67 @@
+{
+  "episode_num": "421",
+  "episode_title": "Demon",
+  "creatures": [
+    {
+      "name": "silver blood",
+      "creature_type": "microorganism",
+      "context": "A mysterious planet-derived fluid with mimetic properties enters crew members’ bloodstream, altering physiology and enabling the bioforming process that creates duplicates.",
+      "description": "A fluid from the Demon Class planet that reads DNA and re-creates living forms; it is the agent behind the crew's biological transformation and the duplicates.",
+      "lines": [
+        "DEMON KIM: Alive. Yes, but not the planet. The silver blood.",
+        "JANEWAY: This silver blood that created you. It duplicated Harry without killing him.",
+        "DEMON KIM: Yes. but it's never been conscious, never sentient before now.",
+        "DEMON KIM: We're the first. Don't you see? You came here. You showed us. When the compound came in contact with Tom and Harry, it experienced awareness for the first time.",
+        "JANEWAY: The compound that sampled Harry's DNA, and created you.",
+        "DEMON KIM: Alive. Yes, but not the planet. The silver blood.",
+        "DEMON KIM: This silver blood that created you. It duplicated Harry without killing him.",
+        "DEMON KIM: It's not fair. It's wrong!",
+        "DEMON KIM: No. We need you.",
+        "DEMON KIM: No! No, no, no. Please. No more.",
+        "DEMON KIM: The planet and I, we're connected somehow. I can't explain it, Captain.",
+        "DEMON KIM: Alive, but not the planet. The silver blood.",
+        "DEMON KIM: The silver blood that created you. It duplicated Harry without killing him."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Demon Paris",
+      "creature_type": "monster",
+      "context": "A demon duplicate of Tom Paris appears after being exposed to the planet's fluids; he asserts that he is Tom and pleads to be allowed to return to the surface.",
+      "description": "A demon duplicate of Tom Paris created by the silver blood; engages with crew, claiming to be the first of the duplicates and seeking to return to the surface.",
+      "lines": [
+        "DEMON PARIS: Please, just let me go back.",
+        "DEMON PARIS: Captain, you have to believe me. I don't know any more than you do about this. Until he showed up, I thought I was Tom Paris. A little changed by my experience on the planet maybe, but now I don't know who or what I am. All I know is that I have to get off this ship and go back down to the surface."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Demon Kim",
+      "creature_type": "monster",
+      "context": "A demon duplicate of Harry Kim appears, created by the planet’s mimetic fluid; engages in conversation with Janeway about their origin and the silver blood.",
+      "description": "A demon duplicate of Ensign Harry Kim, formed by the planet's mimetic fluid; speaks about connection to the planet, the silver blood, and the duplicates.",
+      "lines": [
+        "DEMON KIM: Captain, please. Stop what you're doing.",
+        "DEMON KIM: You can't do that!",
+        "DEMON KIM: I, I'm not sure I understand it myself.",
+        "DEMON KIM: We can't do that.",
+        "DEMON KIM: Alive. Yes, but not the planet. The silver blood.",
+        "DEMON KIM: Yes. but it's never been conscious, never sentient before now. Before me and the other.",
+        "DEMON KIM: We're the first. Don't you see? You came here. You showed us. When the compound came in contact with Tom and Harry, it experienced awareness for the first time. Before, it was only instinct, sound and light and heat. But those two showed us thought.",
+        "DEMON KIM: You're trying so hard to reach home, but this can be home.",
+        "DEMON KIM: Not for me, and not for my people. Do you understand why we can't stay here?",
+        "DEMON KIM: I think so.",
+        "DEMON KIM: Release Voyager and I'll speak to my crew. And if they're willing, I'll let you duplicate the rest of us.",
+        "DEMON KIM: We can't do that.",
+        "DEMON KIM: Stop. No.",
+        "DEMON KIM: It's not fair. It's wrong!",
+        "DEMON KIM: No. We need you.",
+        "DEMON KIM: No! No, no, no. Please. No more.",
+        "DEMON KIM: The planet and I, we're connected somehow. I can't explain it, Captain.",
+        "DEMON KIM: Alive, but not the planet. The silver blood.",
+        "DEMON KIM: The silver blood that created you. It duplicated Harry without killing him."
+      ],
+      "is_simile": false
+    }
+  ]
+}

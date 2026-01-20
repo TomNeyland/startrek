@@ -1,0 +1,19 @@
+{
+  "episode_num": "177",
+  "episode_title": "Brothers",
+  "moments": [
+    {
+      "description": "Worf leads the security response against Data’s rogue actions; when he confronts Data in the corridor, he fires a phaser at close range but the shot is blocked by Data’s moving forcefield, forcing Worf and his team backward and leaving them effectively powerless.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Data has seized control of the Enterprise, locked out command functions, and is moving toward the transporter rooms behind a mobile forcefield. Worf’s security team encounters him and attempts to stop him by force.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Fulfilling security duty; uses force as the immediate solution to a threat.",
+      "lines": [
+        "WORF: I order you to stop.",
+        "(Worf's phaser shot is blocked. The forcefield moves with Data, pushing Worf and his team backwards)",
+        "WORF: No, no, that's too close."
+      ]
+    }
+  ]
+}

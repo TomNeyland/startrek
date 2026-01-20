@@ -1,0 +1,35 @@
+{
+  "episode_num": "210",
+  "episode_title": "Death Wish",
+  "moments": [
+    {
+      "lines": [
+        "The hell you will.",
+        "The vaunted Q Continuum. Self-anointed guardians of the universe.",
+        "How dare you come aboard this ship and endanger this crew with your personal tug of war."
+      ],
+      "context": "Q's presence aboard Voyager leads to a confrontation on the viewscreen; Janeway asserts control and warns the Q Continuum against endangering the crew.",
+      "target": "Q Continuum (Q)",
+      "reason": "To stop the Q from endangering Voyager and to defend the crew.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Mister Tuvok, see if you can release a positive ion charge to repel them."
+      ],
+      "context": "The Voyager is under attack by protons; Janeway orders a defensive countermeasure to push back the energy attack.",
+      "target": "Attacking protons / energy attack against Voyager",
+      "reason": "To repel the attack and protect the ship and crew.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Look, I don't know what you want here, but I know who you are. Every captain in Starfleet has been briefed about your appearances on the Enterprise, and I warn you"
+      ],
+      "context": "Janeway recognizes Quinn's dangerous presence and issues a warning to the intruding Q about asylum and consequences.",
+      "target": "Quinn (Q) / Q Continuum",
+      "reason": "To warn him not to push terms and threaten the crew; to establish authority and caution during asylum proceedings.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

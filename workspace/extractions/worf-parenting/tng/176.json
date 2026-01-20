@@ -1,0 +1,30 @@
+{
+  "episode_num": "176",
+  "episode_title": "Suddenly Human",
+  "moments": [
+    {
+      "description": "Worf responds to the crisis with a blunt, authoritarian command style when escorting Jono, immediately shutting down the boy’s culturally-ingrained mourning behavior rather than attempting de-escalation or empathy. It’s a small but telling example of Worf modeling cold, punitive emotional handling toward a distressed child.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In guest quarters, Jono insists he is Talarian and begins the B'Nar keening/mourning ritual. Worf, tasked with confinement/escort, reacts with irritation and orders him to stop.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly treats emotional display as unacceptable/disruptive; relies on command authority rather than connection.",
+      "lines": [
+        "JONO: \"I will make the B'Nar, the mourning, until I am back with my brothers!\"",
+        "WORF: \"Stop that!\""
+      ]
+    },
+    {
+      "description": "Worf openly questions whether it’s worth going to war over a child, valuing strategic/pragmatic concerns over the moral/parental imperative. Crusher immediately calls him out, underscoring how Worf’s instincts lean away from protecting a child when it carries a cost—an attitude that maps onto his pattern of prioritizing duty/honor over family.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "On the bridge, Talarians converge and the situation could escalate into war over Jono’s custody. Picard frames it as \"All this for a chosen son.\" Worf challenges the premise.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames the issue as not worth war/escalation; treats the child as an object of dispute rather than someone worth sacrifice.",
+      "lines": [
+        "WORF: \"Captain, is it worth it, to go to war over a child?\"",
+        "CRUSHER: \"You might not ask that, Lieutenant, if it was your child.\""
+      ]
+    }
+  ]
+}

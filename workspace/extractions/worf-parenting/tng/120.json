@@ -1,0 +1,76 @@
+{
+  "episode_num": "120",
+  "episode_title": "Heart Of Glory",
+  "moments": [
+    {
+      "description": "Worf is visibly tempted by Korris and Konmel’s pitch that ‘peace’ is a ‘living death’ and that true Klingons should seek glory and conquest. He admits part of him longs for that violent past, signaling a warrior-obsessed, blood-and-instinct worldview that would be a terrible model for a child to absorb.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In private conversations, the renegade Klingons probe Worf’s identity and try to radicalize him against Starfleet/Federation ‘peace,’ framing it as weakness and corruption. Worf engages seriously with the rhetoric and emotionally resonates with it.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon identity/instinct (‘part of me longs for that time’), warrior ethos; later reframes it as internal discipline/duty.",
+      "lines": [
+        "KORRIS: \"Brother, this peace, this alliance, is like a living death to warriors like us.\"",
+        "KONMEL: \"You're right, we lied to your Commander... we were in search of a place where we could live our lives like true Klingons.\"",
+        "WORF: \"Yes. Yes, those feelings are part of me. But I control them. They do not rule me.\"",
+        "WORF (to K'Nera): \"What burns in their eyes, fires my soul... Part of me longs for that time.\""
+      ]
+    },
+    {
+      "description": "Worf escorts two unstable, ideologically driven Klingon renegades around critical ship systems and openly discusses the Enterprise’s saucer separation as a combat advantage, effectively giving them tactical/strategic information and proximity to the battle bridge access route. This is reckless judgment and a dangerous example of misplaced cultural loyalty over security.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Despite Picard and Riker’s suspicions, Worf spends extensive time with Korris/Konmel, showing them the ship. They end up near the auxiliary turbolift to the battle bridge and talk explicitly about using the ship in ‘magnificent battles.’",
+      "alexander_reaction": "not present",
+      "worf_justification": "Cultural kinship/‘brotherhood’ and hospitality; assumes Klingon honor precludes cowardly tactics.",
+      "lines": [
+        "KORRIS: \"Is it permitted for you to show us around this ship?\"",
+        "WORF: \"Yes, of course.\"",
+        "KORRIS: \"We have heard this ship can separate in time of battle.\"",
+        "WORF: \"Yes. When relieved of its bulk, the Enterprise becomes an exceptional weapon.\"",
+        "KONMEL: \"What magnificent battles we could have at the helm of this ship.\""
+      ]
+    },
+    {
+      "description": "Worf minimizes the danger posed by Korris by leaning on an idealized notion of Klingon honor (‘Klingons do not take hostages’), despite the renegades’ clear criminality and escalating behavior. This is naïve cultural absolutism and poor judgment—exactly the kind of rigid, macho ‘honor’ thinking that later harms Alexander.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "During the attempted apprehension, a little girl briefly becomes a potential hostage; the situation de-escalates. Afterwards, Worf asserts that taking hostages is not the Klingon way, effectively dismissing the realistic threat level.",
+      "alexander_reaction": "not present",
+      "worf_justification": "\"That is not our way\"—appeal to Klingon honor codes as predictive of behavior.",
+      "lines": [
+        "TASHA: \"It looked like Korris was going to hold that little girl as a hostage.\"",
+        "WORF: \"That is not our way. Cowards take hostages. Klingons do not.\""
+      ]
+    },
+    {
+      "description": "Worf resolves the engineering hostage crisis by shooting Korris, killing him. Even if tactically necessary, it’s a lethal, violent resolution that reinforces Worf’s default to deadly force as the endpoint of conflict—behavior that would be damaging as a parental role model if a child were watching.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Korris threatens to destroy the Enterprise by firing into the dilithium chamber unless Worf helps him seize the battle bridge and ‘light up the galaxy.’ Worf talks him down partially, then kills him when Korris rejects him as a ‘sham.’",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protecting the ship; stopping a mass-casualty threat; duty/honor framed as internal discipline over conquest.",
+      "lines": [
+        "KORRIS: \"I will demand Captain Picard give us access to the battle bridge... then together we will light up the galaxy.\"",
+        "WORF: \"Put down the phaser.\"",
+        "WORF: \"The test of the warrior is not without, it is within.\"",
+        "KORRIS: \"You are weak like them... you are no Klingon.\"",
+        "(And he shoots Korris...)"
+      ]
+    },
+    {
+      "description": "Worf advocates for a ‘more honorable’ death for the criminals—opposing execution ‘with dishonour’ and proposing they be sent somewhere to die weapon-in-hand. This prioritizes ritualized warrior death over justice, due process, or de-escalation, modeling a value system where violence is the preferred moral solution.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "On the bridge, Worf asks to address K’Nera to argue that the renegades should not be executed helplessly, but instead allowed to die fighting on a remote planet.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon honor/dying ‘on their feet’ as morally superior; loyalty to Klingon identity.",
+      "lines": [
+        "WORF: \"Yes, they must be punished, but not executed with dishonour.\"",
+        "WORF: \"Then send them to a planet... where they can meet death on their feet with a weapon in their hands, not tied and helpless.\"",
+        "K'NERA: \"When one of us dies that way it diminishes all of us.\"",
+        "WORF: \"Yes.\""
+      ]
+    }
+  ]
+}

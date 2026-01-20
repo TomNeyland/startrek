@@ -1,0 +1,52 @@
+{
+  "episode_num": "553",
+  "episode_title": "Afterimage",
+  "moments": [
+    {
+      "description": "Worf coldly rejects Ezri Dax (new host of the Dax symbiont) and explicitly refuses any relationship with her, denying the emotional reality of his former marriage. This is not direct parenting, but it models emotional withdrawal and rigid, all-or-nothing attachment that would be damaging for a child to witness (or be on the receiving end of).",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In the corridor, Ezri tries to speak with Worf after he has been avoiding her since she arrived. She appeals to their prior bond (she carries Jadzia's memories), but he shuts her down.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as Jadzia being truly gone (Sto-vo-kor), and claims he does not know Ezri and does not wish to; implicitly treats continued connection as improper or unbearable.",
+      "lines": [
+        "EZRI: Hello, Worf.",
+        "WORF: Ensign.",
+        "EZRI: Ensign? That's all you have to say to me?",
+        "WORF: What more is there to say?",
+        "EZRI: I was your wife.",
+        "WORF: You are not Jadzia. Jadzia died and went to Sto-vo-kor. I do not know you. Nor do I wish to know you."
+      ]
+    },
+    {
+      "description": "Worf violently intimidates Bashir in the Infirmary out of possessiveness over Ezri/Jadzia's memory, physically assaulting him and issuing threats. This is clear bad role-model behavior: impulsive aggression, coercion, and 'honor' language used to justify controlling others.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After seeing Bashir and Ezri holding hands, Worf confronts Bashir during a medical situation, escalates immediately to violence, and threatens both Bashir and Quark.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Claims he is defending Jadzia's memory from 'dishonor' and insists Ezri being treated like Jadzia is disrespectful—using Klingon honor framing to justify intimidation.",
+      "lines": [
+        "(Worf pushes Bashir up against the bulkhead.)",
+        "WORF: Do not toy with me, Doctor. I know how you felt about Jadzia.",
+        "BASHIR: That was a long time ago.",
+        "WORF: I saw you with her.",
+        "WORF: Stay away from her.",
+        "BASHIR: Now wait just a minute. You have no right to tell me who I can be friends with.",
+        "WORF: If you dishonour Jadzia's memory, you will regret it. And that goes for you too, Ferengi.",
+        "QUARK: What did I do?"
+      ]
+    },
+    {
+      "description": "Another character directly calls out Worf's behavior as dishonoring Jadzia: O'Brien tells him that treating Ezri like a stranger is what actually dishonors Jadzia's memory. While not about Alexander, it highlights Worf's rigid, avoidant coping and relational coldness—traits that also underpin his parenting failures.",
+      "fail_type": "harsh_criticism",
+      "severity": "mild",
+      "context": "In Worf's quarters, O'Brien confronts him about his jealousy/behavior and tries to push him toward empathy and connection.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Worf insists his stance is about honoring Jadzia properly and that the Ezri/Jadzia continuity 'doesn't make sense' to him.",
+      "lines": [
+        "O'BRIEN: Wrong. Treating Ezri like a stranger dishonours Jadzia's memory.",
+        "WORF: It doesn't make sense. She is not Jadzia, yet she is. How can I honour the memory of the woman I loved when she is not really dead?"
+      ]
+    }
+  ]
+}

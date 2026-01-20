@@ -1,0 +1,67 @@
+{
+  "episode_num": "456",
+  "episode_title": "Fascination",
+  "moments": [
+    {
+      "description": "Keiko’s visit is cut short emotionally by bad timing: Molly is sick on arrival, and O’Brien is facing the reality that his wife and daughter are only on the station briefly before returning to Bajor for months. He’s visibly stressed and unhappy about the prolonged separation.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "At the Replimat and at the airlock/arrival, O’Brien vents to Bashir about missing Keiko and Molly; the reunion is immediately marred by Molly vomiting in his lap.",
+      "inflicted_by": "Circumstances (family separation due to Keiko’s Bajor expedition; Molly’s illness)",
+      "obrien_reaction": "Irritable, anxious, trying to stay upbeat about the reunion, then simply endures the messy moment and pivots into caretaking.",
+      "lines": [
+        "BASHIR: \"That's your fifth cup of coffee in twenty minutes.\"",
+        "O'BRIEN: \"If you hadn't seen your wife and child for two months, you'd be irascible too.\"",
+        "O'BRIEN: \"Thing is, they're only going to be here for two days.\"",
+        "MOLLY: \"I don't feel so good.\"",
+        "(We don't see it, but she throws up in his lap.)"
+      ]
+    },
+    {
+      "description": "Major marital fight: Keiko tells Miles the Bajor assignment will be extended another two or three months (meaning ~seven months total away). O’Brien reacts badly—jealous about a male colleague (Sebarr), accusatory, and tells her to leave. Keiko responds that she doesn’t even want to sit at the same table with him, and she storms out.",
+      "suffering_type": "relationship_strain",
+      "severity": "severe",
+      "context": "At Quark’s during the Gratitude Festival, what should be their limited reunion turns into an argument over Keiko’s extended absence and O’Brien’s insecurity and loneliness.",
+      "inflicted_by": "Circumstances (extended Bajor expedition) amplified by O’Brien’s jealousy/insecurity and Keiko’s frustration",
+      "obrien_reaction": "Escalates into anger and possessiveness, makes cutting remarks, then is left reeling as she leaves; later admits fault and tries to repair the damage.",
+      "lines": [
+        "KEIKO: \"There is one problem I have to talk to you about. It looks like the project's taking longer than we hoped.\"",
+        "KEIKO: \"More like two or three months.\"",
+        "O'BRIEN: \"You're telling me you're going to be on Bajor for another seven months?\"",
+        "KEIKO: \"Sebarr was right. I never should have mentioned it.\"",
+        "O'BRIEN: \"A friend? I thought you were down there working.\"",
+        "KEIKO: \"Miles, right now I don't even want to sit at the same table with you.\"",
+        "O'BRIEN: \"Fine. Go on, leave. Go back to Bajor and your plants and Sebarr. See if I care.\""
+      ]
+    },
+    {
+      "description": "Fear of losing his marriage pushes O’Brien into a desperate, self-sacrificing attempt to fix things: he apologizes through Keiko’s door and reveals he has left a resignation letter on Sisko’s desk, offering to move to Bajor immediately (or even back to Earth later) to keep his family together. Keiko shuts him down for the moment, asking for time to think.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "After the blow-up, O’Brien returns home, tries to comfort Keiko, and effectively lays his career on the line to avoid losing her.",
+      "inflicted_by": "Marital crisis triggered by prolonged separation and the earlier argument",
+      "obrien_reaction": "Contrite, pleading, earnest; attempts a dramatic gesture (resignation/moving) and then complies when she asks him to leave for the party.",
+      "lines": [
+        "O'BRIEN: \"You're right. I'm an idiot, sometimes.\"",
+        "O'BRIEN: \"I love you. I always have, and I always will.\"",
+        "O'BRIEN: \"I've left a letter of resignation on Commander Sisko's desk. I'm ready to move down to Bajor with you tomorrow, if you'll have me.\"",
+        "O'BRIEN: \"I just don't want to lose you.\"",
+        "KEIKO [OC]: \"And I need time to think.\""
+      ]
+    },
+    {
+      "description": "Keiko and Molly depart again for Bajor, re-opening the long separation. The goodbye underlines that O’Brien is once again left behind on DS9 while his family is away for months.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "At the airlock, after the Zanthi Fever chaos resolves, Keiko and Molly leave; O’Brien remains on the station, already falling back into his coping routine (Bashir appears with a racquetball racquet).",
+      "inflicted_by": "Circumstances (Keiko’s continued expedition on Bajor)",
+      "obrien_reaction": "Puts on a brave face, reassures them, then quietly returns to loneliness/work-life routine.",
+      "lines": [
+        "KEIKO: \"See you in a few months.\"",
+        "O'BRIEN: \"I'll be here.\"",
+        "(Keiko and Molly leave. O'Brien catches a racquet.)",
+        "BASHIR: \"Chief?\""
+      ]
+    }
+  ]
+}

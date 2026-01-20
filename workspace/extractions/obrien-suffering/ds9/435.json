@@ -1,0 +1,106 @@
+{
+  "episode_num": "435",
+  "episode_title": "Paradise",
+  "moments": [
+    {
+      "description": "Stranded on a planet where a duonetic field disables all Starfleet technology, trapping O'Brien with Sisko among colonists who enforce primitive living and punishments. O'Brien is effectively marooned with no working tricorder/comms/phaser, under coercive community control.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "After beaming to an M-class planet to investigate unexpected human lifesigns, O'Brien discovers their equipment is \"plain dead\" and the colonists have been stuck for years under anti-technology conditions.",
+      "inflicted_by": "Artificial duonetic field (later revealed to be intentionally created/controlled by Alixus)",
+      "obrien_reaction": "Immediately troubleshoots the phenomenon, tries to re-purpose the field to power comms, and pushes to restore contact and get everyone off-world.",
+      "lines": [
+        "O'BRIEN: \"Even the self-diagnostics aren't working. It's plain dead.\"",
+        "O'BRIEN: \"I'd say there's no EM activity at all around here.\"",
+        "O'BRIEN: \"This duonetic field inhibits energy flow... Maybe we could modify our communicators to run on the field itself.\""
+      ]
+    },
+    {
+      "description": "Forced labor and escalating coercion under Alixus’ regime, with O'Brien realizing they are being pressured into long-term submission and conformity rather than simply waiting for rescue.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "O'Brien and Sisko are required to work in the fields and conform to community rules; O'Brien observes the community’s brutality and Alixus’ intent to keep them there.",
+      "inflicted_by": "Alixus and the community’s authoritarian social control",
+      "obrien_reaction": "Voices alarm to Sisko, remains defiant, and focuses on engineering an escape/solution despite the risks.",
+      "lines": [
+        "O'BRIEN: \"I get the distinct impression that she expects us to be here for a while.\""
+      ]
+    },
+    {
+      "description": "Witnesses and confronts the community’s use of a sun-heated metal box as punishment (torture), reacting with horror and anger at the cruelty.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "A colonist (Stephan) is released from the metal box after being confined for stealing a candle; O'Brien sees the physical aftermath and challenges the morality of it.",
+      "inflicted_by": "Alixus’ imposed punishment system",
+      "obrien_reaction": "Outraged; labels it torture and questions the ethics and proportionality of the punishment.",
+      "lines": [
+        "O'BRIEN: \"What did he do to deserve this?\"",
+        "O'BRIEN: \"One candle?\"",
+        "O'BRIEN: \"In that hell box?\""
+      ]
+    },
+    {
+      "description": "Publicly accused and humiliated in front of the entire community for trying to reactivate Starfleet technology; restrained at spearpoint and treated as a dangerous offender whose actions \"defile\" the memory of the dead.",
+      "suffering_type": "false_accusation",
+      "severity": "severe",
+      "context": "After Meg dies, Alixus convenes the community and drags O'Brien forward to accuse him of the \"worst offense\"—trying to use his devices to return to his ship (and potentially save lives with medical tech).",
+      "inflicted_by": "Alixus (manipulation, scapegoating) and armed colonists enforcing her authority",
+      "obrien_reaction": "Protests and tries to intervene when punishment is imposed; remains focused on rescuing Sisko and ending the duonetic field.",
+      "lines": [
+        "ALIXUS: \"Miles was discovered trying to activate his technological devices so he could return to his ship.\"",
+        "O'BRIEN: \"Wait a minute!\""
+      ]
+    },
+    {
+      "description": "Sees Sisko punished in O'Brien’s place—Alixus holds Sisko responsible for O'Brien’s 'crime' and puts Sisko into the torture box. O'Brien is forced to watch his commander suffer because of O'Brien’s actions.",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "Alixus refuses to punish O'Brien directly and instead uses command responsibility as leverage, escalating stakes and guilt.",
+      "inflicted_by": "Alixus’ coercion and collective enforcement",
+      "obrien_reaction": "Protests, then takes increasingly desperate measures to stop the situation and free Sisko.",
+      "lines": [
+        "ALIXUS: \"You are his commanding officer. I hold you responsible for his actions. I'm putting you in there.\"",
+        "O'BRIEN: \"Wait a minute!\"",
+        "SISKO: \"You're not going to put him in there.\""
+      ]
+    },
+    {
+      "description": "Driven to morally compromising desperation: O'Brien assaults/knocks out Joseph—someone who had been helping them—so he can escape supervision and locate the source of the duonetic field to save Sisko and regain control.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "With Sisko being tortured and the community blocking technical efforts, O'Brien makes a compass and needs freedom of movement; Joseph refuses to help, fearing punishment.",
+      "inflicted_by": "Alixus’ system forcing no-win choices; time pressure from Sisko’s imminent harm",
+      "obrien_reaction": "Apologetic but resolute; incapacitates Joseph to proceed, showing how far he’s been pushed.",
+      "lines": [
+        "JOSEPH: \"There's nothing I can do, so please don't ask me.\"",
+        "O'BRIEN: \"She'd put you in the box, wouldn't she.\"",
+        "O'BRIEN: \"I can do it so it won't hurt at all.\"",
+        "O'BRIEN: \"I owe you one, my friend.\""
+      ]
+    },
+    {
+      "description": "Hunted in the forest by Vinod with a bow and arrows (lethal threat). O'Brien is forced into a physical fight to survive and to prevent being recaptured, then subdues and binds Vinod.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "O'Brien finds the hidden device generating the field; Vinod tracks him and shoots an arrow into a tree near him, then attacks when O'Brien runs.",
+      "inflicted_by": "Vinod (acting under Alixus’ authority)",
+      "obrien_reaction": "Fights back, knocks Vinod out, disarms him, and uses him as leverage to force Alixus to release Sisko.",
+      "lines": [
+        "(stage direction) \"an arrow thuds into the tree behind him.\"",
+        "O'BRIEN: \"Well, you finally got one of us out of our uniform.\""
+      ]
+    },
+    {
+      "description": "Forced to confront that their runabout/escape route has been destroyed and sabotaged as part of Alixus’ long con—prolonging entrapment and validating that O'Brien’s stranding was engineered, not accidental.",
+      "suffering_type": "wtf",
+      "severity": "moderate",
+      "context": "After O'Brien shuts down the field and restores phaser/comms, Alixus reveals she controlled the field and deliberately destroyed/removed their ship from orbit to prevent departure.",
+      "inflicted_by": "Alixus (premeditated sabotage and manipulation)",
+      "obrien_reaction": "Immediately uses restored tech to free Sisko and coordinate with Kira for transports; pivots to evacuation.",
+      "lines": [
+        "O'BRIEN: \"Do you know why this phaser is working now? Because I shut down the duonetic field that was stopping it from working. An artificially created duonetic field.\"",
+        "ALIXUS: \"Your ship is no longer in orbit, Ben. I destroyed it.\""
+      ]
+    }
+  ]
+}

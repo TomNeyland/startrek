@@ -1,0 +1,58 @@
+{
+  "episode_num": "479",
+  "episode_title": "Starship Down",
+  "moments": [
+    {
+      "description": "O'Brien is ordered to take the Defiant into the atmosphere of a Class-J gas giant (a situation the ship \"wasn't built for\"), forcing him to scramble to boost structural integrity while the hull is under crushing pressure and systems overload.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Sisko commits the Defiant to a dangerous atmospheric dive to rescue the Karemma ship while evading Jem'Hadar; engineering must keep the ship from being crushed.",
+      "inflicted_by": "Sisko's tactical decision + extreme atmospheric conditions of the gas giant + Jem'Hadar pursuit",
+      "obrien_reaction": "Acknowledges calmly and immediately starts problem-solving, trying to push more power to structural integrity fields.",
+      "lines": [
+        "SISKO [OC]: I'm taking the ship into the atmosphere.",
+        "O'BRIEN: Aye, sir.",
+        "O'BRIEN: I'll see if we can get more power to the structural integrity field."
+      ]
+    },
+    {
+      "description": "Engineering systems overload and impulse power fails as the Defiant loses altitude toward catastrophic hull collapse; O'Brien reports primary ODN line overloads and races against time to restore power.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "Under increasing hull pressure and failing propulsion, the ship is minutes from structural failure; O'Brien is the point person to bring impulse back online.",
+      "inflicted_by": "Atmospheric stress + battle damage/overloads to power distribution (ODN)",
+      "obrien_reaction": "Direct, urgent troubleshooting; gives a realistic ETA while continuing repairs under pressure.",
+      "lines": [
+        "SISKO [OC]: We need impulse power.",
+        "O'BRIEN: The primary ODN lines have overloaded, Captain. It'll be a few minutes."
+      ]
+    },
+    {
+      "description": "Sisko demands O'Brien turn two atmospheric probes into improvised weapons on an accelerated deadline (\"You've got ten\"), increasing pressure and risk while the ship is already failing.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "With torpedoes/phasers compromised and Jem'Hadar nearby, Sisko orders jury-rigged probe-warheads as a last-ditch defense.",
+      "inflicted_by": "Jem'Hadar threat + Sisko's time-critical order",
+      "obrien_reaction": "Accepts the task, explains the tradeoffs, commits to the shortened deadline and executes.",
+      "lines": [
+        "O'BRIEN: Well, we'd have to pull the imaging systems out to make room in the casings, but I don't see why not.",
+        "SISKO: How long?",
+        "O'BRIEN [OC]: Twenty minutes.",
+        "SISKO: You've got ten."
+      ]
+    },
+    {
+      "description": "A violent Jem'Hadar attack apparently wipes out the bridge; O'Brien tries comms repeatedly, gets no response, and concludes (prematurely) that everyone on the bridge may be dead—an acute moment of dread and shock.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After the surprise rear attack and explosions, the ship is in blackout conditions and internal communications are down.",
+      "inflicted_by": "Jem'Hadar ambush + shipwide power/comm failure",
+      "obrien_reaction": "Attempts to raise the bridge, then voices grim fatalism to Muniz when no one answers.",
+      "lines": [
+        "O'BRIEN: O'Brien to Bridge. (nothing) Try the com-panel.",
+        "MUNIZ: Engine Room to Bridge. Bridge, please respond.",
+        "O'BRIEN: Save your breath. I don't think there's anybody left alive up there."
+      ]
+    }
+  ]
+}

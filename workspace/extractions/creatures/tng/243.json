@@ -1,0 +1,28 @@
+{
+  "episode_num": "243",
+  "episode_title": "Birthright part 2",
+  "creatures": [
+    {
+      "name": "Quadruped (dead, unnamed)",
+      "creature_type": "animal",
+      "context": "During a communal evening meal on the settlement, Toq carries in a dead quadruped carcass and the group discusses eating it.",
+      "description": "A dead quadruped, skinned and gutted, prepared for consumption.",
+      "lines": [
+        "TOQ: Ka'la! Tonight, we eat well.",
+        "TOKATH: You do not kill an animal unless you intend to eat it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kahless",
+      "creature_type": "mythological",
+      "context": "Worf recounts the Klingon myth of Kahless to the youths to illustrate Klingon heritage and values.",
+      "description": "Kahless is a legendary Klingon figure; the story describes him holding his father's lifeless body and the sword being thrown into the sea.",
+      "lines": [
+        "WORF: Kahless held his father's lifeless body in his arms. He could not believe what his brother had done. Then his brother threw their father's sword into the sea, saying, if he could not possess it, neither would Kahless. That was the last time the brothers would speak.",
+        "WORF: For you, perhaps. Not Kahless. He was a great warrior."
+      ],
+      "is_simile": false
+    }
+  ]
+}

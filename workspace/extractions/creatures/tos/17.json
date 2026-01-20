@@ -1,0 +1,41 @@
+{
+  "episode_num": "17",
+  "episode_title": "Shore Leave",
+  "creatures": [
+    {
+      "name": "white rabbit",
+      "creature_type": "animal",
+      "context": "Appears as part of the Alice in Wonderland sequence generated on the shore-leave planet, a key hallucination in the Dreamlike amusement environment.",
+      "description": "A large white rabbit wearing a check jacket and yellow waistcoat, later noted to be accompanied by a gold pocket-watch.",
+      "lines": [
+        "RABBIT: Oh, my paws and whiskers! I'll be late.",
+        "ALICE: Excuse me, sir. Have you seen a rather large white rabbit with a yellow waistcoat and white gloves here about?",
+        "KIRK: Bones, know any good rabbit jokes lately?",
+        "KIRK: That's pretty good. I got one for you. The rabbit was followed by a little blonde girl, right?",
+        "KIRK: Footprints. Could be a rabbit.",
+        "TONIA: Doctor McCoy's rabbit, sir. He must have gone through here."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "birds",
+      "creature_type": "animal",
+      "context": "Mentioned as a natural life form observed on the planet, reinforcing the illusion-based nature of shore leave.",
+      "description": "A flock of unspecified birds seen on the planet; referenced as life forms in the region.",
+      "lines": [
+        "RODRIGUEZ [OC]: Captain, a while ago, I saw well, birds, a whole flock of them.",
+        "KIRK: Don't you like birds, Mister Rodriguez?",
+        "MCCOY: Absolutely. No birds, no mammals, no insects, nothing. I'm certain our readings weren't off."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "tiger",
+      "creature_type": "animal",
+      "context": "Appears as part of the manufactured fauna within the amusement planet's illusion, used as one of the hazards encountered; described in stage directions as being present and constraining characters.",
+      "description": "A tiger created as part of the manufactured life forms, noted to have Esteban and Teller trapped; depicted with implied threat rather than as a real animal in dialogue.",
+      "lines": [],
+      "is_simile": false
+    }
+  ]
+}

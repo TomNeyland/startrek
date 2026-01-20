@@ -1,0 +1,171 @@
+{
+  "episode_num": "210",
+  "episode_title": "New Ground",
+  "moments": [
+    {
+      "description": "When Helena brings Alexander to the Enterprise because the Rozhenkos can no longer handle him, Worf’s first response is to reject having Alexander live with him and immediately look for “another option,” signaling avoidance of direct parenting responsibility.",
+      "fail_type": "abandonment",
+      "severity": "severe",
+      "context": "Ten Forward discussion with Helena after Alexander announces “I’m not going back.” Helena explains they are too old and Alexander needs his father; Worf resists taking him in.",
+      "alexander_reaction": "Not present in this exchange (he’s off-screen); earlier he asserts “I’m not going back.”",
+      "worf_justification": "Frames it as “not possible” and pushes for an alternative arrangement rather than adapting his life to parent Alexander.",
+      "lines": [
+        "HELENA: \"Alexander needs to be with his father.\"",
+        "WORF: \"Mother, that is not possible. We must find another option.\""
+      ]
+    },
+    {
+      "description": "Worf shows basic inattentiveness and unfamiliarity with Alexander’s life details (doesn’t know his birthdate; relies on Alexander to answer), highlighting emotional distance and lack of involvement.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In Mrs. Kyle’s office while enrolling Alexander at school, Worf cannot provide basic personal information.",
+      "alexander_reaction": "Steps in and provides his own birthdate; otherwise distracted/quiet.",
+      "worf_justification": "None stated; he simply blanks and then pretends he knew (“Yes. Yes, of course.”).",
+      "lines": [
+        "KYLE: \"Date of birth?\"",
+        "(Worf doesn't know)",
+        "ALEXANDER: \"The forty third day of Maktag, stardate 43205.\"",
+        "WORF: \"Yes. Yes, of course.\""
+      ]
+    },
+    {
+      "description": "Worf initially prioritizes duty over a relationship-building parenting activity, declining the father-son field trip because of a personnel review—only reconsidering after Troi prompts him.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "On the Bridge, Troi mentions a father-son field trip; Worf says they cannot attend due to his schedule.",
+      "alexander_reaction": "Not present.",
+      "worf_justification": "Work obligation: “personnel review scheduled.”",
+      "lines": [
+        "TROI: \"Did she tell you about the father-son field trip this afternoon?\"",
+        "WORF: \"Yes. We cannot attend.\"",
+        "WORF: \"I have a personnel review scheduled at thirteen hundred hours.\"",
+        "TROI: \"This would be a good opportunity...\"",
+        "WORF: \"I might be able to reschedule the review.\""
+      ]
+    },
+    {
+      "description": "Worf becomes immediately adversarial and accusatory in the school theft incident, reflexively defending Alexander with aggression (“Are you accusing him of stealing?”) rather than calmly investigating or modeling accountability.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "During the field trip in the biolab, Mrs. Kyle confronts the missing lizard model and says she saw Alexander take it; Worf escalates the exchange.",
+      "alexander_reaction": "Denies it (“No, sir.”) even after being seen; caught when Worf searches him.",
+      "worf_justification": "Protective indignation; treats teacher’s concern like an accusation against family honor.",
+      "lines": [
+        "KYLE: \"Do you still have it?\"",
+        "WORF: \"Are you accusing him of stealing?\"",
+        "WORF: \"Alexander, did you take the model...\"",
+        "ALEXANDER: \"No, sir.\"",
+        "KYLE: \"I saw Alexander put the model inside of his jacket.\""
+      ]
+    },
+    {
+      "description": "Worf responds to a child’s lying/stealing with a heavy honor-shame lecture that makes Alexander responsible for Worf’s personal dishonor (“You dishonour me”), applying adult Klingon honor codes as moral leverage rather than addressing the underlying feelings or age-appropriate consequences.",
+      "fail_type": "impossible_expectations",
+      "severity": "severe",
+      "context": "In Worf’s quarters after the field trip theft, Worf delivers a stern lecture about Klingon honor and family shame.",
+      "alexander_reaction": "Minimizes/doesn’t understand (“I don’t know”); apologizes and promises never again.",
+      "worf_justification": "Klingon cultural absolutism: honor above life; “His word is his bond.” Uses his own childhood trauma to justify intensity.",
+      "lines": [
+        "WORF: \"A Klingon's honour is more important to him than his life.\"",
+        "WORF: \"Why did you lie to me?\"",
+        "ALEXANDER: \"I don't know.\"",
+        "WORF: \"When you lie or steal... You dishonour me.\"",
+        "ALEXANDER: \"I'm sorry, Father... I promise.\"",
+        "WORF: \"I accept your word. We will not speak of this matter again.\""
+      ]
+    },
+    {
+      "description": "Worf dismisses Troi’s offer of ongoing counseling help and declares the issue solved, showing emotional denial and a refusal to engage with Alexander’s behavior as a symptom of grief/adjustment.",
+      "fail_type": "denial",
+      "severity": "moderate",
+      "context": "In the turbolift/bridge conversation with Troi after the theft incident, Troi suggests things may not be resolved quickly and offers help.",
+      "alexander_reaction": "Not present.",
+      "worf_justification": "Confidence in his honor lecture as a complete fix: “The boy understood.”",
+      "lines": [
+        "TROI: \"Sometimes these things aren't over as quickly as they seem to be.\"",
+        "WORF: \"Thank you, that will not be necessary. Alexander will not repeat this mistake.\""
+      ]
+    },
+    {
+      "description": "When the teacher reports serious ongoing behavioral issues, Worf blames Klingon nature and insists they “require a firm hand,” rejecting the idea of counseling and defaulting to authoritarian control instead of emotional support and collaboration with caregivers.",
+      "fail_type": "cultural_pressure",
+      "severity": "severe",
+      "context": "Mrs. Kyle explains Alexander is defiant, aggressive, inattentive, and still lying; suggests counseling with Troi; Worf cuts it off and leaves to “handle this.”",
+      "alexander_reaction": "Not present in this meeting; later claims teacher is lying and persecuting him.",
+      "worf_justification": "Cultural stereotype/discipline: “Klingon children… require a firm hand.”",
+      "lines": [
+        "KYLE: \"he's defiant, he's overly aggressive...\"",
+        "WORF: \"Perhaps you do not have experience dealing with Klingon children. They require a firm hand.\"",
+        "KYLE: \"It might be a good idea... with Counsellor Troi and\"",
+        "WORF: \"I will handle this.\""
+      ]
+    },
+    {
+      "description": "Worf confronts Alexander with harsh, escalating language (“I will not listen to more lies”) and then abruptly threatens to ship him off to a Klingon school, framing it as Worf’s ‘failed duties’ and Alexander’s lack of Klingon identity—using exile/relocation as punishment and control.",
+      "fail_type": "harsh_criticism",
+      "severity": "devastating",
+      "context": "On the holodeck, Worf finds Alexander using Worf’s bat’leth/holodeck without permission; then learns Kyle’s reports; argument escalates; Worf announces he will send Alexander away.",
+      "alexander_reaction": "Initially excited and seeking approval (“Did you see it, Father? I won.”); then defensive and fearful (“She’s lying!”); panics at being sent away (“No! I won’t go!”) and submits under honor pressure (“No, sir.”).",
+      "worf_justification": "Discipline + cultural identity: claims Alexander has “no understanding” of being Klingon; presents Klingon school as necessary to teach what Worf “failed” to teach.",
+      "lines": [
+        "ALEXANDER: \"Did you see it, Father? I won.\"",
+        "WORF: \"But you did not ask permission...\"",
+        "ALEXANDER: \"You said you wanted me to be a warrior.\"",
+        "WORF: \"Ms. Kyle has told me... About your lies.\"",
+        "ALEXANDER: \"She's lying!\"",
+        "WORF: \"I will not listen to more lies.\"",
+        "WORF: \"It is now clear to me that I have failed in my duties as your father... I will arrange for you to attend a Klingon school.\"",
+        "ALEXANDER: \"No! I won't go!\"",
+        "WORF: \"Would you further dishonour our family with your disobedience?\"",
+        "ALEXANDER: \"No, sir.\""
+      ]
+    },
+    {
+      "description": "In Troi’s office, Worf treats sending Alexander away as a simple ‘what’s best’ decision and claims he’ll be “pleased” when Alexander is gone—emotional detachment that echoes his earlier pattern of sending Alexander away after K’Ehleyr’s death.",
+      "fail_type": "emotional_neglect",
+      "severity": "severe",
+      "context": "Troi questions whether Worf has discussed the decision with Alexander and asks how Worf will feel when Alexander is gone; Troi explicitly raises abandonment after K’Ehleyr’s death.",
+      "alexander_reaction": "Not present.",
+      "worf_justification": "Presents it as duty/necessity: guidance Alexander “requires”; earlier rationalizes sending him to the Rozhenkos as a practical need (couldn’t provide “home, a family,” “more attention”).",
+      "lines": [
+        "TROI: \"Have you discussed this with Alexander?\"",
+        "WORF: \"He is a child. I informed him of my decision.\"",
+        "TROI: \"How will you feel when Alexander's gone?\"",
+        "WORF: \"I will be pleased that he is receiving the guidance he requires.\"",
+        "TROI: \"Do you think he felt abandoned?\"",
+        "TROI: \"he not only lost his mother, he lost his father as well.\"",
+        "WORF: \"Are you saying that his misconduct is a result of feeling abandoned?\""
+      ]
+    },
+    {
+      "description": "Alexander directly articulates the emotional consequence of Worf’s parenting choices—believing Worf is ashamed of him and cares more about honor than his son—showing the damage to attachment and trust.",
+      "fail_type": "disappointment",
+      "severity": "severe",
+      "context": "In Worf’s quarters, Alexander is packing to be sent away; Worf tries to explain; Alexander interprets it as rejection and shame.",
+      "alexander_reaction": "\"You're ashamed of me.\" \"You don't care about me.\" \"All you care about is your honour!\" Escalates to comparing him to his mother: “My mother wouldn’t send me away.” Storms off after Worf leaves for duty.",
+      "worf_justification": "Frames relocation as concern for Alexander’s future and a better environment, not shame.",
+      "lines": [
+        "ALEXANDER: \"You're ashamed of me.\"",
+        "WORF: \"You do not understand. I'm concerned about your future.\"",
+        "ALEXANDER: \"You don't care about me.\"",
+        "ALEXANDER: \"All you care about is your honour!\"",
+        "ALEXANDER: \"My mother wouldn't send me away.\""
+      ]
+    },
+    {
+      "description": "Even in sickbay after Alexander is injured, Worf immediately reasserts punitive framing (“Yes, but we will discuss that at a later time”), and Alexander responds with people-pleasing desperation—offering to endure Klingon school to make Worf proud—indicating a conditional-love dynamic tied to honor/performance.",
+      "fail_type": "impossible_expectations",
+      "severity": "severe",
+      "context": "Post-rescue in sickbay: Alexander asks if he’s in trouble; Worf confirms; Alexander tries to earn approval by promising to be good and make Worf proud; Worf describes Klingon schools as intentionally harsh.",
+      "alexander_reaction": "Anxious about consequences; seeks approval: “I’ll make you proud of me.”",
+      "worf_justification": "Maintains discipline; describes Klingon hardship as character-building; then reframes staying with him as a “challenge” they can face together.",
+      "lines": [
+        "ALEXANDER: \"Are you going to get in trouble because of me?\"",
+        "ALEXANDER: \"Am I in trouble?\"",
+        "WORF: \"Yes, but we will discuss that at a later time.\"",
+        "ALEXANDER: \"I promise I'll be good at the Klingon school. I'll make you proud of me.\"",
+        "WORF: \"Klingon schools are designed to be difficult... hardships... meant to build character and strength.\""
+      ]
+    }
+  ]
+}

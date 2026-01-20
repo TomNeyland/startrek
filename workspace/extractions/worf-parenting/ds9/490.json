@@ -1,0 +1,58 @@
+{
+  "episode_num": "490",
+  "episode_title": "Rules of Engagement",
+  "moments": [
+    {
+      "description": "Ch'Pok explicitly weaponizes Alexander in court, highlighting that Alexander ‘has to bear the stigma’ of Worf’s dishonor and publicly tying the child’s identity to Worf being branded a traitor—showing Worf’s choices/position have direct collateral consequences for his son’s social standing in Klingon society.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Extradition hearing. Ch'Pok cross-examines Worf about his status as an outcast and reframes Worf’s actions as dishonoring his entire house, including Alexander, to provoke him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Worf frames his choices as conscience/duty to the Federation; accepts being hated as consequence of doing what he believed was right.",
+      "lines": [
+        "CH'POK: ...and now your son Alexander has to bear the stigma of being the son of a traitor.",
+        "WORF: No."
+      ]
+    },
+    {
+      "description": "Worf loses control and physically attacks Ch'Pok in the courtroom after Ch'Pok taunts him about Alexander and calls him a coward who killed children to prove courage—demonstrating violent, impulsive behavior and poor emotional regulation (exactly the kind of public disgrace and ‘warrior obsession’ that would harm Alexander if he witnessed it or heard about it).",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Hearing escalates as Ch'Pok questions Worf’s Klingon identity, pushes him toward ‘bloodlust,’ then pivots to pitying Alexander to trigger Worf.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/identity threat response; provoked by accusations of cowardice and by Alexander being used as a moral cudgel (“you have no honour!”).",
+      "lines": [
+        "CH'POK: ...the person I pity most is Alexander. Because one day he will come to you and ask, Father who am I? ...the son of a small, frightened man...",
+        "(Worf hits Ch'Pok several times, knocking him down.)",
+        "CH'POK: I thought you said you'd never attack an unarmed man... I rest my case."
+      ]
+    },
+    {
+      "description": "Worf openly admits he ‘lives for battle’ and earlier expresses he ‘hoped’ Klingons would attack—an unhealthy combat-craving mindset that models toxic warrior obsession over measured Starfleet restraint (the kind of attitude that would teach Alexander that validation comes from violence and proving oneself).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Testimony about Worf’s motives and mindset before/during the convoy mission; Quark recounts Worf’s pre-mission statement, and Worf confirms excitement at combat as part of being Klingon.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Cultural identity: “I am a Klingon. We live for battle.” Also frames it as not interfering with duty (though later he admits it did).",
+      "lines": [
+        "WORF: I hope they do.",
+        "WORF: Of course. I am a Klingon. We live for battle.",
+        "WORF: ...I do not allow them to interfere with my duty or my professional judgement."
+      ]
+    },
+    {
+      "description": "Post-hearing, Worf confesses he took the mission with ‘something to prove’ and felt ‘finally’ he had a reason to attack Ch'Pok; he also describes feeling ‘a chance for vengeance’ when the Klingons attacked—showing his decisions are driven by pride, revenge, and identity insecurity rather than mature restraint (again, a damaging model for a son already burdened by Klingon honor politics).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Private conversation with Sisko in Worf’s quarters after Sisko exposes the Klingon staging; Worf self-reflects on his motives and admits compromised judgment.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Self-critique rather than justification: acknowledges he should not have accepted the mission; frames feelings as vengeance/pride impulses he failed to master.",
+      "lines": [
+        "WORF: ...I did have something to prove when I took command...",
+        "WORF: ...Finally... he had given me what I really wanted. A reason to attack him.",
+        "WORF: ...I had that same feeling when the Klingon ships first attacked. Finally, a chance for vengeance.",
+        "WORF: I should not have accepted the mission."
+      ]
+    }
+  ]
+}

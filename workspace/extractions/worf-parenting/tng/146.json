@@ -1,0 +1,59 @@
+{
+  "episode_num": "146",
+  "episode_title": "The Emissary",
+  "moments": [
+    {
+      "description": "Worf consistently presents as emotionally shut down and unable/unwilling to talk about feelings or relationships, repeatedly stonewalling K'Ehleyr (“I have nothing to say to you,” “What needs to be said?”). This illustrates the cold, repressed model of masculinity he later brings into parenting Alexander: withholding affection/communication rather than engaging emotionally.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "K'Ehleyr arrives as a Federation emissary; she and Worf have a past relationship. In multiple private conversations (Observation Lounge, Tactical, Transporter Room), she tries to discuss their history and feelings; Worf deflects into duty, rules, and silence.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly frames emotional openness as unnecessary; prioritizes duty/professionalism and Klingon stoicism over interpersonal connection.",
+      "lines": [
+        "K'EHLEYR: \"Aren't you going to greet me?\"",
+        "WORF: \"I have nothing to say to you.\"",
+        "K'EHLEYR: \"Talk to me.\"",
+        "WORF: \"I've noted that some people use humour as a shield. They talk much, yet say little.\"",
+        "K'EHLEYR: \"Whereas others take a simpler approach. Say nothing.\"",
+        "K'EHLEYR: \"Is honour all you care about? Don't you feel anything else?\"",
+        "WORF: (silence/deflection)",
+        "K'EHLEYR: \"You'd let me go without saying another word, wouldn't you?\"",
+        "WORF: \"What needs to be said?\""
+      ]
+    },
+    {
+      "description": "Worf uses ‘honour’ and Klingon tradition as coercive leverage in an intimate relationship, insisting they are effectively married and accusing K'Ehleyr of dishonour if she refuses the oath. This is the same honor-over-empathy framework he later imposes on Alexander (duty/tradition first; personal needs second).",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "After rekindling their relationship on the holodeck, Worf immediately escalates to demanding Klingon marriage rites and treats refusal as dishonour rather than respecting her autonomy and mixed-cultural identity.",
+      "alexander_reaction": "not present",
+      "worf_justification": "“It is our way,” honour and sacred tradition demand it; frames cultural ritual as binding regardless of her wishes.",
+      "lines": [
+        "WORF: \"We are mated.\"",
+        "WORF: \"And now we must solemnise our union with the oath.\"",
+        "K'EHLEYR: \"I'm not going to become your wife!\"",
+        "WORF: \"You already are.\"",
+        "WORF: \"You would dishonour our sacred traditions?\"",
+        "K'EHLEYR: \"They're not sacred. They're absurd!\"",
+        "WORF: \"That is a human attitude.\"",
+        "K'EHLEYR: \"I am human!\"",
+        "WORF: \"You are also Klingon!\"",
+        "WORF: \"It is our way!\""
+      ]
+    },
+    {
+      "description": "Worf’s interpersonal rigidity bleeds into work: he snaps at K'Ehleyr for being late and talks down to her (“Your devotion to duty is commendable, if belated”), modeling harsh, critical communication. This is the same tone he later uses with Alexander when Alexander doesn’t meet his expectations.",
+      "fail_type": "harsh_criticism",
+      "severity": "mild",
+      "context": "In the tactical room, Worf and K'Ehleyr collaborate on options for handling the T'Ong; their personal conflict makes Worf curt and judgmental.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as professionalism/duty and proper conduct; treats bluntness as appropriate discipline.",
+      "lines": [
+        "WORF: \"You are late.\"",
+        "WORF: \"Your devotion to duty is commendable, if belated.\"",
+        "WORF: \"And I do not appreciate being interrupted.\"",
+        "WORF: \"Are you going to carry out your duties, or aren't you?\""
+      ]
+    }
+  ]
+}

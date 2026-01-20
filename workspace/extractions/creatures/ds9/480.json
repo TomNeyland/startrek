@@ -1,0 +1,28 @@
+{
+  "episode_num": "480",
+  "episode_title": "Little Green Men",
+  "creatures": [
+    {
+      "name": "Alsatian dog",
+      "creature_type": "animal",
+      "context": "During the Ferengi shuttle sequence, an Alsatian dog is present in the observation area. The narration notes that 'weapons are produced and the alsatian dog looks interested,' highlighting the dog's reaction to the events.",
+      "description": "A domesticated Alsatian dog seen in the base; reacts to weapons being produced and later barks, with the dog eventually morphing into Odo.",
+      "lines": [
+        "Weapons are produced and the alsatian dog looks interested.",
+        "(The alsatian barks)",
+        "(The dog morphs into)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Gree worm",
+      "creature_type": "monster",
+      "context": "Quark references Rule of Acquisition two hundred and three, describing new customers as 'razor-toothed gree worms' in a simile about business risk.",
+      "description": "A fictional, razor-toothed worm used as a metaphor for customers; no physical description is provided in this scene beyond the metaphor.",
+      "lines": [
+        "New customers are like razor-toothed gree worms. They can be succulent, but sometimes they bite back."
+      ],
+      "is_simile": true
+    }
+  ]
+}

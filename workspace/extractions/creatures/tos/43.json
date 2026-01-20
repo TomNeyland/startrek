@@ -1,0 +1,36 @@
+{
+  "episode_num": "43",
+  "episode_title": "Bread And Circuses",
+  "creatures": [
+    {
+      "name": "sparrow",
+      "creature_type": "animal",
+      "context": "During the feast in the Proconsul's chamber, Claudius suggests sampling unusual foods from 'the sparrow broiled in garum.'",
+      "description": "A small bird mentioned as a dish at the meal.",
+      "lines": [
+        "CLAUDIUS: Oh, try the sparrow broiled in garum. Delicious. Or perhaps some of this roast kid. Lovely thing, isn't she?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "kid",
+      "creature_type": "animal",
+      "context": "Mentioned as another dish at the same feast line as sparrow.",
+      "description": "Goat meat (roast kid) served at the meal.",
+      "lines": [
+        "CLAUDIUS: Oh, try the sparrow broiled in garum. Delicious. Or perhaps some of this roast kid. Lovely thing, isn't she?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bull",
+      "creature_type": "animal",
+      "context": "A simile used by Maxim to describe Flavius’s pacifist nature during a moment of tension.",
+      "description": "A bull; used in a simile to compare someone's peaceful nature.",
+      "lines": [
+        "MAXIMUS: You’re as peaceful as a bull."
+      ],
+      "is_simile": true
+    }
+  ]
+}

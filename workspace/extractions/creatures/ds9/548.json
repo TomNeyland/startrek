@@ -1,0 +1,27 @@
+{
+  "episode_num": "548",
+  "episode_title": "Time's Orphan",
+  "creatures": [
+    {
+      "name": "Chester",
+      "creature_type": "animal",
+      "context": "Molly asks to bring Chester on the Golana trip; Keiko declines.",
+      "description": "Pet dog; Molly's companion; not described further.",
+      "lines": [
+        "MOLLY: Can we bring Chester?",
+        "KEIKO: I don't think that would a good idea, sweetie."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "grint hound",
+      "creature_type": "animal",
+      "context": "Worf mentions playing as a grint hound while recounting a moment with Kirayoshi.",
+      "description": "A canine/hound-like creature in Klingon culture; dog-like.",
+      "lines": [
+        "WORF: We were playing. I was pretending to be a grint hound and chased him. He was laughing so hard he did not look to see where he was going and fell against the edge of the table."
+      ],
+      "is_simile": false
+    }
+  ]
+}

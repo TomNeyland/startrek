@@ -1,0 +1,42 @@
+{
+  "episode_num": "466",
+  "episode_title": "Through The Looking",
+  "creatures": [
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Odo reports twenty seven voles in Morn's storeroom and the crew discuss vole infestations on the station, including a plan that suggests voles are like pets to Morn.",
+      "description": "Small rodent; considered pests on the station, with Morn owning several as 'pets'.",
+      "lines": [
+        "ODO: I found twenty seven voles in his storeroom.",
+        "QUARK: Vole infestations are not uncommon on this station. If you don't believe me, ask Chief O'Brien.",
+        "ODO: When I came in, he and Morn were painting numbers on the voles' backs.",
+        "SISKO: You were getting ready to stage a vole fight.",
+        "QUARK: A vole fight? I'm appalled. Do you really think that was what Morn was up to?",
+        "SISKO: Constable, I want the voles confiscated and removed from the station.",
+        "QUARK: You can't confiscate Morn's voles. They're like his pets."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "goldfish",
+      "creature_type": "animal",
+      "context": "Sisko offers to get Morn some goldfish as a potential replacement for the voles.",
+      "description": "Common freshwater pet fish kept in home aquariums.",
+      "lines": [
+        "SISKO: I'll see if I can get him some goldfish. Now, gentlemen, if you will excuse me, it's late."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Cardassian pig",
+      "creature_type": "animal",
+      "context": "ROM uses the insult 'Cardassian pigs' to describe Cardassians during a confrontation.",
+      "description": "Pig; used as a demeaning metaphor for Cardassians.",
+      "lines": [
+        "ROM: Those Cardassian pigs didn't kill your brother."
+      ],
+      "is_simile": false
+    }
+  ]
+}

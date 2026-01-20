@@ -1,0 +1,62 @@
+{
+  "episode_num": "492",
+  "episode_title": "Shattered Mirror",
+  "moments": [
+    {
+      "description": "Mirror-universe Worf (as Klingon Regent) treats Garak as a chained slave, humiliating him and making his freedom conditional on mass killing (“until every rebel…lies dead”). This models cruelty, domination, and bloodthirst as ‘Klingon’ virtue.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Klingon flagship bridge. Garak is marched in on a chain and collar; Worf interrogates/blames him for losing Terok Nor and demands he ‘redeem’ himself through violence.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames brutality as justice and ‘redemption in battle’; treats lethal violence and coercion as proper discipline.",
+      "lines": [
+        "WORF: \"You will be at my side, redeeming yourself in battle.\"",
+        "WORF: \"No. The collar stays until every rebel on Terok Nor lies dead at my feet.\"",
+        "WORF: \"Spoken like a Klingon.\""
+      ]
+    },
+    {
+      "description": "Worf lashes out violently and dishonorably by stabbing Garak during an interrogation based on suspicion (the key), then threatens to execute a subordinate if Garak dies—reckless cruelty presented as command.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Klingon bridge. Worf demands to know where a key is; despite Garak’s reasoning and lack of evidence, Worf escalates to lethal force. The key is then found elsewhere, proving the violence unjustified.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Claims Garak is lying and uses fear/punishment to enforce obedience; treats torture/maiming as acceptable problem-solving.",
+      "lines": [
+        "WORF: \"You are lying.\"",
+        "WORF: \"We will see about that.\"",
+        "(Worf stabs Garak in the abdomen.)",
+        "GARAK: \"Now do you believe me?\"",
+        "WORF: \"If he dies, you die.\""
+      ]
+    },
+    {
+      "description": "Worf openly endorses and plans genocidal revenge: retaking Terok Nor by killing rebels, enslaving survivors, and making Garak ‘contemplate failure’ in forced labor—an explicit embrace of tyranny and collective punishment.",
+      "fail_type": "bad_role_model",
+      "severity": "devastating",
+      "context": "During the battle with the rebel Defiant, Worf taunts Garak with lifelong slavery for failure and orders relentless fire; his end-state is extermination/enslavement rather than any honorable military objective.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Equates total domination and punishment with ‘honor’ and restoring control; frames defeat as requiring harsh retribution.",
+      "lines": [
+        "WORF: \"Terok Nor will soon be ours again.\"",
+        "WORF: \"Then you can spend the rest of your life contemplating your failure as you labour alongside the other slaves in the ore processing centre.\"",
+        "WORF: \"Concentrate your fire on that ship.\"",
+        "WORF: \"I want that ship destroyed now!\""
+      ]
+    },
+    {
+      "description": "After losing the engagement, Worf refuses accountability and immediately pivots to vengeance, insisting betrayal is the only explanation and ordering punitive action against the ‘traitor’ and then the rebels—modeling scapegoating and revenge obsession.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Post-battle on the Klingon bridge. The Alliance fleet retreats; Worf reacts by assuming treachery and fixating on punishment rather than assessing his own tactics or the situation.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protects his ego/‘honor’ by externalizing failure as betrayal; justifies retaliatory punishment as necessary.",
+      "lines": [
+        "WORF: \"I have been betrayed! There can be no other explanation for my defeat.\"",
+        "WORF: \"The traitor must be found and punished.\"",
+        "WORF: \"The Intendant. Of course.\"",
+        "WORF: \"And while you dispose of the Intendant, I will dispose of the rebels.\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "524",
+  "episode_title": "Warhead",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Get a transporter lock on our people. We'll jettison the whole damn section if we have to."
+      ],
+      "context": "On the Bridge, after the weapon has been rearmed and the away team situation is tense. Janeway signals that Voyager will sacrifice a ship section if necessary to retrieve the hostage crew and neutralize the threat.",
+      "target": "Voyager's Sickbay/deck five section",
+      "reason": "To compel action to transport the away team and prevent the weapon from detonating",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: If you detonate now, you'll destroy yourself and your companions. Is that what you want?"
+      ],
+      "context": "During the standoff with the sentient bomb in Sickbay/near the viewscreen, Janeway directly warns the bomb of the consequences of detonating.",
+      "target": "BOMB/EMH and its companion unit",
+      "reason": "To deter the bomb from detonating and protect the crew",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

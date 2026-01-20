@@ -1,0 +1,56 @@
+{
+  "episode_num": "213",
+  "episode_title": "The Masterpiece Society",
+  "creatures": [
+    {
+      "name": "cricket",
+      "creature_type": "animal",
+      "context": "Stage direction in the Shrubbery scene mentions crickets to indicate evening.",
+      "description": "Crickets, a common night-time insect.",
+      "lines": [
+        "(Evening if the crickets are an indication, and a young man is playing Chopin to a small audience when there is a tremor)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "microscopic lifeform",
+      "creature_type": "microorganism",
+      "context": "Conor states that every microscopic lifeform is part of a master design within the biosphere.",
+      "description": "Part of the biosphere, alongside plant life, as part of a master design.",
+      "lines": [
+        "Every plant life, every microscopic lifeform is part of a master design."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "egg",
+      "creature_type": "other",
+      "context": "Conor uses the egg as a simile to describe fragility.",
+      "description": "Egg referenced in a simile about fragility and reconstructibility.",
+      "lines": [
+        "CONOR: We are every bit as fragile as an egg and as impossible to reconstruct."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Humpty Dumpty",
+      "creature_type": "mythological",
+      "context": "Nursery rhyme recited by Conor and Troi during a tense moment in the biosphere section.",
+      "description": "Fictional nursery rhyme character referenced in dialogue.",
+      "lines": [
+        "CONOR: Humpty Dumpty sat on a wall. Humpty Dumpty had a great fall."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Part of the Humpty Dumpty nursery rhyme referenced in dialogue.",
+      "description": "Horse referenced in the line about all the King's horses.",
+      "lines": [
+        "CONOR + TROI: All the King's horses and all the King's Men, couldn't put Humpty together again."
+      ],
+      "is_simile": false
+    }
+  ]
+}

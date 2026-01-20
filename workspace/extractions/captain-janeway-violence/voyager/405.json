@@ -1,0 +1,33 @@
+{
+  "episode_num": "405",
+  "episode_title": "The Raven",
+  "moments": [
+    {
+      "lines": [
+        "Target their weapons array."
+      ],
+      "context": "On the bridge during the confrontation with the B'omar vessels; Voyager is engaged in a tense battle and Janeway orders the crew to disable the enemy by targeting their weapons.",
+      "target": "B'omar vessels' weapons systems",
+      "reason": "To neutralize the immediate threat and gain the upper hand in the engagement.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "You've left me no choice, Chancellor."
+      ],
+      "context": "Bridge confrontation following Gauman's threats that Voyager will be destroyed; Janeway asserts that peaceful options have been exhausted and action must be taken.",
+      "target": "Chancellor Gauman (B'omar Sovereignty)",
+      "reason": "Gauman's threats have left no peaceful alternative; Janeway must escalate to protect Voyager and crew.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "If it fails and you're unable to reason with her, you have my authorisation to stop her with any force necessary."
+      ],
+      "context": "Bridge scene regarding Seven of Nine and the Doctor's resequencer; Janeway grants authority to use force if persuasion fails to reintegrate Seven or prevent further harm.",
+      "target": "Seven of Nine",
+      "reason": "To ensure Voyager's safety by preventing Seven from rejoining the Borg if reasoning with her fails.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

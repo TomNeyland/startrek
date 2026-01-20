@@ -1,0 +1,15 @@
+{
+  "episode_num": "109",
+  "episode_title": "Justice",
+  "series": "tng",
+  "similes": [
+    {
+      "line": "RIKER: When has justice ever been as simple as a rulebook?",
+      "speaker": "RIKER",
+      "adjective": "simple",
+      "referent": "rulebook",
+      "referent_type": "object",
+      "is_scifi": false
+    }
+  ]
+}

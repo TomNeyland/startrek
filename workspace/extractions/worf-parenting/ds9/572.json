@@ -1,0 +1,56 @@
+{
+  "episode_num": "572",
+  "episode_title": "Tacking Into The Wind",
+  "moments": [
+    {
+      "description": "Worf proposes resolving Gowron’s dangerous, ego-driven war strategy via internal Klingon politics—pushing Martok to challenge the Chancellor during wartime—showing his reflex to prioritize Klingon honor/power structures over stability and lives (and normalizing lethal power contests as ‘duty’).",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "After Martok is critically injured in a disastrous offensive, Worf meets Sisko and argues Gowron is intentionally engineering defeats to politically destroy Martok, then later presses Martok to challenge Gowron despite Martok calling it treasonous and dishonourable in wartime.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as protecting the Empire and a matter of duty/honor—Gowron is ‘leading us all to ruin’ and must be stopped by Klingon custom.",
+      "lines": [
+        "WORF: \"I suspect the Chancellor cannot see anything at the moment except for one man.\"",
+        "WORF: \"These attacks against the Dominion are designed to humiliate the General in the eyes of the Empire.\"",
+        "WORF: \"Something has to be done.\"",
+        "WORF: \"Agreed. And I do have a solution.\"",
+        "WORF: \"Gowron is leading us all to ruin. It is your duty to challenge him to protect the Empire.\""
+      ]
+    },
+    {
+      "description": "Worf pressures Martok with absolutist ‘honor’ rhetoric and refuses to accept Martok’s ethical objection, illustrating Worf’s rigid warrior-code obsession and emotional bluntness—poor role-model behavior that glorifies internal violence as governance.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the infirmary, Martok rejects the idea of challenging Gowron as oath-breaking and dishonourable during war; Worf escalates the argument, insisting leadership must be seized and that Gowron’s actions make the duel honorable.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Recasts the duel as morally necessary: Gowron is dishonorable, so opposing him becomes honorable duty.",
+      "lines": [
+        "MARTOK: \"Challenge Gowron? In the middle of a war? It's treasonous.\"",
+        "WORF: \"Gowron is leading us all to ruin.\"",
+        "MARTOK: \"Where is the honour in that?\"",
+        "WORF: \"He is sacrificing our troops for his own petty reasons. Where is the honour in that?\"",
+        "WORF: \"You are not listening.\""
+      ]
+    },
+    {
+      "description": "Worf initiates and carries through a lethal challenge duel, killing Gowron and performing a triumphal Klingon death ritual, then immediately frames it as ‘for the Empire’—a stark example of violent, blood-and-honor problem-solving that would be a damaging model for a child (and consistent with the warrior-obsession that harmed Alexander).",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Klingon wardroom: Gowron orders another likely-suicidal offensive; Worf publicly condemns him as dishonorable, resigns his Starfleet status in the moment, formally challenges him, and kills him in combat. The room then chants Worf’s name before he transfers the cloak to Martok.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Claims he acted for Klingon honor and the greater good of the Empire, not personal power; uses tradition/ritual legitimacy and then declines the chancellorship as proof of purity.",
+      "lines": [
+        "WORF: \"No. We cannot attack Sarpedion.\"",
+        "WORF: \"You rule without wisdom and without honour.\"",
+        "WORF: \"You are squandering our ships and our lives on a petty act of vengeance.\"",
+        "GOWRON: \"If you were a true Klingon, I would kill you where you stand.\"",
+        "WORF: \"What I say now, I say as a member of the House of Martok, not a Starfleet officer.\"",
+        "WORF: \"You have dishonoured yourself and the Empire and you are not worthy to lead the Council.\"",
+        "GOWRON: \"There can be only one answer to that.\"",
+        "WORF: \"Wait. Hear me. Hear me! What I have done was for the Empire.\"",
+        "WORF: \"I am not the man to usher in that day.\"",
+        "WORF: \"Hail, Martok! Leader of the Empire!\""
+      ]
+    }
+  ]
+}

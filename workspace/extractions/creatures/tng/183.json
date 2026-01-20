@@ -1,0 +1,16 @@
+{
+  "episode_num": "183",
+  "episode_title": "Final Mission",
+  "creatures": [
+    {
+      "name": "seraphim",
+      "creature_type": "mythological",
+      "context": "During the cavern encounter, the crew witnesses intruders rushing into the cavern. Picard remarks with a simile that the rush resembles the seraphim from Raiders of the Lost Ark.",
+      "description": "Mythological beings referenced as a comparison for the rushing intruders; no physical description provided in dialogue.",
+      "lines": [
+        "(some things rush into the cavern, rather like the seraphim from Raiders of the Lost Ark)"
+      ],
+      "is_simile": true
+    }
+  ]
+}

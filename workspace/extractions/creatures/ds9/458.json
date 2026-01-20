@@ -1,0 +1,16 @@
+{
+  "episode_num": "458",
+  "episode_title": "Past Tense part 2",
+  "creatures": [
+    {
+      "name": "animals",
+      "creature_type": "animal",
+      "context": "During the riot broadcast, BC remarks that if people are treated like animals, they may react violently, using 'animals' as a dehumanizing metaphor for the crowd.",
+      "description": "Generic reference to humans described as animals in a simile/metaphor.",
+      "lines": [
+        "When you treat people like animals, you're gonna get bit."
+      ],
+      "is_simile": true
+    }
+  ]
+}

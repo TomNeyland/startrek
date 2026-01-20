@@ -1,0 +1,89 @@
+{
+  "episode_num": "713",
+  "episode_title": "The Void",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Return fire. Can you identify them?"
+      ],
+      "context": "Voyager comes under fire from a Vaadwaur vessel; Janeway orders the crew to fire back to defend and identify the attackers.",
+      "target": "Vaadwaur attacker(s) on the first ship",
+      "reason": "To defend Voyager and identify the attackers.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Reroute power to the auxiliary emitters and return fire."
+      ],
+      "context": "Shields are compromised; Janeway commands rerouting power to emitters and ordering return fire.",
+      "target": "Vaadwaur attacker(s)",
+      "reason": "To intensify offensive response and attempt to disable attackers.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Disable their engines."
+      ],
+      "context": "After sustained attack, Voyager aims to disable the engines of the attacking ship to stop its pursuit.",
+      "target": "Vaadwaur ship",
+      "reason": "To prevent further pursuit and protect the ship.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Charge weapons."
+      ],
+      "context": "In the heat of combat, Janeway orders arming weapons in preparation for engagement.",
+      "target": "Unknown aggressors",
+      "reason": "To ready Voyager for combat.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Target Valen's shields and fire.",
+        "JANEWAY: Lock onto whatever belongs to us and transport it to the cargo bay."
+      ],
+      "context": "Valen's ship is engaged; Voyager aims to disable Valen's shields and to recover stolen items by transport.",
+      "target": "Valen's ship",
+      "reason": "To neutralize the threat and recover Voyager's property (food, deuterium, etc.).",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Take his weapons out.",
+        "JANEWAY: Hail the new ship."
+      ],
+      "context": "Valen's ship is a threat; Voyager disables its weapons and opens communications with a potential ally ship.",
+      "target": "Valen's ship (and the new ship)",
+      "reason": "To reduce the threat and coordinate with potential allies.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Fire torpedoes."
+      ],
+      "context": "During the clash with multiple ships, Voyager fires torpedoes to disable or destroy targets.",
+      "target": "Enemy ships (Valen's fleet and allied vessel)",
+      "reason": "Defense and offensive action to repulse attackers.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Either you give it back, or we'll take it."
+      ],
+      "context": "Confronting Valen about stolen deuterium/food; Janeway gives an ultimatum to recover Voyager's property.",
+      "target": "Valen",
+      "reason": "To retrieve stolen resources and enforce Alliance terms.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Get a weapons lock on him. We've been fooled by unexpected allies before."
+      ],
+      "context": "Three-ship engagement; Janeway orders locking weapons on Mister Garon to preempt potential betrayal.",
+      "target": "Mister Garon (his ship)",
+      "reason": "To secure defense given uncertainty about alliances.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

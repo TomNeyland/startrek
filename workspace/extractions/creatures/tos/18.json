@@ -1,0 +1,27 @@
+{
+  "episode_num": "18",
+  "episode_title": "The Squire of Gothos",
+  "creatures": [
+    {
+      "name": "Salt Monster",
+      "creature_type": "monster",
+      "context": "A creature displayed as part of the room's exhibits in the drawing room of Gothos; Trelanes fires at it and it is disintegrated.",
+      "description": "A creature referred to as the Salt Monster; no description given in dialogue.",
+      "lines": [
+        "(They head down steps into the room, past the Salt Monster in an alcove)",
+        "(He fires it at the Salt Monster, who is disintegrated)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wood nymph",
+      "creature_type": "mythological",
+      "context": "Trelane refers to Teresa Ross as 'my little wood nymph' while inviting her to dance in the drawing room.",
+      "description": "A mythological forest-nymph; used as a term of endearment.",
+      "lines": [
+        "TRELANE: Ah, come, my little wood nymph. Won't you dance with your swain? (to Uhura) Give us some sprightly music, my dear girl."
+      ],
+      "is_simile": false
+    }
+  ]
+}

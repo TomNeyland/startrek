@@ -1,0 +1,83 @@
+{
+  "episode_num": "111",
+  "episode_title": "Heroes and Demons",
+  "creatures": [
+    {
+      "name": "Grendel",
+      "creature_type": "monster",
+      "context": "Grendel is the Beowulf central monster in the holodeck Beowulf narrative; Chakotay and others discuss the creature and want to see it in the holodeck.",
+      "description": "The monster terrorizing the Danish hall and Beowulf's foe; described as a murderous creature that attacks Beowulf's kingdom.",
+      "lines": [
+        "CHAKOTAY: That's the monster who's been attacking you.",
+        "HROTHGAR: Repelled by light and laughter, the beast waits until we slumber. Then bereft of remorse, Grendel comes in murderous rage to my hall to take my people, and there is nothing anyone can do to stop it.",
+        "FREYA: The body of Beowulf is gone, dragged down to Grendel's foul lair, no doubt. The beast leaves no traces.",
+        "CHAKOTAY: Then I think we'd like to see this Grendel for ourselves.",
+        "CHAKOTAY: I think Grendel may be paying us a visit.",
+        "TUVOK: Captain, the holo-characters told us Kim was killed by Grendel."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "elk",
+      "creature_type": "animal",
+      "context": "During the Beowulf holodeck sequence, Hrothgar lists elk as game and describes its scarcity in the current land; it's served at the feast.",
+      "description": "A large game animal; used as a feast item in the Great Hall scene.",
+      "lines": [
+        "HROTHGAR: Elk. When I built this hall, the forest ran thick with them. But today, game's more scarce. Enjoy it, Lord Schweitzer. It is a great delicacy in our land."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Freya explains Atuta broth before battle; she mentions using a bear spirit as part of their strength.",
+      "description": "A reference to the spirit of a bear invoked by the Atuta broth to grant strength.",
+      "lines": [
+        "FREYA: We brew the Atuta into a broth which we drink before battle. It brings on the spirit of the bear and gives us strength to swing our swords."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "photonic beings",
+      "creature_type": "other",
+      "context": "The crew discovers photonic beings living in the protostar; they are intelligent life forms; they can manifest on the holodeck as holo-characters and later release the crew.",
+      "description": "Energy-based alien life forms living in a protostar; intelligent; can manifest on the holodeck and interact with the crew.",
+      "lines": [
+        "JANEWAY: We have good evidence now that there are photonic beings that live in that protostar. Life forms that have intelligence.",
+        "JANEWAY: These beings can manifest themselves on the holodeck in the matrix of a holo-character. That's how they were able to take our crew members hostage.",
+        "JANEWAY: If I took the life form onto the holodeck and released it to Grendel, maybe they'll understand and release our people."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Paronisti measles",
+      "creature_type": "microorganism",
+      "context": "Beowulf holodeck tale; the doctor mentions stopping its spread as part of his story.",
+      "description": "A fictional measles-like disease mentioned in the Beowulf holodeck tale; reference to a disease to illustrate vaccine development.",
+      "lines": [
+        "UNFERTH: Well, there was the time I managed to stop the spread of Paronisti measles before it became epidemic. For a while, things were touch-and-go. Six people came down with it. Fortunately, I was able to isolate the endoplasmic virus and replicate it in order to form an antibody. Even then, it wasn't altogether clear I could create an effective vaccine, but I worked at it for seventy four hours straight and managed to create an inoculation that successfully protected the crew."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "endoplasmic virus",
+      "creature_type": "microorganism",
+      "context": "As part of the Paronisti measles story, the virus is isolated and used to form an antibody; included in the same line.",
+      "description": "A virus described by the Beowulf holodeck tale; the microbe used to create a vaccine within the story.",
+      "lines": [
+        "UNFERTH: Well, there was the time I managed to stop the spread of Paronisti measles before it became epidemic. For a while, things were touch-and-go. Six people came down with it. Fortunately, I was able to isolate the endoplasmic virus and replicate it in order to form an antibody. Even then, it wasn't altogether clear I could create an effective vaccine, but I worked at it for seventy four hours straight and managed to create an inoculation that successfully protected the crew."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "demon",
+      "creature_type": "mythological",
+      "context": "Unferth calls Schweitzer a demon during the Beowulf sequence on the holodeck; a metaphorical threat.",
+      "description": "Mythological demon; used as an epithet by Unferth toward Schweitzer during a duel within the Beowulf holodeck narrative.",
+      "lines": [
+        "UNFERTH: Prepare to die, demon."
+      ],
+      "is_simile": false
+    }
+  ]
+}

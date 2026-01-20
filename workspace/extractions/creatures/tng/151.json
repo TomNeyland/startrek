@@ -1,0 +1,37 @@
+{
+  "episode_num": "151",
+  "episode_title": "The Survivors",
+  "creatures": [
+    {
+      "name": "Douwd",
+      "creature_type": "other",
+      "context": "The survivor Kevin Uxbridge reveals that he is a Douwd, an immortal alien being with disguises, and describes his life with his Earth wife and his actions.",
+      "description": "An immortal being capable of disguises and powerful abilities; Kevin explains his backstory and the events on Rana Four, including creating a replica of the house and his later destruction of the Husnock.",
+      "lines": [
+        "KEVIN: Very well. For what it's worth. I am a Douwd. An immortal being of disguises and false surroundings. I have lived in this galaxy for many thousands of years although until today, no one has known my true identity. Once, while traveling in human form, I chanced to fall in love with an Earth woman. I put aside my powers and became her husband. Our life was happy and rich. Eventually we came to this planet to live our final years. Now she is dead. She never knew what I really was."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Husnock",
+      "creature_type": "monster",
+      "context": "Kevin recounts the Husnock, a violent alien species whose attack killed Rana Four; he later destroys them.",
+      "description": "A species of hideous intelligent beings known for aggression and destruction; they attacked Rana Four. Kevin says he could have destroyed them with a thought but chose not to at first, and ultimately destroyed them.",
+      "lines": [
+        "KEVIN: Belonging to the Husnock, a species of hideous intelligence who knew only aggression and destruction. I could have destroyed them with a mere thought, but I did not do so.",
+        "KEVIN: I destroyed the Husnock."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Creature of light",
+      "creature_type": "other",
+      "context": "During the final confrontation, Kevin briefly morphs into a form of light, highlighting his powers.",
+      "description": "A brief manifestation of Kevin's Douwd power, appearing as a creature of light before vanishing.",
+      "lines": [
+        "(Kevin turns briefly into a creature of light, then disappears)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

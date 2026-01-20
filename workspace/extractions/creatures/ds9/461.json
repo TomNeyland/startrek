@@ -1,0 +1,33 @@
+{
+  "episode_num": "461",
+  "episode_title": "Destiny",
+  "creatures": [
+    {
+      "name": "viper",
+      "creature_type": "animal",
+      "context": "The Bajoran prophecy spoken by Vedek Yarka references vipers returning to their nest in the sky, using vipers as a symbolic metaphor for Cardassians and later implying the vipers are connected to the comet fragments; the term is repeatedly used as a metaphor for Cardassians.",
+      "description": "Venomous snake; used as prophetic imagery and as a metaphor for people (Cardassians) in the dialogue.",
+      "lines": [
+        "YARKA: Trakor's words are clear. When the river wakes, stirred once more to Janir's side, three vipers will return to their nest in the sky. The river has awoken, Emissary.",
+        "ULANI: Now those are about the two friendliest vipers I've ever met.",
+        "KIRA: The river has returned to Janir, the three vipers, now the Sword of Stars.",
+        "SISKO: The prophecy came true. All of it. We just misinterpreted Trakor's words. The three vipers. He wasn't talking about the Cardassians. He meant the three comet fragments.",
+        "SISKO: Where you see vipers, I see three scientists."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "Quark mentions there will be no live vole fights on the Promenade, and describes potential Cardassian involvement with voles in a fight, which Odo and Sisko respond to.",
+      "description": "Small rodent kept for entertainment; used in a proposed fight scenario between Cardassians and local population.",
+      "lines": [
+        "QUARK: There'll be no live vole fights on the Promenade, Quark.",
+        "QUARK: I would never be party to anything so cruel and inhumane. But, of course, if some Cardassians happened to bring their voles along and they happened to get into a fight, I could hardly be held responsible for",
+        "ODO: Oh, yes you could.",
+        "SISKO: And you will be."
+      ],
+      "is_simile": false
+    }
+  ]
+}

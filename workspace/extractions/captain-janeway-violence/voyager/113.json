@@ -1,0 +1,15 @@
+{
+  "episode_num": "113",
+  "episode_title": "Faces",
+  "moments": [
+    {
+      "lines": [
+        "Mister Ayala, scan for any alien vessels in the sector. Commander, we know from past experience that our phasers can disrupt that forcefield. I want to find out what's in there."
+      ],
+      "context": "Captain Janeway on the bridge orders a scan for alien vessels and states that phasers can disrupt the Vidiians' forcefield to see what's beyond.",
+      "target": "Vidiians' forcefield blocking the tunnel",
+      "reason": "To breach the forcefield and determine what lies behind it and locate the away team.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

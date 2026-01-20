@@ -1,0 +1,70 @@
+{
+  "episode_num": "479",
+  "episode_title": "Starship Down",
+  "moments": [
+    {
+      "description": "Worf aggressively critiques Ensign Carson's performance after a weapons drill and immediately orders another drill with a 15% improvement demand, framing 'unacceptable' as the baseline. This models harsh, punitive leadership rather than supportive coaching.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the Defiant bridge before the Jem'Hadar engagement, routine readiness review.",
+      "alexander_reaction": "not present",
+      "worf_justification": "High standards/combat readiness; duty to ship security.",
+      "lines": [
+        "WORF: These response times are unacceptable, Ensign.",
+        "WORF: I want these response times reduced by fifteen percent. Schedule another drill."
+      ]
+    },
+    {
+      "description": "After taking command in Engineering, Worf immediately belittles Muniz's improvised helm/control configuration instead of acknowledging the emergency workaround, demanding a 'standard layout' even though they're operating from makeshift consoles.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "Bridge is crippled; Sisko is injured; O'Brien's team is trying to route command functions to Engineering consoles.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Order/clarity under pressure; needs instant readability in combat.",
+      "lines": [
+        "WORF: I will take command from here. Who configured these helm controls?",
+        "MUNIZ: I did, sir.",
+        "WORF: They are not laid out properly.",
+        "WORF: I need to be able to ascertain our status at a glance. Reconfigure these controls to their standard layout."
+      ]
+    },
+    {
+      "description": "Worf assigns Stevens a difficult task and caps it with an unforgiving expectation, signaling that anything short of perfection is unacceptable rather than building confidence in non-bridge personnel thrust into crisis roles.",
+      "fail_type": "impossible_expectations",
+      "severity": "moderate",
+      "context": "Engineering crew are substituting for bridge functions while the ship is damaged and in a gas giant atmosphere.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Crisis demands maximum performance; 'no excuses' combat mindset.",
+      "lines": [
+        "WORF: Mister Stevens, you will operate the echo-location system we've been using to track the Jem'Hadar.",
+        "STEVENS: I'll do my best.",
+        "WORF: I expect nothing less."
+      ]
+    },
+    {
+      "description": "Worf threatens to replace Stevens if he can't execute an order, despite Stevens explaining the structural integrity field is already at its limit. This is intimidation over problem-solving—an example of domineering, punitive command behavior.",
+      "fail_type": "harsh_criticism",
+      "severity": "severe",
+      "context": "A torpedo has struck; systems are strained compensating for a hull breach; Worf demands further recalibration despite capacity limits.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Mission urgency; belief that compliance is mandatory and achievable with sufficient will/competence.",
+      "lines": [
+        "STEVENS: The field generators are already at their limit compensating for the hull breach on deck two.",
+        "WORF: I am aware of the situation. If you cannot carry out my orders, I will find someone who can."
+      ]
+    },
+    {
+      "description": "Other characters explicitly call out Worf's overbearing, harsh management style and tell him to 'give them a little slack' and 'encouragement,' underlining that Worf's default mode is excessive pressure and criticism—behavior that maps onto how he treats subordinates (and, by extension, is consistent with his cold parenting style elsewhere).",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "O'Brien privately confronts Worf about how he is treating the engineering crew during the crisis.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly: discipline/control is required; he only concedes partially.",
+      "lines": [
+        "O'BRIEN: With all due respect, I think you're riding the men a bit hard.",
+        "O'BRIEN: Give them a little slack. Ease up on the reins. Let them do what they're good at, and give them a little encouragement now and then.",
+        "WORF: I will take it under consideration."
+      ]
+    }
+  ]
+}

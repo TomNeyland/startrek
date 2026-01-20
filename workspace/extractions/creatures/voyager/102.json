@@ -1,0 +1,26 @@
+{
+  "episode_num": "102",
+  "episode_title": "Parallax",
+  "creatures": [
+    {
+      "name": "tiger",
+      "creature_type": "animal",
+      "context": "Torres is pacing in her quarters, described with the simile “like a caged tiger” to show her agitation.",
+      "description": "A tiger; a large predatory cat used here as a simile to illustrate B'Elanna Torres's restlessness and agitation.",
+      "lines": [
+        "B'Elanna is pacing like a caged tiger."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "chipmunk",
+      "creature_type": "animal",
+      "context": "The Emergency Medical Hologram's voice is described as sounding like a Chipmunk while in Sickbay/Bridge scenes.",
+      "description": "Chipmunk, a small North American rodent, used in a simile to describe the EMH's high-pitched, rapid voice.",
+      "lines": [
+        "He also sounds rather like a Chipmunk."
+      ],
+      "is_simile": true
+    }
+  ]
+}

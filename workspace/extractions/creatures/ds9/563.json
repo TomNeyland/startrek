@@ -1,0 +1,26 @@
+{
+  "episode_num": "563",
+  "episode_title": "Field of Fire",
+  "creatures": [
+    {
+      "name": "Saurian",
+      "creature_type": "animal",
+      "context": "Ezri mentions real Saurian brandy in conversation, identifying a beverage associated with the Saurian species.",
+      "description": "Saurians are an alien species; the line references a brandy named after them and notes it as Captain Sisko's favourite.",
+      "lines": [
+        "I never had real Saurian brandy before. It's Captain Sisko's favourite."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dax symbiont",
+      "creature_type": "parasite",
+      "context": "Ezri reveals that Joran was a host to the Dax symbiont, drawing a parallel to Ezri's own status as a Dax host.",
+      "description": "The Dax symbiont is an alien life form that inhabits hosts; Ezri and Joran are connected through this symbiotic relationship.",
+      "lines": [
+        "He killed three people. He was a host to the Dax symbiont, just like me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

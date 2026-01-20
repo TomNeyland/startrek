@@ -1,0 +1,16 @@
+{
+  "episode_num": "217",
+  "episode_title": "The Outcast",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Riker cites a line from a children's nursery rhyme about gender while discussing human sexes, using 'Snips and snails and puppy dog tails?' as part of the conversation.",
+      "description": "A domestic dog referenced in the nursery rhyme commonly used to illustrate gender differences in humans.",
+      "lines": [
+        "RIKER: Snips and snails and puppy dog tails?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

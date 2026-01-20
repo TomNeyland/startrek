@@ -1,0 +1,42 @@
+{
+  "episode_num": "1",
+  "episode_title": "The Cage",
+  "creatures": [
+    {
+      "name": "fanged ape",
+      "creature_type": "animal",
+      "context": "In Pike's Talosian cage, the illusion includes a fanged ape among other scary shadows.",
+      "description": "An ape with fangs, part of the menagerie displayed to Pike.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "giant bird",
+      "creature_type": "animal",
+      "context": "In Pike's Talosian cage, the illusion includes a giant bird among other scary shadows.",
+      "description": "A large avian creature presented as part of the zoo illusion.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "horse",
+      "creature_type": "animal",
+      "context": "Pike mentions having two horses in his life as part of his reminiscence, foreshadowing the Talosian illusion.",
+      "description": "Earth horses referenced in Pike's memories as part of his home life.",
+      "lines": [
+        "Remember I told you I had two horses, and we used to take some food and ride out all day."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "zoological specimens",
+      "creature_type": "other",
+      "context": "Talosians maintain a zoo-like collection of specimens derived from life forms across the galaxy.",
+      "description": "A collection of specimens displayed by the Talosians; not specified by species.",
+      "lines": [
+        "VINA: They have a whole collection of specimens, descendants of life brought back long ago from all over this part of the galaxy."
+      ],
+      "is_simile": false
+    }
+  ]
+}

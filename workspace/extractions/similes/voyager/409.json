@@ -1,0 +1,15 @@
+{
+  "episode_num": "409",
+  "episode_title": "Concerning Flight",
+  "series": "voyager",
+  "similes": [
+    {
+      "line": "And so you shall, this very evening, but I caution you. He is as ruthless as a Borgia.",
+      "speaker": "DA VINCI",
+      "adjective": "ruthless",
+      "referent": "Borgia",
+      "referent_type": "person",
+      "is_scifi": false
+    }
+  ]
+}

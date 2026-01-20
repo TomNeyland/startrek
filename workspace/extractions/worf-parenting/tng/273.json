@@ -1,0 +1,159 @@
+{
+  "episode_num": "273",
+  "episode_title": "Firstborn",
+  "moments": [
+    {
+      "description": "Worf responds to Alexander being late/forgetful by framing it as moral failure (“distracted by foolishness”) and immediately pivots into a rigid warrior-indoctrination speech instead of checking in with Alexander’s feelings or interests.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "After school, Worf waits to discuss Alexander’s future/Ascension. Alexander arrives late, and Worf has been hit with a water balloon.",
+      "alexander_reaction": "Apologizes repeatedly, seems confused and disengaged when Worf launches into the speech (“What?”).",
+      "worf_justification": "Treats discipline and focus as necessary tempering for the ‘path of the warrior.’",
+      "lines": [
+        "WORF: I asked you to meet me here after school. I have been waiting for you.",
+        "WORF: You forgot because you allowed yourself to be distracted by foolishness.",
+        "WORF: There is something very important I want to discuss with you. It concerns your future. Sit."
+      ]
+    },
+    {
+      "description": "Worf pressures Alexander toward the Rite of Ascension with an ultimatum and identity-shaming (“never be able to become a true Klingon warrior”), turning a ‘choice’ into a fear-based loyalty test.",
+      "fail_type": "impossible_expectations",
+      "severity": "severe",
+      "context": "Worf presents the kor'tova candles and asks Alexander to light one to declare intent to become a warrior.",
+      "alexander_reaction": "Explicitly refuses; cites his mother’s stance; calls out Worf’s contradiction (“You just said it was up to me”).",
+      "worf_justification": "Klingon tradition and deadlines; belief Alexander will regret not conforming later.",
+      "lines": [
+        "WORF: Go ahead.",
+        "ALEXANDER: What if I don't want to?",
+        "WORF: If you do not participate in the rite before the age of thirteen years, you will never be able to become a true Klingon warrior.",
+        "ALEXANDER: Well I don't care about that.",
+        "ALEXANDER: Mother always said that I didn't have to do any of this Klingon stuff if I didn't want.",
+        "ALEXANDER: Okay then. I'm not going to do it.",
+        "ALEXANDER: You just said it was up to me. I don't want to be a warrior."
+      ]
+    },
+    {
+      "description": "Worf admits to Picard that his first instinct is to compartmentalize/override personal life for duty (“make sure my personal affairs do not interfere with my duties”), modeling emotional suppression rather than engaged parenting.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Picard notices Worf is distracted in a briefing and asks what’s wrong.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Starfleet duty-first mindset; personal issues treated as interference.",
+      "lines": [
+        "PICARD: I noticed several times during the briefing that you appeared to be a bit distracted.",
+        "WORF: I apologise. In the future, I will make sure my personal affairs do not interfere with my duties."
+      ]
+    },
+    {
+      "description": "Worf allows/encourages an environment where Alexander is exposed to lethal violence and then told to run, reinforcing that ‘warrior life’ is normal and that Alexander is helpless in crises.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On Maranga Four, they’re attacked by Klingon robbers; Worf fights with blades while Alexander flees.",
+      "alexander_reaction": "Runs as ordered; later admits fear and helplessness (“I didn't know what to do.”).",
+      "worf_justification": "Immediate survival; Klingon readiness for violence.",
+      "lines": [
+        "WORF: Run, Alexander."
+      ]
+    },
+    {
+      "description": "Worf and K’mtar frame Alexander’s development primarily in terms of combat readiness (“He could be better”; “must” handle a bat'leth), reinforcing conditional approval tied to warrior competence.",
+      "fail_type": "disappointment",
+      "severity": "moderate",
+      "context": "In Worf’s quarters, K’mtar questions Alexander’s fighting skills and Ascension readiness; Worf agrees he’s behind.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Family honor/leadership expectations for House of Mogh; approaching Ascension.",
+      "lines": [
+        "K'MTAR: How are his fighting skills? Can he handle a bat'leth?",
+        "WORF: He is learning. He could be better.",
+        "K'MTAR: He must. He's nearing the age of ascension."
+      ]
+    },
+    {
+      "description": "Worf facilitates a combat-training scenario that escalates into a moral ultimatum about killing; Alexander is effectively pushed toward ‘finish him’ logic, and Worf’s intervention is late and minimal, leaving Alexander emotionally flooded.",
+      "fail_type": "cultural_pressure",
+      "severity": "severe",
+      "context": "Holodeck recreation of the ambush; Alexander gains advantage, refuses to kill; K’mtar berates him; the simulation demonstrates that mercy leads to being attacked again.",
+      "alexander_reaction": "Drops bat'leth, walks away, then runs out of the holodeck when shamed and pressured.",
+      "worf_justification": "Implicitly accepts warrior framing; only objects when K’mtar becomes too aggressive (“that is enough”) but doesn’t affirm Alexander’s values in the moment.",
+      "lines": [
+        "K'MTAR: Po'tajg! Po'tajg! Finish him.",
+        "K'MTAR: Freeze programme. You should have killed him when you had the chance.",
+        "WORF: Why did you not?",
+        "K'MTAR: Look at him! He did not care that you showed him mercy. He was going to kill you.",
+        "WORF: K'mtar, that is enough.",
+        "(Alexander runs out of the holodeck)",
+        "WORF: Alexander."
+      ]
+    },
+    {
+      "description": "Worf validates the narrative that Alexander is ‘behind’ because he ‘does not put in the time,’ centering the problem on Alexander’s effort/character rather than Worf’s inconsistent presence and support.",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "Ten Forward conversation with K’mtar about Alexander’s upbringing and Klingon training.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Merit/discipline model: warrior skills require commitment; Alexander is choosing not to commit.",
+      "lines": [
+        "K'MTAR: ...compared to other boys his age, his fighting skills are years behind.",
+        "WORF: Yes, I know. He does not put in the time it takes to learn the skills."
+      ]
+    },
+    {
+      "description": "Worf’s parenting crisis escalates into an ‘honor/house’ dispute—Alexander is treated as an asset for House leadership and defense, not a child with autonomy—while Worf asserts ownership rather than focusing on Alexander’s needs.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "K’mtar argues Alexander must be sent to Klingon training (Ogat) to be worthy of House of Mogh; Worf frames it as his authority being challenged.",
+      "alexander_reaction": "not present",
+      "worf_justification": "House survival/leadership; Klingon norms of challenging fitness to raise an heir.",
+      "lines": [
+        "K'MTAR: Because someday Alexander may be called upon to lead the house of Mogh.",
+        "K'MTAR: The boy is more human than Klingon. If he stays here, he will never be a warrior. He will never be able to defend our family against its enemies.",
+        "WORF: Enough! Enough! Enough! The decision is mine.",
+        "K'MTAR: I would be well within my rights to invoke ya'nora kor.",
+        "WORF: You would question my fitness to raise my own son?"
+      ]
+    },
+    {
+      "description": "Alexander explicitly calls out Worf’s emotional pattern: adults in his life (including his father) only value him as a future warrior, not as a whole person; this is a direct on-screen consequence of Worf’s pressure and emotional distance.",
+      "fail_type": "emotional_neglect",
+      "severity": "severe",
+      "context": "After repeated warrior-centric ‘lessons,’ Alexander rejects K’mtar’s pitch to leave and become a warrior; he compares K’mtar to Worf.",
+      "alexander_reaction": "Angry, hurt, withdraws: “You’re just like my Father… leave me alone!”",
+      "worf_justification": "not present (Worf not in the room), but the critique is of Worf’s consistent priorities.",
+      "lines": [
+        "ALEXANDER: I thought you were different. I thought you understood me. But you don't. You're just like my Father. All you care about is me becoming a warrior. Just leave me alone!"
+      ]
+    },
+    {
+      "description": "Adult Alexander reveals a devastating consequence: he time-traveled because he’s so damaged by the ‘must be a warrior’ expectation that he staged violence to manipulate his younger self, and he frames his non-warrior identity (diplomat/peacemaker) as ‘weakness’ that ‘caused’ Worf’s death—showing how deeply Worf’s values and pressure poisoned Alexander’s self-concept.",
+      "fail_type": "cultural_pressure",
+      "severity": "devastating",
+      "context": "K’mtar is revealed to be future Alexander; he confesses he staged the assassination attempt to frighten young Alexander into becoming a warrior.",
+      "alexander_reaction": "Adult Alexander is despairing and self-loathing; believes only becoming Worf’s ideal warrior could prevent tragedy.",
+      "worf_justification": "Worf ultimately rejects the coercion and tells him to accept himself and pursue peace, but this comes after years of warrior-identity pressure that helped create the crisis.",
+      "lines": [
+        "K'MTAR: I am your son Alexander. I have come to this time from forty years in the future.",
+        "K'MTAR: You will be killed because I was naive, too weak to be able to protect you.",
+        "K'MTAR: I did not become a warrior. I was a diplomat, a peacemaker.",
+        "K'MTAR: You tried to warn me. You tried to tell me that I should not show weakness...",
+        "K'MTAR: I staged the assassination attempt to try and frighten him, to make him realise that he must follow the ways of the warrior.",
+        "WORF: ...the only way that is possible is for you accept yourself as you are, and stay true to what you believe. The cause of peace is a just cause."
+      ]
+    },
+    {
+      "description": "Worf lies by omission to young Alexander about K’mtar’s disappearance (“called away”) and delivers an emotionally vague goodbye on K’mtar’s behalf, avoiding an honest, supportive conversation about what happened—another missed connection moment.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "After K’mtar disappears (returns to the future), Worf meets young Alexander in the holodeck to continue training.",
+      "alexander_reaction": "Feels abandoned/confused; asks when he’ll see K’mtar again; hears it may be ‘a long time.’",
+      "worf_justification": "Protecting Alexander from the truth about time travel/trauma; maintaining stability.",
+      "lines": [
+        "ALEXANDER: I've been waiting. Where's K'mtar?",
+        "WORF: He had to leave. He was called away.",
+        "ALEXANDER: He never said goodbye.",
+        "WORF: He asked me to say goodbye for him.",
+        "ALEXANDER: When will I see him again?",
+        "WORF: It may be a long time."
+      ]
+    }
+  ]
+}

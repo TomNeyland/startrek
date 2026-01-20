@@ -1,0 +1,51 @@
+{
+  "episode_num": "409",
+  "episode_title": "Concerning Flight",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Fire at will."
+      ],
+      "context": "During the space battle after Voyager is attacked and is losing systems, Janeway orders the crew to open fire on the attackers.",
+      "target": "Unknown attacker ships",
+      "reason": "To defend the ship and retaliate against the attackers.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Full phasers, manual targeting. Keep firing until you hit something."
+      ],
+      "context": "Janeway escalates to full weapons with manual targeting to ensure hits against the attackers.",
+      "target": "Attacking ships",
+      "reason": "To disable or destroy the attackers and recover systems.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: My engineers have developed a defence against your transporter, so I suggest that you return what you took from us and let me go."
+      ],
+      "context": "Tau holds Janeway's comm badge and weapon; Janeway asserts that Voyager has a defence and demands the stolen items be returned and the captain released.",
+      "target": "Tau and his associates",
+      "reason": "To compel Tau to return stolen items and release the captain.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Initiate a level four induction relay overload."
+      ],
+      "context": "Inside the storage facility, Janeway orders a level four induction relay overload to trigger a destructive surge that aids in their escape.",
+      "target": "The facility's computer system",
+      "reason": "To cause a powerful overload that allows escape and disrupts Tau's hold.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "JANEWAY: The only ones who will bargain will be your crew and it will cost them a great deal to get their captain back."
+      ],
+      "context": "Tau threatens to bargain; Janeway responds with a stern warning that bargaining will come at a high cost to Tau's crew.",
+      "target": "Tau",
+      "reason": "To intimidate Tau and deter further aggression and captivity.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

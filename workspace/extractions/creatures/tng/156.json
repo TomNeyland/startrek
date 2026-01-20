@@ -1,0 +1,29 @@
+{
+  "episode_num": "156",
+  "episode_title": "The Price",
+  "creatures": [
+    {
+      "name": "Predator",
+      "creature_type": "monster",
+      "context": "A description of Leyor's imposing appearance notes that the actor playing him is the same person who played the Predator.",
+      "description": "An eight-foot-tall Caldonian with a prosthetic head; reference to the Predator, a well-known alien hunter.",
+      "lines": [
+        "(About eight feet tall with the prosthetic head, it's the same man who played the Predator)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "blood pyrocytes",
+      "creature_type": "microorganism",
+      "context": "Arridor uses a distillation of the Ferengi Goss's blood pyrocytes as a covert weapon to cause an allergic reaction in his victim.",
+      "description": "A distillation of your own blood pyrocytes; harmless to you; undetectable by bio-filters; triggers extreme allergic reaction when absorbed through the skin.",
+      "lines": [
+        "ARRIDOR: A distillation of your own",
+        "blood pyrocytes. Harmless to you. Undetectable by the ship's",
+        "bio-filters, but when absorbed through your victim's skin, it will",
+        "provoke an extreme allergic reaction."
+      ],
+      "is_simile": false
+    }
+  ]
+}

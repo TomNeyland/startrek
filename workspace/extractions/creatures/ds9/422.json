@@ -1,0 +1,17 @@
+{
+  "episode_num": "422",
+  "episode_title": "The Circle",
+  "creatures": [
+    {
+      "name": "rat",
+      "creature_type": "animal",
+      "context": "In the Kressari cargo bay, a panel on a container turns into a rat, and later the rat is described as keeping watch, illustrating clandestine activity connected to the Circle.",
+      "description": "A rat appears when a container is manipulated; it is later shown keeping watch over the area.",
+      "lines": [
+        "(A panel on that container turns into a rat)",
+        "(The rat is keeping watch)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

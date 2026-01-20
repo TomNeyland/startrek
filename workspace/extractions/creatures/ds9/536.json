@@ -1,0 +1,16 @@
+{
+  "episode_num": "536",
+  "episode_title": "Who Mourns For Morn?",
+  "creatures": [
+    {
+      "name": "roast turkey",
+      "creature_type": "animal",
+      "context": "During a memorial gathering at Quark's for Morn, the bar is shown with a spread of food including a roast turkey with trimmings.",
+      "description": "A roasted turkey as part of the memorial feast.",
+      "lines": [
+        "The bar is piled high with food and drink, including a roast turkey with trimmings."
+      ],
+      "is_simile": false
+    }
+  ]
+}

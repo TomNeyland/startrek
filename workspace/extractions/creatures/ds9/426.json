@@ -1,0 +1,59 @@
+{
+  "episode_num": "426",
+  "episode_title": "Melora",
+  "creatures": [
+    {
+      "name": "mermaid",
+      "creature_type": "mythological",
+      "context": "DAX references the mermaid from Hans Christian Andersen to describe Melora's wish for legs and independence.",
+      "description": "A mythical sea-dwelling female creature with a human upper body and a tail; in the tale she trades her life under the sea for legs.",
+      "lines": [
+        "DAX: The Little Mermaid.",
+        "MELORA: Mermaid?",
+        "DAX: It's an Earth fable by Hans Christian Andersen. She trades her magical life under the sea for a pair of legs to walk on land.",
+        "MELORA: Didn't she live happily ever after?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "Mentioned as a Klingon dish in Quark's restaurant scene.",
+      "description": "A Klingon dish made from live worms; the name of the dish is Gagh Tek Or.",
+      "lines": [
+        "CHEF: Gagh Tek Or."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "racht",
+      "creature_type": "animal",
+      "context": "Mentioned as another Klingon worm dish in the same restaurant scene.",
+      "description": "Another Klingon dish featuring worms; listed simply as 'Racht' by the Klingon chef.",
+      "lines": [
+        "CHEF: Racht."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Lothra",
+      "creature_type": "other",
+      "context": "DAX mentions a hydrogen-breathing Lothra as part of an example of cross-species relationships.",
+      "description": "An alien life form described as hydrogen-breathing, mentioned to illustrate interspecies romance.",
+      "lines": [
+        "DAX: I knew a hydrogen-breathing Lothra who fell hopelessly in love with an Oxygene."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Oxygene",
+      "creature_type": "other",
+      "context": "Mentioned in the same sentence as Lothra as the mate in the cross-species example.",
+      "description": "An alien life form named Oxygene; partner in the cross-species romance referenced by DAX.",
+      "lines": [
+        "DAX: I knew a hydrogen-breathing Lothra who fell hopelessly in love with an Oxygene."
+      ],
+      "is_simile": false
+    }
+  ]
+}

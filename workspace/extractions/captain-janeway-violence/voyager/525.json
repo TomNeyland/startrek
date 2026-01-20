@@ -1,0 +1,38 @@
+{
+  "episode_num": "525",
+  "episode_title": "Equinox",
+  "moments": [
+    {
+      "lines": [
+        "If you don't stop what you're doing, we'll both be destroyed.",
+        "I'll open fire if I have to.",
+        "Target their power systems. Fire."
+      ],
+      "context": "Bridge standoff during the pursuit of the Equinox; Voyager is threatening to destroy both ships unless Ransom ceases his aggression.",
+      "target": "Equinox (Captain Ransom and his ship)",
+      "reason": "To stop Ransom's attack and prevent further damage to Voyager and its crew",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "I'll drop the shields around this room and let your little friends come pay you a visit."
+      ],
+      "context": "Cargo Bay two, Lessing is a captive. Janeway uses a threat of external attackers to coerce information.",
+      "target": "Lessing (crewman)",
+      "reason": "To intimidate Lessing and pressure him for information or compliance",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I'm damned angry. He's a Starfleet Captain, and he's decided to abandon everything this uniform stands for. He's out there right now, torturing and murdering innocent lifeforms just to get home a little quicker.",
+        "I'm not going to stand for it.",
+        "I'm going to hunt him down no matter how long it takes, no matter what the cost.",
+        "If you want to call that a vendetta, go right ahead."
+      ],
+      "context": "Ready Room confrontation in which Janeway expresses intent to pursue Ransom for his actions and mutiny.",
+      "target": "Captain Ransom",
+      "reason": "To stop Ransom and uphold Starfleet principles by bringing him to justice",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

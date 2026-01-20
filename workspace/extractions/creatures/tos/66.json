@@ -1,0 +1,34 @@
+{
+  "episode_num": "66",
+  "episode_title": "The Day Of The Dove",
+  "creatures": [
+    {
+      "name": "tiger",
+      "creature_type": "animal",
+      "context": "Kirk uses the image of a tiger in a simile to describe the Klingons as a dangerous, powerful force by saying 'we've got a diplomatic tiger by the tail.'",
+      "description": "A real Earth animal referenced only as a metaphor; no actual tiger is present.",
+      "lines": [
+        "KIRK: Keep trying. We've got a diplomatic tiger by the tail."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "alien life force",
+      "creature_type": "other",
+      "context": "An unseen alien life form manipulating events aboard the Enterprise; it is the central non-sentient-like force driving the conflict.",
+      "description": "An alien life force onboard the ship, composed of pure energy; described as a single entity capable of influencing minds and matter and balancing violence.",
+      "lines": [
+        "COMPUTER: Alien life force onboard is composed of pure energy. Type unknown. Actions indicate intelligence and purpose.",
+        "KIRK: There is an alien on board which may have created this situation.",
+        "KIRK: There’s an alien entity aboard the ship. It’s forcing us to fight.",
+        "SPOCK: No additional Klingons detected, Captain. It is an alien life force, a single entity. I cannot ascertain its location.",
+        "KIRK: An alien life force. We must make contact, find out what it wants.",
+        "SPOCK: If the alien is creating these events, Captain, it is apparently capable of manipulating matter and mind.",
+        "SPOCK: It subsists on the emotions of others.",
+        "KIRK: The alien is the real threat. That’s the enemy we have to wipe out.",
+        "SPOCK: Fascinating. During Lieutenant Johnson's emotional outburst, the alien's life energy level increased."
+      ],
+      "is_simile": false
+    }
+  ]
+}

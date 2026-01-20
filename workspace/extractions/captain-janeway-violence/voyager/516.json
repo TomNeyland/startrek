@@ -1,0 +1,38 @@
+{
+  "episode_num": "516",
+  "episode_title": "The Disease",
+  "moments": [
+    {
+      "lines": [
+        "You've got thirty seconds before I have Tuvok drag you to Sickbay."
+      ],
+      "context": "In the Ready Room, Janeway threatens to physically compel Kim to Sickbay to undergo medical evaluation after he disobeyed orders by engaging with Tal.",
+      "target": "Harry Kim",
+      "reason": "Kim disobeyed Captain's orders by having an intimate relationship with Tal; Janeway intends to detain him for bioscan and treatment.",
+      "violence_type": "physical"
+    },
+    {
+      "lines": [
+        "Stow it, Ensign.",
+        "Right now the only thing standing between you and the Brig is this report.",
+        "The Doctor's bioscans confirm that you and Tal have developed some sort of biochemical bond.",
+        "Clearly it's affected your behaviour, so I have to assume that's why you disobeyed my orders.",
+        "Report to Sickbay.",
+        "You'll be confined there until this is over."
+      ],
+      "context": "Janeway formally reprimands Kim for disobeying orders and explains the consequences, including confinement and bioscans.",
+      "target": "Harry Kim",
+      "reason": "He disobeyed orders and engaged in an intimate relationship with Tal; the bioscans show a biochemical bond affecting his behavior.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I'm ordering you to break off this relationship. Do you understand?"
+      ],
+      "context": "During the reprimand in Ready Room, Janeway issues an explicit order to end the relationship.",
+      "target": "Harry Kim",
+      "reason": "To enforce Starfleet regulations regarding fraternization with an alien species after violating orders.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

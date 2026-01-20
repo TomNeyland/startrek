@@ -1,0 +1,67 @@
+{
+  "episode_num": "488",
+  "episode_title": "Bar Association",
+  "moments": [
+    {
+      "description": "Worf shuts down Dax’s attempt to give him positive feedback during weapons training, insisting that a warrior doesn’t need praise. This models emotional coldness and discourages affirmation in close relationships.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "In the corridor en route to (or from) mek’leth practice, Dax tries to connect and encourage Worf; he rejects the emotional/relational framing in favor of stoic warrior norms.",
+      "alexander_reaction": "not present",
+      "worf_justification": "\"A Klingon warrior does not need the praise of his teacher\"—Klingon warrior stoicism and cultural expectation.",
+      "lines": [
+        "DAX: You know, I think I'm finally getting the hang of this mek'leth. Don't you think?",
+        "WORF: It would seem so.",
+        "DAX: Then why haven't you told me?",
+        "WORF: A Klingon warrior does not need the praise of his teacher."
+      ]
+    },
+    {
+      "description": "Worf’s intense, confrontational approach to a petty theft turns into berating station security, suggesting rigid expectations and poor adaptability—an example of judgment and temperament a child shouldn’t have to navigate.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After catching a thief who robbed his quarters, Worf immediately pivots to criticizing Odo and DS9’s security, framing it as unacceptable compared to the Enterprise.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty and standards: he frames his anger as justified irritation at a “security breach” and compares DS9 unfavorably to the Enterprise.",
+      "lines": [
+        "WORF: This p'tak just robbed my quarters.",
+        "WORF: ...I want to know why such a security breach was allowed to occur in the first place.",
+        "ODO: Unfortunately, these things happen.",
+        "WORF: They did not happen on the Enterprise.",
+        "WORF: I understand. It is just that I find it irritating."
+      ]
+    },
+    {
+      "description": "Worf gets into a physical altercation with fellow Starfleet officers over a ‘difference of opinion’ related to the strike, culminating in Bashir being injured and all three jailed. This is reckless conduct and violent escalation—terrible role-model behavior.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "On the Promenade during the Quark’s strike, Worf becomes involved in a confrontation with O’Brien and Bashir; Sisko finds them in a holding cell afterward with Bashir sporting a head wound.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Minimization/denial: Worf characterizes it as not a fight, an ‘accident,’ and merely a ‘difference of opinion.’",
+      "lines": [
+        "SISKO: ...Three of my senior staff brawling on the Promenade.",
+        "WORF: Sir, if I could explain.",
+        "SISKO: ...According to Odo, Doctor Bashir was shoved over a table.",
+        "WORF: Now that was an accident.",
+        "WORF: We were not fighting.",
+        "WORF: Having a difference of opinion."
+      ]
+    },
+    {
+      "description": "After the incident, Worf frames the station as the problem and chooses isolation—moving his quarters to the Defiant because living alone feels preferable. This avoidance and withdrawal is a pattern consistent with emotional unavailability.",
+      "fail_type": "absence",
+      "severity": "moderate",
+      "context": "Worf apologizes to O’Brien, then explains DS9 ‘unsettles’ him and decides to live on the Defiant by himself; later Dax warns it won’t solve the underlying issue, and Worf suggests others should adapt to him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "He presents it as a practical ‘solution’ to an environment that provokes conflict, implying self-separation is preferable to adaptation.",
+      "lines": [
+        "WORF: ...there is something about this station I find unsettling.",
+        "WORF: ...I'm going to move my quarters to the Defiant.",
+        "O'BRIEN: But you'll be living out there all by yourself.",
+        "WORF: (bliss) I know.",
+        "DAX: Sooner or later you're going to have to adapt.",
+        "WORF: Perhaps in the end it will be all of you who that have to adapt to me."
+      ]
+    }
+  ]
+}

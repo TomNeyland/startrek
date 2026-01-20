@@ -1,0 +1,26 @@
+{
+  "episode_num": "118",
+  "episode_title": "Twisted",
+  "creatures": [
+    {
+      "name": "green-eyed pus hog",
+      "creature_type": "animal",
+      "context": "Neelix uses this metaphor while Kes is discussing jealousy; he tells her she has seen the last of that green-eyed pus hog called jealousy.",
+      "description": "A metaphorical label depicting jealousy as a parasitic creature; not a real life form.",
+      "lines": [
+        "NEELIX: You, my dearest, have seen the last of that green-eyed pus hog called jealousy."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Chakotay uses the term to describe the spatial distortion/implosion ring as a formidable foe they can't wrestle to ground.",
+      "description": "Metaphorical comparison to a bear; not a literal bear.",
+      "lines": [
+        "CHAKOTAY: Maybe, maybe this is one bear we can't wrestle to the ground. Maybe like Tuvok says there's nothing we can do but let it happen, and hope for the best."
+      ],
+      "is_simile": true
+    }
+  ]
+}

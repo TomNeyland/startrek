@@ -1,0 +1,43 @@
+{
+  "episode_num": "520",
+  "episode_title": "Juggernaut",
+  "creatures": [
+    {
+      "name": "Vihaar",
+      "creature_type": "monster",
+      "context": "An alien lifeform is encountered aboard the Malon freighter; Pelk first mentions the creature and it later becomes the central hostile presence during the rescue.",
+      "description": "Alien lifeform aboard a Malon freighter, revealed to be hostile and capable of attacking crew; at one point its presence is described with blistering skin after a struggle.",
+      "lines": [
+        "PELK: The creature.",
+        "PELK: I saw it. I saw it.",
+        "VIHAAR: Not anymore.",
+        "VIHAAR: There's no other way to make them understand.",
+        "VIHAAR: They poisoned me!",
+        "VIHAAR: No. It's over.",
+        "VIHAAR: Step away!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Malon Bogeyman",
+      "creature_type": "mythological",
+      "context": "In Sickbay, the Doctor mentions a mythic figure to describe the unidentified lifeform, referencing folklore about a dreaded entity aboard Malon freighters.",
+      "description": "A mythological reference used to describe an unknown hostile lifeform; used to convey fear or superstition among crew.",
+      "lines": [
+        "EMH: Ah yes, the Malon Bogeyman."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Theta storage tank creatures",
+      "creature_type": "mythological",
+      "context": "Freighter crews discuss legends of creatures in the theta storage tanks, created by radiogenic waste and described as poisonous monsters that wreak havoc on Malon ships.",
+      "description": "Mythical creatures said to inhabit theta storage tanks, reportedly poisonous and capable of causing havoc; part of Freighter crews’ folk belief.",
+      "lines": [
+        "FESEK: Some of them say they've seen creatures in the theta storage tanks.",
+        "FESEK: Created by radiogenic waste. According to the legend, they are poisonous monsters that wreak havoc aboard Malon ships. It's a common belief among our more superstitious recruits."
+      ],
+      "is_simile": false
+    }
+  ]
+}

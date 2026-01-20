@@ -1,0 +1,135 @@
+{
+  "episode_num": "526",
+  "episode_title": "Sons And Daughters",
+  "moments": [
+    {
+      "description": "Worf admits to Martok that he sent Alexander away to be raised on Earth by the Rozhenkos because Alexander \"showed no interest in becoming a warrior,\" framing it as something he had to \"accept\" rather than a failure to parent or connect. Martok implicitly calls out the fracture between them (\"When a father and son do not speak, it means there's trouble\").",
+      "fail_type": "abandonment",
+      "severity": "severe",
+      "context": "Martok questions Worf about why he never mentioned having a son, forcing Worf to explain Alexander’s upbringing and their estrangement right as Alexander arrives as a replacement crewman.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Alexander wasn't a warrior; Worf claims he accepted Alexander's non-warrior path and implies sending him to the Rozhenkos was appropriate.",
+      "lines": [
+        "MARTOK: \"Yet in all this time, you have never once mentioned that you had a son.\"",
+        "WORF: \"It is a difficult subject to discuss.\"",
+        "WORF: \"He spent a short time with me aboard the Enterprise, but after that I sent him to live with my foster parents on Earth.\"",
+        "MARTOK: \"Why?\"",
+        "WORF: \"He showed no interest in becoming a warrior.\"",
+        "MARTOK: \"This is not good, my friend. When a father and son do not speak, it means there's trouble between them.\""
+      ]
+    },
+    {
+      "description": "Worf attempts a stiff, duty-first 'father and son' talk but Alexander refuses the relationship, indicating long-term emotional distance. Worf immediately pivots to judgment about Alexander’s motives and identity rather than repairing the bond.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "In Worf’s quarters, Worf summons Alexander after learning he has enlisted. Worf tries to initiate a personal conversation, but it's framed through rank and disapproval.",
+      "alexander_reaction": "Rejects intimacy and refuses the 'father' role: \"I am not here to call you father.\"",
+      "worf_justification": "Treats the issue as about service and priorities; implies Alexander’s enlistment is suspect/performative.",
+      "lines": [
+        "WORF: \"let us talk as father and son.\"",
+        "ALEXANDER: \"I am not here to call you father. I am here to serve the Empire.\"",
+        "WORF: \"Serving the Empire was not one of your priorities when last we spoke.\""
+      ]
+    },
+    {
+      "description": "Worf harshly belittles Alexander’s authenticity as a Klingon and imposes doubled expectations, publicly and privately setting Alexander up for humiliation and failure rather than mentorship. This is classic 'prove yourself' parenting under military authority.",
+      "fail_type": "impossible_expectations",
+      "severity": "severe",
+      "context": "Still in Worf’s quarters, Worf treats Alexander as a subordinate who must meet an impossible standard specifically because he is Worf’s son.",
+      "alexander_reaction": "Cold compliance; resentment grows: \"Perfectly.\"",
+      "worf_justification": "Claims Alexander doesn’t belong and must be held to higher standards to match the ship/Empire’s needs.",
+      "lines": [
+        "WORF: \"Stop pretending to be a warrior. We both know you do not belong here.\"",
+        "WORF: \"Twice that I expect from you. Do we understand each other?\"",
+        "ALEXANDER: \"Perfectly.\""
+      ]
+    },
+    {
+      "description": "Worf responds to Alexander being bullied with authoritarian control rather than protective leadership, and the crew openly frames Alexander as someone Worf will have to 'fight for.' This reinforces Alexander’s outsider status and Worf’s emotionally detached approach.",
+      "fail_type": "embarrassment",
+      "severity": "moderate",
+      "context": "In the mess hall, Alexander is mocked as 'son of Worf' and baited into a knife fight; Worf intervenes only when it escalates, then punishes both and ends the scene with Alexander feeling undermined.",
+      "alexander_reaction": "Angry and humiliated: \"You have no right to interfere!\"",
+      "worf_justification": "Positions it as discipline and safety rather than acknowledging the social dynamic harming his son.",
+      "lines": [
+        "CH'TARGH: \"Or perhaps the son of our illustrious First Officer would prefer an Earth beverage.\"",
+        "ALEXANDER: \"Are you mocking me?\"",
+        "WORF: \"Enough.\"",
+        "ALEXANDER: \"You have no right to interfere!\"",
+        "CH'TARGH: \"Are you going to fight the Jem'Hadar for him as well?\""
+      ]
+    },
+    {
+      "description": "Worf explicitly interprets the crew's laughter and tolerance of Alexander's mistake as acceptance, then undercuts it by labeling Alexander 'the ship's fool'—a humiliating framing that prioritizes Klingon social standing over Alexander’s dignity.",
+      "fail_type": "disappointment",
+      "severity": "moderate",
+      "context": "During a battle drill, Alexander forgets to clear a simulation display, prompting the crew to laugh. Martok tries to normalize it; Worf reacts with contempt.",
+      "alexander_reaction": "not present (on bridge but not given reaction line here)",
+      "worf_justification": "Treats ridicule as proof Alexander doesn’t belong; measures worth by warrior competence and reputation.",
+      "lines": [
+        "WORF: \"Of course it is gone. You forgot to erase the battle simulation programme from the sensor display.\"",
+        "MARTOK: \"He'll never make that mistake again.\"",
+        "MARTOK: \"You see, they have accepted him.\"",
+        "WORF: \"They have accepted him as the ship's fool.\""
+      ]
+    },
+    {
+      "description": "Worf coaches Alexander through combat training with relentless correction, then escalates into personal blame ('if you had kept practicing when you were a boy')—using the past to punish Alexander rather than acknowledging Worf’s own absence and earlier decision to send him away.",
+      "fail_type": "harsh_criticism",
+      "severity": "severe",
+      "context": "In the training room, Worf drills Alexander hard in Jem'Hadar weapon defense. Alexander performs poorly, and Worf frames it as Alexander's fault from childhood.",
+      "alexander_reaction": "Explodes emotionally; anticipates being called a failure; fears being discarded again.",
+      "worf_justification": "War demands competence; implies Alexander’s inadequacy is self-inflicted due to not training/committing earlier.",
+      "lines": [
+        "WORF: \"Then do it.\"",
+        "WORF: \"What did I tell you? Well, pick it up!\"",
+        "WORF: \"If you had kept practicing what I taught you when you were a boy this would be second nature to you by now.\"",
+        "ALEXANDER: \"Now you can tell me what a failure I am as a Klingon.\"",
+        "ALEXANDER: \"Or are you just going to send me away again?\""
+      ]
+    },
+    {
+      "description": "Worf prioritizes removing the 'problem' (requesting Alexander be transferred off the ship) over repairing the relationship, effectively repeating the lifelong pattern Alexander describes: when Alexander doesn't meet Worf's warrior ideal, Worf 'sends him away.'",
+      "fail_type": "abandonment",
+      "severity": "devastating",
+      "context": "Martok tells Alexander that Worf requested his transfer after Alexander fails to meet expectations and causes disruptions, turning Worf’s parental discomfort into an institutional expulsion.",
+      "alexander_reaction": "Feels powerless and rejected; protests Worf’s authority: \"He has no right.\"",
+      "worf_justification": "Implied: Alexander is unfit for this ship/war and needs to be removed for safety/discipline (Martok frames it as Worf’s right as father and superior officer).",
+      "lines": [
+        "MARTOK: \"Your father has requested that you be transferred off this ship.\"",
+        "ALEXANDER: \"He has no right.\"",
+        "MARTOK: \"He has every right, both as your superior officer and as your father.\""
+      ]
+    },
+    {
+      "description": "Alexander directly articulates the emotional consequences of Worf’s long-term absence and conditional love: years without contact, denial of having a son, and repeated sending-away. Worf’s response centers his identity as 'a Klingon warrior' and frames Alexander’s rejection as inevitable, rather than owning the neglect.",
+      "fail_type": "absence",
+      "severity": "devastating",
+      "context": "In the mess hall, Alexander confronts Worf over the transfer request. The argument lays bare that Worf has not been present for five years and has treated Alexander as an embarrassment/problem to dispose of.",
+      "alexander_reaction": "Openly accuses Worf of abandonment and denial; expresses lifelong pain and rage.",
+      "worf_justification": "\"I am a Klingon warrior\"; claims warrior life isn’t for Alexander and says he has 'accepted' that—using culture/duty to rationalize distance.",
+      "lines": [
+        "ALEXANDER: \"All you've ever done my whole life is send me away.\"",
+        "WORF: \"I am a Klingon warrior. I lead a warrior's life. That is not the path for you.\"",
+        "ALEXANDER: \"you haven't tried to see me or talk to me in five years.\"",
+        "ALEXANDER: \"I wasn't the kind of son you wanted so you pretended that you had no son.\"",
+        "ALEXANDER: \"You never accepted me. You abandoned me.\""
+      ]
+    },
+    {
+      "description": "Bad role-model conduct: Worf treats violence and warrior culture as the only legitimate mode of worth, repeatedly using humiliation ('ship's fool'), dominance, and punitive standards to enforce 'Klingon-ness.' This is exactly the kind of toxic warrior-obsession that harms a child trying to connect.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Across multiple scenes (quarters, bridge, training), Worf models emotional repression and contempt as 'strength,' showing Alexander that love/acceptance is conditional on warrior performance.",
+      "alexander_reaction": "Internalizes 'failure' identity; lashes out; expects rejection: \"Then I will be dead and you will be happy.\"",
+      "worf_justification": "Klingon culture/war necessity: survival, honor, and readiness outrank emotional support.",
+      "lines": [
+        "WORF: \"Stop pretending to be a warrior.\"",
+        "WORF: \"Twice that I expect from you.\"",
+        "WORF: \"They have accepted him as the ship's fool.\"",
+        "WORF: \"This is war. The Jem'Hadar will cut you to pieces.\"",
+        "ALEXANDER: \"Then I will be dead and you will be happy.\""
+      ]
+    }
+  ]
+}

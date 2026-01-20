@@ -1,0 +1,80 @@
+{
+  "episode_num": "706",
+  "episode_title": "Flesh and Blood",
+  "moments": [
+    {
+      "lines": [
+        "Stand down, or we will retaliate."
+      ],
+      "context": "Hirogen ship intercepts Voyager; Janeway issues a warning to deter aggression and defend Voyager.",
+      "target": "Hirogen ship/crew",
+      "reason": "To deter the attack and defend Voyager",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Chakotay's right. Return fire."
+      ],
+      "context": "Hirogen attack continues; Janeway authorizes a defensive response.",
+      "target": "Hirogen ship",
+      "reason": "Defense of Voyager",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Fire."
+      ],
+      "context": "During the confrontation with the Hirogen vessels, Janeway orders an offensive response.",
+      "target": "Hirogen vessel(s)",
+      "reason": "To disable/defeat the threat",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "We have the means to deactivate you by force, but I'd rather not do that."
+      ],
+      "context": "In the Iden/Holo-emitters situation, Janeway warns that Voyager can deactivate the holograms by force if necessary.",
+      "target": "Iden and holograms",
+      "reason": "To deter escalation and push for deactivation without violence",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "If you don't like the way I do things, I can leave you on the nearest habitable planet. Then I'll assume we're in agreement. Until this is over you and your men are restricted to this mess hall."
+      ],
+      "context": "Mess hall confrontation with Hirogen holograms; Janeway asserts control and imposes restrictions",
+      "target": "Hirogen holograms (Beta group)",
+      "reason": "To enforce compliance and limit their movements",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "We're going to find a way to take them offline from a safe distance."
+      ],
+      "context": "Plan to disable the holograms from a distance to prevent further violence",
+      "target": "Holograms",
+      "reason": "To avoid bloodshed by deactivating the holograms",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Not to mention a Tactical Officer who I'm sure will execute a precision strike."
+      ],
+      "context": "Warning Donik and the Hirogen of Voyager's defensive capabilities during negotiations",
+      "target": "Hirogen (Donik and Beta)",
+      "reason": "To deter interference with a display of power",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "When the Hirogen arrive, there's going to be more bloodshed.",
+        "The best way to avoid that is to shut the holograms down.",
+        "It may be the most compassionate thing we can do."
+      ],
+      "context": "Bridge discussion about future violence and the prudent course of action to prevent further bloodshed",
+      "target": "Hirogen and holograms",
+      "reason": "To justify deactivating the holograms to prevent deaths",
+      "violence_type": "implied_threat"
+    }
+  ]
+}

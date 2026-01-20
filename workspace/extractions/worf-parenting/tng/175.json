@@ -1,0 +1,54 @@
+{
+  "episode_num": "175",
+  "episode_title": "The Best of Both",
+  "moments": [
+    {
+      "description": "Worf defaults to Klingon honor-language as a primary tactical/psychological framework against the Borg (\"neither honour nor courage\"), privileging warrior ideology over practical empathy and reinforcing the kind of rigid value system that has harmed Alexander (honor-obsession as identity).",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Riker and Worf discuss how to defeat an enemy that now has Picard's knowledge; Worf offers a culturally loaded 'honor/courage' assessment as their advantage.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon warrior ethos: the enemy's lack of honor/courage is framed as their weakness.",
+      "lines": [
+        "WORF: The Borg have neither honour nor courage. That is our greatest advantage."
+      ]
+    },
+    {
+      "description": "Worf participates in an armed boarding action where he kills Borg drones and then engages Locutus/Picard hand-to-hand—an example of valorizing violence and physical domination as problem-solving. As a father/role model, this is the kind of conduct that would model 'warrior first' instincts over restraint or emotional processing.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Data and Worf beam onto the Borg ship; they shoot drones; Worf fights Locutus in close combat until Data incapacitates him.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/mission necessity—recovering Picard and executing the plan requires lethal force and combat engagement.",
+      "lines": [
+        "(They each shoot two drones before Worf goes hand to hand with Picard.)",
+        "WORF: Data!"
+      ]
+    },
+    {
+      "description": "Worf frames the conflict with Locutus/Picard in absolutist nationalist terms (\"Klingon Empire will never yield\"), reinforcing a rigid honor/identity posture rather than de-escalation or humane engagement—again modeling inflexible warrior pride as the default response.",
+      "fail_type": "cultural_pressure",
+      "severity": "mild",
+      "context": "In sickbay, Borgified Picard taunts Worf and the crew about assimilation; Worf responds with Klingon-defiance rhetoric.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/loyalty to Klingon identity and refusal to submit.",
+      "lines": [
+        "PICARD: Worf. Klingon species. A warrior race. You too will be assimilated.",
+        "WORF: The Klingon Empire will never yield."
+      ]
+    },
+    {
+      "description": "Worf advises/initiates an evacuation posture question during a crisis (\"shall I execute evacuation sequence?\") but is overridden; while procedurally sound, it also highlights Worf's tendency toward blunt, protocol-driven responses under stress rather than nuanced human-centered leadership—an emotional availability/connection gap that mirrors his parenting style.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "The Enterprise is being cut open by the Borg; alarms and hull-breach warnings escalate; Worf asks to execute evacuation sequence.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/protocol—evacuation is the standard response to imminent hull failure.",
+      "lines": [
+        "COMPUTER: Warning. Outer hull breach.",
+        "WORF: Sir, shall I execute evacuation sequence?",
+        "RIKER: Negative, Mister Worf."
+      ]
+    }
+  ]
+}

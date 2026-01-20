@@ -1,0 +1,166 @@
+{
+  "episode_num": "271",
+  "episode_title": "Genesis",
+  "creatures": [
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "Spot is the Enterprise's cat who becomes pregnant and later has a litter during the Genesis crisis.",
+      "description": "Domestic ship's cat on the Enterprise; pregnant; gives birth to a litter; referenced during the mutating events.",
+      "lines": [
+        "BARCLAY: Really? That's hard to believe. You're such a sweet little kitty.",
+        "DATA: I have noticed that you are the only other member of the crew whom Spot seems to like.",
+        "BARCLAY: So, has she picked a place?",
+        "BARCLAY: Cats usually like to pick a specific location to give birth. It's usually dark and secluded, and I believe this is it.",
+        "BARCLAY: I'm curious, sir. Who's the father?",
+        "DATA: I am not certain. Spot has escaped from my quarters on several occasions and there are twelve male felines on board. I intend to run a full DNA analysis on the kittens once they",
+        "DATA: Goodbye, Spot. I believe you are in good hands.",
+        "DATA: It would appear that Spot's transformation took place at approximately the same time.",
+        "DATA: So Spot was giving birth to the kittens at the same time that she was changing into a reptilian lifeform.",
+        "DATA: It would appear that Spot has had her kittens.",
+        "PICARD: They sound hungry.",
+        "DATA: Yes. I am curious as to why Spot is not caring for them.",
+        "DATA: These kittens were born less than twenty four hours. It would appear that Spot's transformation took place at approximately the same time.",
+        "DATA: On my way, sir. Goodbye, Spot. I believe you are in good hands."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Spot's kittens",
+      "creature_type": "animal",
+      "context": "Kittens born to Spot during the intron-virus crisis; they are cared for by the crew while Spot undergoes transformation.",
+      "description": "Newborn kittens; born within 24 hours; linked to Spot's healing and transformation.",
+      "lines": [
+        "DATA: These kittens were born less than twenty four hours. It would appear that Spot's transformation took place at approximately the same time.",
+        "PICARD: They sound hungry.",
+        "DATA: Yes. I am curious as to why Spot is not caring for them."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "proto-lemur",
+      "creature_type": "animal",
+      "context": "Barclay is described as not-yet-a-proto-lemur during his mutation sequence.",
+      "description": "An early primate life-form stage in Barclay's de-evolution.",
+      "lines": [
+        "[Corridor] (the terrified not-yet-a-proto-lemur sneaks out through Crusher's office door and squirts the scent into the air, backing down the dark corridor. The armoured monster leaves the door and follows the trail)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "arachnid",
+      "creature_type": "animal",
+      "context": "Barclay mutates into an arachnid-like creature; later scenes describe a spider-like form attacking the crew.",
+      "description": "Armoured, spider-like life form; large and dangerous; exoskeleton; the transformation is described in terms of an arachnid.",
+      "lines": [
+        "PICARD: A spider?",
+        "DATA: Yes, sir. Are you all right, Captain?",
+        "DATA: He appeared to be partially transformed into an arachnid.",
+        "DATA: It is large. Approximately two hundred kilograms. It is heavily armored with an exoskeleton. Life signs appear to be Klingon."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Livingston the fish",
+      "creature_type": "animal",
+      "context": "Riker attempts to reach Livingston the fish on the bridge; Livingston is described as a hairy, brutish fish.",
+      "description": "A fish on the Enterprise; referenced during the mutational events.",
+      "lines": [
+        "[Bridge]",
+        "(Riker is trying to get at Livingston the fish. He's hairy and brutish and his uniform has split at the shoulders)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alyssa the ape",
+      "creature_type": "animal",
+      "context": "Ogawa carries Alyssa the pregnant nurse in Sickbay; Alyssa becomes an ape life form as part of the mutation.",
+      "description": "Ape life form observed on the Enterprise as part of the de-evolution/intron virus effects.",
+      "lines": [
+        "[Sickbay] (Alyssa the ape is on a biobed and Picard is biting his nails)"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "proto-human",
+      "creature_type": "animal",
+      "context": "One of the de-evolution stages described by Data.",
+      "description": "A proto-human stage in the de-evolution process.",
+      "lines": [
+        "PICARD: He looks almost proto-human."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Australopithecine",
+      "creature_type": "animal",
+      "context": "Data describes the humanoid de-evolution sequence; Australopithecine is named as a stage.",
+      "description": "Early hominin form; an evolutionary precursor referenced during transformation.",
+      "lines": [
+        "DATA: I would say Australopithecine. Each of these stages is another link in the evolutionary chain which stretches back to the origins of all lifeforms on Earth."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lemur",
+      "creature_type": "animal",
+      "context": "Data characterizes the potential outcome as an early primate; lemur is named as a possible form.",
+      "description": "Possible early primate form resembling a lemur.",
+      "lines": [
+        "DATA: And what will that be? DATA: I believe you will also de-evolve into some form of early primate. Possibly similar to a lemur, or a pygmy marmoset."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "pygmy marmoset",
+      "creature_type": "animal",
+      "context": "Data names a pygmy marmoset as another possible de-evolution outcome.",
+      "description": "Possible early primate form resembling a pygmy marmoset.",
+      "lines": [
+        "DATA: And what will that be? DATA: I believe you will also de-evolve into some form of early primate. Possibly similar to a lemur, or a pygmy marmoset."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "amphibian lifeform",
+      "creature_type": "animal",
+      "context": "Troi becomes an amphibian-like life form after the intron virus mutates her biology.",
+      "description": "Amphibian life form with gill slits and nictitating membranes; capable of breathing water and air.",
+      "lines": [
+        "DATA: Her respiratory tissue has become capable of metabolising both water and air, and her eyes have developed nictitating membranes. I believe she is amphibian, sir."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "reptilian lifeform",
+      "creature_type": "animal",
+      "context": "Spot's transformation is also described as turning into a reptilian life form.",
+      "description": "Spot's form changes into a reptilian life form during the mutation process.",
+      "lines": [
+        "DATA: So Spot was giving birth to the kittens at the same time that she was changing into a reptilian lifeform."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "intron virus",
+      "creature_type": "microorganism",
+      "context": "The central pathogen driving the episode; mutates humanoids into earlier life forms.",
+      "description": "A virus that triggers de-evolution, mutating humanoids into ancestral life forms.",
+      "lines": [
+        "DATA: All humanoid life has a similar genetic pattern. The virus should work on non-human crewmembers in the same way. They are each de-evolving to earlier forms of life on their homeworlds. I feel I must inform you, sir, you have also been infected by the intron virus.",
+        "DATA: According to my calculations, within the next twelve hours, you will begin to exhibit the first signs of your eventual transformation."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "iguana",
+      "creature_type": "animal",
+      "context": "A depiction of an iguana with a pink collar is noted in the scene.",
+      "description": "Iguana seen on the carpet; pink collar.",
+      "lines": [
+        "(it's because on the carpet is an iguana with a pink collar)"
+      ],
+      "is_simile": false
+    }
+  ]
+}

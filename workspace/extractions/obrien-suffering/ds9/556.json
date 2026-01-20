@@ -1,0 +1,68 @@
+{
+  "episode_num": "556",
+  "episode_title": "Treachery, Faith and",
+  "moments": [
+    {
+      "description": "Sisko imposes an impossible deadline: O’Brien is ordered to replace the Defiant’s graviton stabiliser in three days despite supply saying it will take three weeks, setting him up for failure and intense pressure.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "On the Promenade during station repairs, Sisko pivots from asking about the Promenade to demanding the Defiant be ready immediately, making the missing stabiliser O’Brien’s problem.",
+      "inflicted_by": "Captain Sisko / wartime operational pressure / supply shortage",
+      "obrien_reaction": "Pushes back with the real timeline, then reluctantly accepts the order and looks defeated; later admits he has no idea how to make it happen.",
+      "lines": [
+        "SISKO: \"You have three days.\"",
+        "O'BRIEN: \"But sir, the sector quartermaster said it would take three weeks to get us a new stabiliser.\"",
+        "SISKO: \"That is your problem, Chief.\"",
+        "O'BRIEN: \"Yes, sir.\"",
+        "NOG: \"I don't see how you're going to get the Defiant ready in three days.\"",
+        "O'BRIEN: \"Neither do I.\""
+      ]
+    },
+    {
+      "description": "O’Brien’s authorization code is abused by Nog, creating a crisis: the Captain’s desk is removed from Sisko’s office (and later replaced with a wrong desk), leaving O’Brien facing Kira’s wrath and the looming threat of Sisko’s return.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "O’Brien discovers Sisko’s office has no desk; Kira confronts him with evidence that his authorization code was used. He realizes Nog has been making trades/loans using his credentials.",
+      "inflicted_by": "Nog (misuse of O’Brien’s authorization code)",
+      "obrien_reaction": "Immediate dread and guilt; promises to fix it; scrambles for damage control and recruits Bashir while panicking about timing.",
+      "lines": [
+        "KIRA: \"Oh, you don't know? This is your authorisation code, isn't it?\"",
+        "O'BRIEN: \"Nog.\"",
+        "O'BRIEN: \"Well, he must have traded the Captain's desk for the graviton stabiliser.\"",
+        "KIRA: \"You're damn right you will.\"",
+        "O'BRIEN: \"Don't worry, Colonel. I will get the desk back.\"",
+        "O'BRIEN: \"If he gets back to the station before the Captain does.\""
+      ]
+    },
+    {
+      "description": "The situation escalates when Martok’s personal shipment goes missing under O’Brien’s authorization, and Martok implicitly threatens consequences unless it’s recovered by the next day.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In the cargo bay, Martok demands his sixteen cases of bloodwine; Worf states removal was authorized with O’Brien’s code, implicating him in yet another disappearance while he’s already in trouble over Sisko’s desk and the stabiliser.",
+      "inflicted_by": "Nog (continued use of O’Brien’s authorization code), compounded by Martok’s authority and anger",
+      "obrien_reaction": "Exasperated and cornered; denies knowledge but is forced to own the problem and accept a hard deadline.",
+      "lines": [
+        "MARTOK: \"Where are my cases of bloodwine!\"",
+        "WORF: \"You authorised their removal. That is your authorisation code, is it not?\"",
+        "O'BRIEN: \"Nog.\"",
+        "MARTOK: \"Chief, I want that bloodwine back here by tomorrow. Understood?\""
+      ]
+    },
+    {
+      "description": "O’Brien is trapped in escalating fallout as Sisko returns and immediately tightens the screws again: despite the stabiliser chaos, Sisko demands it online in two hours (not eight), forcing O’Brien into another no-win crunch.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "After Nog quietly restores the desk, Sisko summons O’Brien, then briskly sets an even shorter operational deadline for the stabiliser so Defiant can depart on patrol.",
+      "inflicted_by": "Captain Sisko / wartime tempo / command pressure",
+      "obrien_reaction": "Starts to explain, then swallows it; scrambles to comply and verbally accepts the impossible timeline.",
+      "lines": [
+        "SISKO: \"Oh, about the stabiliser.\"",
+        "O'BRIEN: \"Captain, I can explain.\"",
+        "SISKO: \"Don't bother.\"",
+        "O'BRIEN: \"Er, eight hours.\"",
+        "SISKO: \"I plan to take the Defiant out on patrol in two.\"",
+        "O'BRIEN: \"Two it is, sir.\""
+      ]
+    }
+  ]
+}

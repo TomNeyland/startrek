@@ -1,0 +1,29 @@
+{
+  "episode_num": "145",
+  "episode_title": "Manhunt",
+  "creatures": [
+    {
+      "name": "vermicula",
+      "creature_type": "animal",
+      "context": "The Antedeans’ food is vermicula; live fish-like creatures are kept in the transporter/Sickbay area and fed to them after they wake from stasis.",
+      "description": "Live fish-like creatures used as nourishment for the Antedeans; described as the food they eat when released from stasis.",
+      "lines": [
+        "PULASKI: Vermicula. It's their food. When they come out of stasis, they'll be very hungry.",
+        "WESLEY: They eat this?",
+        "PULASKI: In great quantities.",
+        "PULASKI: Worf, the vermicula."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "animal",
+      "creature_type": "animal",
+      "context": "In a conversation about Betazoid mid-life, Lt. Cmdr. Data’s partner Deanna Troi mentions animals in a generic sense.",
+      "description": "Generic reference to animals used in a simile/metaphor about hunting; not describing a specific creature.",
+      "lines": [
+        "TROI: An animal is always at its best when hunted."
+      ],
+      "is_simile": false
+    }
+  ]
+}

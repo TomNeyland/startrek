@@ -1,0 +1,48 @@
+{
+  "episode_num": "415",
+  "episode_title": "Progress",
+  "creatures": [
+    {
+      "name": "kandippers",
+      "creature_type": "animal",
+      "context": "Mullibok compares a past violent scene to spearing kandippers in a bottle, using kandippers as a simile.",
+      "description": "A fictional aquatic creature referenced in a simile; no other details given.",
+      "lines": [
+        "Must have been like spearing kandippers in a bottle."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "carnivorous rastipod",
+      "creature_type": "animal",
+      "context": "Mullibok uses the phrase to describe Kira's walking, saying she walks like a carnivorous rastipod.",
+      "description": "A carnivorous alien creature; no other details provided.",
+      "lines": [
+        "You walk like a carnivorous rastipod."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Kira recalls as a child that birds stayed away from a certain ugly tree.",
+      "description": "Generic birds; no species described.",
+      "lines": [
+        "Even the birds stayed away from it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Malgorian (two-headed)",
+      "creature_type": "other",
+      "context": "Mullibok references a two-headed Malgorian he knew; uses it in dialogue about underdog and memory.",
+      "description": "A two-headed Malgorian; a memory of a creature; two-headed.",
+      "lines": [
+        "You see, the thing about two-headed Malgorians is, it can never figure out what it really wants to do, and that can be very confusing, believe me.",
+        "And the trouble with my Malgorian friend was, he had all kind problems and he couldn't decide how to solve them. So he'd always come running for me so I could solve them for him.",
+        "You know what I finally said to that Malgorian? Fellows, deal with it yourselves."
+      ],
+      "is_simile": false
+    }
+  ]
+}

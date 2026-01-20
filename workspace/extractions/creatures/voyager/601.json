@@ -1,0 +1,27 @@
+{
+  "episode_num": "601",
+  "episode_title": "Survival Instinct",
+  "creatures": [
+    {
+      "name": "Bird",
+      "creature_type": "animal",
+      "context": "Introduced in the opening scene as birds fly around a Borg Sphere on a purple-skied planet; later referenced by Three of Nine when comparing a memory to a bird eaten in the past.",
+      "description": "General birds, not a specific species, seen in the planet's atmosphere as the Borg Sphere crashes and the survivors emerge.",
+      "lines": [
+        "(Birds fly into the air of a purple-skied planet as a small Borg Sphere crashes into a swampy area. Its four survivors clamber from the wreckage.)",
+        "THREE OF NINE: It tastes similar to a bird I once ate."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Marsupial",
+      "creature_type": "animal",
+      "context": "Neelix references Marsupial in the Mess Hall as a dish, indicating there are no more Marsupials available.",
+      "description": "Marsupial is a pouch-bearing mammal; mention here is as a dish 'Marsupial surprise'.",
+      "lines": [
+        "NEELIX: I'm sorry, but there's no more Marsupial surprise. We only had two kilos of pouches to begin with, and it's all gone. Now how about some pizza, huh?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

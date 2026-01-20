@@ -1,0 +1,28 @@
+{
+  "episode_num": "223",
+  "episode_title": "Sacred Ground",
+  "creatures": [
+    {
+      "name": "tarchee cats",
+      "creature_type": "animal",
+      "context": "In the sanctuary, the guide uses a simile to describe chromodynamic lights by comparing them to tarchee cats.",
+      "description": "A cat-like creature referenced in a simile; no direct description of the creature is provided in the dialogue.",
+      "lines": [
+        "They're as fussy as tarchee cats.",
+        "You tune them too high, they burn out.",
+        "You tune them too low, they sputter."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "nesset",
+      "creature_type": "other",
+      "context": "The guide explains that nesset are gatekeepers able to travel between this world and the spirit realm.",
+      "description": "An alien life form described as gatekeepers that travel between the material world and the spirit realm.",
+      "lines": [
+        "It's a nesset. They're able to travel from this world into the spirit realm. They serve as gatekeepers."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "episode_num": "127",
+  "episode_title": "The Child",
+  "creatures": [
+    {
+      "name": "puppies",
+      "creature_type": "animal",
+      "context": "Mentioned in a scene set in the Children's play area where some children are cuddling puppies.",
+      "description": " Puppies are referenced as being present in the nursery.",
+      "lines": [
+        "some children are cuddling puppies"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "plasma plague",
+      "creature_type": "microorganism",
+      "context": "The Enterprise is on an emergency mission to collect specimens of a deadly plasma plague from Rachelis for transport to an antidote facility.",
+      "description": "A deadly microorganism/plague with mutated strains; growth occurs on the ship and threatens the crew.",
+      "lines": [
+        "Captain's log, Stardate 42073.1. There has been an outbreak of an unclassified plasma plague in the Rachelis system. We are on an emergency run to collect specimens of the deadly plague and transport them to Science Station Tango Sierra, where hopefully an antidote can be produced.",
+        "Captain's log, supplemental. For reasons as yet unknown, one of the deadly specimens of plasma plague has begun to grow.",
+        "Captain's log, supplemental. Although it's been fourteen hours since we arrived at 'audet Nine. Hester Dealt has still not completed inspection of the containment unit. A transfer will not be permitted until he's assured of zero growth during our voyage. Meanwhile, the desperate pleas from the Rachelis System continue.",
+        "PULASKI: Destroy it now.",
+        "DEALT: The rate of growth is increasing so rapidly, within thirty minutes it's going to push out of it's module. Within two hours, it'll break out of the containment area.",
+        "PULASKI: Why this one specimen and none of the others? Something is stimulating it. Do you have its etiology? Do you know how it was developed?",
+        "DEALT: Yes, it's right over here.",
+        "RIKER: Why didn't you detect this before?",
+        "DEALT: I don't know. It wasn't here before.",
+        "DATA: Commander, the child is the source of the unusual radiation.",
+        "DATA: A genetically engineered biological life form.",
+        "PULASKI: It's a mutated strain developed by Doctor Susan Nuress during an outbreak of plasma plague seventy years ago in the Oby System. It was number nine in a series of fifty eight tests. This particular one bombarded by low levels of Eichner radiation. Could exposure to Eichner radiation stimulate growth?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Ian (Ian Andrew)",
+      "creature_type": "other",
+      "context": "The Enterprise crew interacts with a newborn who is revealed to be a life-form entity that grows rapidly and influences the ship.",
+      "description": "A life force entity inhabits Counsellor Troi’s body, later revealed as the baby Ian Andrew who rapidly grows and is eventually born as a physical child; the entity is described as a life-form and is connected to radiation.",
+      "lines": [
+        "DATA: Commander, the child is the source of the unusual radiation.",
+        "TROI: Ian said he's the reason.",
+        "DATA: That analysis is correct.",
+        "TROI: He is a life force entity. When we passed each other in space, he was curious about us, so he decided the best way to learn was to go through the process. To be born, to live as one of us and in that way to understand us. He never meant any harm.",
+        "IAN: Hello.",
+        "IAN: It's me.",
+        "IAN: I have to leave now, or it'll be very bad for everyone.",
+        "TROI: Leave? You are going to die. No, you can't! Sickbay, this is Counsellor Troi, I need the Doctor in my quarters now! Ian! Ian, no. Ian.",
+        "PULASKI: It's Ian. Hurry.",
+        "IAN: Because Mommy said it was time to eat.",
+        "IAN: I live here.",
+        "IAN: Hello.",
+        "TROI: It's Ian.",
+        "DATA: The child inside you, are you able to access his thought process? Does he have thoughts? You are aware of him. Is he aware of you? And when does that awareness begin?",
+        "TROI: He is a life force entity. When we passed each other in space, he was curious about us, so he decided the best way to learn was to go through the process. To be born, to live as one of us and in that way to understand us. He never meant any harm.",
+        "TROI: Ian said he's the reason."
+      ],
+      "is_simile": false
+    }
+  ]
+}

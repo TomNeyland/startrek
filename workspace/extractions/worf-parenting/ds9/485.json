@@ -1,0 +1,46 @@
+{
+  "episode_num": "485",
+  "episode_title": "Crossfire",
+  "moments": [
+    {
+      "description": "Worf counsels Odo on how to make his quarters (and himself) as unwelcoming as possible—encouraging emotional coldness and social isolation as a life strategy.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In the Security Office, Worf and Odo bond over a preference for order and routines while planning Shakaar’s security detail. Odo advises Worf to discourage visitors and be inhospitable; Worf agrees and plans to be more so toward O’Brien.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Order and personal boundaries; avoiding disruptions that would “invite subsequent visits.”",
+      "lines": [
+        "ODO: \"Make sure everyone knows they can't just drop by your quarters to say hello. If someone does, whatever happens, don't make them feel welcome.\"",
+        "WORF: \"Of course not. That would only invite subsequent visits.\"",
+        "WORF: \"Perhaps if I am more inhospitable, he will stop.\""
+      ]
+    },
+    {
+      "description": "Worf expresses contempt for DS9’s messy, civilian environment and frames effective security as nearly impossible without greater clearance/evacuations—modeling rigid, militarized thinking and intolerance for civilian life.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "While coordinating security for Shakaar, Worf pushes for more extreme measures (clearing an entire habitat section) and complains about the station’s lack of order compared to the Enterprise.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security effectiveness requires stricter control; preference for an “orderly environment.”",
+      "lines": [
+        "WORF: \"I would recommend clearing that entire section of the Habitat Ring.\"",
+        "WORF: \"Providing security was difficult enough aboard the Enterprise. It appears to be next to impossible on this station.\"",
+        "WORF: \"I prefer a more orderly environment.\"",
+        "WORF: \"How do you tolerate living here?\""
+      ]
+    },
+    {
+      "description": "Worf sharply calls out Odo’s lapse in procedure (not verifying a security code), adopting a harsh, judgmental tone rather than collaborative problem-solving—an example of Worf’s critical rigidity as a colleague/mentor figure.",
+      "fail_type": "harsh_criticism",
+      "severity": "mild",
+      "context": "After the turbolift sabotage attempt, Worf notices Odo is distracted and confronts him, implying his mental state is plainly compromised and criticizing him for sitting idle.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Professional standards and security protocol; Odo’s mistake demonstrates compromised focus.",
+      "lines": [
+        "WORF: \"Your mind does not appear to be on its work.\"",
+        "WORF: \"When someone fails to ask for a security verification, their state of mind is obvious.\"",
+        "WORF: \"And with all due respect, I do not see how sitting in a chair staring at a wall is going to help apprehend Shakaar's would-be assassin.\""
+      ]
+    }
+  ]
+}

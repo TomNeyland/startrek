@@ -1,0 +1,42 @@
+{
+  "episode_num": "307",
+  "episode_title": "Macrocosm",
+  "moments": [
+    {
+      "lines": [
+        "Grab a phaser, Ambassador. We're going to get some answers."
+      ],
+      "context": "Early in the Tak Tak encounter, Janeway tells the Tak Tak Ambassador to arm up as Voyager prepares to question the alien captors and learn why their ship is seized.",
+      "target": "Tak Tak Ambassador (alien entourage on Voyager)",
+      "reason": "To pressure the Tak Tak for information about Voyager's seizure and the threat to the crew.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Purifying? You're trying to destroy us."
+      ],
+      "context": "Communicating with the Tak Tak Consul after learning of the alleged purification of the virus that infected Voyager.",
+      "target": "Tak Tak Consul",
+      "reason": "To challenge the Consul's stated intent to 'purify' Voyager and defend her ship.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Yes. A synthetic antigen. We've tested it and it works. I can prove it to you, and I'd be willing to share the antigen with your people, but first you've got to stop attacking my ship. Give me a chance to save my crew."
+      ],
+      "context": "On the communications link with the Consul, Janeway describes the cure and conditions for sharing it in exchange for stopping the attack.",
+      "target": "Tak Tak Consul",
+      "reason": "To halt the assault and secure a chance to save the crew by sharing the cure.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "I've put together what you might call an antigen bomb. Now all I have to do is drop it."
+      ],
+      "context": "In the environment/holodeck sequence, Janeway explains her plan to deploy a deadly antigen bomb to destroy the macroviruses on Voyager.",
+      "target": "Macroviruses (on Holodeck/Voyager)",
+      "reason": "To eradicate the macrovirus threat threatening the ship and crew.",
+      "violence_type": "other"
+    }
+  ]
+}

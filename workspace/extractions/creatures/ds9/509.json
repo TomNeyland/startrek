@@ -1,0 +1,30 @@
+{
+  "episode_num": "509",
+  "episode_title": "The Darkness And The",
+  "creatures": [
+    {
+      "name": "sinoraptor",
+      "creature_type": "monster",
+      "context": "In a memory from the resistance days, Lupaza tells Kira she has the heart of a sinoraptor, used to describe bravery during the ambush.",
+      "description": "A predatory dinosaur-like creature; used as a metaphor to describe courage.",
+      "lines": [
+        "She said I had the heart of a sinoraptor and they didn't have much choose."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "unborn child",
+      "creature_type": "other",
+      "context": "Silaran uses vivid, taunting imagery about the unborn child inside Kira to manipulate and threaten her.",
+      "description": "A human fetus inside Kira's womb; referenced as a living creature in Silaran's monologue, including plans to take the child from the womb.",
+      "lines": [
+        "A creature born within the comforting anonymity of darkness, awakens in the harsh truth of daylight. It squirms in the glare, afraid of the light that pins it to the chair like a needle through its heart. Its heart beats faster.",
+        "The creature's diseased mind cannot understand its plight. Its imagination is too limited to perceive the truth. It cannot be saved.",
+        "The creature slept, dreaming its dark dreams and happy to be out of the light.",
+        "The innocent life it held would awaken in brilliance, and never know darkness again.",
+        "The creature's cries grow louder, but no one can hear them."
+      ],
+      "is_simile": true
+    }
+  ]
+}

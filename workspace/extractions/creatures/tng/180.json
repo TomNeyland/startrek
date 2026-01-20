@@ -1,0 +1,17 @@
+{
+  "episode_num": "180",
+  "episode_title": "Legacy",
+  "creatures": [
+    {
+      "name": "malevolent entity",
+      "creature_type": "monster",
+      "context": "Data mentions that Lieutenant Yar was killed on Vagra Two by a malevolent entity, referencing a dangerous creature from a past mission.",
+      "description": "An unnamed extraterrestrial life form described as malevolent; details about its nature are not provided in the episode.",
+      "lines": [
+        "DATA: Lieutenant Yar was killed on Vagra Two by a malevolent entity.",
+        "DATA: No. She was killed as a demonstration of the creature's power, without provocation."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+[
+  {
+    "source": "as_x_as_y",
+    "series": "ds9",
+    "episode": "452",
+    "speaker": "UNKNOWN",
+    "creature": "humanoid",
+    "is_scifi": true,
+    "line": "anything as complex as a humanoid.",
+    "pattern": "as complex as a humanoid"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "ds9",
+    "episode": "537",
+    "speaker": "O'BRIEN",
+    "creature": "Seltan carnosaur",
+    "is_scifi": true,
+    "line": "O'BRIEN: He looked as tall as a Seltan carnosaur. We were so close, you",
+    "pattern": "as tall as a Seltan carnosaur"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "tng",
+    "episode": "131",
+    "speaker": "GRAVES",
+    "creature": "Rigelian ox",
+    "is_scifi": true,
+    "line": "Ridiculous! I'm as healthy as a Rigelian ox!",
+    "pattern": "as healthy as a Rigelian ox"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "tng",
+    "episode": "131",
+    "speaker": "DATA",
+    "creature": "Rigelian ox",
+    "is_scifi": true,
+    "line": "That is ridiculous. I am as healthy as a Rigelian ox.",
+    "pattern": "as healthy as a Rigelian ox"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "tos",
+    "episode": "44",
+    "speaker": "Dr. McCoy",
+    "creature": "Rigelian",
+    "is_scifi": true,
+    "line": "the drug worked on the Vulcans as well as a Rigelian, which I'm",
+    "pattern": "as well as a Rigelian"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "voyager",
+    "episode": "101",
+    "speaker": "PARIS",
+    "creature": "Koladan",
+    "is_scifi": true,
+    "line": "PARIS: (in uniform) Dazzling, aren't they? As bright as a Koladan",
+    "pattern": "as bright as a Koladan"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "voyager",
+    "episode": "220",
+    "speaker": "The Doctor",
+    "creature": "humanoid",
+    "is_scifi": true,
+    "line": "occurring in a species as complex as a humanoid.",
+    "pattern": "as complex as a humanoid"
+  },
+  {
+    "source": "as_x_as_y",
+    "series": "voyager",
+    "episode": "716",
+    "speaker": "Q",
+    "creature": "Zizznian church mouse",
+    "is_scifi": true,
+    "line": "Q: He's as quiet as a Zizznian church mouse. You'll forget he's even",
+    "pattern": "as quiet as a Zizznian church mouse"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "414",
+    "speaker": "UNKNOWN",
+    "creature": "Dal'Rok",
+    "is_scifi": true,
+    "line": "FAREN: The Dal'Rok.",
+    "pattern": "like a Dal'Rok"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "424",
+    "speaker": "UNKNOWN",
+    "creature": "t'gla",
+    "is_scifi": true,
+    "line": "YETO: Why should I? She let herself be slaughtered like a mindless t'gla. If she wanted to live, she should have fought back.",
+    "pattern": "like a t'gla"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "430",
+    "speaker": "UNKNOWN",
+    "creature": "troll",
+    "is_scifi": true,
+    "line": "JAKE: Is that big-eared troll really your friend?",
+    "pattern": "like a troll"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "472",
+    "speaker": "UNKNOWN",
+    "creature": "parasite",
+    "is_scifi": true,
+    "line": "DAX: It's spreading through the system like some kind of parasite.",
+    "pattern": "like a parasite"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "473",
+    "speaker": "UNKNOWN",
+    "creature": "grishnar cat",
+    "is_scifi": true,
+    "line": "GOWRON [on viewscreen]: You are like a toothless old grishnar cat, trying to frighten us with your roar.",
+    "pattern": "like a grishnar cat"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "475",
+    "speaker": "UNKNOWN",
+    "creature": "Blakes 7 mutoid soldiers",
+    "is_scifi": true,
+    "line": "It reminds me of Blakes 7 mutoid soldiers.",
+    "pattern": "like a Blakes 7 mutoid soldiers"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "476",
+    "speaker": "UNKNOWN",
+    "creature": "monsters",
+    "is_scifi": true,
+    "line": "I felt vaguely ridiculous, like a child insisting his parents check under his bed for monsters.",
+    "pattern": "like a monsters"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "480",
+    "speaker": "UNKNOWN",
+    "creature": "Gree worm",
+    "is_scifi": true,
+    "line": "New customers are like razor-toothed gree worms. They can be succulent, but sometimes they bite back.",
+    "pattern": "like a Gree worm"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "493",
+    "speaker": "UNKNOWN",
+    "creature": "changeling",
+    "is_scifi": true,
+    "line": "LWAXANA: Like a changeling who's had to hold his shape too long.",
+    "pattern": "like a changeling"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "501",
+    "speaker": "UNKNOWN",
+    "creature": "targ",
+    "is_scifi": true,
+    "line": "QUARK: What if I just do what I did the last time a Klingon wanted to kill me? I throw my sword away, kneel down in front of him and dare him to execute me. Yeah. He'll be humiliated and slink away like a scalded targ.",
+    "pattern": "like a targ"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "509",
+    "speaker": "UNKNOWN",
+    "creature": "sinoraptor",
+    "is_scifi": true,
+    "line": "She said I had the heart of a sinoraptor and they didn't have much choose.",
+    "pattern": "like a sinoraptor"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "509",
+    "speaker": "UNKNOWN",
+    "creature": "unborn child",
+    "is_scifi": true,
+    "line": "A creature born within the comforting anonymity of darkness, awakens in the harsh truth of daylight. It squirms in the glare, afraid of the light that pins it to the chair like a needle through its heart. Its heart beats faster.",
+    "pattern": "like a unborn child"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "519",
+    "speaker": "UNKNOWN",
+    "creature": "One-eyed giant",
+    "is_scifi": true,
+    "line": "You mean the one-eyed giant?",
+    "pattern": "like a One-eyed giant"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "528",
+    "speaker": "UNKNOWN",
+    "creature": "creature of habit",
+    "is_scifi": true,
+    "line": "KIRA: Damar's a creature of habit, all right. After a hard day at work, he deserves his glass of kanar. Why are the Jem'Hadar always in here, he asks himself. They don't drink, they don't eat, they don't gamble. All they do is take up space.",
+    "pattern": "like a creature of habit"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "550",
+    "speaker": "UNKNOWN",
+    "creature": "Prophets",
+    "is_scifi": true,
+    "line": "SISKO: The Prophets don't see me as a Starfleet captain. They see me as their Emissary.",
+    "pattern": "like a Prophets"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "550",
+    "speaker": "UNKNOWN",
+    "creature": "Targ",
+    "is_scifi": true,
+    "line": "MARTOK: But this p'tagh would rather sit home and count his dead.",
+    "pattern": "like a Targ"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "555",
+    "speaker": "UNKNOWN",
+    "creature": "angel",
+    "is_scifi": true,
+    "line": "JACK: We recalibrated the imaging diodes. It is so accurate that you could clip the wings of an angel dancing on the head of a pin. If you wanted to.",
+    "pattern": "like a angel"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "555",
+    "speaker": "UNKNOWN",
+    "creature": "Atlas",
+    "is_scifi": true,
+    "line": "SARINA: I liked your friends. All of them. If I had to find someone to replace Atlas and hold up the world, it'd be Miles. He'd do it with a smile, too. And Kira, she never doubts herself, which is what Odo finds so fascinating because he doubts everything but her.",
+    "pattern": "like a Atlas"
+  },
+  {
+    "source": "like_a",
+    "series": "ds9",
+    "episode": "565",
+    "speaker": "UNKNOWN",
+    "creature": "Quickening",
+    "is_scifi": true,
+    "line": "KOVAL: I understand you were the officer who first identified the biogenic weapon known as the Quickening.",
+    "pattern": "like a Quickening"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "107",
+    "speaker": "UNKNOWN",
+    "creature": "Portal six three",
+    "is_scifi": true,
+    "line": "PORTAL: Be you barbarians? Speak!",
+    "pattern": "like a Portal six three"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "114",
+    "speaker": "UNKNOWN",
+    "creature": "Crystal Entity",
+    "is_scifi": true,
+    "line": "Captain's log, Stardate 41242.5. Thanks to Lore's report, we now know what happened to the colonists. Beginning with a child's drawing, enhanced by Lore's description, our computer has constructed the image of a great crystalline entity which feeds on life, insatiably ravenous for the life force found in living forms, capable of stripping all life from an entire world.",
+    "pattern": "like a Crystal Entity"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "117",
+    "speaker": "UNKNOWN",
+    "creature": "microbrain",
+    "is_scifi": true,
+    "line": "Captain's log, supplemental. On my order, Data's startling discovery of a possible life form has been beamed aboard so that its true nature might be uncovered. But unlike life on Earth and elsewhere, it appears to be completely inorganic.",
+    "pattern": "like a microbrain"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "122",
+    "speaker": "UNKNOWN",
+    "creature": "Armus",
+    "is_scifi": true,
+    "line": "ARMUS: Very good, tin man.",
+    "pattern": "like a Armus"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "146",
+    "speaker": "UNKNOWN",
+    "creature": "monster",
+    "is_scifi": true,
+    "line": "K'EHLEYR: Not like mine. Sometimes I feel there's a monster inside of me, fighting to get out.",
+    "pattern": "like a monster"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "147",
+    "speaker": "UNKNOWN",
+    "creature": "Achilles",
+    "is_scifi": true,
+    "line": "PULASKI: How long are you going to sit sulking like Achilles in his tent?",
+    "pattern": "like a Achilles"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "150",
+    "speaker": "UNKNOWN",
+    "creature": "nanites",
+    "is_scifi": true,
+    "line": "CRUSHER: Nanites. Tiny machines built from the atom up. Designed to have exposure only to the inside of nucleii during cellular surgeries. Until then, they are kept tightly confined in a non-functioning state.",
+    "pattern": "like a nanites"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "177",
+    "speaker": "UNKNOWN",
+    "creature": "Crystalline Entity",
+    "is_scifi": true,
+    "line": "DATA: You do bear a resemblance to Doctor Noonian Soong, the cyberneticist who constructed me. But, Doctor Soong was killed shortly afterward by the Crystalline Entity.",
+    "pattern": "like a Crystalline Entity"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "183",
+    "speaker": "UNKNOWN",
+    "creature": "seraphim",
+    "is_scifi": true,
+    "line": "(some things rush into the cavern, rather like the seraphim from Raiders of the Lost Ark)",
+    "pattern": "like a seraphim"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "184",
+    "speaker": "UNKNOWN",
+    "creature": "two-dimensional beings",
+    "is_scifi": true,
+    "line": "RIKER: The two-dimensional beings seem to be caught in the gravitational pull of the string. Their course is taking them directly toward it.",
+    "pattern": "like a two-dimensional beings"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "213",
+    "speaker": "UNKNOWN",
+    "creature": "egg",
+    "is_scifi": true,
+    "line": "CONOR: We are every bit as fragile as an egg and as impossible to reconstruct.",
+    "pattern": "like a egg"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "221",
+    "speaker": "UNKNOWN",
+    "creature": "Targhee Moonbeasts",
+    "is_scifi": true,
+    "line": "KAMALA: Plus a few Valtese horns that sound like braying Targhee Moonbeasts. They are said to soothe the nerves of Valtese men.",
+    "pattern": "like a Targhee Moonbeasts"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "233",
+    "speaker": "UNKNOWN",
+    "creature": "Tarkassian razorbeast",
+    "is_scifi": true,
+    "line": "RO JR: You can barely resist the urge to leap up and start jumping around like a Tarkassian razorbeast.",
+    "pattern": "like a Tarkassian razorbeast"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "235",
+    "speaker": "UNKNOWN",
+    "creature": "Virus",
+    "is_scifi": true,
+    "line": "DATA: Doctor, there is a big difference between you and a virus, but both are alive.",
+    "pattern": "like a Virus"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "269",
+    "speaker": "UNKNOWN",
+    "creature": "Masaka",
+    "is_scifi": true,
+    "line": "DATA-IHAT: Masaka is waking.",
+    "pattern": "like a Masaka"
+  },
+  {
+    "source": "like_a",
+    "series": "tng",
+    "episode": "275",
+    "speaker": "UNKNOWN",
+    "creature": "emergent intelligence life form",
+    "is_scifi": true,
+    "line": "PICARD: Then the purpose of the ship's intelligence was simply to bring this life form into being.",
+    "pattern": "like a emergent intelligence life form"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "19",
+    "speaker": "UNKNOWN",
+    "creature": "Gorn",
+    "is_scifi": true,
+    "line": "GORN [OC]: Earthling! Captain!",
+    "pattern": "like a Gorn"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "25",
+    "speaker": "UNKNOWN",
+    "creature": "dragon",
+    "is_scifi": true,
+    "line": "SPOCK: That one looks like a dragon. You see the tail and the dorsal spines?",
+    "pattern": "like a dragon"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "27",
+    "speaker": "UNKNOWN",
+    "creature": "Organian",
+    "is_scifi": true,
+    "line": "Captain, stardate 3201.7. Mister Spock and I are trapped on the planet Organia, which is in the process of being occupied by the forces of the Klingon Empire. The Organians have provided us with native clothing in the hopes we may be taken for Organian.",
+    "pattern": "like a Organian"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "27",
+    "speaker": "UNKNOWN",
+    "creature": "Amoeba",
+    "is_scifi": true,
+    "line": "SPOCK: We have seen it with our own eyes. I should say the Organians are as far above us on the evolutionary scale as we are above the amoeba.",
+    "pattern": "like a Amoeba"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "27",
+    "speaker": "UNKNOWN",
+    "creature": "Gods",
+    "is_scifi": true,
+    "line": "SPOCK: Captain, it took millions of years for the Organians to evolve into what they are. Even the gods did not spring into being overnight.",
+    "pattern": "like a Gods"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "29",
+    "speaker": "UNKNOWN",
+    "creature": "One-celled creature (brain-cell)",
+    "is_scifi": true,
+    "line": "SPOCK: Unimportant at the moment, Doctor. Please observe. Interesting, gentlemen. A one-celled creature resembling, more than anything else, a huge, individual brain cell.",
+    "pattern": "like a One-celled creature (brain-cell)"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "31",
+    "speaker": "UNKNOWN",
+    "creature": "Companion",
+    "is_scifi": true,
+    "line": "COCHRANE: That's what I call it. As a matter of fact, Captain, I didn't crash here. I was brought here in my disabled ship. I was almost dead. The Companion saved my life.",
+    "pattern": "like a Companion"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "34",
+    "speaker": "UNKNOWN",
+    "creature": "Aldebaran Shellmouth",
+    "is_scifi": true,
+    "line": "MCCOY: He's as tightlipped about it as an Aldebaran Shellmouth. No use to ask him, Jim. He won't talk.",
+    "pattern": "like a Aldebaran Shellmouth"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "35",
+    "speaker": "UNKNOWN",
+    "creature": "devil",
+    "is_scifi": true,
+    "line": "DECKER: They say there's no devil, Jim, but there is. Right out of hell, I saw it.",
+    "pattern": "like a devil"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "42",
+    "speaker": "UNKNOWN",
+    "creature": "Regulan blood worm",
+    "is_scifi": true,
+    "line": "KLINGON: Frankly, I never liked Earthers. They remind me of Regulan blood worms.",
+    "pattern": "like a Regulan blood worm"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "48",
+    "speaker": "UNKNOWN",
+    "creature": "virus",
+    "is_scifi": true,
+    "line": "Energy itself, perhaps, drained from us. I would speculate that this unknown life form is invading our galaxy like a virus.",
+    "pattern": "like a virus"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "52",
+    "speaker": "UNKNOWN",
+    "creature": "cancer",
+    "is_scifi": true,
+    "line": "MELAKON: But despite our best efforts, they remain like a cancer, eating away at our state.",
+    "pattern": "like a cancer"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "6",
+    "speaker": "UNKNOWN",
+    "creature": "The creature",
+    "is_scifi": true,
+    "line": "KIRK: It's definite, Mister Sulu. The intruder can assume any shape.",
+    "pattern": "like a The creature"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "69",
+    "speaker": "UNKNOWN",
+    "creature": "plant parasite",
+    "is_scifi": true,
+    "line": "MCCOY: Sulu's picked up an organism that's almost a virus, like a a plant parasite. It's the nearest biological form of life I can find.",
+    "pattern": "like a plant parasite"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "70",
+    "speaker": "UNKNOWN",
+    "creature": "Lokai",
+    "is_scifi": true,
+    "line": "SPOCK: Captain, there is one living creature aboard. Humanoid. He is either injured or ill. His craft shows internal atmospheric leakage. The creature may be suffocating.",
+    "pattern": "like a Lokai"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "76",
+    "speaker": "UNKNOWN",
+    "creature": "beast of instinct",
+    "is_scifi": true,
+    "line": "KIRK: The private hells, the inner needs and mysteries, the beast of instinct.",
+    "pattern": "like a beast of instinct"
+  },
+  {
+    "source": "like_a",
+    "series": "tos",
+    "episode": "77",
+    "speaker": "UNKNOWN",
+    "creature": "Rock (Excalbia rock creature)",
+    "is_scifi": true,
+    "line": "SPOCK: Fascinating. For a moment, it appeared almost mineral. Like living rock with heavy fore claws. It's settling down now to completely human readings.",
+    "pattern": "like a Rock (Excalbia rock creature)"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "103",
+    "speaker": "UNKNOWN",
+    "creature": "Drakian forest dwellers",
+    "is_scifi": true,
+    "line": "KES: Telepathy is a message, words, a voice. What you're describing, why, its almost like the visions of Drakian forest dwellers.",
+    "pattern": "like a Drakian forest dwellers"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "117",
+    "speaker": "UNKNOWN",
+    "creature": "space-dwelling life forms swarm",
+    "is_scifi": true,
+    "line": "CHAKOTAY: Space dwelling life forms.",
+    "pattern": "like a space-dwelling life forms swarm"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "219",
+    "speaker": "UNKNOWN",
+    "creature": "Clown",
+    "is_scifi": true,
+    "line": "CLOWN: Well, that shouldn't be difficult. We're all friends here.",
+    "pattern": "like a Clown"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "220",
+    "speaker": "UNKNOWN",
+    "creature": "Andorian amoeba",
+    "is_scifi": true,
+    "line": "TUVIX: Andorian amoeba for instance. They're able to merge with other single-celled organisms to form a third unique species, a hybrid.",
+    "pattern": "like a Andorian amoeba"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "309",
+    "speaker": "UNKNOWN",
+    "creature": "Orillian lung maggot",
+    "is_scifi": true,
+    "line": "NEELIX: No problem at all, if it means getting rid of an Orillian lung maggot like you.",
+    "pattern": "like a Orillian lung maggot"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "309",
+    "speaker": "UNKNOWN",
+    "creature": "fire snakes",
+    "is_scifi": true,
+    "line": "NEELIX: Do you know anything about the Kolaati? They're mean as fire snakes. They will kill us, and it won't be quick.",
+    "pattern": "like a fire snakes"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "315",
+    "speaker": "UNKNOWN",
+    "creature": "speckled targ",
+    "is_scifi": true,
+    "line": "It's kind of cute. Makes you look like a speckled targ.",
+    "pattern": "like a speckled targ"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "321",
+    "speaker": "UNKNOWN",
+    "creature": "alien bioship",
+    "is_scifi": true,
+    "line": "CHAKOTAY: They seem to be organic conduits. They're carrying electrodynamic fluid.",
+    "pattern": "like a alien bioship"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "402",
+    "speaker": "UNKNOWN",
+    "creature": "Kradin beast",
+    "is_scifi": true,
+    "line": "CHAKOTAY: Why do you call them beasts?",
+    "pattern": "like a Kradin beast"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "409",
+    "speaker": "UNKNOWN",
+    "creature": "phoenix",
+    "is_scifi": true,
+    "line": "I have even resurrected my Great Bird, like the Phoenix of legend.",
+    "pattern": "like a phoenix"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "510",
+    "speaker": "UNKNOWN",
+    "creature": "Ogre of Fire's Castle",
+    "is_scifi": true,
+    "line": "NEELIX: The Ogre of Fire's Castle hovered over the forest like a great black",
+    "pattern": "like a Ogre of Fire's Castle"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "515",
+    "speaker": "UNKNOWN",
+    "creature": "bioplasmic organism",
+    "is_scifi": true,
+    "line": "SEVEN: Voyager has been lured into the digestive chamber of a bioplasmic organism. We require your assistance in charting an escape route.",
+    "pattern": "like a bioplasmic organism"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "525",
+    "speaker": "UNKNOWN",
+    "creature": "Rigellian bloodworm",
+    "is_scifi": true,
+    "line": "LESSING: ... When I was ten, I walked right through it and I swelled up like a Rigellian bloodworm.",
+    "pattern": "like a Rigellian bloodworm"
+  },
+  {
+    "source": "like_a",
+    "series": "voyager",
+    "episode": "721",
+    "speaker": "UNKNOWN",
+    "creature": "targ",
+    "is_scifi": true,
+    "line": "I told Lieutenant Torres that your saxophone playing reminded me of a wounded targ. I should've put it more delicately. I'm sorry.",
+    "pattern": "like a targ"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "episode_num": "309",
+  "episode_title": "Fair Trade",
+  "creatures": [
+    {
+      "name": "gagh",
+      "creature_type": "animal",
+      "context": "Neelix mentions his Klingon Breakfast Buffet and gagh as the morning meal, which Tor­res rejects.",
+      "description": "A Klingon dish mentioned by Neelix; a bowl of cold gagh.",
+      "lines": [
+        "NEELIX: Good morning, B'Elanna. You missed my special Klingon Breakfast Buffet.",
+        "TORRES: I'm sorry Neelix, but a bowl of cold gagh is not my idea of how to start a morning."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "worms",
+      "creature_type": "animal",
+      "context": "Wixiban describes prison life, mentioning surviving by eating worms.",
+      "description": "Worms used as food in a prison cell; part of a description of harsh conditions.",
+      "lines": [
+        "WIXIBAN: I never told you what it was like in there, did I? About eating worms to stay alive."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "vermin",
+      "creature_type": "animal",
+      "context": "Wixiban describes prison life; mentions vermin chewing on prisoners at night.",
+      "description": "Vermin or pests infesting a prison cell.",
+      "lines": [
+        "WIXIBAN: Sleeping in a cell where the vermin chew on you all night."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Orillian lung maggot",
+      "creature_type": "parasite",
+      "context": "Neelix insults Wixiban by calling him an Orillian lung maggot.",
+      "description": "A parasitic lung maggot from the Orillian species.",
+      "lines": [
+        "NEELIX: No problem at all, if it means getting rid of an Orillian lung maggot like you."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "fire snakes",
+      "creature_type": "mythological",
+      "context": "Neelix describes the Kolaati as mean as fire snakes, a simile to convey danger.",
+      "description": "Mythological serpents used metaphorically to describe the Kolaati.",
+      "lines": [
+        "NEELIX: Do you know anything about the Kolaati? They're mean as fire snakes. They will kill us, and it won't be quick."
+      ],
+      "is_simile": true
+    }
+  ]
+}

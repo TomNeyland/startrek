@@ -1,0 +1,18 @@
+{
+  "episode_num": "68",
+  "episode_title": "Wink Of An Eye",
+  "creatures": [
+    {
+      "name": "insect life",
+      "creature_type": "animal",
+      "context": "On the barren Scalosian planet, Kirk notes there is no apparent animal life except for an insect life; later, the alien insect is referenced again in dialogue on the viewscreen and during a confrontation with Deela.",
+      "description": "An insect-like life form described as 'insect life' on Scalos; little detail is given beyond its existence and its use in a simile by Deela.",
+      "lines": [
+        "KIRK: When we've run analysis, we should have some explanation. (waves away a buzz) But there is an insect life.",
+        "KIRK [on viewer]: There is an insect life.",
+        "DEELA: They cannot hear you, Captain. To their ears, you sound like an insect. That's your description, Captain. Accurate, if unflattering."
+      ],
+      "is_simile": true
+    }
+  ]
+}

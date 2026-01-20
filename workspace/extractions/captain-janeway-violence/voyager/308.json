@@ -1,0 +1,17 @@
+{
+  "episode_num": "308",
+  "episode_title": "Alter Ego",
+  "moments": [
+    {
+      "lines": [
+        "I can't allow her to gain any further control over my ship.",
+        "Tuvok, Paris, Torres, get down to holodeck one.",
+        "I want this situation resolved one way or another."
+      ],
+      "context": "Bridge sequence where Marayna, a holo-character, has infiltrated Voyager's systems and is threatening to compromise the ship. Janeway orders the crew to go to holodeck one to resolve the situation, signaling potential force if needed.",
+      "target": "Marayna (holo-character threatening Voyager)",
+      "reason": "To prevent Marayna from gaining further control over Voyager and to stop the threat she poses to the ship.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

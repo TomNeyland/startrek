@@ -1,0 +1,13 @@
+{
+  "episode_num": "305",
+  "episode_title": "Warlord",
+  "moments": [
+    {
+      "lines": [],
+      "context": "Kes phasers the new arrival and the transporter operator. Janeway pins Kes against the wall in Transporter Room One to restrain her during the abduction attempt and stabilize the situation as Tieran's consciousness has taken control of Kes.",
+      "target": "Kes (Tieran's consciousness inhabiting Kes)",
+      "reason": "To prevent Kes from harming the new arrival and the transporter operator and to regain control of the situation while Tieran's influence is present.",
+      "violence_type": "physical"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "episode_num": "105",
+  "episode_title": "The Cloud",
+  "creatures": [
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "In a discussion about animal guides, Janeway and Chakotay speculate about each other's guides; Janeway guesses Chakotay's guide is a bear.",
+      "description": "A bear is proposed as a powerful animal guide; its significance is explained as a symbolic guide rather than a biological creature.",
+      "lines": [
+        "JANEWAY: Let me guess. Yours is a bear.",
+        "JANEWAY: You strike me as the bear type.",
+        "CHAKOTAY: The bear is a very powerful animal. It has great pokattah."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "lizard",
+      "creature_type": "animal",
+      "context": "During Chakotay's vision sequence, he explains how to find one's animal guide; a lizard is seen on a log in the vision.",
+      "description": "A lizard is identified as the animal seen in the vision; speaks to the idea of an animal guide in the ritual.",
+      "lines": [
+        "CHAKOTAY [OC]: There is a lizard on a sandy log."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Several dog-related references occur during the episode, including metaphors and personal anecdotes about Janeway's and Paris's dogs.",
+      "description": "A dog is cited in a simile comparing to a life-or-death situation; Janeway and Paris discuss having had dogs, and a canine-related anecdote is used to illustrate behavior.",
+      "lines": [
+        "PARIS: That's sort of like asking a hurt dog not to bite you while you tend to its wounds.",
+        "JANEWAY: You like dogs, Mister Paris?",
+        "PARIS: Yes, ma'am. I always had a dog.",
+        "JANEWAY: I like dogs, too. When I had to clean out a cut on my dog's leg, I needed to create a little diversion first to take her mind off it."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Jonah and the whale",
+      "creature_type": "animal",
+      "context": "Janeway uses a biblical reference to a whale to encourage Neelix to go into the nebula mission; it is a simile comparing Neelix's fate to the story of Jonah and the whale.",
+      "description": "A whale is invoked in a simile to describe going into the nebula; the reference is literary/biblical in nature.",
+      "lines": [
+        "JANEWAY: All our crews are busy preparing for this mission. I'm not pulling them off their duties to prepare your ship for launch. And I'm not going drop you off on the side of the road every time we hit a bump. When we finished, if you want to leave that's your business, but for the moment, find yourself a seat with a good view, because just like Jonah and the whale, you're going in."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "nebula life form",
+      "creature_type": "monster",
+      "context": "The nebula is discovered to be a life form rather than a simple cloud; the crew discuss harming it and vow to repair the damage.",
+      "description": "An organic life form inhabiting what initially appeared to be a nebula; capable of regeneration and defending itself; its presence is central to the plot.",
+      "lines": [
+        "NEELIX: Captain, I understand that this nebula we've discovered is some kind of monster?",
+        "JANEWAY: Not a monster.",
+        "NEELIX: Excuse me if I sound crazy, because someone may have been playing a joke on me, but you aren't planning to take us back into the belly of this beast, are you?",
+        "JANEWAY: Not a monster.",
+        "JANEWAY: So it seems very clear that we've severely hurt an innocent life form. How do we repair the harm we've done?",
+        "EMH [on viewscreen]: I believe a slight alteration of your treatment plan is necessary. As inspiration, I've drawn on an ancient medical technique known as a suture.",
+        "EMH [on viewscreen]: Then it is very likely that this vessel could serve the life form's needs in much the same manner as a suture. By allowing the ship to serve as an energy conduit across the wound, the life form should be able to regenerate itself more rapidly.",
+        "TORRES: If the life form has a nucleogenic structure, nucleonic radiation ought to assist its healing process. A nucleonic beam along the edges of the breach should theoretically promote regeneration.",
+        "EMH [on viewscreen]: Bravo."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "nebula microscopic life forms",
+      "creature_type": "microorganism",
+      "context": "During the analysis of what lies within the life form, microscopic life forms are observed as part of the nebula's structure and its interaction with the ship.",
+      "description": "Microscopic life forms associated with the nebula; later identified as part of a larger life form with regenerative capabilities.",
+      "lines": [
+        "JANEWAY: The samples are clearly organic elements of a much larger life form.",
+        "TORRES: These things are sticking to the hull. And I'm showing a drain on our energy reserves."
+      ],
+      "is_simile": false
+    }
+  ]
+}

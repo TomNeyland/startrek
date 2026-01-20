@@ -1,0 +1,31 @@
+{
+  "episode_num": "417",
+  "episode_title": "Vis A Vis",
+  "moments": [
+    {
+      "lines": [
+        "Maintain your position while we consider your request. End transmission. Hold them in a tractor beam until you hear from me."
+      ],
+      "context": "Captain Janeway orders the Voyager to hold the alien vessel (Steth’s ship) in a tractor beam while she considers the next move, effectively threatening force if the other ship does not comply or wait for her directive.",
+      "target": "Steth’s ship and the alien inhabiting Tom Paris’ body",
+      "reason": "To pressure the other ship and buy time while Janeway assesses the situation and dictates terms.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "A security team will escort you to your ship and erect a forcefield to contain her."
+      ],
+      "context": "After the body-swapping ordeal with Steth and the intruder, Janeway orders containment of the intruder once they decide what to do with the bodies.",
+      "target": "The alien intruder occupying the host body (the one being contained)",
+      "reason": "To prevent escape or further interference by the intruder.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [],
+      "context": "In the shuttle, Seven of Nine confronts or is in the way during pursuit; Janeway fires on Seven, a direct act of physical violence.",
+      "target": "Seven of Nine (in the borrowed body)",
+      "reason": "To stop Seven from interfering during the pursuit and to incapacitate her.",
+      "violence_type": "physical"
+    }
+  ]
+}

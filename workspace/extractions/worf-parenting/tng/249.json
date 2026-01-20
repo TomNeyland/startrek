@@ -1,0 +1,60 @@
+{
+  "episode_num": "249",
+  "episode_title": "Rightful Heir",
+  "moments": [
+    {
+      "description": "Worf endangers the ship and fails his duty shift while engaging in an extreme, fire-based Klingon ritual in his quarters (candles/open flames, smoke), requiring Riker to forcibly override the lock and intervene, then gets formally reprimanded by Picard for letting a personal spiritual crisis interfere with operations.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Early episode: Worf is scheduled for duty but is missing; Riker finds him in a dark, smoky room performing a ritual and later Picard confronts him about crossing the line from private affairs into ship operations.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Spiritual/cultural imperative: \"everything had to be real\" to summon a vision of Kahless; he frames it as a faith crisis tied to Klingon identity and belief in Sto-Vo-Kor.",
+      "lines": [
+        "RIKER: \"Worf, what the hell are you doing?\"",
+        "PICARD: \"You have now crossed that line... I want to know exactly what is going on.\"",
+        "WORF: \"I was trying to summon a vision of Kahless.\"",
+        "PICARD: \"It's a pity you didn't try using the holodeck instead of setting fire to your quarters.\"",
+        "WORF: \"Using the holodeck would not have been appropriate. Everything had to be real if Kahless were to appear.\"",
+        "PICARD: \"Your behaviour has been\" / PICARD: \"Inexcusable. And understandable.\""
+      ]
+    },
+    {
+      "description": "Worf threatens to execute Kahless (who turns out to be a clone) on the spot for perceived dishonour/fraud, escalating immediately to lethal violence as a moral response—modeling the 'kill first to preserve honor' mindset.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After Kahless loses to Gowron and Worf confronts Koroth/Torin about inconsistencies, the Guardians admit Kahless is a lab-grown clone with implanted memories; Worf reacts with rage and declares he will kill Kahless unless they explain.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor and anti-blasphemy framing: using Kahless' name is a capital offense in Worf's view; he treats exposure of the 'lie' as requiring immediate violent correction.",
+      "lines": [
+        "WORF: \"You are using the name of Kahless for some twisted game. For that alone, you should die.\"",
+        "WORF: \"And if you do not tell me what you have done, I will kill you right here.\"",
+        "WORF: \"They grew you in a test tube like some kind of fungus and programmed you like a machine.\""
+      ]
+    },
+    {
+      "description": "Worf expresses contempt for ordinary Klingons' faith by calling the kneeling believers 'fools,' showing emotional harshness and disdain toward people seeking meaning—an attitude that would be damaging if directed at a child seeking approval or guidance.",
+      "fail_type": "harsh_criticism",
+      "severity": "mild",
+      "context": "On the holodeck temple, Data observes Klingons waiting hours to see Kahless; Worf, disillusioned, dismisses them outright rather than empathizing with their need for belief.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Rational/ideological rigidity: once he concludes Kahless is not 'real,' he treats continued belief as stupidity rather than a human (Klingon) need.",
+      "lines": [
+        "DATA: \"Their faith appears to be unaffected... They still believe.\"",
+        "WORF: \"Then they are fools.\""
+      ]
+    },
+    {
+      "description": "Worf threatens political violence and civil war—explicitly saying he will fight Gowron and leverage his family's council influence—prioritizing Klingon power politics and ideological outcomes over stability and lives, normalizing 'might makes right' escalation.",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "In the observation lounge, Worf argues the clone-Kahless should be installed as a figurehead Emperor; when Gowron resists, Worf escalates to an ultimatum that he (and his brother's faction) will fight.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Ends-justify-means defense: he argues the Empire 'needs' Kahless as a symbol and that opposing the symbol will cause civil war; he uses threat of force as 'pragmatic' containment.",
+      "lines": [
+        "WORF: \"Kahless can be that leader, as Emperor.\"",
+        "WORF: \"We will tell them the truth. All of the truth... he is the rightful heir to Kahless.\"",
+        "WORF: \"Then my brother and those who support him on the Council will fight you, and I will fight you.\""
+      ]
+    }
+  ]
+}

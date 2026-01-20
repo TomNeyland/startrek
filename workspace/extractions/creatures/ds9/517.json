@@ -1,0 +1,16 @@
+{
+  "episode_num": "517",
+  "episode_title": "Ties of Blood and Water",
+  "creatures": [
+    {
+      "name": "barrowbugs",
+      "creature_type": "animal",
+      "context": "During Bajoran resistance combat in the cave hideout, Furel describes how the attackers moved, saying it was like kicking over a mound of barrowbugs.",
+      "description": "Barrowbugs are referenced only in a simile; no physical description is provided in this scene.",
+      "lines": [
+        "FUREL: All four mortar rounds right in the central compound. And the way they ran, it was like kicking over a mound of barrowbugs."
+      ],
+      "is_simile": true
+    }
+  ]
+}

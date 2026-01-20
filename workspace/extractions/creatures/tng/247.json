@@ -1,0 +1,16 @@
+{
+  "episode_num": "247",
+  "episode_title": "Frame of Mind",
+  "creatures": [
+    {
+      "name": "spiny lobe-fish",
+      "creature_type": "animal",
+      "context": "Mentioned in the asylum common area as part of the meals served; it indicates today's menu.",
+      "description": "A type of edible fish; no further details about the creature are provided in the episode.",
+      "lines": [
+        "MAVEK: I hope you're hungry. They're serving spiny lobe-fish today."
+      ],
+      "is_simile": false
+    }
+  ]
+}

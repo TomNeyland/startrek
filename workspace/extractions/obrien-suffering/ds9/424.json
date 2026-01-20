@@ -1,0 +1,51 @@
+{
+  "episode_num": "424",
+  "episode_title": "Invasive Procedures",
+  "moments": [
+    {
+      "description": "Taken hostage at gunpoint when the Ekina crew turns out to be attackers; O'Brien is shoved against a bulkhead and controlled by armed Klingons/Verad during the station takeover.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "O'Brien responds to Sisko’s request to release the emergency seal at docking bay five; once the airlock opens, the 'storm victims' pull weapons and seize control.",
+      "inflicted_by": "T'Kar and his Klingon associates acting for Verad",
+      "obrien_reaction": "Protests and tries to reason with them, then complies under threat.",
+      "lines": [
+        "(A Klingon pushes O'Brien against a bulkhead...)",
+        "O'BRIEN: What the hell do you think you're doing?",
+        "T'KAR: No questions.",
+        "O'BRIEN: This is a nice way to showing your gratitude. We just saved your lives out there.",
+        "T'KAR: Now. Or this one dies."
+      ]
+    },
+    {
+      "description": "Shot in the shoulder by Verad as a coercive demonstration to force Bashir’s cooperation, leaving O'Brien wounded and bleeding during the hostage crisis.",
+      "suffering_type": "physical_injury",
+      "severity": "severe",
+      "context": "In Ops, when Bashir refuses to participate in removing Dax’s symbiont, Verad escalates by shooting O’Brien to show he’ll kill if resisted.",
+      "inflicted_by": "Verad",
+      "obrien_reaction": "Endures the wound; is treated in-place by Bashir while still under guard.",
+      "lines": [
+        "BASHIR: I'll have no part in this.",
+        "VERAD: I, I understand.",
+        "(Verad shoots O'Brien in the shoulder)",
+        "VERAD: Keep away from him.",
+        "BASHIR: Let me treat Chief O'Brien's phaser wound first.",
+        "BASHIR: Hold still, Chief.",
+        "BASHIR: There should be no permanent damage."
+      ]
+    },
+    {
+      "description": "Assaulted while injured: T'Kar kicks O'Brien directly in his already-shot shoulder and orders silence, compounding his pain and helplessness as a captive.",
+      "suffering_type": "physical_injury",
+      "severity": "moderate",
+      "context": "Still held in Ops after the forced surgery begins, O'Brien speaks and is immediately punished by the Klingon guard.",
+      "inflicted_by": "T'Kar",
+      "obrien_reaction": "Stops talking/arguing under threat and physical pain while the standoff escalates around him.",
+      "lines": [
+        "O'BRIEN: That still doesn't give us much time",
+        "T'KAR: No talking!",
+        "(T'Kar kicks O'Brien's shoulder.)"
+      ]
+    }
+  ]
+}

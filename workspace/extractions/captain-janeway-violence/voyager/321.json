@@ -1,0 +1,42 @@
+{
+  "episode_num": "321",
+  "episode_title": "Scorpion",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Borg vessel. What you're receiving is a sample of the knowledge we possess. If you don't disengage your tractor beam immediately, I will have that data destroyed. You have ten seconds to comply."
+      ],
+      "context": "Voyager approaches a Borg cube; Janeway is negotiating and warns the Borg that she will destroy the data if they keep the tractor beam engaged.",
+      "target": "Borg vessel (Borg)",
+      "reason": "To force the disengagement of the tractor beam and gain maneuvering leverage during negotiations.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: You're my guarantee. If the Borg threaten us in any way, we'll simply erase your programme."
+      ],
+      "context": "In Sickbay/holomatrix discussion with the Doctor about the Borg threat and the alliance, Janeway asserts leverage over the Doctor’s program.",
+      "target": "EMH (Doctor) and his holomatrix/program",
+      "reason": "To deter Borg threats and ensure cooperation by threatening to erase the Doctor’s program if needed.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "JANEWAY: Tell them we have a weapon. A devastating weapon that can destroy them at the cellular level. If they don't stop their attacks on the Delta Quadrant, we'll be forced to use it."
+      ],
+      "context": "Kes transmits to the 8472 bioships; Janeway asserts that Voyager has a weapon and will use it if provoked further.",
+      "target": "Species 8472 bioships",
+      "reason": "To deter continued attacks and coerce a halt to hostilities.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "JANEWAY: Fire."
+      ],
+      "context": "During the battle with multiple bioships, Janeway orders the ship’s weapons to be fired in defense.",
+      "target": "Bioships (Species 8472)",
+      "reason": "To defend Voyager from the attacking bioships.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

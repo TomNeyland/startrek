@@ -1,0 +1,56 @@
+{
+  "episode_num": "242",
+  "episode_title": "Birthright part 1",
+  "creatures": [
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Data's vision on the Enterprise Bridge includes Doctor Soong mentioning his cat as part of the imagery.",
+      "description": "Domestic cat referenced as present within Data's vision.",
+      "lines": [
+        "DATA: We are on the Bridge of the Enterprise. My cat is present, my potted plant, and my paintings."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Data's vision includes painting a bird, a flock of birds, and an individual feather as part of the artwork inspired by his experience.",
+      "description": "Bird imagery appears in Data's painting sequence, including a bird and a flock of birds; later a raven appears in the vision.",
+      "lines": [
+        "DATA: Perhaps. After I painted the smoke, it then occurred to me to paint a bird. A flock of birds flying in formation. An individual feather. If the image of a bird is related to my vision, I do not understand how.",
+        "DATA: The bird did not appear in my original experience. This vision is different.",
+        "SOONG: You're the bird."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "raven",
+      "creature_type": "animal",
+      "context": "A raven appears in Data's vision after the bird sequence as part of the continued vision.",
+      "description": "A raven appears in the vision following the bird imagery.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "arboreal needle snake",
+      "creature_type": "animal",
+      "context": "Shrek warns WorF of dangers in the jungle; he mentions predators including the arboreal needle snake.",
+      "description": "Arboreal needle snake, a predator that attacks from above.",
+      "lines": [
+        "SHREK: Very well. But I recommend that you look up from time to time. The arboreal needle snake likes to attack from above. I will provide you with a map of the camp."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "the beast",
+      "creature_type": "monster",
+      "context": "L'KOR recounts the Klingon ritual hunt and mentions the beast that Worf tried to take with his bare hands.",
+      "description": "Unnamed dangerous creature targeted in a ritual hunt; mauled the hunter's arm.",
+      "lines": [
+        "L'KOR: You were so eager, you tried to take the beast with your bare hands. It mauled your arm."
+      ],
+      "is_simile": false
+    }
+  ]
+}

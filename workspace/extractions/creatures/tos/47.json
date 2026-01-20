@@ -1,0 +1,37 @@
+{
+  "episode_num": "47",
+  "episode_title": "Obsession",
+  "creatures": [
+    {
+      "name": "Dikironium cloud",
+      "creature_type": "monster",
+      "context": "An intelligent gaseous life form on a planet, described as a cloud and suspected to be composed of the rare element dikironium. It is the same creature that attacked the USS Farragut eleven years earlier, and the Enterprise crew pursue it, trying to lure and destroy it.",
+      "description": "A gaseous, cloud-like creature capable of camouflage, rapid movement, and changing its molecular structure; intelligent and able to manipulate gravity for propulsion. It appears as a dangerous, elusive life form that can move through vents and disguise itself, and is linked to the Farragut incident from eleven years before. The plot centers on trapping and destroying it using haemoplasm as bait and an antimatter-based trap.",
+      "lines": [
+        "RIZZO: Seemed to read dikironium for a minute, and then I lost it. It's almost like something out there knows I'm scanning it.",
+        "KIRK: That creature is dangerous. If you see it, fire full phasers.",
+        "KIRK: Over that rise. Take two men, circle around to the left. I'll take the other two and go the other way. That creature is dangerous. If you see it, fire full phasers.",
+        "KIRK: Suppose it was composed of that rare element. A strange, gaseous creature.",
+        "GARROVICK: It seemed to come out of nowhere, hovered for a moment, then moved toward my men. It was fast, incredibly fast.",
+        "MCCOY: Did you sense any intelligence in this gaseous cloud?",
+        "GARROVICK: It was like a, a gaseous cloud. Parts of it I could see through. Other parts were more dense.",
+        "SPOCK: The creature's ability to throw itself out of time sync makes it possible for it to be elsewhere in the instant the phaser hits.",
+        "KIRK: In Garrovick's quarters, I said the scent of the creature was somehow different. Something in my mind said home.",
+        "KIRK: My report is on the tapes. As it attacked us eleven years ago, as I lost consciousness, I could feel the intelligence of the thing. I could sense it thinking, planning.",
+        "SPOCK: Do you believe you're in communication with the creature?",
+        "SPOCK: The creature is slowing. It's down to warp two.",
+        "MCCOY: One man has a chance for survival. The other is dead. You can add that little price tag to your monster hunt.",
+        "SPOCK: Doctor, evidence indicates the creature is here to spawn. If so, it will reproduce by fission, not just into two parts, but thousands.",
+        "KIRK: Contact medical stores. I want as much haemoplasm as they can spare in the transporter room in fifteen minutes.",
+        "GARROVICK: The haemoplasm. The bait's already taken.",
+        "GARROVICK: I can smell it, Captain. It's sickening. Honey sweet.",
+        "KIRK: The scent is different. I think I understand something now.",
+        "MCCOY: Monsters come in many forms. You know the greatest monster of them all, Jim? Guilt.",
+        "KIRK: Yes. I think I know where home is, Captain? Yes. I think I do. I don't know how I know, but home is where it fought a starship once before.",
+        "KIRK: My report is on the tapes. As it attacked us eleven years ago, as I lost consciousness, I could feel the intelligence of the thing. I could sense it thinking, planning.",
+        "KIRK: That's a fair statement, Bones. Now that the creature is dead, let's save some lives. We'll deliver your medicine."
+      ],
+      "is_simile": false
+    }
+  ]
+}

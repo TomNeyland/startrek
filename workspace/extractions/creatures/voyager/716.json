@@ -1,0 +1,66 @@
+{
+  "episode_num": "716",
+  "episode_title": "Q2",
+  "creatures": [
+    {
+      "name": "Zizznian church mouse",
+      "creature_type": "animal",
+      "context": "Q uses a simile describing Junior's quietness during a conversation about his time on Voyager.",
+      "description": "A mouse from the Zizznian species referenced in a simile.",
+      "lines": [
+        "He's as quiet as a Zizznian church mouse. You'll forget he's even here."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Mermaids of Golos Prime",
+      "creature_type": "mythological",
+      "context": "Mentioned by Junior as a potential activity in the Clevari system during a dialogue about exploring new places.",
+      "description": "Mythical aquatic beings associated with Golos Prime.",
+      "lines": [
+        "JUNIOR: Welcome to the Clevari system. What would you like to do first? Take a dip with the mermaids of Golos Prime? Challenge the Warrior Goddess of Fektar to a grappling contest?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Warrior Goddess of Fektar",
+      "creature_type": "mythological",
+      "context": "Mentioned in the same line as Mermaids of Golos Prime as possible diversions in the Clevari system.",
+      "description": "Mythical goddess referenced as a potential challenge in a hypothetical scenario.",
+      "lines": [
+        "JUNIOR: Welcome to the Clevari system. What would you like to do first? Take a dip with the mermaids of Golos Prime? Challenge the Warrior Goddess of Fektar to a grappling contest?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Primates",
+      "creature_type": "animal",
+      "context": "Junior remarks that humans are primates when discussing humanity's place in the cosmos.",
+      "description": "Humans referred to as primates; used to underscore their animal nature.",
+      "lines": [
+        "JUNIOR: We primates are your only hope."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Oprelian amoeba",
+      "creature_type": "microorganism",
+      "context": "Q mentions turning Junior into an Oprelian amoeba as a punishment, illustrating the Continuum's power.",
+      "description": "A microscopic lifeform from the Oprelian species; used as a potential fate.",
+      "lines": [
+        "Q: What's wrong? You didn't enjoy life as an Oprelian amoeba?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Paramecia",
+      "creature_type": "microorganism",
+      "context": "Junior describes the only thing to eat during their confinement as paramecia.",
+      "description": "Paramecia, a type of microorganism.",
+      "lines": [
+        "JUNIOR: The only thing to eat was paramecia."
+      ],
+      "is_simile": false
+    }
+  ]
+}

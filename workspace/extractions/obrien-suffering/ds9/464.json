@@ -1,0 +1,26 @@
+{
+  "episode_num": "464",
+  "episode_title": "Distant Voices",
+  "moments": [
+    {
+      "description": "O'Brien is manifested as a hostile, pessimistic 'voice' in Bashir’s coma-mind and is repeatedly treated as a coward/obstructionist, blamed for failures, and suspected of being unhelpful or complicit—an ego-fragment version of him that’s demeaned and used as a symbol of doubt and disbelief rather than the competent, steady Chief he is in reality.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "Inside Bashir’s telepathically induced coma scenario, where station crew appear as aspects of Bashir’s personality. O’Brien appears in the wardroom and later in the conduits, arguing against taking action and being insulted by the others and by Bashir.",
+      "inflicted_by": "Bashir’s telepathic coma construct (caused by Lethean telepathic assault); other manifested crew aspects (Kira/Odo/Dax) verbally attack him",
+      "obrien_reaction": "Defensive and stubborn at first, insisting on caution and doubting success; later follows Bashir anyway, still pessimistic, hoping he’s wrong but expecting failure.",
+      "lines": [
+        "O'BRIEN: I say we do nothing until we get reinforcements from Bajor.",
+        "DAX: Don't worry Chief. I wasn't asking for any of your help.",
+        "KIRA: Tell you what. If we find the Lethean, maybe we can find you a backbone.",
+        "BASHIR: ...Chief, you're not usually so pessimistic.",
+        "BASHIR: If I were to guess, Chief, I would say that you represent my doubt and my disbelief.",
+        "O'BRIEN: No I don't.",
+        "BASHIR: I'll tell you something. I like the real Chief better than you.",
+        "O'BRIEN: Mind if I come along?",
+        "O'BRIEN: Well, I'm hoping I was wrong.",
+        "O'BRIEN: But somehow I doubt it."
+      ]
+    }
+  ]
+}

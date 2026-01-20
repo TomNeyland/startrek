@@ -1,0 +1,28 @@
+{
+  "episode_num": "72",
+  "episode_title": "The Mark Of Gideon",
+  "creatures": [
+    {
+      "name": "Vegan choriomeningitis",
+      "creature_type": "microorganism",
+      "context": "Odona is diagnosed with Vegan choriomeningitis during the Gideon experiment; Hodin reveals the infection.",
+      "description": "A very rare and fatal virus infection if not treated within 24 hours; pathogen infects Odona and is connected to Gideon's plan.",
+      "lines": [
+        "HODIN: But we do. She has Vegan choriomeningitis.",
+        "KIRK: It's very rare, and always fatal if not treated within twenty four hours. I know, it almost killed me.",
+        "HODIN: Yes. Our prime minister learned about you during our negotiations. That's why we brought you here. Your blood provided the micro-organisms which infected her."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Virus",
+      "creature_type": "microorganism",
+      "context": "Kirk mentions a virus that Gideon must provide to cure Odona.",
+      "description": "Unnamed virus; described as very rare and essential to the cure; Gideon seeks it to alter Odona's condition.",
+      "lines": [
+        "KIRK: The virus you need is very rare. Who will provide it?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

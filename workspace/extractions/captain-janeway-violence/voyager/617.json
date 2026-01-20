@@ -1,0 +1,15 @@
+{
+  "episode_num": "617",
+  "episode_title": "Ashes to Ashes",
+  "moments": [
+    {
+      "lines": [
+        "Target the lead ship's weapons array."
+      ],
+      "context": "During the final space battle, Voyager is under attack by three Kobali ships. Janeway orders a targeted strike to disable the lead vessel's weapons.",
+      "target": "Lead Kobali ship's weapons array",
+      "reason": "To disable the lead ship's weapons and protect Voyager and Ensign Ballard.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

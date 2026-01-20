@@ -1,0 +1,194 @@
+{
+  "episode_num": "41",
+  "episode_title": "I, Mudd",
+  "creatures": [
+    {
+      "name": "Android population",
+      "creature_type": "other",
+      "context": "The Enterprise crew discovers Harry Mudd’s planet is populated by androids who exist to serve him.",
+      "description": "A planet-wide population of androids (over two hundred thousand) created to serve Mudd and, later, controlled by Norman.",
+      "lines": [
+        "So here I am in a planet with over two hundred thousand hard-working, happy androids, all of whom exist merely to serve my every whim. It's absolute paradise."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Stella (android)",
+      "creature_type": "other",
+      "context": "Stella is the android replica of Mudd's wife, presented and treated as a living companion within the android population.",
+      "description": "An android replica of Stella who nags, entertains, and participates in interactions with Mudd and the landing party.",
+      "lines": [
+        "Ah. That, gentlemen, is a shrine to the memory of my beloved Stella.",
+        "STELLA: Harcourt. Harcourt Fenton Mudd, what have you been up to? Nothing good, I'm sure. Well, let me tell you, you lazy, good-for-nothing",
+        "STELLA: Nothing, thing, thing,",
+        "STELLA: Harcourt! Harcourt Fenton Mudd, what have you been up to? Have you been drinking again, you miserable sot!",
+        "STELLA: You miserable, conniving toad!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Barbara series androids",
+      "creature_type": "other",
+      "context": "Mentioned as a specific line of android models on the central display area.",
+      "description": "Androids designated as Barbara series, with a body design described for the model.",
+      "lines": [
+        "ALICE 263: These are our Barbara series. The body is covered with a self-renewing plastic over a skeleton of beryllium-titanium alloy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Maisie series androids",
+      "creature_type": "other",
+      "context": "Referenced among other android series as part of the population.",
+      "description": "A series of android models named Maisie series, among others.",
+      "lines": [
+        "MUDD: They were, of course, made to my personal specifications, as indeed were the Maisie series, the Trudie series, and particularly the Annabel series."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Trudie series androids",
+      "creature_type": "other",
+      "context": "Referenced among other android series as part of the population.",
+      "description": "A series of android models named Trudie series.",
+      "lines": [
+        "MUDD: They were, of course, made to my personal specifications, as indeed were the Maisie series, the Trudie series, and particularly the Annabel series."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Annabel series androids",
+      "creature_type": "other",
+      "context": "Referenced among other android series as part of the population.",
+      "description": "A series of android models named Annabel series.",
+      "lines": [
+        "MUDD: They were, of course, made to my personal specifications, as indeed were the Maisie series, the Trudie series, and particularly the Annabel series."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 263",
+      "creature_type": "other",
+      "context": "Alice 263 is one of the androids present and proclaims the Barbara series as a model.",
+      "description": "An individual android designated Alice 263, part of the Alice line used to demonstrate Barbara series.",
+      "lines": [
+        "ALICE 263: These are our Barbara series. The body is covered with a self-renewing plastic over a skeleton of beryllium-titanium alloy."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 27",
+      "creature_type": "other",
+      "context": "Alice 27 is one of the numerous Alices in the population; she speaks to Spock.",
+      "description": "An individual android designated Alice 27.",
+      "lines": [
+        "ALICE 27: Mister Spock, you have a remarkably logical and analytical mind.",
+        "SPOCK: Thank you."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 210",
+      "creature_type": "other",
+      "context": "Alice 210 interacts with Spock in the laboratory corridor.",
+      "description": "An individual android designated Alice 210.",
+      "lines": [
+        "ALICE 210: Is there some significance to this action?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 118",
+      "creature_type": "other",
+      "context": "Alice 118 is one of the many Alices encountered by Kirk and company in the throne room.",
+      "description": "An individual android labeled Alice 118.",
+      "lines": [
+        "ALICE 118: One eighteen."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 118+2",
+      "creature_type": "other",
+      "context": "Alice 118+2 is another of the Alice models encountered in the throne room.",
+      "description": "An individual android labeled Alice 118+2.",
+      "lines": [
+        "ALICE 118+2: Do you require something?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 471",
+      "creature_type": "other",
+      "context": "Alice 471 speaks about the Enterprise and their programming to serve.",
+      "description": "An individual android labeled Alice 471.",
+      "lines": [
+        "ALICE 471: The Enterprise is not a want or a desire. It is a mechanical device.",
+        "ALICE 471: We are programmed to serve. We shall serve you to your best interests to make you happy.",
+        "ALICE 471: We are programmed to serve. If we're not allowed access to our medical equipment, Harry Mudd will die. He will cease to function. You will have failed to serve.",
+        "ALICE 471: We are programmed to serve."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Alice 99",
+      "creature_type": "other",
+      "context": "Alice 99 is referenced as part of the broader android population with a directive to control.",
+      "description": "An android designated Alice 99.",
+      "lines": [
+        "ALICE 99: Their aggressive and acquisitive instincts will be under our control."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Norman",
+      "creature_type": "other",
+      "context": "Norman is the central control android whose collar flashes during the system demonstration.",
+      "description": "A highly intelligent android, central control figure of the android population.",
+      "lines": [
+        "NORMAN: What are you doing here?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Herman series androids",
+      "creature_type": "other",
+      "context": "Spock notes that in addition to Alices and Trudies, there are Herman series androids as part of the population.",
+      "description": "A distinct series of androids named Herman.",
+      "lines": [
+        "SPOCK: There are a large number of Alices and Trudies, Maisies, Annabels, and according to my research, a Herman series, an Oscar series, a whole plethora of series in fact. But only one Norman."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Oscar series androids",
+      "creature_type": "other",
+      "context": "Mentioned alongside Herman series as part of the android population.",
+      "description": "Another android series named Oscar.",
+      "lines": [
+        "SPOCK: There are a large number of Alices and Trudies, Maisies, Annabels, and according to my research, a Herman series, an Oscar series, a whole plethora of series in fact. But only one Norman."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Toad",
+      "creature_type": "animal",
+      "context": "Stella uses an insult calling Mudd a toad.",
+      "description": "Literal animal reference used as an insult by Stella.",
+      "lines": [
+        "STELLA: You miserable, conniving toad!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bird (simile for logic)",
+      "creature_type": "animal",
+      "context": "Spock uses a simile comparing logic to a bird.",
+      "description": "A metaphorical simile describing logic as a bird.",
+      "lines": [
+        "SPOCK: Logic is a little tweeting bird chirping in a meadow. Logic is a wreath of pretty flowers which smell bad."
+      ],
+      "is_simile": true
+    }
+  ]
+}

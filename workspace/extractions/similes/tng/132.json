@@ -1,0 +1,15 @@
+{
+  "episode_num": "132",
+  "episode_title": "Loud As A Whisper",
+  "series": "tng",
+  "similes": [
+    {
+      "line": "LAFORGE: Without it I'm as blind as a stump.",
+      "speaker": "Geordi La Forge",
+      "adjective": "blind",
+      "referent": "stump",
+      "referent_type": "object",
+      "is_scifi": false
+    }
+  ]
+}

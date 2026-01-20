@@ -1,0 +1,95 @@
+{
+  "episode_num": "234",
+  "episode_title": "A Fistful of Datas",
+  "moments": [
+    {
+      "description": "Picard explicitly tells Worf to stop inventing extra work and to 'enjoy yourself' because he has free time—implying Worf’s default is avoidance of downtime/leisure and difficulty relaxing into family time even when it’s available.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "In Picard’s quarters, Worf asks to fill a schedule delay with shipwide security drills and phaser maintenance; Picard questions why he’s trying to give himself more work and instructs him to enjoy his free time.",
+      "alexander_reaction": "not present",
+      "worf_justification": "He frames it as simply wanting to 'use the extra time' productively (duty/work-first mindset).",
+      "lines": [
+        "PICARD: Mister Worf, is there some reason why you're trying to give yourself more work?",
+        "WORF: No, sir. I simply wish to use the extra time",
+        "PICARD: Enjoy yourself. You have the free time. Use it."
+      ]
+    },
+    {
+      "description": "Worf models immediate, casual violence as the first solution to a problem in front of Alexander—he responds to the holodeck ‘bad guy’ with a punch instead of de-escalation/arrest procedure, normalizing brute force as ‘law enforcement.’",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the holodeck saloon, Alexander introduces Eli Hollander as a notorious killer; Worf declares him under arrest and immediately punches him.",
+      "alexander_reaction": "Alexander stops the scene for gameplay reasons, not to object to the violence; he treats it as entertainment and focuses on making it ‘harder.’",
+      "worf_justification": "Implicit: as ‘Sheriff’ executing the mission efficiently; violence as a straightforward tool.",
+      "lines": [
+        "WORF: You are under arrest.",
+        "ELI: Is that so.",
+        "(Worf punches him in the face)",
+        "WORF: You will come with me."
+      ]
+    },
+    {
+      "description": "Worf’s parenting is reactive and game-following rather than safety-following: he lets Alexander escalate the holodeck to a higher difficulty (‘level four’) despite being in a scenario that predictably increases danger, and he goes along without an explicit safety check or boundary-setting.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Alexander freezes the program because Worf beat the villain too easily; Alexander increases difficulty to level four to make it more fun.",
+      "alexander_reaction": "Excited and directive; he pushes for higher danger and calls Worf along: 'Come on, Father.'",
+      "worf_justification": "No stated objection; tacit acceptance of Alexander’s escalation for the sake of ‘challenge’/fun.",
+      "lines": [
+        "ALEXANDER: That was too easy. It has to be harder to beat the bad guys. Otherwise, it's no fun.",
+        "ALEXANDER: Computer, increase programme difficulty to level four.",
+        "ALEXANDER: Come on, Father."
+      ]
+    },
+    {
+      "description": "Worf demonstrates a rigid, lethal mindset to his child—he treats the scenario in terms of execution rather than justice, asking whether he should ‘execute’ the prisoner instead of focusing on lawful custody and due process. This reinforces warrior/kill-first framing in front of Alexander.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "In the Sheriff’s office with Eli jailed, Worf asks Alexander what rights exist in that century and whether there will be a trial or execution.",
+      "alexander_reaction": "Alexander corrects him toward procedure (hold until the Marshal; trial in Rapid City).",
+      "worf_justification": "Frames it as uncertainty about local custom/rights: 'What are his rights in this century?'",
+      "lines": [
+        "WORF: What are his rights in this century? Is there be a trial or shall I execute him?",
+        "ALEXANDER: We're supposed to hold him until the US Marshal comes, and then we'll take him to Rapid City for a trial."
+      ]
+    },
+    {
+      "description": "Worf’s honor-absolutism directly endangers his son: he refuses to negotiate for Alexander’s safety ('I do not negotiate with criminals') even though Alexander has been kidnapped and the holodeck safety systems are failing.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "In the saloon, Data-as-Frank offers a trade involving Worf’s deputy (Alexander). Worf refuses negotiation while Alexander is already being held by criminals.",
+      "alexander_reaction": "not present (Alexander is kidnapped off-screen during this confrontation).",
+      "worf_justification": "Honor principle/absolutism: refusing to negotiate with criminals; duty to justice over personal stakes.",
+      "lines": [
+        "DATA-FRANK: What about your deputy?",
+        "WORF: What about him? Where is he?",
+        "WORF: I do not negotiate with criminals. Your son will stand trial."
+      ]
+    },
+    {
+      "description": "Worf delays prioritizing Alexander’s immediate safety until after he himself is wounded and Troi forces the situation—only then he admits ‘Alexander’s in trouble.’ The sequence portrays Worf as slower to switch from ‘mission’ to ‘protect my child’ until crisis is undeniable.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "After being shot escaping the saloon, Worf rushes back to the Sheriff’s office and tells Troi the safeguards are off and Alexander is in trouble.",
+      "alexander_reaction": "not present (Alexander is still captive).",
+      "worf_justification": "He frames urgency around system failure and an unexplained new character; focuses on mechanics/threat analysis rather than feelings.",
+      "lines": [
+        "WORF: The holodeck safeguards are not functioning. Alexander's in trouble."
+      ]
+    },
+    {
+      "description": "Worf again prioritizes ‘honourable agreement’ over realistic assessment of danger to himself (and therefore to Alexander’s rescue). Troi explicitly warns him the villains won’t keep their word; Worf insists on honor anyway, modeling naïve/rigid Klingon honor logic in a context where it doesn’t apply.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Worf agrees to a prisoner swap with Data-as-Frank; Troi warns him it’s a Western trope that villains break their word and that an android-accurate gunfighter will try to kill him.",
+      "alexander_reaction": "not present (Alexander is still being held during the planning).",
+      "worf_justification": "Explicitly invokes honor as binding: 'we have made an honourable agreement.'",
+      "lines": [
+        "TROI: In every Western I've ever read, the villains always break their word. he can't be trusted.",
+        "WORF: But we have made an honourable agreement.",
+        "TROI: They're not concerned with honour, Worf."
+      ]
+    }
+  ]
+}

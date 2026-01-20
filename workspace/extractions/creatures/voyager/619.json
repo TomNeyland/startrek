@@ -1,0 +1,49 @@
+{
+  "episode_num": "619",
+  "episode_title": "Good Shepherd",
+  "creatures": [
+    {
+      "name": "sheep",
+      "creature_type": "animal",
+      "context": "Mentioned as part of a parable referenced by Seven and Janeway to illustrate rescuing a crew member who strayed from the group.",
+      "description": "Biblical sheep used in the Good Shepherd parable to symbolize pursuing a lost member.",
+      "lines": [
+        "If even one sheep strayed into the wilderness, the shepherd left the safety of the flock and went after it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": "Referenced as the predator the shepherd encounters after pursuing the lost sheep in the parable.",
+      "description": "Predatory canid; part of the same biblical analogy used to describe the risks of rescuing a crew member.",
+      "lines": [
+        "The good shepherd went after some lost sheep, and ran into a wolf."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "insect",
+      "creature_type": "animal",
+      "context": "Used in Harren's description of his life, as a simile comparing his wandering existence to that of a drunken insect.",
+      "description": "Generic insect used in a simile to convey Harren's view of his situation as undignified.",
+      "lines": [
+        "Stumbling from star to star like a, a drunken insect careening toward a light source is not my idea of a dignified existence."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "earwig",
+      "creature_type": "parasite",
+      "context": "Emerges from Telfer during the runtime and attaches to a panel, attempting to tap into the Delta Flyer's systems.",
+      "description": "A large alien earwig that exits from Telfer and attaches to a panel, interfering with systems.",
+      "lines": [
+        "(A large alien earwig comes out of him and gets onto a panel.)",
+        "HARREN: It's tapping into our systems.",
+        "JANEWAY: Wait. It may be trying to communicate.",
+        "HARREN: It's into our environmental controls. We've got to stop it."
+      ],
+      "is_simile": false
+    }
+  ]
+}

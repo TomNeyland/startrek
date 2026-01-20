@@ -1,0 +1,43 @@
+{
+  "episode_num": "142",
+  "episode_title": "Q Who?",
+  "moments": [
+    {
+      "description": "On the Bridge during the Q confrontation, Worf is belittled to his face (“Micro-brain. Growl for me.”) while Worf is present as security and does not respond; the scene normalizes Worf being treated as a brute/enforcer rather than a whole person. This feeds into Worf’s warrior caricature and reinforces the ‘muscle, not mind’ role-modeling that would be toxic for Alexander to internalize.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Riker and Worf enter Ten Forward to confront Q about kidnapping Picard; Q immediately provokes them and mocks Worf in front of senior officers.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicitly accepts/security posture; remains disciplined and nonreactive as part of duty.",
+      "lines": [
+        "Q: \"Ah, the redoubtable Commander Riker. And Micro-brain. Growl for me. Let me know you still care.\"",
+        "PICARD: \"Worf.\""
+      ]
+    },
+    {
+      "description": "Worf participates in an escalation to lethal force against the Borg intruder in Engineering. After phasers fail, Picard orders Worf to use whatever means necessary; Worf ultimately uses a phaser on ‘full kill’ to drop the Borg. It’s tactically understandable, but as a role-model moment it’s Worf immediately defaulting to kill-level violence, reinforcing the ‘solve threats with lethal force’ warrior mindset.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "A Borg boards Engineering, ignores commands, and begins interfacing with ship systems. Security is ineffective; the intruder throws a crewman and continues its work.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty/ship protection; following Picard’s direct order to neutralize an intruder endangering the ship.",
+      "lines": [
+        "PICARD: \"Stop! I cannot allow you to interfere with the operation of this ship. Mister Worf.\"",
+        "PICARD: \"Mister Worf, use whatever means to neutralise the intruder.\"",
+        "(Stage direction) \"A phaser on full kill knocks it down\""
+      ]
+    },
+    {
+      "description": "Worf serves as the officer repeatedly delivering the casualty/damage reports in clinical terms, then immediately proceeds with combat operations. This highlights his emotionally closed-off presentation under crisis—effective militarily, but a poor emotional model for a child who needs a parent capable of acknowledging fear, grief, and vulnerability rather than suppressing it behind ‘duty.’",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "After the Borg carve out sections of the saucer, Worf reports destroyed decks and missing personnel, then continues with tactical tasks as the ship attempts to escape.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Professionalism; prioritizing command information flow and mission needs over emotional processing in the moment.",
+      "lines": [
+        "WORF: \"Eighteen were in those sections and are missing.\"",
+        "WORF [OC]: \"Captain, I have the casualty list coming on screen.\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "episode_num": "128",
+  "episode_title": "Where Silence Has Lease",
+  "moments": [
+    {
+      "description": "On the holodeck, Worf becomes so keyed-up from combat that he nearly strikes Riker after the exercise is already over, only stopping when ordered to stand down.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Holodeck combat simulation; Worf and Riker fight off monsters. After defeating the enemy, Worf remains in a heightened aggressive state and turns his weapon on Riker until Riker asserts command authority.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats extreme, private combat conditioning as normal (“more intense” calisthenics) and implicitly frames this level of aggression as part of his warrior discipline rather than a problem.",
+      "lines": [
+        "(When it is finally defeated, Worf is so fired up he comes after Riker too)",
+        "RIKER: The exercise is over!",
+        "(Worf raises the axe to strike Riker)",
+        "RIKER: At ease, Lieutenant!",
+        "RIKER: Exit Holodeck. You do this every day?",
+        "WORF: No, Commander. Usually my calisthenics are more intense, but those sessions are too personal to be shared."
+      ]
+    },
+    {
+      "description": "Worf recommends escalating to Yellow Alert based on a Klingon legend about a space creature devouring ships, then apologizes for having such thoughts—showing fear-driven, myth-based threat assessment rather than steady judgment.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "On the bridge, probes vanish in the void and Worf advocates raising alert status, citing folklore instead of evidence.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames it as a lapse into legend and immediately tries to distance himself from it as ‘unworthy’ of his role, rather than owning the underlying anxiety.",
+      "lines": [
+        "WORF: Recommend we go to a Yellow Alert, sir.",
+        "PICARD: Why? Explain.",
+        "WORF: My thoughts were of an old Klingon legend of a gigantic black space creature which was said to devour entire vessels.",
+        "WORF: Sorry, Commander. I agree these are thoughts hardly worthy of a trained and practical Security Officer."
+      ]
+    },
+    {
+      "description": "Worf repeatedly pushes for violent escalation (photon torpedo) against an unknown phenomenon without actionable intel, defaulting to ‘shoot it’ as problem-solving.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "After probes disappear, Worf recommends firing a photon torpedo into the void despite no sensor data indicating a target or threat.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied tactical conservatism through aggression—treating uncertainty as justification to use force first.",
+      "lines": [
+        "WORF: Recommend we fire a photon torpedo, Captain.",
+        "PICARD: Negative."
+      ]
+    },
+    {
+      "description": "In the observation lounge, Worf clinically states that 30–50% crew casualties are ‘within acceptable limits,’ prioritizing a warrior/battleframe over the value of individual lives—an especially toxic value set for a parent/role model.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Senior staff discuss Nagilum’s stated plan to kill a large fraction of the crew as an ‘experiment.’ Worf responds as if it’s normal combat attrition.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Treats the situation as ‘a battle for survival’ and applies Klingon-style acceptance of heavy losses as standard.",
+      "lines": [
+        "WORF: In a battle for survival, Captain, thirty to fifty percent casualties",
+        "PULASKI: Would be appalling.",
+        "WORF: But within acceptable limits.",
+        "RIKER: This is not a battle, Worf."
+      ]
+    }
+  ]
+}

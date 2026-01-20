@@ -1,0 +1,51 @@
+{
+  "episode_num": "311",
+  "episode_title": "Coda",
+  "moments": [
+    {
+      "lines": [
+        "Back off now. We'll fire if we have to. Back off!"
+      ],
+      "context": "Janeway warns Vidiians who are closing in after Chakotay and Janeway crash-landed and are seeking cover.",
+      "target": "Vidiians",
+      "reason": "To deter the Vidiians from continuing the attack and to protect herself and Chakotay.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "They're powering weapons. Shields up! Stand by all phaser arrays."
+      ],
+      "context": "The Voyager is under pursuit by Vidiians; Janeway orders shields and phaser readiness.",
+      "target": "Vidiians (enemy ships)",
+      "reason": "Defensive measure to prepare for engagement.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Returning fire."
+      ],
+      "context": "Vidiians fire on Voyager; Janeway orders or indicates retaliation.",
+      "target": "Vidiians ships",
+      "reason": "Defense and survival of the ship and crew.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Let's take cover. We'll have to fight."
+      ],
+      "context": "Surrounded by Vidiians; Janeway and Chakotay decide to defend themselves.",
+      "target": "Vidiians",
+      "reason": "Self-defense and crew protection.",
+      "violence_type": "implied_threat"
+    },
+    {
+      "lines": [
+        "Go back to hell, coward."
+      ],
+      "context": "Janeway confronts the Admiral manifesting as her father in the Matrix, resisting being pulled into the afterlife crossing.",
+      "target": "Admiral (the hallucination of her father)",
+      "reason": "To reject coercive influence and assert autonomy.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

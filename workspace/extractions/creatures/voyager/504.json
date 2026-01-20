@@ -1,0 +1,52 @@
+{
+  "episode_num": "504",
+  "episode_title": "In The Flesh",
+  "creatures": [
+    {
+      "name": "Species 8472",
+      "creature_type": "monster",
+      "context": "An alien life form from fluidic space that Voyager encounters in a humanoid disguise; the crew suspects they are training to pose as humans and threaten Earth.",
+      "description": "A highly intelligent, hostile extraterrestrial life form from fluidic space, capable of adopting human form and using advanced biotechnology (e.g., nanoprobes).",
+      "lines": [
+        "CHAKOTAY: Species 8472. Origin, fluidic space.",
+        "JANEWAY: Species 8472. The question is, why are they training to pose as human beings?",
+        "SEVEN: Improbable. Species 8472 will not respond to diplomacy.",
+        "JANEWAY: If we do engage 8472 I don't intend to run out of firepower mid-battle.",
+        "SEVEN: The last time we used nanoprobes we sent 8472 scurrying back to fluidic space.",
+        "EMH: Talk about a wolf in sheep's clothing.",
+        "SEVEN: The creature's nucleotides are still intact. It looks like your concerns were warranted."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Targ",
+      "creature_type": "monster",
+      "context": "A line in a briefing where Boothby uses the term Targ manure as a colorful exaggeration during the Starfleet re-creation.",
+      "description": "Targ, a large carnivorous beast in Star Trek lore.",
+      "lines": [
+        "BOOTHBY: Targ manure! United Federation of Planets, tolerance for all species, the Prime Directive. Targ manure, every word of it."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wolf",
+      "creature_type": "animal",
+      "context": " EMH comments on the alien disguise by referencing the saying wolf in sheep's clothing.",
+      "description": "A wolf used as a metaphor for deception of an apparent ally.",
+      "lines": [
+        "EMH: Talk about a wolf in sheep's clothing."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Boothby uses the phrase Cat got your tongue? during a tense exchange.",
+      "description": "A domestic cat is referenced in an idiomatic question.",
+      "lines": [
+        "BOOTHBY: Cat got your tongue?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

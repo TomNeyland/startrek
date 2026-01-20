@@ -1,0 +1,56 @@
+{
+  "episode_num": "34",
+  "episode_title": "Amok Time",
+  "creatures": [
+    {
+      "name": "giant eelbirds of Regulus Five",
+      "creature_type": "animal",
+      "context": "Spock cites precedents in nature to illustrate pon farr; he mentions the giant eelbirds of Regulus Five, which must return to the caverns where they hatched every eleven years.",
+      "description": "Giant eelbirds that return to their hatching caverns every eleven years to spawn.",
+      "lines": [
+        "SPOCK: There are precedents in nature, Captain. The giant eelbirds of Regulus Five, once each eleven years they must return to the caverns where they hatched."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "salmon",
+      "creature_type": "animal",
+      "context": "Spock uses Earth's salmon as another example of reproductive migration.",
+      "description": "Salmon migrate back to their birth streams to spawn or die.",
+      "lines": [
+        "SPOCK: On your Earth, the salmon. They must return to that one stream where they were born, to spawn or die in trying."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "birds",
+      "creature_type": "animal",
+      "context": "Part of the idiom \"the birds and the bees\" used to discuss reproduction.",
+      "description": "Birds referenced as part of the common metaphor for reproduction.",
+      "lines": [
+        "SPOCK: The birds and the bees are not Vulcans, Captain."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bees",
+      "creature_type": "animal",
+      "context": "Part of the idiom \"the birds and the bees\" used to discuss reproduction.",
+      "description": "Bees referenced as part of the common metaphor for reproduction.",
+      "lines": [
+        "SPOCK: The birds and the bees are not Vulcans, Captain."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Aldebaran Shellmouth",
+      "creature_type": "monster",
+      "context": "McCoy uses an Aldebaran Shellmouth as a simile to describe Spock's secrecy.",
+      "description": "A fictional alien life form used as a simile for extreme tightlippedness.",
+      "lines": [
+        "MCCOY: He's as tightlipped about it as an Aldebaran Shellmouth. No use to ask him, Jim. He won't talk."
+      ],
+      "is_simile": true
+    }
+  ]
+}

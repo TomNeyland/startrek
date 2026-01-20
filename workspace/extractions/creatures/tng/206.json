@@ -1,0 +1,16 @@
+{
+  "episode_num": "206",
+  "episode_title": "The Game",
+  "creatures": [
+    {
+      "name": "Data's cat",
+      "creature_type": "animal",
+      "context": "In Sickbay, Geordi suggests checking Data's cat as a potential indicator of Data's condition after his shutdown. The cat is mentioned as a possible subject to inquire about Data's status.",
+      "description": "Data's pet cat; mentioned as a potential source of information regarding Data's health.",
+      "lines": [
+        "RIKER: Maybe we should ask his cat."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "episode_num": "718",
+  "episode_title": "Friendship One",
+  "moments": [
+    {
+      "lines": [
+        "Tom, take us down.",
+        "Fire the first sequence."
+      ],
+      "context": "Bridge; Voyager descends into the planet's troposphere and fires torpedoes to trigger an isolitic reaction in the atmosphere to neutralize the radiation and aid in the mission to locate and evacuate hostages.",
+      "target": "Planetary atmosphere / environmental radiation hazard",
+      "reason": "To counteract the radiation threat and enable the mission to evacuate or assist those on the surface.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Listen, I don't respond well to threats."
+      ],
+      "context": "Bridge; Janeway responds to Verin's threats during the hostage standoff on the surface/Cave",
+      "target": "Verin",
+      "reason": "To assert resolve and deter intimidation from the alien captors.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I'm not about to risk any more lives to help murderers."
+      ],
+      "context": "Corridor; after Carey is killed, Janeway explains she won't endanger more crew to placate the aggressors.",
+      "target": "Verin and his group (the murderers)",
+      "reason": "To prevent further loss of life and avoid rewarding aggression.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

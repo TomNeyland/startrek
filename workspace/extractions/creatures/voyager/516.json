@@ -1,0 +1,48 @@
+{
+  "episode_num": "516",
+  "episode_title": "The Disease",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "Kim uses the phrase 'the birds and bees' as a metaphor describing love between humans and Tal.",
+      "description": "A generic Earth bird referenced in a metaphor about human romantic interactions.",
+      "lines": [
+        "I would've never guessed when it came down to the basics. Well, let's just say the birds and bees would be very confused."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bee",
+      "creature_type": "animal",
+      "context": "Kim uses the phrase 'the birds and bees' as a metaphor describing love between humans and Tal.",
+      "description": "A generic Earth bee referenced in a metaphor about human romantic interactions.",
+      "lines": [
+        "I would've never guessed when it came down to the basics. Well, let's just say the birds and bees would be very confused."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "silicon-based parasites",
+      "creature_type": "parasite",
+      "context": "Observe. Silicon-based parasites which feed on duranium alloys are identified on the Varro ship and Voyager.",
+      "description": "Silicon-based parasites that feed on duranium alloys; later replication spread from Varro hull to Voyager; synthetic.",
+      "lines": [
+        "SEVEN: Observe. Silicon-based parasites which feed on duranium alloys. Apparently they began replicating on the Varro ship's hull several months ago, and then migrated to Voyager.",
+        "SEVEN: The parasites are synthetic.",
+        "SEVEN: They may have been created by someone aboard your vessel."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "alien virus",
+      "creature_type": "microorganism",
+      "context": "The Doctor suspects a biological agent; the EMH mentions possibility of an alien virus.",
+      "description": "A biological agent suspected to be the cause of Ensign Kim's symptoms; unnamed virus of alien origin.",
+      "lines": [
+        "EMH: This could be the work of an alien virus."
+      ],
+      "is_simile": false
+    }
+  ]
+}

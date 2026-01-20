@@ -1,0 +1,71 @@
+{
+  "episode_num": "134",
+  "episode_title": "A Matter of Honour",
+  "creatures": [
+    {
+      "name": "Pipius",
+      "creature_type": "animal",
+      "context": "Mentioned as part of Klingon delicacy by Lt. Commander Riker during a meal scene.",
+      "description": "Pipius claw, a Klingon delicacy referenced along with heart of targ and gagh.",
+      "lines": [
+        "RIKER: It's a Klingon delicacy. Pipius claw. This is heart of targ."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Targ",
+      "creature_type": "animal",
+      "context": "Referenced in the Klingon delicacy line; targ is the creature from which the dish heart of targ comes.",
+      "description": "Klingon animal; used as a dish component (heart of targ) alongside other Klingon foods.",
+      "lines": [
+        "RIKER: It's a Klingon delicacy. Pipius claw. This is heart of targ."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Gagh",
+      "creature_type": "animal",
+      "context": "A Klingon delicacy described as serpent worms; referenced when Riker acknowledges serpent worms.",
+      "description": "Serpent worms, served as a live Klingon dish; described by Klingons as 'serpent worms'.",
+      "lines": [
+        "RIKER: It's a Klingon delicacy. Pipius claw. This is heart of targ.",
+        "This, of course, is gagh.",
+        "RIKER: Yes, serpent worms. Would you like some?",
+        "KLAG: Gagh is always best when served live."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Space organism",
+      "creature_type": "microorganism",
+      "context": "A hull-eating space organism is detected on the Klingon ship Pagh, identified during the hull analysis.",
+      "description": "A space-dwelling organism described as eating away at the hull; later elements reveal it as subatomic/microbiotic life forms.",
+      "lines": [
+        "KLAG: A space organism eating away at our hull.",
+        "PICARD: Use whatever resources are necessary. It appears we may have encountered a new life form. I want to know everything about it as quickly as possible. Commander Data, supervise."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Subatomic bacteria",
+      "creature_type": "microorganism",
+      "context": "On the Klingon ship Pagh's hull, Mendon identifies a subatomic bacteria that doubles in size every 15 minutes.",
+      "description": "A rare form of subatomic bacteria capable of doubling in size every fifteen minutes; reacts with compounds in the Enterprise's structure.",
+      "lines": [
+        "MENDON: The substance appears to be a rare form of subatomic bacteria, capable of doubling itself in size every fifteen minutes. It seems to be reacting with two of the compounds present in the Enterprise structure.",
+        "MENDON: I have managed to isolate the organisms on our hull. They are a sub-micron form capable of breaking nuclear bonds in the tritanium plating."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Microbiotic colony",
+      "creature_type": "microorganism",
+      "context": "Mendon lists the life form category when analyzing the hull-dwelling life forms.",
+      "description": "A category designation describing the hull life form as a microbiotic colony; includes references to bacterial colony and subatomic nature.",
+      "lines": [
+        "MENDON: Category - Microbiotic colony. Bacterial colony. Subatomic. Life form analysis - inconclusive"
+      ],
+      "is_simile": false
+    }
+  ]
+}

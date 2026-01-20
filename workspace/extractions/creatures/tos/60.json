@@ -1,0 +1,70 @@
+{
+  "episode_num": "60",
+  "episode_title": "And The Children Shall Lead",
+  "creatures": [
+    {
+      "name": "Bees",
+      "creature_type": "animal",
+      "context": "In the Rec Room, Chapel notes that the children resemble a swarm of bees when describing them.",
+      "description": "A swarm of bees is invoked as a metaphor for the children's number and activity.",
+      "lines": [
+        "CHAPEL: I know. A swarm of bees."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Gorgan",
+      "creature_type": "mythological",
+      "context": "The children summon a green, large-man figure by chanting; Gorgan appears as a mythological creature.",
+      "description": "A mythological Gorgon-like figure summoned by the children's chant; speaks to the crew.",
+      "lines": [
+        "GORGON: (echoy voice) You have done very well, my friends. You have done what must be done. You have come aboard the Enterprise. Now our destination is a Federation settlement. Captain Kirk will undoubtedly choose a closer station. Do not let that deter you. Marcos Twelve has millions of people on it. Nearly a million will join us as our friends. The rest will be our enemies.",
+        "GORGON: Together with our other friends who will join us, we will defeat our enemies as we defeated them on Triacus. A million friends on Marcos will make us invincible. No one will tell us where to go, when to sleep, where to eat. The universe will be mine to command, yours to play in. To accomplish this great mission, we must first control the Enterprise. To control the ship, we first must control the crew. You know how to do that. That is your next task. And as you believe, so shall you do, so shall you do. As you believe, so shall you do, so shall you do.",
+        "GORGON: Friends we have reached a moment of crisis. The enemy have discovered our operation, but they are too late. They no longer control the ship. We do. We shall prevail. They will take us any place we desire. Go back to your stations. Maintain your controls. If resistance mounts, call upon their beast. Their beast will serve us well. The fear in each one of them is the beast which will consume him. Remember how it was on Triacus. If they resist, so shall it be on the Enterprise. If you need me, call and I will appear. Our new goal is Marcos Twelve. It is our new beginning. We must not falter.",
+        "GORGON: Not if we join together to fight you.",
+        "GORGON: Foolish. You will be destroyed. I would ask you to join me, but you are gentle, and that is a grave weakness.",
+        "GORGON: Ah, but your strength is cancelled by your gentleness. You are full of goodness. Such as you cannot be changed. You are like the parents. You must be eliminated.",
+        "GORGON: They would not help transport us. They were against us. They had to be eliminated.",
+        "GORGON: Tommy's father would have destroyed you, but he recognised you too late.",
+        "GORGON: You are also too late. The kind ones always are.",
+        "GORGON: I forbid it.",
+        "GORGON: I fear nothing.",
+        "GORGON: You can't hide from them. They see you as we see you. They know what you are. Even the children learn.",
+        "GORGON: You are my future generals. Together we can raise armies of followers. Go to your posts! The first great victories are upon us. You will see. We have millions of friends on Marcos Twelve. We shall exterminate all who oppose us! Our purity of purpose cannot be contaminated by those who disagree, who will not co-operate, who do not understand. They must be annihilated.",
+        "GORGON: Death. Death to you all. Death to you all. Death to you all. Death to you all.",
+        "GORGON: I command you! I command you! To your posts! Carry out your duties, or I will destroy you! You will be swept aside to make way for the strong."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Angel",
+      "creature_type": "mythological",
+      "context": "The chant in the children's quarters invokes calling the 'angel' during the ritual.",
+      "description": "A mythological being invoked in the chant; an 'Angel' represents a divine being.",
+      "lines": [
+        "ALL: Hail, hail, fire and snow. Call the angel, we will go. Far away, for to see, friendly Angel come to me. Hail, hail"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Bacteria",
+      "creature_type": "microorganism",
+      "context": "Spock offers a biochemical explanation for the children’s condition, mentioning a possible release of bacteria.",
+      "description": "A microorganism proposed as a possible cause for the observed effects.",
+      "lines": [
+        "SPOCK: The release of bacteria. Or a helpless mental depression and a state of suicidal anxiety could have been chemically induced."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Beast (Kirk's inner fear)",
+      "creature_type": "monster",
+      "context": "Kirk references an internal fear or ‘beast’ affecting his command; later the entity described by the Gorgan references the beast.",
+      "description": "Kirk's internal fear personified as a creature; used as a metaphor for loss of command.",
+      "lines": [
+        "KIRK: No, I’m all right, Spock. My beast is finished. It won’t return."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "episode_num": "622",
+  "episode_title": "Life Line",
+  "creatures": [
+    {
+      "name": "Leonard",
+      "creature_type": "animal",
+      "context": "An iguana named Leonard appears in Zimmerman's lab; Barclay introduces him as a holographic pet/surveillance creature, later the iguana speaks as a hologram.",
+      "description": "A holographic iguana created by Doctor Zimmerman; used as a pet and as part of a micro-surveillance setup.",
+      "lines": [
+        "EMH: I ran a mitochondrial scan. There was something odd about the results, so I spent a full hour analysing them. And what did I discover? He's a Vulcan marsupial. He reconfigured my tricorder! You find that amusing?",
+        "LEONARD: Jerks."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Neelix",
+      "creature_type": "animal",
+      "context": "Reg Barclay’s cat, named Neelix, appears in the holodeck/Sickbay discussion; the EMH comments on the cat’s behavior.",
+      "description": "Barclay's cat, Neelix; referenced in relation to purring and as a living companion in Zimmerman's lab.",
+      "lines": [
+        "EMH: For one thing, Neelix doesn't purr.",
+        "EMH: Neelix would be honoured. If you're here for Doctor Zimmerman's medical files, I've nearly finished updating them."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Roy",
+      "creature_type": "animal",
+      "context": "Roy is a holographic fly used as an insect-like companion/pet in Zimmerman’s lab; Barclay identifies Roy by name.",
+      "description": "A fly hologram kept around as a sort of pet/insect, used in the lab as part of the holographic environment.",
+      "lines": [
+        "BARCLAY: Oh, that's Roy."
+      ],
+      "is_simile": false
+    }
+  ]
+}

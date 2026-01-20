@@ -1,0 +1,36 @@
+{
+  "episode_num": "514",
+  "episode_title": "Doctor Bashir, I",
+  "creatures": [
+    {
+      "name": "dog",
+      "creature_type": "animal",
+      "context": "Bashir recalls his childhood and his struggle to distinguish basic creatures, illustrating his early developmental challenges.",
+      "description": "Earth animal; mentioned in Bashir's recollection of being unable to tell a dog from a cat.",
+      "lines": [
+        "BASHIR: The word you're looking for is unnatural, meaning not from nature. Freak or monster would also be acceptable. I was six. Small for my age, a bit awkward physically, not very bright. In the first grade, while the other children were learning how to read and write and use the computer, I was still trying to tell a dog from a cat, a tree from a house."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "cat",
+      "creature_type": "animal",
+      "context": "Bashir recalls his childhood and his struggle to distinguish basic creatures, illustrating his early developmental challenges.",
+      "description": "Earth animal; mentioned in Bashir's recollection of being unable to tell a dog from a cat.",
+      "lines": [
+        "BASHIR: The word you're looking for is unnatural, meaning not from nature. Freak or monster would also be acceptable. I was six. Small for my age, a bit awkward physically, not very bright. In the first grade, while the other children were learning how to read and write and use the computer, I was still trying to tell a dog from a cat, a tree from a house."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "prion",
+      "creature_type": "microorganism",
+      "context": "Bashir mentions his research on prion replication as part of his backstory.",
+      "description": "A prion; a misfolded protein studied in Bashir's work on ganglionic cell clusters.",
+      "lines": [
+        "BASHIR: Right now I'm working on two studies of prion replication in ganglionic cell clusters."
+      ],
+      "is_simile": false
+    }
+  ]
+}

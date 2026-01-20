@@ -1,0 +1,15 @@
+{
+  "episode_num": "43",
+  "episode_title": "Bread And Circuses",
+  "series": "tos",
+  "similes": [
+    {
+      "line": "Flavius, you're as peaceful as a bull.",
+      "speaker": "Captain Kirk",
+      "adjective": "peaceful",
+      "referent": "bull",
+      "referent_type": "fauna",
+      "is_scifi": false
+    }
+  ]
+}

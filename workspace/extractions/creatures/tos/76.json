@@ -1,0 +1,49 @@
+{
+  "episode_num": "76",
+  "episode_title": "Requiem For Methuselah",
+  "creatures": [
+    {
+      "name": "Rayna Kapec",
+      "creature_type": "other",
+      "context": "Flint has raised a woman named Rayna and describes her as not human; she is later revealed to be an android.",
+      "description": "Rayna is an android, presented as the perfect companion to Flint and central to the plot around immortality and emotions.",
+      "lines": [
+        "MCCOY: Physically human but not human. These are earlier versions of Rayna, Jim. She's an android.",
+        "RAYNA: One is not human.",
+        "RAYNA: At last I have seen other humans."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "rats",
+      "creature_type": "animal",
+      "context": "Flint recounts the 14th-century plague and how rats spread and died during that era.",
+      "description": "Rats accompanying the bubonic plague; depicted as rustling and squealing before dying.",
+      "lines": [
+        "FLINT: Constantinople, summer 1334. It marched through the streets, the sewers. It left the city by ox cart, by sea, to kill half of Europe.",
+        "The rats, rustling and squealing in the night as they, too, died. The rats."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ox",
+      "creature_type": "animal",
+      "context": "Part of the plague description, noting the method of transport (ox cart) used in spreading or delivering the plague imagery.",
+      "description": "Oxen pulling an ox cart mentioned in the historical plague narrative.",
+      "lines": [
+        "FLINT: Constantinople, summer 1334. It marched through the streets, the sewers. It left the city by ox cart, by sea, to kill half of Europe."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beast of instinct",
+      "creature_type": "monster",
+      "context": "Kirk uses the phrase to refer to humanity's primal, instinctual drives.",
+      "description": "A metaphorical 'beast' representing the unconscious, primitive side of humans.",
+      "lines": [
+        "KIRK: The private hells, the inner needs and mysteries, the beast of instinct."
+      ],
+      "is_simile": true
+    }
+  ]
+}

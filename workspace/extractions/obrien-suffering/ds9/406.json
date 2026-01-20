@@ -1,0 +1,60 @@
+{
+  "episode_num": "406",
+  "episode_title": "Captive Pursuit",
+  "moments": [
+    {
+      "description": "O'Brien becomes emotionally invested in Tosk’s safety, then watches Tosk get caged and treated as prey; he’s forced to confront a culture where a sentient being is bred for sport and ‘honour’ requires accepting capture/death. This leaves O’Brien morally distressed and feeling personally responsible for bringing Tosk aboard.",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "After befriending Tosk and advocating for him, O’Brien learns Tosk is the quarry in a ritual hunt and is humiliated by capture; O’Brien tries to get him to request asylum, but Tosk refuses on cultural grounds.",
+      "inflicted_by": "The Hunters’ culture/ritual hunt; Starfleet non-interference constraints; O’Brien’s own empathy and sense of responsibility",
+      "obrien_reaction": "Protective and anguished; presses Tosk for answers, then urges asylum; admits guilt/responsibility and becomes increasingly aggravated by the ‘rules of the game.’",
+      "lines": [
+        "O'BRIEN: \"Somehow I feel responsible.\"",
+        "O'BRIEN: \"Yeah. Well, I guess I kind of adopted him. I talked him into coming on board.\"",
+        "O'BRIEN: \"Enough of this craziness, Tosk. Tell me, what were you doing?\"",
+        "TOSK: \"Allow me to die with honour.\"",
+        "O'BRIEN: \"Die? Who'd want to kill you, Tosk?\"",
+        "O'BRIEN: \"All right. I have a way out for you. Request asylum.\"",
+        "TOSK: \"To stay would be a greater dishonour... Thank you, O'Brien, but I cannot request asylum.\"",
+        "O'BRIEN: \"It's a hunt... Everybody's playing by the rules... and he's caught in the middle.\""
+      ]
+    },
+    {
+      "description": "O'Brien risks his career and freedom by deliberately sabotaging security (boosting weapons sensors), physically attacking the Hunter, removing Tosk’s manacle, and leading an escape through conduits while being actively pursued. He faces immediate danger (weapons fire, scans penetrating conduit shielding) and the prospect of punishment afterward.",
+      "suffering_type": "impossible_situation",
+      "severity": "severe",
+      "context": "O’Brien chooses to intervene despite Sisko’s decision to release Tosk to the Hunters under the Prime Directive. He engineers a jailbreak/escape, gets hunted in return, and narrowly avoids being stopped by station security.",
+      "inflicted_by": "The Hunters’ armed pursuit; O’Brien’s own decision to act against orders; station security constraints closing in",
+      "obrien_reaction": "Decisive, defiant, and protective; uses force, improvises under pursuit, and accepts consequences (\"Maybe\" punished).",
+      "lines": [
+        "O'BRIEN: \"Computer, access the power grid to security check point four on the Promenade.\"",
+        "O'BRIEN: \"I'll escort the prisoner to the transporter station.\"",
+        "O'BRIEN: \"Glass jaw. Now I know why you wear a helmet.\"",
+        "TOSK: \"Now you are Tosk as well, O'Brien.\"",
+        "O'BRIEN: \"I've never seen a scanning device that could penetrate it.\"",
+        "O'BRIEN: \"Until now.\"",
+        "O'BRIEN: \"No.\"",
+        "O'BRIEN: \"Maybe. But if I know my Commander... those guys wanted a hunt. I just gave them one.\""
+      ]
+    },
+    {
+      "description": "O'Brien is threatened with serious disciplinary consequences and family upheaval: Sisko explicitly warns that another incident will get him transferred off DS9 (implying his wife won’t have to endure station conditions anymore). O’Brien is dressed down for assaulting the Hunter, disobeying orders, removing his comm badge, and violating the Prime Directive.",
+      "suffering_type": "professional_indignity",
+      "severity": "moderate",
+      "context": "After Tosk escapes, Sisko confronts O’Brien and forces him to admit he tampered with security and assaulted the Hunter during their first major Gamma Quadrant contact.",
+      "inflicted_by": "Sisko/Starfleet discipline; consequences of O’Brien’s actions",
+      "obrien_reaction": "Accepts the reprimand, answers plainly, then quietly notes Sisko let the escape happen more than he admits (and recognizes it).",
+      "lines": [
+        "SISKO: \"So in effect you assaulted him. Our first contact with a new species.\"",
+        "O'BRIEN: \"Yes, sir.\"",
+        "SISKO: \"You ignored your duty to Starfleet. You took off your comm. badge so you could ignore me.\"",
+        "SISKO: \"Another stunt like this and your wife won't have to complain about the conditions here anymore. Do I make myself clear?\"",
+        "O'BRIEN: \"I understand.\"",
+        "O'BRIEN: \"I figured once you and the Constable located us... we'd find ourselves locked behind some forcefield somewhere.\"",
+        "SISKO: \"I guess that one got by us.\"",
+        "O'BRIEN: \"Yes, sir. Thank you, sir.\""
+      ]
+    }
+  ]
+}

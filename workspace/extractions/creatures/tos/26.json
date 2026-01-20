@@ -1,0 +1,35 @@
+{
+  "episode_num": "26",
+  "episode_title": "The Devil In The Dark",
+  "creatures": [
+    {
+      "name": "Horta",
+      "creature_type": "animal",
+      "context": "Spock identifies the silicon-based life form as an intelligent animal during the downed-mining crisis, and the crew later refers to it by the name Horta.",
+      "description": "Silicon-based life form living in deep rock tunnels; moves through rock and secretes a powerful corrosive; highly intelligent and capable of empathy, ultimately revealed as the mother of thousands of offspring (eggs).",
+      "lines": [
+        "SPOCK: Captain, we are dealing with a silicon creature of the deep rocks, capable of moving through solid rock as easily as we move through the air.",
+        "KIRK: A Horta. A Horta!",
+        "SPOCK: The Horta is intelligent, peaceful, mild. She had no objection to sharing this planet with you, till you broke into her nursery and started destroying her eggs.",
+        "KIRK: Gentlemen, the Horta moves through rock the way we move through air, and it leaves tunnels. The greatest natural miners in the universe.",
+        "SPOCK: Captain, we are dealing with a silicon-based form of life.",
+        "VANDERBERG: You know, the Horta aren't so bad once you're used to their appearance."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Horta eggs",
+      "creature_type": "other",
+      "context": "The Horta's eggs are discussed as hatchery eggs; Spock confirms they are about to hatch and describes their role in the Horta's biology.",
+      "description": "Eggs of the Horta; hatch into thousands of offspring; part of a hatchery the miners inadvertently damaged.",
+      "lines": [
+        "KIRK: The miners must have broken into the hatchery. Their operations destroyed thousands of them. No wonder.",
+        "SPOCK: Yes, Captain, eggs and about to hatch.",
+        "SPOCK: There have been many generations of Horta on this planet. Every fifty thousand years, the entire race dies, all but one, like this one, but the eggs live.",
+        "SPOCK: And when they hatch, she is the mother to them, thousands of them.",
+        "KIRK: This creature here is the mother of her race."
+      ],
+      "is_simile": false
+    }
+  ]
+}

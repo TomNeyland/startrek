@@ -1,0 +1,58 @@
+{
+  "episode_num": "523",
+  "episode_title": "In The Cards",
+  "creatures": [
+    {
+      "name": "lion",
+      "creature_type": "animal",
+      "context": "Jake uses the idiom bearding the lion in its den, implying a dangerous confrontation; later, Nog references lions in a list.",
+      "description": "A large African predator; used here as a metaphor for danger.",
+      "lines": [
+        "JAKE: Let me introduce you to a new human expression. We're going to beard the lion in its den.",
+        "NOG: Lions, Gigers, bears."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "Mentioned as part of the list 'Lions, Gigers, bears' during the same scene.",
+      "description": "A large mammal; included in a literal creature list.",
+      "lines": [
+        "NOG: Lions, Gigers, bears."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "germs",
+      "creature_type": "microorganism",
+      "context": "Giger asks how many germs are transmitted by a handshake, referencing microorganisms.",
+      "description": "Microorganisms capable of causing disease; discussed in the handshake context.",
+      "lines": [
+        "GIGER: Do you know how many germs are transmitted by a handshake? You want to kill me? Just nod if we have a deal. Him too."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "prion",
+      "creature_type": "microorganism",
+      "context": "Bashir mentions his prion project as a research focus.",
+      "description": "Prions are misfolded proteins associated with disease; referenced as a research project.",
+      "lines": [
+        "BASHIR: No. This is the first chance I've had to get any research done on my prion project in five months."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Prophets",
+      "creature_type": "mythological",
+      "context": "The Bajoran Prophets are invoked in a religious context; a central mythological element.",
+      "description": "Mythological alien beings revered by Bajor; associated with the Wormhole.",
+      "lines": [
+        "WINN: Walk with the Prophets.",
+        "WINN: Very well, Emissary. We put ourselves in your hands. May we all walk with the Prophets."
+      ],
+      "is_simile": false
+    }
+  ]
+}

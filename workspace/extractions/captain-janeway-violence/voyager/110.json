@@ -1,0 +1,17 @@
+{
+  "episode_num": "110",
+  "episode_title": "State of Flux",
+  "moments": [
+    {
+      "lines": [
+        "You know, I'm really easy to get along with most of the time.",
+        "But I don't like bullies, and I don't like threats, and I don't like you, Culluh.",
+        "You can try and stop us from getting to the truth, but I promise you, if you do I will respond with all the unique technologies at my command."
+      ],
+      "context": "On the bridge, Janeway confronts Culluh via viewscreen, warning that Voyager will use its technologies if he interferes with their mission to retrieve the console.",
+      "target": "Culluh (First Maje of the Kazon-Nistrim)",
+      "reason": "To deter interference and assert Voyager's willingness to escalate in order to retrieve the console.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

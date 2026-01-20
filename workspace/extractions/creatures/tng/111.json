@@ -1,0 +1,46 @@
+{
+  "episode_num": "111",
+  "episode_title": "Hide and Q",
+  "creatures": [
+    {
+      "name": "Earth insect",
+      "creature_type": "animal",
+      "context": "Q uses a simile to describe the Enterprise's predicament, saying it is stuck \"like an Earth insect in amber\" during the time-manipulation episode.",
+      "description": "Earth insect used as a simile to illustrate the Enterprise being immobilized in time.",
+      "lines": [
+        "The Enterprise is now helpless, stuck like an Earth insect in amber while its bridge crew plays out a game whose real intent is to test whether the First Officer is worthy of the greatest gift the Q can offer."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Aldebaran serpent",
+      "creature_type": "animal",
+      "context": "Q declares he is not an Aldebaran serpent, clarifying how he was perceived by Picard.",
+      "description": "Serpent from Aldebaran referenced by Q as a comparison/parody of his identity.",
+      "lines": [
+        "Neither am I an Aldebaran serpent, Captain, but you accepted me as such."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "animal things",
+      "creature_type": "animal",
+      "context": "Worf notes that the beings inside the Napoleonic-era uniforms aren’t human, calling them \"animal things.\"",
+      "description": "Alien soldiers wearing old Earth uniforms; described as not human, more like animal beings.",
+      "lines": [
+        "Sir, what they're wearing may be old Earth uniforms, but what's inside of them isn't human at all. More like vicious animal things."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "pig",
+      "creature_type": "animal",
+      "context": "In the same planet sequence, the soldiers’ sounds are described as grunting like pigs.",
+      "description": "Earth pig used in a simile to describe the soldiers’ grunts.",
+      "lines": [
+        "Them being soldiers in an camp. And they grunt like pigs. Worf runs back."
+      ],
+      "is_simile": true
+    }
+  ]
+}

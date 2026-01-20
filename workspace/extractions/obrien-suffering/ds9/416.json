@@ -1,0 +1,49 @@
+{
+  "episode_num": "416",
+  "episode_title": "If Wishes Were Horses",
+  "moments": [
+    {
+      "description": "A manifested fairy-tale figure (Rumpelstiltskin), seemingly pulled from Molly’s bedtime story, appears inside O’Brien’s quarters—an immediate intrusion into his home that forces him to physically separate and protect Keiko and Molly.",
+      "suffering_type": "family_endangered",
+      "severity": "severe",
+      "context": "After Miles reads Molly a bedtime story, Molly insists Rumpelstiltskin is in her room. Miles checks and finds the figure actually present. He urgently sends Keiko and Molly out and calls security.",
+      "inflicted_by": "Subspace anomaly causing imaginations/stories to manifest physically; Rumpelstiltskin as the threatening manifestation",
+      "obrien_reaction": "Protective and alarmed—orders his family out, calls an intruder alert, demands security and escalates to Sisko.",
+      "lines": [
+        "MOLLY: He's in my room.",
+        "KEIKO: Who?",
+        "MOLLY: Rumpelstiltskin.",
+        "O'BRIEN: Take her out of here.",
+        "O'BRIEN: O'Brien to Security. Intruder alert. Send a team to my quarters immediately."
+      ]
+    },
+    {
+      "description": "Rumpelstiltskin taunts O’Brien with targeted, predatory attention toward his child—explicitly identifying Molly as O’Brien’s firstborn—intensifying the threat from ‘intruder’ to ‘child-focused menace.’",
+      "suffering_type": "psychological_trauma",
+      "severity": "severe",
+      "context": "While O’Brien runs probe operations from Ops, Rumpelstiltskin lingers close, needling him about fear and power, then abruptly references Molly before vanishing, signaling he knows (and wants) what hurts O’Brien most.",
+      "inflicted_by": "Rumpelstiltskin (manifestation empowered by O’Brien’s imagination)",
+      "obrien_reaction": "Tries to stay mission-focused and dismiss him as a ‘figment,’ but the child-targeting line rattles the exchange and raises the stakes.",
+      "lines": [
+        "RUMPELSTILTSKIN: You know what I find most intriguing about you, my good host? You're afraid. Of me.",
+        "O'BRIEN: Look, figment, I'm not afraid of anybody, least of all you.",
+        "RUMPELSTILTSKIN: She is your first born, isn't she?"
+      ]
+    },
+    {
+      "description": "Rumpelstiltskin attempts to coerce O’Brien into surrendering Molly—framing it as the 'price' for saving the station—creating a direct, explicit 'trade your child to prevent catastrophe' moral torture scenario.",
+      "suffering_type": "impossible_situation",
+      "severity": "extreme",
+      "context": "With the station shaken by the failed torpedo attempt and the rift apparently expanding, Rumpelstiltskin offers to ‘help’ seal it in exchange for a daughter, while Keiko holds Molly nearby.",
+      "inflicted_by": "Rumpelstiltskin leveraging the station crisis; the manifested anomaly-created threat",
+      "obrien_reaction": "Desperate and furious—demands he act, then recoils at the ultimatum; he’s visibly trapped between family and station-wide destruction until Sisko reframes the situation.",
+      "lines": [
+        "RUMPELSTILTSKIN: I have a suggestion. Maybe I can help.",
+        "RUMPELSTILTSKIN: I've always wanted a daughter.",
+        "KEIKO: Miles?",
+        "O'BRIEN: You're telling me you can seal that rupture out there?",
+        "RUMPELSTILTSKIN: Are you willing give her up to save so many others?"
+      ]
+    }
+  ]
+}

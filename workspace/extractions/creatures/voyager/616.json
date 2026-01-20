@@ -1,0 +1,97 @@
+{
+  "episode_num": "616",
+  "episode_title": "Spirit Folk",
+  "creatures": [
+    {
+      "name": "Sheep",
+      "creature_type": "animal",
+      "context": "Paris drives an early horse-less carriage through Idyllic Olde Ireland and scares the sheep.",
+      "description": "A flock of sheep in the countryside; referenced in a scene showing Paris's driving antics.",
+      "lines": [],
+      "is_simile": false
+    },
+    {
+      "name": "Maggie O'Halloran (cow)",
+      "creature_type": "animal",
+      "context": "Maggie O'Halloran is transformed into a cow by the spirit folk in Fair Haven; the townspeople discuss the transformation.",
+      "description": "Maggie is turned into a cow by supernatural means; later Maggie appears as a cow and interacts with others.",
+      "lines": [
+        "MILO: This was Maggie O'Halloran. The spirits have turned her into a cow.",
+        "GRACE: Maggie O'Halloran's been eaten by a cow?",
+        "MAGGIE: Well, good morning, boys.",
+        "SEAMUS: Maggie!"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Goat (Mossie Donegan's goat)",
+      "creature_type": "animal",
+      "context": "JANEWAY describes a farm scene and mentions a goat on Mossie Donegan's farm.",
+      "description": "A farm goat mentioned in a line describing the farm animals.",
+      "lines": [
+        "JANEWAY: Nothing terribly exciting. Just helping my aunt and uncle out on the farm. They're not as spry as they used to be. Although, they've got a goat that could argue Mossie Donegan's talking pig under the table."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Mossie Donegan's talking pig",
+      "creature_type": "animal",
+      "context": "Same line as the goat mentions Mossie Donegan's talking pig under the table.",
+      "description": "A pig described as talking; part of the farm folklore referenced in the same line as the goat.",
+      "lines": [
+        "JANEWAY: Nothing terribly exciting. Just helping my aunt and uncle out on the farm. They're not as spry as they used to be. Although, they've got a goat that could argue Mossie Donegan's talking pig under the table."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Turkeys (Christmas turkeys)",
+      "creature_type": "animal",
+      "context": "In a confrontation, a line about the townspeople being 'trussed up like Christmas turkeys' is used as a simile.",
+      "description": "Townspeople described metaphorically as vulnerable or pinned down like Christmas turkeys.",
+      "lines": [
+        "MICHAEL: Leave them alone. It's bad enough you've got them trussed up like Christmas turkeys."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Demon (Tom Paris)",
+      "creature_type": "mythological",
+      "context": "Milo questions whether Tom Paris is a demon; the word is used to describe a supernatural threat.",
+      "description": "A demon-like possibility raised to explain the strange events around Fair Haven.",
+      "lines": [
+        "MILO: Well, what if you're right? What if this Tom Paris is some kind of demon? If we're caught, he'll cast a spell on us."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Goblin",
+      "creature_type": "mythological",
+      "context": "Michael remarks that Katie might be a goblin, referring to her true nature.",
+      "description": "Katie O'Clare described as a goblin; used to label her mysterious origins.",
+      "lines": [
+        "MICHAEL: So Katie's some kind of goblin now, is that it?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pixie",
+      "creature_type": "mythological",
+      "context": "Seamus references ways to deal with pixies during a ritual incantation.",
+      "description": "A pixie is invoked in the context of magical incantations and traps.",
+      "lines": [
+        "SEAMUS: Oh, they'll tell us the truth, all right. There's more than one way to pluck the wings off a pixie. We'll induce a trance. Give me Biddy Ramsey's spoon. Keep your eyes on the silverware, Father."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Faerie (Faerie folk)",
+      "creature_type": "mythological",
+      "context": "The term Faerie is invoked in the town's folklore and in reference to their visitors.",
+      "description": "Faerie folk are referenced as part of the supernatural happenings; 'Faerie Queene' is also invoked as a literary reference.",
+      "lines": [
+        "JANEWAY: The Faerie Queene by Edmund Spenser. Thank you, Michael."
+      ],
+      "is_simile": false
+    }
+  ]
+}

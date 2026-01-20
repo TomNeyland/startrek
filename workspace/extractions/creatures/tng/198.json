@@ -1,0 +1,16 @@
+{
+  "episode_num": "198",
+  "episode_title": "The Mind's Eye",
+  "creatures": [
+    {
+      "name": "bird",
+      "creature_type": "animal",
+      "context": "During Taibak's demonstration of stimuli to La Forge's brainwashing, he describes a spring day on Earth with birds in a meadow.",
+      "description": "Birds shown in a meadow as part of a tranquil scene used to test La Forge's responses.",
+      "lines": [
+        "He's looking at a beautiful meadow, green trees, birds, a blue sky."
+      ],
+      "is_simile": false
+    }
+  ]
+}

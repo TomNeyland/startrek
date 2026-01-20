@@ -1,0 +1,28 @@
+{
+  "episode_num": "703",
+  "episode_title": "Critical Care",
+  "creatures": [
+    {
+      "name": "Leech",
+      "creature_type": "animal",
+      "context": "In Sickbay during Level Red, the EMH quips about the hospital's primitive tech by saying 'With technology this primitive you may as well be using leeches.'",
+      "description": "Earth annelid used as a metaphor for primitive medical technology; no in-universe description beyond the metaphor.",
+      "lines": [
+        "EMH: With technology this primitive you may as well be using leeches."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Chromo-virus",
+      "creature_type": "microorganism",
+      "context": "During Level Blue/Red medical treatment for chromo-viral infections, the EMH asks if a patient has a chromo-viral infection and references the disease as chromo-viral disease.",
+      "description": "A virus responsible for chromo-viral infection; treated with cytoglobin injections.",
+      "lines": [
+        "EMH: Does this patient have a chromo-viral infection?",
+        "CHELLICK: Acute chromo-viral disease.",
+        "EMH: I was told cytoglobin is the standard treatment for that disease."
+      ],
+      "is_simile": false
+    }
+  ]
+}

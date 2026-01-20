@@ -1,0 +1,53 @@
+{
+  "episode_num": "272",
+  "episode_title": "Journey's End",
+  "creatures": [
+    {
+      "name": "bear",
+      "creature_type": "animal",
+      "context": "In the Habak sequence, Lakanta describes the spirits arriving and uses a simile that includes a bear to illustrate how earthly animals are linked to the spirits.",
+      "description": "Earth mammal; mentioned as part of a simile about spirits visiting the Habak.",
+      "lines": [
+        "LAKANTA: The spirits of the Klingon, the Vulcan, the Ferengi come to us just as the bear and the coyote and the parrot. There's no difference."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "coyote",
+      "creature_type": "animal",
+      "context": "In the Habak sequence, Lakanta describes the spirits arriving and uses a simile that includes a coyote to illustrate how earthly animals are linked to the spirits.",
+      "description": "Earth mammal; mentioned as part of a simile about spirits visiting the Habak.",
+      "lines": [
+        "LAKANTA: The spirits of the Klingon, the Vulcan, the Ferengi come to us just as the bear and the coyote and the parrot. There's no difference."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "parrot",
+      "creature_type": "animal",
+      "context": "In the Habak sequence, Lakanta describes the spirits arriving and uses a simile that includes a parrot to illustrate how earthly animals are linked to the spirits.",
+      "description": "Earth bird; mentioned as part of a simile about spirits visiting the Habak.",
+      "lines": [
+        "LAKANTA: The spirits of the Klingon, the Vulcan, the Ferengi come to us just as the bear and the coyote and the parrot. There's no difference."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "The Traveller",
+      "creature_type": "other",
+      "context": "The Traveller appears later in Wesley's journey, reveals himself as the source behind the visions, and offers to guide Wesley to a new plane of existence.",
+      "description": "Alien life form; acts as a guide and catalyst for Wesley's transformation.",
+      "lines": [
+        "TRAVELLER: I've been waiting a long time for this moment, Wesley.",
+        "WESLEY: So all those things I saw in the Habak, my father, and the things he said to me, that was your doing?",
+        "TRAVELLER: I merely opened the door for you. What you experienced came from your own mind, your own spirit if you wish.",
+        "I hoped that you would open your mind to new possibilities, and you did. You pulled yourself out of time, don't you see? You've evolved to a new level you're ready to explore places where thought and energy combine in ways you can't even imagine. And I will be your guide, if you would like.",
+        "WESLEY: What about them? I can't just leave them like this.",
+        "TRAVELLER: They must find their own destinies, Wesley. It's not our place to interfere.",
+        "WESLEY: But",
+        "TRAVELLER: Have faith in their abilities to solve their problems on their own."
+      ],
+      "is_simile": false
+    }
+  ]
+}

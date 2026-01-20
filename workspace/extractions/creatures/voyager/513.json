@@ -1,0 +1,55 @@
+{
+  "episode_num": "513",
+  "episode_title": "Bride of Chaotica!",
+  "creatures": [
+    {
+      "name": "Arachnia, Queen of the Spider People",
+      "creature_type": "animal",
+      "context": "Repeatedly referenced as the ruler of the Spider People whom Chaotica seeks to ally with; mentioned in the briefing and during the Fortress of Doom sequence, and in dialogue surrounding the wedding/ceremony plot.",
+      "description": "Alien life form with an arachnid theme, identified as the Queen of the Spider People; central to Chaotica's plan to involve Arachnia in his campaign.",
+      "lines": [
+        "PARIS: Arachnia, Queen of the Spider People.",
+        "LONZAK: Queen Arachnia.",
+        "CHAOTICA: Oh, Arachnia, my love, my life. how well you understand our plight.",
+        "LONZAK: Arachnia?",
+        "JANEWAY [OC]: Arachnia to Proton.",
+        "CHAOTICA: Arachnia, death as you know it has no hold on me. My defeat is but a temporary setback. I shall return to seek my revenge."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Insects",
+      "creature_type": "animal",
+      "context": "Chaotica uses a simile to threaten Earth, saying Earthlings will be crushed 'like insects.'",
+      "description": "Generic insects; no species specified; used as a metaphor of destruction.",
+      "lines": [
+        "CHAOTICA: We'll crush you like insects."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Den of Crocodiles",
+      "creature_type": "animal",
+      "context": "Lonzak mentions the 'Den of Crocodiles' as a prior perilous place where he supposedly survived.",
+      "description": "Crocodiles referenced as a dangerous locale; not described in detail.",
+      "lines": [
+        "LONZAK: Surprised? You thought I perished in the Den of Crocodiles."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Photonic lifeforms",
+      "creature_type": "other",
+      "context": "Aliens discuss contacting photonic lifeforms and describe life in the Fifth Dimension as photonic.",
+      "description": "Energy-based, non-biochemical lifeforms described as photonic.",
+      "lines": [
+        "ALIEN: To contact other photonic lifeforms. To learn from them.",
+        "ALIEN: We are explorers.",
+        "ALIEN: They are hostile. This contact should be terminated.",
+        "ALIEN: All life is photonic.",
+        "PARIS: They are photonic lifeforms."
+      ],
+      "is_simile": false
+    }
+  ]
+}

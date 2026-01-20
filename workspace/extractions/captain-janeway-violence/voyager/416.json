@@ -1,0 +1,107 @@
+{
+  "episode_num": "416",
+  "episode_title": "The Killing Game",
+  "moments": [
+    {
+      "lines": [
+        "P'tahk! Prepare to meet your ancestors!"
+      ],
+      "context": "During the Klingon battle, Janeway fights as a Klingon warrior against P'tahk.",
+      "target": "P'tahk (Klingon warrior) and, more broadly, the Klingon combatants",
+      "reason": "In-character combat to survive and dominate in the simulated battle.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "This battle is yours today,",
+        "but the House of Mo'kai will never yield."
+      ],
+      "context": "Continued Klingon combat; Janeway asserts resolve against the adversaries.",
+      "target": "House of Mo'kai (Klingon adversaries)",
+      "reason": "To reinforce resistance and warrior ethos in the combat scenario.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Step away, or I'll kill you."
+      ],
+      "context": "In Kapitan's office, Seven is interfering with a transmitter and Janeway confronts her directly.",
+      "target": "Seven of Nine",
+      "reason": "To compel Seven to stop disabling the transmitter and continue with the plan.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "I told you no more mistakes.",
+        "You've just made your last one."
+      ],
+      "context": "Janeway warns Seven (and Seven’s actions with the transmitter) in Kapitan's office.",
+      "target": "Seven of Nine",
+      "reason": "To discipline Seven for errors and stakes in the mission.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "Looks like the Hirogen have been busy."
+      ],
+      "context": "After a corridor encounter where Janeway and Seven have just engaged enemies, commenting on the violence around them.",
+      "target": "German soldiers/Hirogen-involved combatants in the corridor",
+      "reason": "Commentary on ongoing violence; not a threat, but a acknowledgement of the violence around.",
+      "violence_type": "other"
+    },
+    {
+      "lines": [
+        "This hunt is over. Tell your hunters to stand down. I'll use this if you force me to."
+      ],
+      "context": "In Sainte Claire and the holodeck-involved engagement with Turanj; Janeway asserts control to end the pursuit.",
+      "target": "Turanj (Hirogen commander) and hunters",
+      "reason": "To de-escalate the situation and prevent further bloodshed unless forced.",
+      "violence_type": "ultimatum"
+    },
+    {
+      "lines": [
+        "If something goes wrong and I don't succeed, you'll be the only one left who knows what's really going on."
+      ],
+      "context": "In Sickbay/Surgical context with Seven; Janeway warns Seven about the consequences of failure.",
+      "target": "Seven of Nine",
+      "reason": "To coerce Seven to cooperate and keep crucial information confidential.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "I've seen technology in there you can't begin to imagine. Warheads powerful enough to destroy this entire valley if they're accidentally detonated. Call for an air strike, it may be the last call you make."
+      ],
+      "context": "In Le Coeur de Lion, Janeway explains the power of the munitions lab to pressure a decision about an air strike.",
+      "target": "Captain Chakotay / Allied command audience",
+      "reason": "To compel action by highlighting extreme consequences of inaction or error.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "Hold your fire."
+      ],
+      "context": "In Sainte Claire - Street/Jefferies tube area, Janeway intervenes as violence is imminent.",
+      "target": "Hirogen and opposing forces in the vicinity",
+      "reason": "To prevent further immediate violence and de-escalate the situation.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "This hunt is over. Tell your hunters to stand down. I'll use this if you force me to."
+      ],
+      "context": "Confrontation with Turanj; Janeway asserts control and threatens to use the weapon if forced.",
+      "target": "Turanj and Hirogen hunters",
+      "reason": "To end the lethal pursuit and prevent further violence unless the threat is acted upon.",
+      "violence_type": "verbal_threat"
+    },
+    {
+      "lines": [
+        "I am not sure you understand. You're not to harm her. Is that understood?"
+      ],
+      "context": "Tuvok questions Seven's trust; Janeway asserts safety order over harm.",
+      "target": "Seven of Nine",
+      "reason": "To prevent harm to a trusted ally and maintain the alliance.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

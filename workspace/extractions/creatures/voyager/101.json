@@ -1,0 +1,57 @@
+{
+  "episode_num": "101",
+  "episode_title": "Caretaker",
+  "creatures": [
+    {
+      "name": "Morn",
+      "creature_type": "other",
+      "context": "Mentioned by Quark while describing the origin of the Lobi crystals; he says the crystals came from a strange creature called a Morn.",
+      "description": "An alien creature from which Lobi crystals are obtained; described as very strange.",
+      "lines": [
+        "I do carry a select line of unique artefacts and gem stones indigenous to this region. Why, quite recently, I acquired these Lobi crystals from a very strange creature called a Morn."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Dog",
+      "creature_type": "animal",
+      "context": "Appears in the farm holographic sequence when the crew explores the area; a dog is depicted following them and later snarling.",
+      "description": "Domestic canine encountered on the holographic farm; involved in a threatening moment.",
+      "lines": [
+        "A dog follows them.",
+        "The girl blocks their way and the dog snarls at them."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Owls",
+      "creature_type": "animal",
+      "context": "Ambient wildlife on the barn set; owls are described as part of the nocturnal soundscape.",
+      "description": "Owls in the barn area providing ambient sound.",
+      "lines": [
+        "Owls hoot and dogs bark."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Palomino pony",
+      "creature_type": "animal",
+      "context": "Descriptive detail in the Ocampa farm hologram showing livestock.",
+      "description": "Palomino ponies grazing in the holographic farm setting.",
+      "lines": [
+        "Palomino ponies graze."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Sporocystian life signs",
+      "creature_type": "microorganism",
+      "context": "Kim identifies life signs as Sporocystian when examining the barn hologram.",
+      "description": "Sporocystian life signs detected in the holographic barn environment; indicates presence of a Sporocystian life form.",
+      "lines": [
+        "KIM: Sporocystian life signs. What's in the barn?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

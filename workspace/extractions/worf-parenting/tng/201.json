@@ -1,0 +1,73 @@
+{
+  "episode_num": "201",
+  "episode_title": "Redemption Part 2",
+  "moments": [
+    {
+      "description": "Worf resigns his Starfleet commission to stay involved in the Klingon civil war, choosing Klingon honor/politics over the stability and obligations of his Starfleet life (and, by extension, the kind of stable home/identity a child would need).",
+      "fail_type": "prioritizing_honor",
+      "severity": "moderate",
+      "context": "Picard tells Worf his responsibilities as a Starfleet officer are incompatible with remaining on a Klingon ship during wartime; Worf immediately resigns.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Honor/duty to his house and Klingon politics; being a 'warrior' first.",
+      "lines": [
+        "PICARD: Mister Worf, your responsibilities as a Starfleet officer are incompatible with remaining on board a Klingon ship during a time of war.",
+        "WORF: Then I resign my commission as a Starfleet officer."
+      ]
+    },
+    {
+      "description": "Worf is emotionally shut down and duty-obsessed even in downtime, needing Kurn to push him into basic camaraderie/celebration—illustrating the cold, rigid affect that later makes him unable to connect with Alexander except through “duty” and “warrior” expectations.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "In the Klingon bar, Kurn tries to get Worf to stop fixating on repairs and enjoy being with other Klingons; he calls out Worf’s lack of heart beyond duty.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Frames everything as responsibility and obligation, even social time.",
+      "lines": [
+        "KURN: Is there nothing in your heart but duty?",
+        "WORF: It is my responsibility.",
+        "KURN: ...The time for glory is here. It is not a time to worry about stabilisers. It is a time to celebrate..."
+      ]
+    },
+    {
+      "description": "Worf repeatedly elevates “honour” procedure and Klingon political purity over practical life-and-death outcomes, reinforcing a worldview where pride and ritualized violence matter more than people—exactly the kind of toxic code a kid like Alexander would be harmed by absorbing.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Worf argues that challenges to Gowron should be forbidden during the war; Kurn rejects this because Klingon honor cannot be postponed, and Worf is chastised as possibly having made the wrong choice wearing a uniform.",
+      "alexander_reaction": "not present",
+      "worf_justification": "The good of the Empire/war effort; a “responsible” Klingon should suppress pride—still framing morality in terms of Klingon duty structures, not emotional/relational stakes.",
+      "lines": [
+        "WORF: We are at war. Gowron should forbid any challenges until we are victorious.",
+        "KURN: A Klingon does not postpone a matter of honour.",
+        "WORF: A Klingon should place the good of the Empire above his own pride.",
+        "KURN: ...If that is not enough for you, then perhaps you made the wrong choice when you put on that uniform."
+      ]
+    },
+    {
+      "description": "Worf is forcibly drawn into a dishonorable/violent political game (drugged/knocked out, abducted, offered power through mating) that centers “a firm hand” and being a “father figure” to Toral—highlighting Worf’s own authoritarian idea of fatherhood (guidance through firmness/power) rather than nurture, a pattern he later repeats with Alexander.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Lursa and B’Etor capture Worf and pitch him on joining them; they explicitly sell him a “father figure” role over Toral and a political marriage, framing parenting as dominance and control.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Worf rejects it on honor grounds (Romulan control, loyalty traded in dark rooms), but the scene still spotlights the Klingon cultural script of “fathering” as authoritarian power.",
+      "lines": [
+        "LURSA: Toral needs guidance.",
+        "B'ETOR: A firm hand.",
+        "LURSA: A father figure. That could be you, if you were mated to B'Etor.",
+        "WORF: An era where honour has no meaning? Where Klingons trade loyalties in dark rooms and where the Empire is ruled from Romulus."
+      ]
+    },
+    {
+      "description": "Worf is given the right to execute a child (Toral) as a matter of vengeance/honor politics—an extreme normalized-violence moment that would be catastrophically damaging as a model for any child (including Alexander), even though Worf ultimately refuses.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "In the Great Hall after Gowron’s victory, Gowron offers Toral’s life to Worf as repayment for stolen honor; Kurn urges killing him because “it is the Klingon way.” Worf refuses, but the surrounding cultural expectation is explicitly to murder a child for family crimes.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Rejects the Klingon-way justification and asserts a personal moral line—\"not my way\"—but the episode still places him inside a child-execution honor framework.",
+      "lines": [
+        "GOWRON: ...In return, I give his life to you.",
+        "KURN: What's wrong? Kill him!",
+        "KURN: But it's our way. It is the Klingon way.",
+        "WORF: I know. But it is not my way. This boy has done me no harm and I will not kill him for the crimes of his family."
+      ]
+    }
+  ]
+}

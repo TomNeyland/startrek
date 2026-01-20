@@ -1,0 +1,54 @@
+{
+  "episode_num": "161",
+  "episode_title": "Déjà Q",
+  "moments": [
+    {
+      "description": "Worf’s default response to Q’s claims of helplessness is to suggest death, showing casual bloodthirst/hostility as an answer rather than restraint or professionalism.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On the Bridge, Q claims he has been stripped of his powers and is trying to convince the crew he’s human and desperate; Picard asks what Q must do to convince them.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Distrust of Q based on past deception; Klingon bluntness/hostility.",
+      "lines": [
+        "PICARD: What must I do to convince you people?",
+        "WORF: Die."
+      ]
+    },
+    {
+      "description": "Worf is openly eager to imprison Q (“Delighted”), leaning into punitive force rather than measured security procedure—an aggressive, relish-in-authority posture that would be a poor example for a child.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "Picard decides to treat Q like a human and orders Worf to put him in the brig.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Following orders; long-standing belief Q is dangerous and untrustworthy.",
+      "lines": [
+        "PICARD: All right. Mister Worf, throw him in the brig.",
+        "WORF: Delighted, Captain.",
+        "WORF: You will walk or I will carry you."
+      ]
+    },
+    {
+      "description": "Worf responds to Q’s fear and complaints with cold dismissal (“Too bad”), demonstrating emotional hardness and lack of empathy as a default interaction style.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Escorting powerless Q to the brig, Q panics about being mortal and vulnerable; Worf shuts down the conversation rather than de-escalating.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Contempt for Q; belief Q deserves no sympathy after past harm.",
+      "lines": [
+        "Q: ...I never should have picked human...",
+        "WORF: Too bad."
+      ]
+    },
+    {
+      "description": "Worf escalates to verbal intimidation (“Be quiet!”) and threats, reinforcing an aggressive, domineering approach to conflict resolution.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In the corridor en route to the brig, Q tries to ingratiate himself with Worf by praising Klingons and asking for help.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security posture; sees Q as manipulative and dangerous.",
+      "lines": [
+        "WORF: Be quiet! Or disappear back where you came from."
+      ]
+    }
+  ]
+}

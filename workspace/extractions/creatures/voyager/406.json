@@ -1,0 +1,16 @@
+{
+  "episode_num": "406",
+  "episode_title": "Scientific",
+  "creatures": [
+    {
+      "name": "lab rats",
+      "creature_type": "animal",
+      "context": "In the Ready Room, Captain Janeway refers to the crew as 'lab rats' in a metaphor for how they are subject to the aliens' experiments. This line underscores the ethical stakes and the crew's resistance.",
+      "description": "A metaphorical reference to the crew as test subjects in the aliens' genetic experiments; not a literal rat.",
+      "lines": [
+        "JANEWAY: Sorry. These lab rats are fighting back."
+      ],
+      "is_simile": true
+    }
+  ]
+}

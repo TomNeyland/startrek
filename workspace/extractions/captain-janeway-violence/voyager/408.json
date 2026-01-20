@@ -1,0 +1,15 @@
+{
+  "episode_num": "408",
+  "episode_title": "Random Thoughts",
+  "moments": [
+    {
+      "lines": [
+        "Well, I'm sure their intentions are admirable, but I'm not about to let them scramble B'Elanna's brain without a fight."
+      ],
+      "context": "In the Ready Room, Janeway confronts Nimira's plan to perform an engrammatic purge on B'Elanna Torres and asserts she will resist it.",
+      "target": "B'Elanna Torres (mind) threatened by the engrammatic purge (Nimira's actions).",
+      "reason": "To prevent the engrammatic purge and protect B'Elanna from mind-scrambling.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

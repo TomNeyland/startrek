@@ -1,0 +1,97 @@
+{
+  "episode_num": "30",
+  "episode_title": "Catspaw",
+  "creatures": [
+    {
+      "name": "black cat",
+      "creature_type": "animal",
+      "context": "Encountered as part of the castle illusion on Pyris Seven; described as an angry, spitting black cat with a gem on its collar.",
+      "description": "An angry, spitting black cat wearing a large gem on its collar; appears in the castle dungeon as part of Korob's illusion.",
+      "lines": [
+        "MCCOY: Three witches, what appears to be a castle and a black cat.",
+        "KIRK: Why a cat?",
+        "MCCOY: That cat.",
+        "KOROB: (to the cat) Don't we, my precious?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Three witches (Macbeth)",
+      "creature_type": "mythological",
+      "context": "Appear as illusionary beings drawn from Macbeth during the castle sequence.",
+      "description": "Images of three witches that mock Captain Kirk and issue threats.",
+      "lines": [
+        "WITCH 1: Captain Kirk!",
+        "WITCH 2: Captain Kirk!",
+        "WITCH 3: Captain Kirk!",
+        "WITCH 1: Go back!",
+        "WITCH 2: Go back!",
+        "WITCH 3: Go back! Remember the curse!",
+        "WITCH 1: Wind shall rise.",
+        "WITCH 2: And fog descend.",
+        "WITCH 3: So leave here, all, or meet your end."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "sabre-toothed tiger",
+      "creature_type": "animal",
+      "context": "Used in a simile to emphasize the cat's fearsome nature.",
+      "description": "Extinct large predator; referenced as a benchmark for fearsome animal.",
+      "lines": [
+        "SPOCK: The cat is the most ruthless, most terrifying of animals, as far back as the sabre-toothed tiger."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "ghosts",
+      "creature_type": "mythological",
+      "context": "Part of Kirk's mention of mythical beings that terrify humans.",
+      "description": "Concept of ghosts as a common mythological fear.",
+      "lines": [
+        "KIRK: Ghost stories, ogres, demons."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "ogres",
+      "creature_type": "mythological",
+      "context": "Part of Kirk's mention of mythical beings that terrify humans.",
+      "description": "Mythical large humanoid monsters from folklore.",
+      "lines": [
+        "KIRK: Ghost stories, ogres, demons."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "demons",
+      "creature_type": "mythological",
+      "context": "Part of Kirk's mention of mythical beings that terrify humans.",
+      "description": "Mythical malevolent beings from various mythologies.",
+      "lines": [
+        "KIRK: Ghost stories, ogres, demons."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "familiars",
+      "creature_type": "mythological",
+      "context": "Spock references Earth legends about wizards and their familiars.",
+      "description": "Mythical animal companions in folklore said to aid wizards.",
+      "lines": [
+        "SPOCK: There are ancient Earth legends about wizards and their familiars."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "two tiny blue fluffy creatures",
+      "creature_type": "other",
+      "context": "Revealed as the true forms of Korob and Sylvia after the illusion ends.",
+      "description": "Two tiny blue fluffy life forms with stick-thin arms and legs, and squid's tentacles for faces.",
+      "lines": [
+        "By his feet are two tiny blue fluffy creatures with stick-thin arms and legs, and squid's tentacles for faces."
+      ],
+      "is_simile": false
+    }
+  ]
+}

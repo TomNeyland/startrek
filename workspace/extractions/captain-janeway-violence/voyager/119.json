@@ -1,0 +1,15 @@
+{
+  "episode_num": "119",
+  "episode_title": "The 37's",
+  "moments": [
+    {
+      "lines": [
+        "Hold your fire. Drop your weapons. Turn around slowly."
+      ],
+      "context": "During a canyon engagement, Janeway has maneuvered to confront the attackers and is giving a direct order to secure surrender without further bloodshed.",
+      "target": "Attackers (Briori)",
+      "reason": "To neutralize the immediate threat and secure the crew without unnecessary violence.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

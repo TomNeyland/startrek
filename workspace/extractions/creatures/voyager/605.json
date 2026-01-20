@@ -1,0 +1,37 @@
+{
+  "episode_num": "605",
+  "episode_title": "Alice",
+  "creatures": [
+    {
+      "name": "Arachnia",
+      "creature_type": "monster",
+      "context": "During a discussion of the Alice holodeck/interface, Paris is told that Arachnia is another potential figure within the simulation, referenced by Kim. Paris then mentions sending regards to the queen, implying Arachnia is a spider-themed monarch within the program.",
+      "description": "Arachnia appears to be a spider-themed queen character within the Alice holodeck/interface, mentioned as a counterpart to Alice.",
+      "lines": [
+        "KIM: So does Arachnia.",
+        "PARIS: Give the queen my regards."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Daedalus",
+      "creature_type": "mythological",
+      "context": "In a myth-explanation within the Alice interface, Daedalus is cited as the craftsman who made wings, used to illustrate the mythic wings",
+      "description": "Daedalus is the mythological craftsman who fashioned wings from wax and feathers to escape his prison.",
+      "lines": [
+        "ALICE: And Daedalus fashioned wings from wax and feathers and used them to escape his prison."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Icarus",
+      "creature_type": "mythological",
+      "context": "During the same myth discussion, Paris references Icarus and his wings melting when flying too close to the sun.",
+      "description": "Icarus is the mythological figure who flew too close to the sun, causing his wings to melt.",
+      "lines": [
+        "PARIS: But you left out the part where Icarus flew too close to the sun and his wings melted."
+      ],
+      "is_simile": false
+    }
+  ]
+}

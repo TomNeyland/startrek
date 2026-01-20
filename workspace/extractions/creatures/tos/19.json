@@ -1,0 +1,23 @@
+{
+  "episode_num": "19",
+  "episode_title": "Arena",
+  "creatures": [
+    {
+      "name": "Gorn",
+      "creature_type": "monster",
+      "context": "The Gorn is the dinosaur-like alien opponent Kirk fights on the planet, arranged by the Metrons to settle the conflict between Kirk and the pursuing alien vessel.",
+      "description": "A large, dinosaur-like, reptilian alien with multifaceted eyes and a multicoloured tunic; described as immensely strong and not agile, and engaged in a prolonged physical duel with Kirk. The encounter occurs after Kirk and his team are isolated on a ruined surface and the Metron forces decide the outcome of their conflict.",
+      "lines": [
+        "GORN [OC]: Earthling! Captain!",
+        "GORN [OC]: This is your opponent, Earthling. I have heard every word you have said.",
+        "GORN [OC]: I'm weary of the chase. Wait for me. I shall be merciful and quick.",
+        "GORN [OC]: You were intruding! You established an outpost in our space.",
+        "GORN [OC]: We destroyed invaders, as I shall destroy you!",
+        "GORN [OC]: Captain, let us be reasonable.",
+        "GORN [OC]: You have lost. Admit it to yourself. Stop running.",
+        "GORN [on viewscreen]: Earthling! Captain!"
+      ],
+      "is_simile": true
+    }
+  ]
+}

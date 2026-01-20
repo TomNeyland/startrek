@@ -1,0 +1,16 @@
+{
+  "episode_num": "448",
+  "episode_title": "The Search, part 2",
+  "creatures": [
+    {
+      "name": "Arbazon Vulture",
+      "creature_type": "animal",
+      "context": "Odo describes shapeshifting into an Arbazon Vulture and the sensation of flight, using it to illustrate what it's like to become a creature.",
+      "description": "A flying avian life form; Odo recalls the air currents beneath its wings and the thrill of soaring above treetops.",
+      "lines": [
+        "For a few moments I actually felt what it was like to be an Arbazon Vulture. The air currents beneath my wings, the exhilaration of soaring above the treetops. Oh, it was all very stimulating."
+      ],
+      "is_simile": false
+    }
+  ]
+}

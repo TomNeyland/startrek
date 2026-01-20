@@ -1,0 +1,45 @@
+{
+  "episode_num": "472",
+  "episode_title": "The Adversary",
+  "creatures": [
+    {
+      "name": "changeling",
+      "creature_type": "monster",
+      "context": "A shapeshifting alien intruder aboard the Defiant is revealed to be a changeling and becomes the central antagonist as the crew investigates sabotage and impersonations.",
+      "description": "A shapeshifting alien life form capable of mimicking others; uses disguises to sabotage ship operations.",
+      "lines": [
+        "KIRA: It's a changeling.",
+        "SISKO: We've cloaked. Lieutenant, bring us out of warp. Full stop. Now. Constable, Commander, deploy security teams immediately. I want that changeling found before he can do any more damage.",
+        "SISKO: The changeling could be hiding anywhere. He could look like anything.",
+        "SISKO: This is Sisko. The changeling is in Jefferies tube seven A heading to the lower deck. I'm in pursuit.",
+        "SISKO: Then we've got a problem. Any of us could be the changeling.",
+        "KIRA: Well then right now the changeling could be anything or anyone on this ship.",
+        "BOLIAN: The changeling. He's right over there.",
+        "BASHIR: The changeling gave her enough sedative to keep her under for days.",
+        "ODO: Captain, there's something you need to know. The changeling, before he died, he whispered something to me.",
+        "ODO: He said, you're too late. We are everywhere."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "parasite",
+      "creature_type": "parasite",
+      "context": "A parasitic entity spreads through the Defiant's systems, attaching to the transceiver and other critical components; the crew identifies it as a parasite.",
+      "description": "A parasite-like organism infiltrating and spreading through shipboard systems (transceiver, power grids, sensors, etc.).",
+      "lines": [
+        "DAX: It's spreading through the system like some kind of parasite."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "lamb",
+      "creature_type": "animal",
+      "context": "Odo 2 recalls a memory of kayaking in the holosuites and mentions lamb stew, referencing the animal lamb.",
+      "description": "A sheep; mentioned as part of a meal (lamb stew).",
+      "lines": [
+        "ODO 2: Chief, remember the last time we went kayaking in the holosuites. You had lamb stew for lunch."
+      ],
+      "is_simile": false
+    }
+  ]
+}

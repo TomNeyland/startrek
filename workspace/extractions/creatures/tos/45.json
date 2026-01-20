@@ -1,0 +1,30 @@
+{
+  "episode_num": "45",
+  "episode_title": "A Private Little War",
+  "creatures": [
+    {
+      "name": "mugato",
+      "creature_type": "animal",
+      "context": "Introduced as the ape-like carnivore on the planet; later appears and attacks Kirk and McCoy during the search for Tyree.",
+      "description": "A large, white ape-like alien carnivore with a horn on its head and spines along its back; it attacks Tyree's group and bites Kirk, becoming a central hazard for the landing party.",
+      "lines": [
+        "SPOCK: Large prints. The ape-like carnivore in the reports?",
+        "KIRK: Yes, the mugato.",
+        "TYREE: A mugato attacked him. He's James Kirk. He's a friend of Tyree's.",
+        "KIRK: A mugato bite! I remember. I told him to take me to Tyree's camp. I knew you'd find a kahn-ut-tu to cure me. The kahn-ut-tu is the local witch people here. They've studied (Nona gets up and stands in front of him) They've studied the roots and the herbs."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "serpent",
+      "creature_type": "mythological",
+      "context": "Referenced in dialogue to symbolize danger and the mythic Garden of Eden; used to discuss the idea of arming sides with weapons.",
+      "description": "No direct physical description; serpents are invoked as a mythological symbol in the Garden of Eden context; used to illustrate weapons and conflict.",
+      "lines": [
+        "MCCOY: Do I have to say it? It's not bad enough there's one serpent in Eden teaching one side about gun powder. You want to make sure they all know about it!",
+        "KIRK: A hundred serpents. Serpents for the Garden of Eden. We're very tired, Mister Spock. Beam us up home."
+      ],
+      "is_simile": false
+    }
+  ]
+}

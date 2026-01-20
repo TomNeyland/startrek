@@ -1,0 +1,18 @@
+{
+  "episode_num": "206",
+  "episode_title": "Cold Fire",
+  "moments": [
+    {
+      "lines": [
+        "No. I told you we didn't kill him. Please try to understand. We don't want to hurt you. We don't want to hurt anyone. We just want to get home.",
+        "Tuvok, release the forcefield.",
+        "Do it.",
+        "Yes, I would."
+      ],
+      "context": "In Engineering, Suspiria attacks and Janeway fires the anti-sporocystian gun at Suspiria. After Suspiria collapses, Janeway orders the forcefield be released and affirms she would show mercy.",
+      "target": "Suspiria",
+      "reason": "To stop Suspiria's attack and protect the ship and crew (including Kes) and to secure escape/homeward.",
+      "violence_type": "physical"
+    }
+  ]
+}

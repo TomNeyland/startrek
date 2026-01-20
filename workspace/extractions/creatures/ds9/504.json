@@ -1,0 +1,63 @@
+{
+  "episode_num": "504",
+  "episode_title": "The Assignment",
+  "creatures": [
+    {
+      "name": "slug",
+      "creature_type": "animal",
+      "context": "Quark mentions a breakfast dish described as 'raw slug liver' at the bar, establishing slug as part of the scene.",
+      "description": "Slug, a gastropod mollusk; referenced as an ingredient in a breakfast dish.",
+      "lines": [
+        "QUARK: You know, Morn, there's nothing more invigorating than breakfast in a bar. Where else can you get raw slug liver first thing in the morning?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "beetle",
+      "creature_type": "animal",
+      "context": "Rom's breakfast is described as 'puree of beetle' when Quark offers him the dish.",
+      "description": "Beetle; used as an ingredient in a dish served to Rom.",
+      "lines": [
+        "QUARK: What do you mean, what's this? It's puree of beetle."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "vole",
+      "creature_type": "animal",
+      "context": "A line in the Wardroom has WHATLEY remarking 'Sick as a vole' while Duarte is discussed.",
+      "description": "Vole, a small rodent; used in a simile to describe someone’s illness.",
+      "lines": [
+        "WHATLEY: Sick as a vole."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Pah-wraiths",
+      "creature_type": "mythological",
+      "context": "Pah-wraiths are referenced as Bajoran legends and a mythic presence in the Fire Caves; later described as part of Bajoran mythology alongside the Prophets.",
+      "description": "Bajoran mythological beings associated with the Fire Caves; described as (false) Prophets cast out of the Celestial Temple.",
+      "lines": [
+        "JAKE: Did you see any Pah-wraiths?",
+        "KEIKO: Pah-wraiths?",
+        "JAKE: In the Fire Caves. Odo was telling me the caves were haunted by some sort of weird supernatural beings.",
+        "ODO: Well, I may have mentioned the Bajoran legends about creatures living in the caves, but I never said I believe in them.",
+        "ROM: The Pah-wraiths used to live in the wormhole. They were part of the Celestial Temple.",
+        "ROM: False Prophets. They were cast out of the Temple, exiled to the caves where they were imprisoned in crystal fire cages and forbidden to ever return lest they face the wrath of the true Prophets."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "wormhole aliens",
+      "creature_type": "monster",
+      "context": "Rom proposes to kill the wormhole aliens with a chroniton beam; later the Prophet status is clarified.",
+      "description": "Life forms inhabiting the wormhole; Bajorans refer to them as Prophets within their mythology.",
+      "lines": [
+        "ROM: The new frequency of the deflector grid is set to turn the station into a massive chroniton array aimed directly at the wormhole. So I just wanted to know. Why are we trying to kill the wormhole aliens?",
+        "ROM: To us, but its temporal disruption would kill a wormhole alien instantly.",
+        "O'BRIEN: That's right. They're not just wormhole aliens, they're Prophets, part of Bajoran mythology just like the Pah-wraiths of the Fire Caves."
+      ],
+      "is_simile": false
+    }
+  ]
+}

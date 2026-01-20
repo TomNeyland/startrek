@@ -1,0 +1,16 @@
+{
+  "episode_num": "507",
+  "episode_title": "Timeless",
+  "creatures": [
+    {
+      "name": "Talaxian fur fly",
+      "creature_type": "animal",
+      "context": "During the Delta Flyer celebration, Neelix mentions a Talaxian fur fly as part of his people’s tradition and notes he has preserved one for six years.",
+      "description": "A Talaxian fur fly, an old spacefaring tradition among Neelix's people. If one of these creatures stowed away on a ship, it was considered a sign of good fortune; Neelix had this little fellow preserved and hung in his engine room for six years.",
+      "lines": [
+        "NEELIX: Lieutenant. Lieutenant! Excuse me. My contribution to the Slipstream Drive.\nTORRES: Thanks. What is it?\nNEELIX: A Talaxian fur fly. An old spacefaring tradition among my people. If one of these creatures stowed away on your ship, it was a sign of good fortune. I had this little fellow preserved. He hung in my engine room for six years."
+      ],
+      "is_simile": false
+    }
+  ]
+}

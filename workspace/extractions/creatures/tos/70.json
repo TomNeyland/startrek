@@ -1,0 +1,62 @@
+{
+  "episode_num": "70",
+  "episode_title": "Let That Be Your Last",
+  "creatures": [
+    {
+      "name": "Lokai",
+      "creature_type": "other",
+      "context": "Lokai is a Cheron prisoner who boards the Enterprise and becomes central to the conflict with Bele. He is introduced as a humanoid life form whose presence drives much of the action.",
+      "description": "Cheron native, one side white and the other black; described as a captive whose fate is disputed between Kirk and Bele.",
+      "lines": [
+        "SPOCK: Captain, there is one living creature aboard. Humanoid. He is either injured or ill. His craft shows internal atmospheric leakage. The creature may be suffocating.",
+        "LOKAI: I will not return to Cheron with him, to a land of murdering oppressors!",
+        "LOKAI: My cause is just. You must help me. All of you must help me.",
+        "LOKAI: Stop him.",
+        "LOKAI: Kill him!",
+        "BELE: Lokai was tried and convicted of treason, but had escaped. May I see him, please?",
+        "BELE: You bear precious cargo, Lokai. He has taken refuge aboard this ship. I am here to claim him.",
+        "LOKAI: I will not return to Cheron with him, to a land of murdering oppressors!",
+        "LOKAI: My cause is just. You must help me. All of you must help me.",
+        "LOKAI: Stop him.",
+        "LOKAI: Kill him!",
+        "BELE: He cannot help you now. You are lost, Lokai. You're on the way to judgment, to final punishment."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Bele",
+      "creature_type": "other",
+      "context": "Bele is a Cheron commissioner pursuing Lokai; he plays a key antagonistic role aboard Enterprise.",
+      "description": "Commissioner from Cheron; ally/foe to Lokai; fights against Lokai and manipulates events to ensure Lokai's return.",
+      "lines": [
+        "BELE: Lokai was tried and convicted of treason, but had escaped. May I see him, please?",
+        "BELE: You bear precious cargo, Lokai. He has taken refuge aboard this ship. I am here to claim him.",
+        "BELE: You are being obtuse, Captain. I shall have to destroy this ship and everybody aboard.",
+        "BELE: The ship's course is now in your control.",
+        "BELE: He cannot help you now. You are lost, Lokai. You're on the way to judgment, to final punishment.",
+        "BELE: I am delighted that Lokai was not allowed to escape completely."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "cattle",
+      "creature_type": "animal",
+      "context": "Lokai uses a simile to describe how Bele’s faction treated his people, likening their oppression to cattle being herded.",
+      "description": "Domestic cattle; used in a simile to illustrate oppression and dehumanization.",
+      "lines": [
+        "LOKAI: Benefactors? He's a liar. He raided our homes, tore us from our families, herded us together like cattle and then sold us as slaves!"
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "apes",
+      "creature_type": "animal",
+      "context": "Bele makes a provocative remark about Earth humans, referencing the common belief that humans are descended from apes.",
+      "description": "Ape, an Earth primate; used to belittle or provoke the other species.",
+      "lines": [
+        "BELE: I once heard that on some of your planets people believe they are descended from apes."
+      ],
+      "is_simile": false
+    }
+  ]
+}

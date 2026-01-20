@@ -1,0 +1,22 @@
+{
+  "episode_num": "133",
+  "episode_title": "Unnatural Selection",
+  "creatures": [
+    {
+      "name": "Thelusian flu",
+      "creature_type": "microorganism",
+      "context": "Mentioned as the exotic pathogen linked to the aging observed in the Lantree crew and discussed during the Darwin Station crisis, it drives the investigation and the eventual explanation of the genetic changes.",
+      "description": "An exotic rhinal virus that is initially described as harmless but capable of triggering rapid geriatric symptoms and, through an antibody response, altering human DNA.",
+      "lines": [
+        "PULASKI: A single medical entry noting that the First Officer was treated for Thelusian flu five days ago.",
+        "PICARD: Thelusian flu?",
+        "PULASKI: It's an exotic but harmless rhinal virus. It couldn't have",
+        "caused this.",
+        "DATA: The Lantree logs indicated that only one crewman had any illness prior to arrival here. The First Officer had a mild case of Thelusian flu.",
+        "DATA: The Lantree's First Officer exposed your children to Thelusian flu for the first time. Their active immune systems set out to attack the virus, and once it was triggered, it kept going. The antibody created an unexpected side-effect. It alters the genetic make-up of normal humans. This is a comparison of the normal and altered DNA. These are the two molecules that have been transposed.",
+        "KINGSLEY: Thelusian flu would have little effect on you, but tell me, how would they react?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

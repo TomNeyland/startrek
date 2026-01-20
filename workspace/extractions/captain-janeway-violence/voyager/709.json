@@ -1,0 +1,24 @@
+{
+  "episode_num": "709",
+  "episode_title": "Shattered",
+  "moments": [
+    {
+      "lines": [
+        "Take him into custody. How did you get aboard this ship?"
+      ],
+      "context": "On Voyager's bridge early in the episode, Janeway confronts Chakotay who has apparently infiltrated the ship; she orders him detained.",
+      "target": "Chakotay",
+      "reason": "She suspects an intruder Maquis aboard Voyager and wants to detain him for questioning.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Then I suppose I don't need you anymore."
+      ],
+      "context": "During the evolving situation with Chakotay from the future, Janeway asserts her autonomy and implies she can continue without his help.",
+      "target": "Chakotay",
+      "reason": "To assert control and show that she no longer needs him.",
+      "violence_type": "intimidation"
+    }
+  ]
+}

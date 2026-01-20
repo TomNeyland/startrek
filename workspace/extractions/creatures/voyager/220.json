@@ -1,0 +1,17 @@
+{
+  "episode_num": "220",
+  "episode_title": "Tuvix",
+  "creatures": [
+    {
+      "name": "Andorian amoeba",
+      "creature_type": "microorganism",
+      "context": "Mentioned during a discussion of symbiogenesis as an example of how single-celled organisms can merge to form a new hybrid species.",
+      "description": "A single-celled organism used as an example of symbiogenesis; cited as a species that can merge with others to create a third unique organism.",
+      "lines": [
+        "TUVIX: Andorian amoeba for instance. They're able to merge with other single-celled organisms to form a third unique species, a hybrid.",
+        "JANEWAY: Like an Andorian amoeba."
+      ],
+      "is_simile": true
+    }
+  ]
+}

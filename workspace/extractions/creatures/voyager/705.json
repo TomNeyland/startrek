@@ -1,0 +1,16 @@
+{
+  "episode_num": "705",
+  "episode_title": "Inside Man",
+  "creatures": [
+    {
+      "name": "Vidiian Phage",
+      "creature_type": "microorganism",
+      "context": "While discussing threats and weaponry in the Ferengi pursuit of Voyager, Barclay mentions Vidiians possessing phage-based torpedoes.",
+      "description": "An alien microorganism associated with the Vidiians' Phage disease; used as a weapon in torpedoes.",
+      "lines": [
+        "BARCLAY [on viewscreen]: And Vidiian Phage torpedoes. No matter where you run, Voyager will find you."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "episode_num": "203",
+  "episode_title": "Parturition",
+  "moments": [
+    {
+      "lines": [
+        "Arm photons."
+      ],
+      "context": "Bridge sequence during the confrontation with an unknown alien vessel. Voyager manipulates the engagement to draw fire and disable the alien vessel's weapon systems to gain a tactical advantage and pass through an atmospheric window.",
+      "target": "Alien vessel (unknown origin)",
+      "reason": "To disable the alien ship's weapons so Voyager can proceed and ensure the safety of the away team and ship.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

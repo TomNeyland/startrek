@@ -1,0 +1,86 @@
+{
+  "episode_num": "557",
+  "episode_title": "Once More Unto The",
+  "moments": [
+    {
+      "description": "Worf argues that what matters is belief in a heroic legend (Davy Crockett) rather than objective truth, reinforcing a simplistic honor/legend-over-reality worldview.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In a wardroom debate, Bashir and O'Brien discuss historical evidence vs. legend; Worf dismisses the factual question and frames it as faith in heroism.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Heroic legend and the value of dying 'the death of a hero' matter more than facts; honor-based framing.",
+      "lines": [
+        "WORF: You are both wrong. The only real question is whether you believe in the legend of Davy Crockett or not.",
+        "WORF: If you do, then there should be no doubt in your mind that he died the death of a hero.",
+        "WORF: If you do not believe in the legend, then he was just a man and it does not matter how he died."
+      ]
+    },
+    {
+      "description": "Worf appoints Kor an officer in the Ninth Fleet using his own authority despite Kor’s age, instability, and Martok’s explicit objections—setting up a foreseeable command failure that endangers the crew.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Martok forbids Worf from pressing Kor’s case and says Kor will be Worf’s responsibility; Worf reveals he already commissioned Kor anyway.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Friendship and Klingon respect for a warrior’s desire to fight and die with honor; loyalty to Kor as a comrade.",
+      "lines": [
+        "WORF: Kor came to see me, asking my help as a friend.",
+        "WORF: He is an old man with no family and no influence left in the Empire. He asked nothing except for the chance to fight and die as a Klingon warrior.",
+        "WORF: I told him I would speak with you about finding him a command in the fleet.",
+        "WORF: I must tell you that using my own authority, I appointed Kor an officer in the Ninth Fleet.",
+        "MARTOK: It's done... Kor is your responsibility. I want nothing to do with him."
+      ]
+    },
+    {
+      "description": "Worf tries to manage Kor with a curt, controlling directive (“report… stay out of Martok’s way”) rather than ensuring meaningful support/supervision for an impaired elder placed in a high-stakes combat environment.",
+      "fail_type": "emotional_neglect",
+      "severity": "moderate",
+      "context": "After learning Kor will not be given a command, Worf informs him he’ll serve as Third Officer and gives him strict instructions to avoid conflict, without addressing Kor’s obvious memory slips and vulnerability.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Maintaining discipline and avoiding dishonor/conflict with Martok; treating Kor as a duty assignment rather than a friend needing care.",
+      "lines": [
+        "WORF: You will serve aboard the Ch'Tang as Third Officer.",
+        "WORF: You will report aboard at oh seven hundred. And stay out of Martok's way."
+      ]
+    },
+    {
+      "description": "Worf embraces and enables Klingon “die in battle” fatalism as an end in itself—validating Kor’s suicidal warrior ideal rather than challenging it or prioritizing safety and competence.",
+      "fail_type": "cultural_pressure",
+      "severity": "moderate",
+      "context": "Kor explicitly asks Worf to help him end his life as a warrior; Worf’s actions (getting him posted) affirm that value structure as desirable.",
+      "alexander_reaction": "not present",
+      "worf_justification": "“It is the Klingon way”/honor: a warrior’s life should end in battle; esteem for stoic death over continued life.",
+      "lines": [
+        "KOR: Help me fight again, Worf. Help me end my life as I've lived it. As a warrior.",
+        "WORF: Kor came to see me, asking my help as a friend... the chance to fight and die as a Klingon warrior."
+      ]
+    },
+    {
+      "description": "Worf proposes a plan that effectively sacrifices an entire ship to delay the Jem'Hadar, treating mass death as an acceptable tool; even with beaming most crew off, he frames it as something he 'knows' he can do—modeling reckless, glory-based decision-making.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Pursued by a Jem'Hadar fleet, Worf volunteers to take command of the Ning'tao to execute a graviton burst and then engage at impulse to delay the enemy, acknowledging the sacrifice involved.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Duty and tactical necessity; warrior confidence; willingness to die to protect the fleet.",
+      "lines": [
+        "WORF: If I could engage them in battle while they're still at impulse, that would delay them even longer. I know I could do it.",
+        "MARTOK: But Worf, this means that you'd be sacrificing the entire crew of the Ning'tao.",
+        "WORF: I have thought about that. We could beam most of the crew over before I take command. I would only need six volunteers.",
+        "WORF: I am the logical choice."
+      ]
+    },
+    {
+      "description": "Worf’s judgment lapse culminates when Kor (whom Worf placed in the combat chain of command) incapacitates him with a hypospray and steals the suicide mission—illustrating the predictable consequence of Worf empowering unstable, honor-obsessed actors.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "Worf goes to take the Ning'tao, but Kor ambushes him with a hypospray, assumes the mission, and dies holding off the enemy fleet.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implicit acceptance of warrior sacrifice; later validates Kor’s identity as a Dahar Master rather than condemning the reckless usurpation.",
+      "lines": [
+        "WORF: He surprised me outside the transporter room with a hypospray.",
+        "MARTOK: I hope that old fool understands what he's doing.",
+        "WORF: He will succeed. He is Kor, the Dahar Master.",
+        "WORF: Today was not my day to die."
+      ]
+    }
+  ]
+}

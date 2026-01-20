@@ -1,0 +1,36 @@
+{
+  "episode_num": "40",
+  "episode_title": "The Deadly Years",
+  "creatures": [
+    {
+      "name": "virus",
+      "creature_type": "parasite",
+      "context": "Dr. McCoy proposes that the aging affliction affecting the Enterprise crew could be caused by a virus they encountered on Gamma Hydra Four.",
+      "description": "A microscopic infectious agent hypothesized as a possible cause of accelerated aging.",
+      "lines": [
+        "A virus, a bacteria, or evil spirits, but I'm trying to find out."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "bacteria",
+      "creature_type": "microorganism",
+      "context": "Dr. McCoy proposes that the aging affliction could be caused by a virus they encountered, with bacteria as another potential culprit.",
+      "description": "A microscopic organism hypothesized as a potential cause of accelerated aging.",
+      "lines": [
+        "A virus, a bacteria, or evil spirits, but I'm trying to find out."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "evil spirits",
+      "creature_type": "mythological",
+      "context": "Dr. McCoy lists 'evil spirits' alongside a virus and bacteria as possible causes of aging.",
+      "description": "Mythological or supernatural agents proposed as a possible cause of the aging disease.",
+      "lines": [
+        "A virus, a bacteria, or evil spirits, but I'm trying to find out."
+      ],
+      "is_simile": false
+    }
+  ]
+}

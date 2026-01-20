@@ -1,0 +1,48 @@
+{
+  "episode_num": "234",
+  "episode_title": "A Fistful of Datas",
+  "creatures": [
+    {
+      "name": "Felis catus",
+      "creature_type": "animal",
+      "context": "Riker quotes the domestic cat's taxonomic nomenclature during a rehearsal scene in Data's holodeck play (Rehearsal room).",
+      "description": "Domestic cat; described as endothermic quadruped, carnivorous by nature.",
+      "lines": [
+        "RIKER: Felis catus, is your taxonomic nomenclature. An endothermic quadruped, carnivorous by nature."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Spot",
+      "creature_type": "animal",
+      "context": "Data's pet cat Spot appears in the Engineering/Desk interaction as Data prepares a specialized feline supplement.",
+      "description": "Data's domestic cat named Spot; interacts with Data and is subject to dietary experiments.",
+      "lines": [
+        "DATA: Feline supplement one hundred twenty seven. Spot, I have formulated a new mixture of foods specifically designed for your highly selective tastes.",
+        "DATA: Spot, you are disrupting my ability to work.",
+        "DATA: Vamoose, you little varmint."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Armadillo",
+      "creature_type": "animal",
+      "context": "In the Western holodeck sequence, Eli Hollander insults Worf by asking whether his mother married an armadillo.",
+      "description": "Armadillo mentioned as part of an insult; no actual armadillo is present.",
+      "lines": [
+        "ELI: Was you just born that way, or did your momma marry an armadillo?"
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Varmint",
+      "creature_type": "animal",
+      "context": "Data uses the term varmint to address Spot in a moment of shooing her away.",
+      "description": "Generic term for a pest animal; used as a nickname for Spot.",
+      "lines": [
+        "DATA: Vamoose, you little varmint."
+      ],
+      "is_simile": false
+    }
+  ]
+}

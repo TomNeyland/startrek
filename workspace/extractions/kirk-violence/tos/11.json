@@ -1,0 +1,15 @@
+{
+  "episode_num": "11",
+  "episode_title": "Dagger Of The Mind",
+  "moments": [
+    {
+      "lines": [
+        "Megavoltage. Touch the wrong line, and you're dead."
+      ],
+      "context": "In the neural neutraliser treatment room, Kirk warns Doctor Helen Noel about the lethal danger of the device as she engages with the controls.",
+      "target": "Helen Noel (Dr. Helen Noel)",
+      "reason": "To warn about the dangerous neural neutraliser and deter her from touching incorrect controls during the demonstration.",
+      "violence_type": "verbal_threat"
+    }
+  ]
+}

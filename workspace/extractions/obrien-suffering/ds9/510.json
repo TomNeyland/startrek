@@ -1,0 +1,63 @@
+{
+  "episode_num": "510",
+  "episode_title": "The Begotten",
+  "moments": [
+    {
+      "description": "O'Brien gets roped into Kira's prolonged Bajoran birth ritual support and is visibly stressed/frustrated when the labor goes on for hours longer than expected, feeling something is wrong and blaming Shakaar's absence for Kira not relaxing.",
+      "suffering_type": "impossible_situation",
+      "severity": "moderate",
+      "context": "In the birthing room ceremony, O'Brien is part of the rhythm/ritual (gong) and anxiously tracks the labor length; Shakaar is late and O'Brien believes that's preventing Kira from relaxing and progressing.",
+      "inflicted_by": "The prolonged/uncertain labor situation and Shakaar's late arrival (circumstances)",
+      "obrien_reaction": "Agitated, worried, impatient; tries to problem-solve by focusing on Shakaar and the timing; stays engaged despite frustration.",
+      "lines": [
+        "O'BRIEN: Something's wrong. Kira said this would only take about an hour.",
+        "O'BRIEN: She's not going to relax until Shakaar gets here. I called him almost six hours ago."
+      ]
+    },
+    {
+      "description": "O'Brien and Keiko experience a sharp interpersonal clash with Shakaar during Kira's late pregnancy: O'Brien is over-involved/controlling (massage advice, warning she can't stand), Shakaar asserts boundaries, and the tension escalates into a petty but real conflict that jeopardizes their ability to support Kira.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "In Kira's quarters, O'Brien is massaging Kira's ankle/feet and directing what should/shouldn't happen; Shakaar pushes back and asks to be left alone with Kira; the scene shows escalating friction and competitiveness.",
+      "inflicted_by": "Mutual conflict with Shakaar under pregnancy stress (circumstances)",
+      "obrien_reaction": "Insistent, controlling, defensive; refuses to disengage until forced by Kira.",
+      "lines": [
+        "SHAKAAR: Chief, would you mind leaving us alone for a minute?",
+        "O'BRIEN: I'm almost done.",
+        "O'BRIEN: You got to do it harder.",
+        "SHAKAAR: I know what I'm doing.",
+        "KIRA: It's time!"
+      ]
+    },
+    {
+      "description": "O'Brien gets kicked out of the birthing room at the critical moment after escalating a territorial argument with Shakaar, missing part of the delivery process he feels emotionally invested in (since it's 'his baby' in the surrogate sense).",
+      "suffering_type": "psychological_trauma",
+      "severity": "moderate",
+      "context": "During the active birth, Shakaar tells O'Brien to stay put so he can't see; O'Brien insists on being present and frames it as his baby too, leading to a verbal fight that overwhelms Kira, who expels both men.",
+      "inflicted_by": "Conflict with Shakaar and Kira's (understandable) boundary-setting under labor stress",
+      "obrien_reaction": "Argues, becomes possessive/indignant, then shocked and resentful when expelled.",
+      "lines": [
+        "SHAKAAR: Why don't you stay there?",
+        "O'BRIEN: I can't see from here.",
+        "SHAKAAR: Exactly.",
+        "O'BRIEN: It's my baby.",
+        "O'BRIEN: Look, I missed Molly's birth, I am not going to miss this one.",
+        "KIRA: I'm trying to have a baby. I am sick of this ridiculous little competition between the two of you.",
+        "KIRA: Right, that's it. Out, both of you.",
+        "KEIKO: Does it look like she's joking? Out!"
+      ]
+    },
+    {
+      "description": "Post-expulsion, O'Brien has a direct hostile exchange with Shakaar in the corridor, crystallizing the relationship fracture and humiliation of being removed from the birth.",
+      "suffering_type": "relationship_strain",
+      "severity": "moderate",
+      "context": "Immediately after being thrown out of the birthing room, the two men trade barbs, turning the emotional moment into open interpersonal hostility.",
+      "inflicted_by": "Shakaar (interpersonal conflict) and the stressful circumstances",
+      "obrien_reaction": "Snaps back, resentful; the moment ends with bitterness rather than reconciliation.",
+      "lines": [
+        "O'BRIEN: Nice going.",
+        "SHAKAAR: Oh, do me a favour. Next time you have a baby, leave my girlfriend out of it, huh?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "episode_num": "215",
+  "episode_title": "Investigations",
+  "creatures": [
+    {
+      "name": "Eskarian egg",
+      "creature_type": "animal",
+      "context": "Neelix uses the Eskarian egg as part of a simile to describe how someone will feel embarrassed.",
+      "description": "Eskarian egg refers to an egg of the Eskarian species, used here in a metaphorical sense.",
+      "lines": [
+        "Higher obligation? Ha, I'll show him higher obligation. Huh, he'll have Eskarian egg on his face when I get to the heart of this. It's the job of a journalist to be independent."
+      ],
+      "is_simile": true
+    }
+  ]
+}

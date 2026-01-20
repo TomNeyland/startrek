@@ -1,0 +1,45 @@
+{
+  "episode_num": "519",
+  "episode_title": "Soldiers of the Empire",
+  "moments": [
+    {
+      "description": "Worf shows rigid, autocratic leadership philosophy: he dismisses crew feelings as irrelevant and demands obedience, modeling the same emotionally cold, honor-first authoritarianism that damages Alexander when applied to family life.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "On DS9 at the airlock, Dax challenges Worf about how a Klingon crew will react to serving under a man with no House. Worf explicitly states he does not care how they feel, only that they obey.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Military necessity and hierarchy: emotions are 'unimportant' compared to obedience and duty.",
+      "lines": [
+        "DAX: How do you think the crew's going to feel about serving under a man without a House?",
+        "WORF: How they feel is unimportant. All I require from them is obedience."
+      ]
+    },
+    {
+      "description": "Worf publicly humiliates and demeans subordinates by branding the entire crew 'unworthy' and framing their record as pure failure—reinforcing shame-based, harsh motivational tactics instead of support or mentorship (echoing how he treats Alexander when he doesn't meet Worf's ideals).",
+      "fail_type": "harsh_criticism",
+      "severity": "moderate",
+      "context": "On the Rotarran bridge, after receiving the ship's battle record, Worf addresses the crew with contempt rather than constructive leadership.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Warrior culture/merit: only the worthy deserve respect; shame is used as a spur toward 'honour' and 'glory.'",
+      "lines": [
+        "WORF: I do not need help recognising a list of failures.",
+        "WORF: It is clear to me that none of you are worthy of my blood or my life.",
+        "WORF: But I will stand for you and together we will restore honour to this ship and bring glory to the Empire."
+      ]
+    },
+    {
+      "description": "Worf embraces and escalates Klingon violence-as-leadership by initiating a challenge for command that he explicitly understands may require killing Martok; he then participates in a knife duel for authority. As a role model, this normalizes lethal conflict resolution and 'honour' through bloodshed—exactly the kind of behavior that would be damaging for a child to internalize.",
+      "fail_type": "bad_role_model",
+      "severity": "severe",
+      "context": "After Martok refuses to cross the border to attempt a rescue, Worf decides the only solution is to invoke Klingon custom: challenge the captain, potentially to the death, to force a more 'honourable' course of action.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon duty/honour code: saving warriors and restoring honour requires following the chain of command via ritual combat; a cowardly captain is 'unfit' and can be replaced by challenge.",
+      "lines": [
+        "WORF: The only thing I can do. Challenge Martok for command of this ship.",
+        "DAX: I agree. But you realise he may not step aside willingly.",
+        "WORF: I know. But if the General will not step aside I will have to kill him.",
+        "WORF: You are a coward and I challenge you for command of this ship."
+      ]
+    }
+  ]
+}

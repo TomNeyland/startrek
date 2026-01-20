@@ -1,0 +1,3123 @@
+{
+  "total_episodes_analyzed": 88,
+  "episodes_with_suffering": 80,
+  "total_moments": 297,
+  "by_type": {
+    "impossible_situation": 114,
+    "psychological_trauma": 60,
+    "physical_injury": 37,
+    "relationship_strain": 25,
+    "family_endangered": 21,
+    "wtf": 16,
+    "professional_indignity": 9,
+    "false_accusation": 7,
+    "loss_and_grief": 6,
+    "family_transformed": 2
+  },
+  "by_severity": {
+    "severe": 137,
+    "moderate": 128,
+    "extreme": 27,
+    "minor": 5
+  },
+  "top_inflictors": {
+    "Crisis conditions (race against Cardassians), failing/unstable station systems, and the computer\u2019s safety lockouts": 1,
+    "Cardassian attack; DS9\u2019s stripped/underpowered defenses; cascading system failures": 1,
+    "Relationship stress and the difficult DS9 posting; Keiko and Miles' conflict": 1,
+    "DS9 assignment realities; lack of opportunities for Keiko; family displacement": 1,
+    "Bajoran mob incited by suspicion/fear (led by Zayra)": 1,
+    "Sabotage device in the replicator pattern generator; synthetic aphasia virus (originally planted years earlier).": 1,
+    "The mutating synthetic aphasia virus (ingested via contaminated replicated food, later airborne).": 1,
+    "Booby-trapped replicator sabotage device planted on the station (Bajoran-origin virus; Cardassian tech power core).": 1,
+    "The Hunters\u2019 culture/ritual hunt; Starfleet non-interference constraints; O\u2019Brien\u2019s own empathy and sense of responsibility": 1,
+    "The Hunters\u2019 armed pursuit; O\u2019Brien\u2019s own decision to act against orders; station security constraints closing in": 1,
+    "Sisko/Starfleet discipline; consequences of O\u2019Brien\u2019s actions": 1,
+    "An embryonic lifeform in a container (brought aboard via Vash\u2019s artifacts), whose growth converts station power into gravitons, creating a destructive graviton field; exacerbated by Q\u2019s presence/chaos around events though not the direct cause.": 1,
+    "The runabout\u2019s disappearance; political/religious pressure from Bajor; unknown hostile conditions beyond the wormhole": 1,
+    "Environmental interference (delta radiation) and lack of transponder signal; the unknown defence system on/around the prison moon": 1,
+    "Automated satellite defence/damping field around the prison moon/planetary system": 1,
+    "Automated satellite defence network that actively counters intrusion (destroys probe; threatens the rescue ship and blocks transport)": 1,
+    "The Sirah\u2019s choice and the villagers\u2019 belief/pressure; the recurring Dal'Rok threat": 1,
+    "Faren and the villagers\u2019 religious/cultural demands": 1,
+    "Hovath (the Sirah\u2019s apprentice), driven by jealousy and belief O'Brien is illegitimate": 1,
+    "The Dal'Rok (fear-creature manifested by the village via the orb fragment catalyst)": 1
+  },
+  "by_series": {
+    "ds9": {
+      "episodes_analyzed": 81,
+      "episodes_with_suffering": 74,
+      "total_moments": 274
+    },
+    "tng": {
+      "episodes_analyzed": 7,
+      "episodes_with_suffering": 6,
+      "total_moments": 23
+    }
+  },
+  "wtf_moments": [
+    {
+      "episode": "418",
+      "title": "Dramatis Personae",
+      "series": "ds9",
+      "description": "In Ops, O'Brien is caught in a sudden coup attempt/assassination moment: he shouts a warning as a Bajoran moves to attack Sisko, then immediately turns violent under the matrix\u2019s influence\u2014knocking Dax unconscious to prevent her from calling Kira.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Telepathic matrix-induced factional behavior; Bajoran conspirators acting under the same influence"
+    },
+    {
+      "episode": "420",
+      "title": "In the Hands of the",
+      "series": "ds9",
+      "description": "O'Brien realizes his assistant Neela\u2014someone he mentored and trusted\u2014has used their shared repair work to plant a subspace device and disable (or spoof) weapon detection, enabling a planned assassination attempt. This betrayal hits personally and professionally, and he has to warn Sisko that his own subordinate may have compromised station security.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Neela (radicalized agent) acting under Vedek Winn\u2019s influence"
+    },
+    {
+      "episode": "431",
+      "title": "Rivals",
+      "series": "ds9",
+      "description": "Reality-bending 'luck' distortion makes O'Brien unnaturally perfect at racquetball, alarming him with an identity/agency crisis: he performs beyond his peak and cannot miss, suggesting something is wrong with reality rather than skill.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Probability distortion emanating from Martus' replicated gambling devices affecting the station"
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "O\u2019Brien is shot during the confrontation on Parada Two and emerges battered; immediately afterward he is confronted with the existential horror that there is a \u2018perfect\u2019 duplicate of himself (a replicant) who believed he was Miles O\u2019Brien and is now dying.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Paradan government plot using replicants; the Paradan who shoots him in the chamber."
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Forced to confront that their runabout/escape route has been destroyed and sabotaged as part of Alixus\u2019 long con\u2014prolonging entrapment and validating that O'Brien\u2019s stranding was engineered, not accidental.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Alixus (premeditated sabotage and manipulation)"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "O'Brien discovers evidence the timeline has been altered: Earth\u2019s Federation infrastructure is gone (satellites, spacedocks, Utopia Planitia, Starfleet Headquarters), and the only signals are Romulan\u2014forcing him to conclude Sisko\u2019s team must have changed history and that the Defiant may be 'all that's left of Starfleet.'",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Temporal alteration caused by events in the past (triggered by the transporter time displacement); possible subspace bubble isolating the Defiant"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Begins uncontrollably time-shifting and experiencing intense, reality-bending d\u00e9j\u00e0 vu\u2014watching and interacting with a future version of himself\u2014paired with painful spasms and fear that his perceptions (and life) are coming apart.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Temporal displacement effects linked to radiation in his body and a nearby quantum singularity"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "After the crisis, suffers an identity/reality fracture: he retains memories of events that, in this timeline, 'his' body may not have lived through, leaving him disturbed that he might be the wrong Miles O'Brien living someone else\u2019s life.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Temporal mechanics/time shifts causing mismatched memories and continuity of self"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "O'Brien is subjected to an Argrathi 'correction' that implants/creates twenty years of incarceration memories in only a few hours, including pain, deprivation, and psychological conditioning\u2014leaving him with fully real trauma despite it being an artificial reality.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Argrathi Authority \u2018correction\u2019 technology and penal system"
+    },
+    {
+      "episode": "492",
+      "title": "Shattered Mirror",
+      "series": "ds9",
+      "description": "Mirror-universe O'Brien ('Smiley') kidnaps/holds Captain Sisko at gunpoint as leverage, refusing to let him leave and using Jake as bait\u2014placing O'Brien in the role of captor and coercer in a life-or-death wartime scheme.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Mirror-universe O'Brien (Smiley) and rebel guards; the looming Alliance fleet"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien is compelled to endanger the station and the Bajoran Prophets by secretly reconfiguring systems into a chroniton beam meant to kill the wormhole aliens, while simultaneously engineering a cover story (framing Rom) and enduring active suspicion from his command staff.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Pah-wraith coercion; institutional pressure/suspicion from Sisko/Odo/security"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien walks into a grotesque tableau: Garak has arranged the corpses of O'Brien\u2019s dead teammates (and the Cardassian soldiers) on the Promenade to \u2018watch\u2019\u2014a horror scene engineered to blame and break him.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Garak (drugged) staging bodies as psychological warfare"
+    },
+    {
+      "episode": "537",
+      "title": "One Little Ship",
+      "series": "ds9",
+      "description": "O'Brien is involuntarily miniaturized during the subspace anomaly mission and fears the change may be permanent when they discover they failed to re-enlarge after exiting the anomaly (reduced to roughly one centimetre).",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Subspace anomaly/miniaturisation field mechanics; mission circumstances"
+    },
+    {
+      "episode": "537",
+      "title": "One Little Ship",
+      "series": "ds9",
+      "description": "After the mission, O'Brien (and Bashir) appear to have not fully returned to normal size\u2014still a couple of centimetres shorter\u2014meaning the bizarre, invasive miniaturisation effects may be lingering and require immediate medical attention.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Incomplete reversal of anomaly/miniaturisation process"
+    },
+    {
+      "episode": "549",
+      "title": "The Sound Of Her Voice",
+      "series": "ds9",
+      "description": "Crushing reveal and grief: After days of bonding and trying to save Lisa, O\u2019Brien learns she\u2019s been dead for over three years\u2014meaning his efforts couldn\u2019t possibly succeed. He must process the surreal time-shift tragedy and mourn a friend he never met in person.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Metrion radiation barrier causing time-shifted subspace signals; fate/time paradox"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "Reality-breaking psychological ordeal: O\u2019Brien realizes their \u2018return\u2019 to normal life is a fabrication\u2014Sloan is still manipulating their perceptions, and the environment destabilizes as Sloan\u2019s mind dies, forcing O\u2019Brien through a collapsing, violent mindscape while racing the clock.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Sloan\u2019s mind using their memories; mental link persisting as Sloan dies"
+    }
+  ],
+  "extreme_moments": [
+    {
+      "episode": "405",
+      "title": "Babel",
+      "series": "ds9",
+      "description": "O'Brien\u2019s condition deteriorates from \u2018just\u2019 aphasia into a life-threatening systemic crisis: high fever, autonomic nervous system failure, unresponsive to treatment, with an imminent death estimate.",
+      "type": "physical_injury",
+      "severity": "extreme",
+      "inflicted_by": "The mutating synthetic aphasia virus (ingested via contaminated replicated food, later airborne)."
+    },
+    {
+      "episode": "416",
+      "title": "If Wishes Were Horses",
+      "series": "ds9",
+      "description": "Rumpelstiltskin attempts to coerce O\u2019Brien into surrendering Molly\u2014framing it as the 'price' for saving the station\u2014creating a direct, explicit 'trade your child to prevent catastrophe' moral torture scenario.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Rumpelstiltskin leveraging the station crisis; the manifested anomaly-created threat"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "O'Brien develops a progressively worsening harvester infection: fever, hypotension, spreading lesion, blurred vision, numb legs, coughing, and apparent imminent death, leaving him physically failing while still trying to keep the comm device working.",
+      "type": "physical_injury",
+      "severity": "extreme",
+      "inflicted_by": "Harvester nanobiogenic weapon contamination from the shattered genetic bath"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "O'Brien faces an execution attempt: after being tracked down, the ambassadors reveal they intend to kill him and Bashir as 'loose ends' to erase all knowledge of the harvesters; O'Brien asks to die standing.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Ambassadors E'Tyshra and Sharat (state-sanctioned assassination)"
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "O\u2019Brien is shot during the confrontation on Parada Two and emerges battered; immediately afterward he is confronted with the existential horror that there is a \u2018perfect\u2019 duplicate of himself (a replicant) who believed he was Miles O\u2019Brien and is now dying.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Paradan government plot using replicants; the Paradan who shoots him in the chamber."
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Held in a legal system where guilt is predetermined; denied charges and due process; assigned a \u201clawyer\u201d whose job is to coach him into confessing for propaganda; informed execution is already scheduled.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Cardassian judiciary (Makbar, Kovat) / totalitarian legal system"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Framed as a Maquis arms smuggler and traitor: evidence planted, voice impersonated, and his Starfleet loyalty publicly questioned\u2014an identity/character assassination with real execution stakes.",
+      "type": "false_accusation",
+      "severity": "extreme",
+      "inflicted_by": "Cardassian plot (via Boone and Cardassian intelligence) and Cardassian prosecutors"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "O'Brien discovers evidence the timeline has been altered: Earth\u2019s Federation infrastructure is gone (satellites, spacedocks, Utopia Planitia, Starfleet Headquarters), and the only signals are Romulan\u2014forcing him to conclude Sisko\u2019s team must have changed history and that the Defiant may be 'all that's left of Starfleet.'",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Temporal alteration caused by events in the past (triggered by the transporter time displacement); possible subspace bubble isolating the Defiant"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Witnesses his own death: he time-shifts to a moment where he sees another O'Brien shot by a booby-trapped wall panel and realizes that 'in a few hours' he will die the same way.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Booby-trapped wall panel weapon (planted by station infiltrators) plus the forced time shift that makes him witness it"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Time-shifts to a future where he is already dead on an Infirmary bed, then confronts Bashir performing his autopsy; is told the doctor missed hidden brainstem arterial damage until it was too late.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Radiation damage leading to fatal basilar artery failure; the time shift that forces him to witness the aftermath"
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien is forced into a no-win engineering race against the clock: the Defiant is on an automated attack run, evacuation is impossible, and Sisko prepares to destroy the ship if O'Brien can\u2019t regain control in time\u2014placing the lives of everyone aboard on his success or failure.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Dominion changeling sabotage; Sisko\u2019s forced contingency (auto-destruct)"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "O'Brien is subjected to an Argrathi 'correction' that implants/creates twenty years of incarceration memories in only a few hours, including pain, deprivation, and psychological conditioning\u2014leaving him with fully real trauma despite it being an artificial reality.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Argrathi Authority \u2018correction\u2019 technology and penal system"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Suicidal crisis: O'Brien steals a phaser, sets it to maximum, and prepares to kill himself\u2014framing it as protecting his family from him.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Severe depression, guilt, and fear stemming from the correction; access to station weapons"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Traumatic guilt and moral injury: in prison memories, starvation and paranoia drive O'Brien to violently attack and accidentally kill Ee'Char\u2014his best friend\u2014then discovers Ee'Char was hiding food to share. The guilt persists as if it truly happened.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Argrathi correction scenario designed to break him; starvation/deprivation stress within the simulation"
+    },
+    {
+      "episode": "497",
+      "title": "Body Parts",
+      "series": "ds9",
+      "description": "O'Brien learns their unborn child had to be surgically transferred into Kira's womb, meaning Keiko can\u2019t carry to term\u2014Kira will have to have 'his baby,' creating a profound loss of normal parenthood and a long, intimate dependency on a friend/colleague.",
+      "type": "family_transformed",
+      "severity": "extreme",
+      "inflicted_by": "Medical emergency caused by the accident; biological incompatibilities/risks of re-transfer"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "Keiko is possessed by a non-corporeal entity that takes her body hostage and forces O'Brien to comply with demands under threat of killing her instantly (stopping her heart, causing brain hemorrhage). O'Brien is trapped into obedience and secrecy because any attempt to seek help risks Keiko\u2019s immediate death.",
+      "type": "family_transformed",
+      "severity": "extreme",
+      "inflicted_by": "A Pah-wraith (non-corporeal entity) possessing Keiko"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "When O'Brien tries to reach Sisko to get help, the entity retaliates by making Keiko fall from the upper level of the Promenade, severely injuring her (broken femur, skull fracture) and reinforcing that any resistance will physically harm or kill his wife.",
+      "type": "family_endangered",
+      "severity": "extreme",
+      "inflicted_by": "Pah-wraith using Keiko's body to punish O'Brien"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien is forced to pilot Keiko (still possessed) to the wormhole to carry out mass murder of the Prophets, while being ordered around and contacted by Sisko\u2014an immediate life-or-death crisis where the wrong move could doom Keiko, the station, and Bajor\u2019s faith.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Pah-wraith; escalating crisis with DS9 command"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien\u2019s remaining crew continue to die (Boq'ta murdered; Amaro stabbed to death), and O'Brien realizes Garak has turned into the primary threat\u2014forcing O'Brien into a kill-or-be-killed posture against an ally.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Psychotropic-drug exposure causing Garak to become violently xenophobic/sadistic; Garak directly"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien walks into a grotesque tableau: Garak has arranged the corpses of O'Brien\u2019s dead teammates (and the Cardassian soldiers) on the Promenade to \u2018watch\u2019\u2014a horror scene engineered to blame and break him.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Garak (drugged) staging bodies as psychological warfare"
+    },
+    {
+      "episode": "525",
+      "title": "A Time To Stand",
+      "series": "ds9",
+      "description": "During the sabotage run on the ketracel-white depot, the bomb detonates early, slamming the ship with the edge of the blast; immediately afterward O'Brien reports catastrophic systems failure including loss of warp drive, effectively stranding them deep in enemy space with a projected seventeen-year sublight journey home.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Premature detonation/shockwave damage from their own explosive; enemy security net and hostile territory constraints"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Crushing guilt and grief: O'Brien confesses his true identity to Bilby to try to save him; Bilby realises he\u2019s \u2018dead already\u2019 because he witnessed for O\u2019Brien, fears Syndicate retaliation against his family, and goes to his death. O'Brien later says he \u201ckilled him\u201d by betraying his trust.",
+      "type": "loss_and_grief",
+      "severity": "extreme",
+      "inflicted_by": "Starfleet Intelligence operation; Orion Syndicate code of \u2018witnessing\u2019; Dominion/Syndicate power structure"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien\u2019s daughter Molly falls into an ancient time portal in front of him despite his attempt to grab her, instantly separating them and leaving her stranded ~300 years in the past.",
+      "type": "family_endangered",
+      "severity": "extreme",
+      "inflicted_by": "Ancient alien time portal/accident"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "Instead of rescuing child-Molly, O'Brien brings back an eighteen-year-old feral Molly\u2014realizing he \u2018missed\u2019 ten years of her life\u2014forcing him and Keiko to face a traumatized stranger who is still their daughter.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Temporal displacement error caused by portal/field instability"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "Heartbreaking parental sacrifice: O\u2019Brien sends the older Molly back through the portal to the past\u2014effectively choosing to lose her forever\u2014while Keiko cries; he prepares to destroy the portal as she steps through, and she comforts them with \u2018Molly loves you\u2019 before erasing herself from existence.",
+      "type": "loss_and_grief",
+      "severity": "extreme",
+      "inflicted_by": "Time paradox/portal; necessity of preventing her capture and confinement"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "O\u2019Brien faces imminent death when Bashir becomes too weak to trigger the exit mechanism from the mind-link; O\u2019Brien believes they may die trapped in Sloan\u2019s mind, and worries about Keiko and the kids not knowing why he\u2019s gone.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Sloan\u2019s collapsing brain + mind-link mechanism; injury-induced weakness preventing escape"
+    },
+    {
+      "episode": "205",
+      "title": "Disaster",
+      "series": "tng",
+      "description": "O\u2019Brien is on the knife-edge of imminent shipwide annihilation: he diagnoses and manually counters a thermal inversion/overheat in the power coupling as the antimatter containment field nears collapse\u2014an 'any second now' scenario where failure means the Enterprise explodes.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Cascading containment/power coupling failure stemming from the filament-induced polarity shift"
+    }
+  ],
+  "all_moments": [
+    {
+      "episode": "401",
+      "title": "Emissary",
+      "series": "ds9",
+      "description": "O'Brien is trying to relocate Deep Space Nine using an improvised low-level subspace field to reduce the station\u2019s inertial mass; the field is unstable and he openly fears the station will tear itself apart. The computer refuses a lifesaving power transfer due to safety protocols, forcing him to override and reroute power manually with seconds left before field collapse.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Crisis conditions (race against Cardassians), failing/unstable station systems, and the computer\u2019s safety lockouts"
+    },
+    {
+      "episode": "401",
+      "title": "Emissary",
+      "series": "ds9",
+      "description": "During the Cardassian standoff, DS9 comes under fire; O'Brien has to jury-rig \u2018partial shields\u2019 (with major vulnerabilities), watches shields collapsing, and then faces a secondary crisis when a fuel conduit ruptures on the Promenade\u2014forcing him to shut down primary power flow to prevent an explosion while the station is still being attacked.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Cardassian attack; DS9\u2019s stripped/underpowered defenses; cascading system failures"
+    },
+    {
+      "episode": "403",
+      "title": "A Man Alone",
+      "series": "ds9",
+      "description": "Public, heated marital argument with Keiko in Quark's, with their unhappiness about living on DS9 spilling out in front of others (Quark and Odo openly comment on it).",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Relationship stress and the difficult DS9 posting; Keiko and Miles' conflict"
+    },
+    {
+      "episode": "403",
+      "title": "A Man Alone",
+      "series": "ds9",
+      "description": "Keiko\u2019s crisis about feeling useless and trapped on DS9 creates ongoing strain: she says she\u2019s 'lost,' that Starfleet doesn\u2019t need her, rejects Miles 'favours,' and questions raising Molly on the station\u2014putting Miles in a painful no-win between his new job/promotion and his family\u2019s well-being.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "DS9 assignment realities; lack of opportunities for Keiko; family displacement"
+    },
+    {
+      "episode": "403",
+      "title": "A Man Alone",
+      "series": "ds9",
+      "description": "O'Brien and Kira are drawn into violent mob unrest on the Promenade: note a deputy is struck by a thrown object, O'Brien helps fight people hand-to-hand while security arms with phasers. This is a dangerous near-riot situation with real risk of serious injury.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Bajoran mob incited by suspicion/fear (led by Zayra)"
+    },
+    {
+      "episode": "405",
+      "title": "Babel",
+      "series": "ds9",
+      "description": "O'Brien is the first clearly identified victim of the engineered 'aphasia' virus: his language processing breaks down so he can\u2019t understand others or make himself understood, quickly progressing from mild word errors to complete gibberish.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Sabotage device in the replicator pattern generator; synthetic aphasia virus (originally planted years earlier)."
+    },
+    {
+      "episode": "405",
+      "title": "Babel",
+      "series": "ds9",
+      "description": "O'Brien\u2019s condition deteriorates from \u2018just\u2019 aphasia into a life-threatening systemic crisis: high fever, autonomic nervous system failure, unresponsive to treatment, with an imminent death estimate.",
+      "type": "physical_injury",
+      "severity": "extreme",
+      "inflicted_by": "The mutating synthetic aphasia virus (ingested via contaminated replicated food, later airborne)."
+    },
+    {
+      "episode": "405",
+      "title": "Babel",
+      "series": "ds9",
+      "description": "O'Brien is unknowingly used as the trigger for the station-wide catastrophe: while doing his duties fixing replicators, he accidentally activates a hidden sabotage device that seeds the virus into replicated food, effectively making him \u2018patient zero\u2019 and tying his work directly to the outbreak.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Booby-trapped replicator sabotage device planted on the station (Bajoran-origin virus; Cardassian tech power core)."
+    },
+    {
+      "episode": "406",
+      "title": "Captive Pursuit",
+      "series": "ds9",
+      "description": "O'Brien becomes emotionally invested in Tosk\u2019s safety, then watches Tosk get caged and treated as prey; he\u2019s forced to confront a culture where a sentient being is bred for sport and \u2018honour\u2019 requires accepting capture/death. This leaves O\u2019Brien morally distressed and feeling personally responsible for bringing Tosk aboard.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "The Hunters\u2019 culture/ritual hunt; Starfleet non-interference constraints; O\u2019Brien\u2019s own empathy and sense of responsibility"
+    },
+    {
+      "episode": "406",
+      "title": "Captive Pursuit",
+      "series": "ds9",
+      "description": "O'Brien risks his career and freedom by deliberately sabotaging security (boosting weapons sensors), physically attacking the Hunter, removing Tosk\u2019s manacle, and leading an escape through conduits while being actively pursued. He faces immediate danger (weapons fire, scans penetrating conduit shielding) and the prospect of punishment afterward.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "The Hunters\u2019 armed pursuit; O\u2019Brien\u2019s own decision to act against orders; station security constraints closing in"
+    },
+    {
+      "episode": "406",
+      "title": "Captive Pursuit",
+      "series": "ds9",
+      "description": "O'Brien is threatened with serious disciplinary consequences and family upheaval: Sisko explicitly warns that another incident will get him transferred off DS9 (implying his wife won\u2019t have to endure station conditions anymore). O\u2019Brien is dressed down for assaulting the Hunter, disobeying orders, removing his comm badge, and violating the Prime Directive.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "Sisko/Starfleet discipline; consequences of O\u2019Brien\u2019s actions"
+    },
+    {
+      "episode": "407",
+      "title": "Q-less",
+      "series": "ds9",
+      "description": "O'Brien is caught in repeated station-wide power drains and graviton surges that escalate from outages to structural damage and imminent catastrophic destruction, culminating in DS9 being pulled into the wormhole with O'Brien calculating that everyone will be \"in a billion pieces\" if they enter it without power to counteract the pull.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "An embryonic lifeform in a container (brought aboard via Vash\u2019s artifacts), whose growth converts station power into gravitons, creating a destructive graviton field; exacerbated by Q\u2019s presence/chaos around events though not the direct cause."
+    },
+    {
+      "episode": "413",
+      "title": "Battle Lines",
+      "series": "ds9",
+      "description": "O'Brien is part of the frantic, deteriorating search effort when Sisko\u2019s runabout goes missing with Kai Opaka aboard; he has to field the reality that the crew is overdue and Bajoran expectations/panic are mounting because the Kai is involved.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "The runabout\u2019s disappearance; political/religious pressure from Bajor; unknown hostile conditions beyond the wormhole"
+    },
+    {
+      "episode": "413",
+      "title": "Battle Lines",
+      "series": "ds9",
+      "description": "O'Brien and Dax search a hazardous, radiation-fouled system where long-range sensors are unreliable, leaving them to conduct a painstaking planet-by-planet/moon-by-moon hunt\u2014an anxious, time-critical 'needle in a haystack' scenario while the missing crew\u2019s survival is uncertain.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Environmental interference (delta radiation) and lack of transponder signal; the unknown defence system on/around the prison moon"
+    },
+    {
+      "episode": "413",
+      "title": "Battle Lines",
+      "series": "ds9",
+      "description": "O'Brien brings the rescue runabout into a hostile orbital environment: they\u2019re scanned by an artificial satellite defence net that can shoot them down (as it did to Sisko\u2019s runabout), while also suppressing communications and preventing transporter locks\u2014raising the stakes of any rescue attempt.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Automated satellite defence/damping field around the prison moon/planetary system"
+    },
+    {
+      "episode": "413",
+      "title": "Battle Lines",
+      "series": "ds9",
+      "description": "O'Brien is forced into a high-risk extraction attempt: he must \"poke a hole\" in the satellite net by sacrificing a probe; the satellites immediately destroy it, and he still has to attempt a transporter lock with hostile weapons nearby and only a small window of opportunity.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Automated satellite defence network that actively counters intrusion (destroys probe; threatens the rescue ship and blocks transport)"
+    },
+    {
+      "episode": "414",
+      "title": "The Storyteller",
+      "series": "ds9",
+      "description": "O'Brien is publicly singled out as the Sirah\u2019s 'successor' and becomes the village\u2019s only hope against the Dal\u2019Rok, leaving him trapped in a role he neither understands nor wants, under intense life-or-death pressure.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "The Sirah\u2019s choice and the villagers\u2019 belief/pressure; the recurring Dal'Rok threat"
+    },
+    {
+      "episode": "414",
+      "title": "The Storyteller",
+      "series": "ds9",
+      "description": "O'Brien is saddled with unwanted 'holy man' expectations (gifts, blessings, and even implied sexual/household arrangements), including villagers pressuring him to send for Keiko and Molly to permanently relocate to the village\u2014threatening his family life and autonomy.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Faren and the villagers\u2019 religious/cultural demands"
+    },
+    {
+      "episode": "414",
+      "title": "The Storyteller",
+      "series": "ds9",
+      "description": "O'Brien is physically attacked with a dagger in the Sirah\u2019s chamber when Hovath attempts to kill him for being a 'false' Sirah, forcing O'Brien into a close-quarters struggle and disarmament.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Hovath (the Sirah\u2019s apprentice), driven by jealousy and belief O'Brien is illegitimate"
+    },
+    {
+      "episode": "414",
+      "title": "The Storyteller",
+      "series": "ds9",
+      "description": "During the second Dal\u2019Rok confrontation, O\u2019Brien is struck by the entity\u2019s energy and knocked down while trying (and failing) to rally the village\u2014an immediate physical harm amid a potentially lethal supernatural event.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "The Dal'Rok (fear-creature manifested by the village via the orb fragment catalyst)"
+    },
+    {
+      "episode": "416",
+      "title": "If Wishes Were Horses",
+      "series": "ds9",
+      "description": "A manifested fairy-tale figure (Rumpelstiltskin), seemingly pulled from Molly\u2019s bedtime story, appears inside O\u2019Brien\u2019s quarters\u2014an immediate intrusion into his home that forces him to physically separate and protect Keiko and Molly.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Subspace anomaly causing imaginations/stories to manifest physically; Rumpelstiltskin as the threatening manifestation"
+    },
+    {
+      "episode": "416",
+      "title": "If Wishes Were Horses",
+      "series": "ds9",
+      "description": "Rumpelstiltskin taunts O\u2019Brien with targeted, predatory attention toward his child\u2014explicitly identifying Molly as O\u2019Brien\u2019s firstborn\u2014intensifying the threat from \u2018intruder\u2019 to \u2018child-focused menace.\u2019",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Rumpelstiltskin (manifestation empowered by O\u2019Brien\u2019s imagination)"
+    },
+    {
+      "episode": "416",
+      "title": "If Wishes Were Horses",
+      "series": "ds9",
+      "description": "Rumpelstiltskin attempts to coerce O\u2019Brien into surrendering Molly\u2014framing it as the 'price' for saving the station\u2014creating a direct, explicit 'trade your child to prevent catastrophe' moral torture scenario.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Rumpelstiltskin leveraging the station crisis; the manifested anomaly-created threat"
+    },
+    {
+      "episode": "418",
+      "title": "Dramatis Personae",
+      "series": "ds9",
+      "description": "O'Brien attempts an emergency transport of the Klingon first officer as the Toh'Kaht explodes; the beam is unstable and the man rematerializes only to collapse, mortally wounded and dying moments later in sickbay.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Unknown interference/aftereffects of the Klingon ship\u2019s destruction; the battle damage to the Klingon"
+    },
+    {
+      "episode": "418",
+      "title": "Dramatis Personae",
+      "series": "ds9",
+      "description": "O'Brien becomes mentally compromised by the telepathic 'power struggle' matrix, turning intensely paranoid and authoritarian\u2014treating Bajoran staff as enemies, ordering Sisko hidden/guarded, and later advocating a Federation attack-force return to purge 'enemies.'",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Telepathic energy matrix from the Saltah'na spheres (brought back by the Klingons)"
+    },
+    {
+      "episode": "418",
+      "title": "Dramatis Personae",
+      "series": "ds9",
+      "description": "In Ops, O'Brien is caught in a sudden coup attempt/assassination moment: he shouts a warning as a Bajoran moves to attack Sisko, then immediately turns violent under the matrix\u2019s influence\u2014knocking Dax unconscious to prevent her from calling Kira.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Telepathic matrix-induced factional behavior; Bajoran conspirators acting under the same influence"
+    },
+    {
+      "episode": "418",
+      "title": "Dramatis Personae",
+      "series": "ds9",
+      "description": "O'Brien is hunted with Sisko through the station, loses transporter control due to Kira\u2019s countermeasures, and is ultimately trapped in cargo bay four under level-five lockdown\u2014believing Odo has betrayed them\u2014while Kira prepares to execute them.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Major Kira\u2019s station controls/lockdowns (under the matrix\u2019s influence); apparent Odo betrayal; station security protocols"
+    },
+    {
+      "episode": "420",
+      "title": "In the Hands of the",
+      "series": "ds9",
+      "description": "O'Brien realizes his missing E-J-Seven interlock tool was stolen, and the investigation quickly turns into discovering a crewmate (Ensign Aquino) has been murdered and his body hidden in a plasma conduit\u2014triggering guilt/anger that his tools were used in the chain of events and that station systems are vulnerable.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Neela/Winn\u2019s conspiracy (tool theft and murder cover-up) and the broader station sabotage"
+    },
+    {
+      "episode": "420",
+      "title": "In the Hands of the",
+      "series": "ds9",
+      "description": "O'Brien lashes out publicly when a Bajoran vendor refuses to sell jumja sticks to him and Keiko (religious/political intimidation tied to the school crisis), escalating to physically grabbing the vendor\u2014showing mounting stress and hostility directed at his family.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Bajoran extremists/social pressure stirred by Vedek Winn\u2019s campaign"
+    },
+    {
+      "episode": "420",
+      "title": "In the Hands of the",
+      "series": "ds9",
+      "description": "Keiko and the school become targets of terrorism: a bomb attack on the schoolroom leads O'Brien to sprint into an active disaster scene fearing for Keiko\u2019s life; Keiko is left shaken afterward, directly endangering O'Brien\u2019s family and home life.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Neela acting under Vedek Winn\u2019s influence (religious-extremist plot)"
+    },
+    {
+      "episode": "420",
+      "title": "In the Hands of the",
+      "series": "ds9",
+      "description": "O'Brien discovers a protected security subprogram apparently created under his own authority (\u201cChief of Operations Miles O\u2019Brien\u201d), indicating his identity/access has been weaponized in a larger attack. This is a violation of trust and a direct threat that his systems\u2014and by extension his family\u2014could be compromised using his credentials.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Neela\u2019s covert sabotage (and the station\u2019s compromised security architecture)"
+    },
+    {
+      "episode": "420",
+      "title": "In the Hands of the",
+      "series": "ds9",
+      "description": "O'Brien realizes his assistant Neela\u2014someone he mentored and trusted\u2014has used their shared repair work to plant a subspace device and disable (or spoof) weapon detection, enabling a planned assassination attempt. This betrayal hits personally and professionally, and he has to warn Sisko that his own subordinate may have compromised station security.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Neela (radicalized agent) acting under Vedek Winn\u2019s influence"
+    },
+    {
+      "episode": "421",
+      "title": "The Homecoming",
+      "series": "ds9",
+      "description": "O\u2019Brien is sent with Kira on an illegal incursion into Cardassian space to break Bajoran prisoners out of a Cardassian labour camp\u2014explicitly framed as a mission that may end in death if they\u2019re caught.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "The mission circumstances / Cardassian jurisdiction and threat of capture"
+    },
+    {
+      "episode": "421",
+      "title": "The Homecoming",
+      "series": "ds9",
+      "description": "O\u2019Brien and Kira are scanned and hailed by Cardassian control while sneaking toward Cardassia Four; they must bluff convincingly or risk interception, arrest, and likely torture/imprisonment.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Cardassian navigational control / risk of detection"
+    },
+    {
+      "episode": "421",
+      "title": "The Homecoming",
+      "series": "ds9",
+      "description": "O\u2019Brien infiltrates the Cardassian labour camp under cover, then immediately enters a firefight during the breakout; prisoners are shot (one is killed in the escape), and O\u2019Brien is under direct threat from armed Cardassians while trying to get everyone out.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Cardassian guards and camp security"
+    },
+    {
+      "episode": "421",
+      "title": "The Homecoming",
+      "series": "ds9",
+      "description": "O\u2019Brien is forced into a no-win moral/operational decision: they cannot wait for the prisoners who stay behind to cover their retreat because Cardassian warships are arriving; leaving means abandoning allies to likely death or recapture.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Incoming Cardassian warships / tactical reality of the escape"
+    },
+    {
+      "episode": "423",
+      "title": "The Siege",
+      "series": "ds9",
+      "description": "Forced separation from his wife and daughter during the evacuation; Keiko is angry and pleads with him to leave with them, and Molly asks if he\u2019s coming too. O\u2019Brien stays behind anyway, knowingly putting himself in danger while his family leaves.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "The Bajoran coup/hostile takeover atmosphere and imminent assault on the station (Jaro/the Circle; broader political crisis)."
+    },
+    {
+      "episode": "423",
+      "title": "The Siege",
+      "series": "ds9",
+      "description": "Pinned down under fire in Security Office during the station\u2019s armed takeover; he\u2019s shot at at close range and forced to take cover and fight his way out in a running retreat.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Bajoran assault forces loyal to Jaro/the Circle."
+    },
+    {
+      "episode": "423",
+      "title": "The Siege",
+      "series": "ds9",
+      "description": "Witnesses Li Nalas being shot and killed at close range after Li tackles Day; O\u2019Brien cries out in alarm as it happens and then has to continue on with the aftermath.",
+      "type": "loss_and_grief",
+      "severity": "moderate",
+      "inflicted_by": "Colonel Day (shoots Li) amid the coup violence."
+    },
+    {
+      "episode": "423",
+      "title": "The Siege",
+      "series": "ds9",
+      "description": "Emotional/ethical strain after Li\u2019s death: O\u2019Brien confides doubts to Sisko about the \u2018larger than life\u2019 myth being built around Li, then is shut down and ordered (implicitly) to accept the heroic narrative. O\u2019Brien has to swallow his feelings and comply.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "The trauma of Li\u2019s death plus institutional/political necessity to mythologize him (Sisko\u2019s directive; Bajoran political reality)."
+    },
+    {
+      "episode": "424",
+      "title": "Invasive Procedures",
+      "series": "ds9",
+      "description": "Taken hostage at gunpoint when the Ekina crew turns out to be attackers; O'Brien is shoved against a bulkhead and controlled by armed Klingons/Verad during the station takeover.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "T'Kar and his Klingon associates acting for Verad"
+    },
+    {
+      "episode": "424",
+      "title": "Invasive Procedures",
+      "series": "ds9",
+      "description": "Shot in the shoulder by Verad as a coercive demonstration to force Bashir\u2019s cooperation, leaving O'Brien wounded and bleeding during the hostage crisis.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Verad"
+    },
+    {
+      "episode": "424",
+      "title": "Invasive Procedures",
+      "series": "ds9",
+      "description": "Assaulted while injured: T'Kar kicks O'Brien directly in his already-shot shoulder and orders silence, compounding his pain and helplessness as a captive.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "T'Kar"
+    },
+    {
+      "episode": "425",
+      "title": "Cardassians",
+      "series": "ds9",
+      "description": "O'Brien shows open prejudice toward Rugal as a Cardassian child, sparking a sharp marital rebuke from Keiko in their own home while they are hosting the boy.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "O'Brien's own bias and stress; Keiko's confrontation"
+    },
+    {
+      "episode": "425",
+      "title": "Cardassians",
+      "series": "ds9",
+      "description": "O'Brien is put in the middle of a traumatized custody crisis: he hosts Kotan Pa'Dar in his quarters and witnesses Rugal savagely reject his biological father, forcing O'Brien to emotionally process a father/child rupture through the lens of his own daughter.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "The broader Cardassian/Bajoran occupation trauma externalized through Rugal; the custody confrontation"
+    },
+    {
+      "episode": "431",
+      "title": "Rivals",
+      "series": "ds9",
+      "description": "O'Brien becomes obsessively determined to beat Bashir at racquetball after being badly outplayed, spiraling into humiliation, overexertion, and fixation on his aging/declining performance.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Bashir's superior play (unintentionally) and O'Brien's own pride/insecurity about aging"
+    },
+    {
+      "episode": "431",
+      "title": "Rivals",
+      "series": "ds9",
+      "description": "O'Brien overexerts himself in extended racquetball play to the point Bashir fears a cardiac event; later O'Brien suffers a painful fall during play (slipping/stepping on the ball).",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "O'Brien's self-driven overtraining/competitiveness; accidental slip during the match"
+    },
+    {
+      "episode": "431",
+      "title": "Rivals",
+      "series": "ds9",
+      "description": "Relationship strain with Keiko as she bluntly confronts his aging and he reacts with sarcasm/irritation, feeling diminished and unsupported.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "O'Brien's insecurity and Keiko's (well-meant) blunt realism"
+    },
+    {
+      "episode": "431",
+      "title": "Rivals",
+      "series": "ds9",
+      "description": "O'Brien is publicly turned into a spectacle and pressured into a high-stakes rematch via Quark's gambling promotion, with emotional manipulation ('for the orphans') and unwanted attention.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "Quark's exploitative promotion/pressure campaign"
+    },
+    {
+      "episode": "431",
+      "title": "Rivals",
+      "series": "ds9",
+      "description": "Reality-bending 'luck' distortion makes O'Brien unnaturally perfect at racquetball, alarming him with an identity/agency crisis: he performs beyond his peak and cannot miss, suggesting something is wrong with reality rather than skill.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Probability distortion emanating from Martus' replicated gambling devices affecting the station"
+    },
+    {
+      "episode": "432",
+      "title": "The Alternate",
+      "series": "ds9",
+      "description": "While tracking the escaped metamorphic lifeform alone inside a station conduit, O'Brien encounters a structural breach and is splashed/coated by falling \"gloop\" from above. He reacts in alarm and has to report in under pressure, discovering the creature is dead.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Escaped alien lifeform (and the dangerous conduit environment/structural breach)"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "O'Brien survives a massacre aboard the lab ship when armed attackers gun down the scientists; during the struggle a harvester canister shatters and a drop contaminates O'Brien\u2019s arm, setting up a lethal infection.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Kellerun/T'Lani assassins and the harvester bioweapon exposure caused by the firefight"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "Stranded on a devastated planet while believed dead, O'Brien is hunted by the Kelleruns with no easy escape, forced into hiding and improvising survival plans while time runs out.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Kellerun pursuit, communications jamming, and the political assassination cover-up"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "O'Brien develops a progressively worsening harvester infection: fever, hypotension, spreading lesion, blurred vision, numb legs, coughing, and apparent imminent death, leaving him physically failing while still trying to keep the comm device working.",
+      "type": "physical_injury",
+      "severity": "extreme",
+      "inflicted_by": "Harvester nanobiogenic weapon contamination from the shattered genetic bath"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "O'Brien is falsely reported dead to DS9; Keiko is told he died in a radiation accident, mourns him, and the station begins replacement planning and a memorial\u2014while O'Brien is actually alive and suffering planetside.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Ambassadors E'Tyshra and Sharat\u2019s cover-up (altered records)"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "O'Brien faces an execution attempt: after being tracked down, the ambassadors reveal they intend to kill him and Bashir as 'loose ends' to erase all knowledge of the harvesters; O'Brien asks to die standing.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Ambassadors E'Tyshra and Sharat (state-sanctioned assassination)"
+    },
+    {
+      "episode": "433",
+      "title": "Armageddon Game",
+      "series": "ds9",
+      "description": "Serious marital strain is foregrounded as O'Brien, believing he\u2019s dying, delivers an emotional defense of his troubled marriage and acknowledges ongoing arguments with Keiko\u2014turning his final moments into a painful reckoning about family and regret.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Chronic stress of dangerous Starfleet life and the DS9 assignment; amplified by imminent death"
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "O\u2019Brien experiences escalating paranoia and alienation as everyone around him (Keiko, Sisko, Kira, Bashir, even Jake) behaves \u2018wrong,\u2019 blocks his access, and seems to be conspiring against him\u2014driving him to believe he\u2019s been targeted and may be killed before he can warn the Paradas.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Paradan government conspiracy using a replicant replacement; station leadership following security protocol to contain the replicant (unbeknownst to him)."
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "His marriage is emotionally destabilized when \u2018Keiko\u2019 feels subtly wrong and rejects intimacy, cooks an uncharacteristic \u2018favorite meal,\u2019 and generally behaves unlike his wife\u2014leaving him frightened and heartsick rather than comforted at home.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Replicant-programmed scenario and his resulting mistrust; the \u2018Keiko\u2019 he interacts with is part of the staged environment around the replicant O\u2019Brien."
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "O\u2019Brien is forcibly pursued and contained by his own colleagues; he\u2019s confronted in Security by armed Sisko/Kira and Bashir with a hypospray (implied sedation), then hunted through the station as a dangerous fugitive.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "DS9 command staff acting under Paradan intel/security containment procedures to stop the replicant from accessing sensitive areas and leaving; Bashir attempting medical restraint."
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "He is fired upon by DS9 while escaping in a runabout; shields drop dangerously low and he reroutes emergency life support power to keep shields up\u2014placing himself in direct life-threatening danger.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "DS9 defensive systems under Sisko\u2019s orders to prevent escape of the replicant."
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "He tries to report a \u2018takeover\u2019 to Admiral Rollman, only to be ordered to return\u2014reinforcing his terror that even Starfleet is compromised and leaving him feeling totally alone and hunted.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Starfleet command following containment instructions (from the Parada side/DS9), but to him it appears like conspiracy reaching into Starfleet."
+    },
+    {
+      "episode": "434",
+      "title": "Whispers",
+      "series": "ds9",
+      "description": "O\u2019Brien is shot during the confrontation on Parada Two and emerges battered; immediately afterward he is confronted with the existential horror that there is a \u2018perfect\u2019 duplicate of himself (a replicant) who believed he was Miles O\u2019Brien and is now dying.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Paradan government plot using replicants; the Paradan who shoots him in the chamber."
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Stranded on a planet where a duonetic field disables all Starfleet technology, trapping O'Brien with Sisko among colonists who enforce primitive living and punishments. O'Brien is effectively marooned with no working tricorder/comms/phaser, under coercive community control.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Artificial duonetic field (later revealed to be intentionally created/controlled by Alixus)"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Forced labor and escalating coercion under Alixus\u2019 regime, with O'Brien realizing they are being pressured into long-term submission and conformity rather than simply waiting for rescue.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Alixus and the community\u2019s authoritarian social control"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Witnesses and confronts the community\u2019s use of a sun-heated metal box as punishment (torture), reacting with horror and anger at the cruelty.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Alixus\u2019 imposed punishment system"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Publicly accused and humiliated in front of the entire community for trying to reactivate Starfleet technology; restrained at spearpoint and treated as a dangerous offender whose actions \"defile\" the memory of the dead.",
+      "type": "false_accusation",
+      "severity": "severe",
+      "inflicted_by": "Alixus (manipulation, scapegoating) and armed colonists enforcing her authority"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Sees Sisko punished in O'Brien\u2019s place\u2014Alixus holds Sisko responsible for O'Brien\u2019s 'crime' and puts Sisko into the torture box. O'Brien is forced to watch his commander suffer because of O'Brien\u2019s actions.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Alixus\u2019 coercion and collective enforcement"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Driven to morally compromising desperation: O'Brien assaults/knocks out Joseph\u2014someone who had been helping them\u2014so he can escape supervision and locate the source of the duonetic field to save Sisko and regain control.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Alixus\u2019 system forcing no-win choices; time pressure from Sisko\u2019s imminent harm"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Hunted in the forest by Vinod with a bow and arrows (lethal threat). O'Brien is forced into a physical fight to survive and to prevent being recaptured, then subdues and binds Vinod.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Vinod (acting under Alixus\u2019 authority)"
+    },
+    {
+      "episode": "435",
+      "title": "Paradise",
+      "series": "ds9",
+      "description": "Forced to confront that their runabout/escape route has been destroyed and sabotaged as part of Alixus\u2019 long con\u2014prolonging entrapment and validating that O'Brien\u2019s stranding was engineered, not accidental.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Alixus (premeditated sabotage and manipulation)"
+    },
+    {
+      "episode": "437",
+      "title": "Playing God",
+      "series": "ds9",
+      "description": "O'Brien is tasked with dealing with an out-of-control Cardassian vole infestation spreading into newly-accessed station areas; the pests chew through critical cabling and later even eat through security field energy lines, undermining station safety and directly causing a containment breach that lets a dangerous energy mass escape.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Cardassian vole infestation (a Cardassian legacy of DS9\u2019s infrastructure)"
+    },
+    {
+      "episode": "437",
+      "title": "Playing God",
+      "series": "ds9",
+      "description": "O'Brien accidentally blasts Quark with the prototype directional sonic generator at point-blank range, causing immediate intense pain and panic\u2014an avoidable mishap that reflects back on O'Brien as a stressful, error-prone situation while he\u2019s under pressure to solve the infestation fast.",
+      "type": "professional_indignity",
+      "severity": "minor",
+      "inflicted_by": "O'Brien\u2019s own mistake with the sonic generator (under time pressure)"
+    },
+    {
+      "episode": "437",
+      "title": "Playing God",
+      "series": "ds9",
+      "description": "O'Brien is put on emergency duty to construct a high-strength containment field for a rapidly-expanding proto-universe that threatens to destroy the lab and ultimately the station; he has to race the clock, pull crews out ahead of expansions, and then respond to an actual hull breach with sealing/repair operations.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Proto-universe energy mass + time pressure + station damage cascade"
+    },
+    {
+      "episode": "437",
+      "title": "Playing God",
+      "series": "ds9",
+      "description": "O'Brien operates the transporter to move the unstable containment field enclosing the proto-universe onto the runabout, fighting dangerous phase variation/energy fluctuation interference that nearly prevents transport\u2014failure would mean catastrophic release or loss of the only viable option.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Energy fluctuations from the proto-universe interacting with the transporter systems"
+    },
+    {
+      "episode": "443",
+      "title": "Crossover",
+      "series": "ds9",
+      "description": "Mirror-universe O'Brien ('Smiley') is a Terran slave/worker in ore processing under Alliance rule, trapped in a brutal system with no freedom and constant threat of punishment or death.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Klingon/Cardassian Alliance oppression; enforced by Mirror Odo and station security"
+    },
+    {
+      "episode": "443",
+      "title": "Crossover",
+      "series": "ds9",
+      "description": "Smiley is forcibly demeaned and coerced by Mirror Sisko, who calls him 'Smiley' (rejecting his name), threatens/pressures him, and overrides his urgent safety work to serve Sisko\u2019s private needs.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "Mirror Sisko\u2019s abuse of authority"
+    },
+    {
+      "episode": "443",
+      "title": "Crossover",
+      "series": "ds9",
+      "description": "Smiley faces a direct life-or-death moral trap: helping Bashir escape would get Smiley killed. He\u2019s terrified, trapped, and forced to choose between survival under tyranny and a chance at freedom.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Alliance terror/punitive system; immediate threat of execution by station authorities"
+    },
+    {
+      "episode": "443",
+      "title": "Crossover",
+      "series": "ds9",
+      "description": "Smiley attempts to escape with Bashir, is captured, publicly shamed, and effectively sentenced: the Intendant orders Bashir to be made an example and implies Smiley will be taken to a fate worse than he expected (punitive transport/execution).",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "The Intendant (Mirror Kira) and her regime; Garak as executioner/interrogator"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Arrested by Cardassians in Federation space during a runabout trip with Keiko, forcibly separated from her, and extradited to Cardassia to face unknown charges.",
+      "type": "false_accusation",
+      "severity": "severe",
+      "inflicted_by": "Gul Evek and Cardassian security / Cardassian state power"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Dehumanizing prison \u201cprocessing\u201d involving forced stripping, violence, drugging/restraint, invasive biometric extraction (tooth and hair), and irradiation while he repeatedly asserts his identity and citizenship.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Cardassian prison guards / Bureau of Identification procedures"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Held in a legal system where guilt is predetermined; denied charges and due process; assigned a \u201clawyer\u201d whose job is to coach him into confessing for propaganda; informed execution is already scheduled.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Cardassian judiciary (Makbar, Kovat) / totalitarian legal system"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Psychological anguish over Keiko being forced to watch his trial/execution for public spectacle; fear of humiliation and of his family\u2019s suffering being used as propaganda.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Cardassian court spectacle / intimidation tactics"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Framed as a Maquis arms smuggler and traitor: evidence planted, voice impersonated, and his Starfleet loyalty publicly questioned\u2014an identity/character assassination with real execution stakes.",
+      "type": "false_accusation",
+      "severity": "extreme",
+      "inflicted_by": "Cardassian plot (via Boone and Cardassian intelligence) and Cardassian prosecutors"
+    },
+    {
+      "episode": "445",
+      "title": "Tribunal",
+      "series": "ds9",
+      "description": "Public trial humiliation and coercion: compelled to testify under a rigged process, baited with questions meant to pathologize him (abuse, spousal stress), and forced into inflammatory admissions about killing Cardassians and hating \u201cCardies,\u201d all to justify his execution.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Makbar and Kovat / Cardassian courtroom coercion"
+    },
+    {
+      "episode": "447",
+      "title": "The Search, part 1",
+      "series": "ds9",
+      "description": "O'Brien is sent planetside with Dax to an apparently unmanned Dominion relay outpost; after they pull critical transmission data, an alarm sounds, power is cut, contact is lost, and a security shield prevents transport. O'Brien is effectively trapped and then abandoned as the Defiant flees incoming Jem'Hadar ships, leaving him to likely capture/interrogation by the Dominion.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Dominion/Jem'Hadar (trap outpost + security shield), plus tactical necessity/order from Sisko to withdraw"
+    },
+    {
+      "episode": "449",
+      "title": "The House of Quark",
+      "series": "ds9",
+      "description": "Keiko is forced to close her school due to families leaving DS9 out of fear of the Dominion, effectively ending her teaching job and leaving her dispirited. O'Brien is distressed watching her pretend she's fine and feeling responsible for her sacrifices.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Dominion tensions causing depopulation of the station; the resulting loss of Keiko's work/purpose"
+    },
+    {
+      "episode": "449",
+      "title": "The House of Quark",
+      "series": "ds9",
+      "description": "O'Brien experiences ongoing emotional strain and helplessness trying to \"fix\" Keiko's unhappiness with grand gestures (romantic dinner, holosuite walks, changing his work schedule, planning an arboretum), only to be told it's a temporary band-aid and that her underlying loss of professional identity won't be solved that way.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Circumstances removing Keiko's career outlet; Miles' inability to resolve it alone; Bashir's frank assessment"
+    },
+    {
+      "episode": "449",
+      "title": "The House of Quark",
+      "series": "ds9",
+      "description": "Miles faces a serious marriage/work-life dilemma: he proposes Keiko leave DS9 for six months to take a Bajoran agrobiology expedition job, accepting prolonged separation and re-negotiating their agreement to stay together on the station. It's a painful acknowledgment that DS9 is making her unhappy and that their family life must bend or break.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Station circumstances limiting Keiko's career; the couple's prior agreement; necessity of separation to preserve Keiko's wellbeing"
+    },
+    {
+      "episode": "453",
+      "title": "Civil Defense",
+      "series": "ds9",
+      "description": "O'Brien accidentally triggers an automated Cardassian 'worker revolt' security program, trapping him (with Sisko and Jake) in Ore Processing. The doors seal, they are treated as insurgents, and the system threatens to kill them (and later everyone on the station).",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Cardassian occupation-era automated security program (Dukat\u2019s counterinsurgency routines) triggered by O'Brien\u2019s computer access attempt"
+    },
+    {
+      "episode": "453",
+      "title": "Civil Defense",
+      "series": "ds9",
+      "description": "O'Brien is forced to endure a near-immediate lethal threat when neurocine gas begins venting into the ore processing area; he has to trust a dangerous, claustrophobic escape via industrial chutes while the gas spreads.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Cardassian security program deploying neurocine gas"
+    },
+    {
+      "episode": "453",
+      "title": "Civil Defense",
+      "series": "ds9",
+      "description": "O'Brien helps improvise an explosive breach using unstable raw uridium and a scavenged power cable\u2014risking detonation, collapse, and injury\u2014to escape a sealed loading bay.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Station lockdown and sealed doors forcing dangerous improvisation; unstable uridium"
+    },
+    {
+      "episode": "453",
+      "title": "Civil Defense",
+      "series": "ds9",
+      "description": "During the race to stop the station's imminent reactor overload, O'Brien enters a maintenance conduit filled with active plasma fire and violent discharges; he is knocked down by an explosion/impact and loses consciousness, nearly left behind as Sisko continues alone under the 'keep going' rule.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Station damage from power surges/plasma conduit failure during the counterinsurgency crisis"
+    },
+    {
+      "episode": "456",
+      "title": "Fascination",
+      "series": "ds9",
+      "description": "Keiko\u2019s visit is cut short emotionally by bad timing: Molly is sick on arrival, and O\u2019Brien is facing the reality that his wife and daughter are only on the station briefly before returning to Bajor for months. He\u2019s visibly stressed and unhappy about the prolonged separation.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Circumstances (family separation due to Keiko\u2019s Bajor expedition; Molly\u2019s illness)"
+    },
+    {
+      "episode": "456",
+      "title": "Fascination",
+      "series": "ds9",
+      "description": "Major marital fight: Keiko tells Miles the Bajor assignment will be extended another two or three months (meaning ~seven months total away). O\u2019Brien reacts badly\u2014jealous about a male colleague (Sebarr), accusatory, and tells her to leave. Keiko responds that she doesn\u2019t even want to sit at the same table with him, and she storms out.",
+      "type": "relationship_strain",
+      "severity": "severe",
+      "inflicted_by": "Circumstances (extended Bajor expedition) amplified by O\u2019Brien\u2019s jealousy/insecurity and Keiko\u2019s frustration"
+    },
+    {
+      "episode": "456",
+      "title": "Fascination",
+      "series": "ds9",
+      "description": "Fear of losing his marriage pushes O\u2019Brien into a desperate, self-sacrificing attempt to fix things: he apologizes through Keiko\u2019s door and reveals he has left a resignation letter on Sisko\u2019s desk, offering to move to Bajor immediately (or even back to Earth later) to keep his family together. Keiko shuts him down for the moment, asking for time to think.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Marital crisis triggered by prolonged separation and the earlier argument"
+    },
+    {
+      "episode": "456",
+      "title": "Fascination",
+      "series": "ds9",
+      "description": "Keiko and Molly depart again for Bajor, re-opening the long separation. The goodbye underlines that O\u2019Brien is once again left behind on DS9 while his family is away for months.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Circumstances (Keiko\u2019s continued expedition on Bajor)"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "As transporter chief, O'Brien initiates the beam-out of Sisko, Dax, and Bashir\u2014then realizes they never arrive at their intended destination and are effectively 'gone,' leaving him responsible for a potentially catastrophic transporter incident.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "A transporter anomaly involving chroniton particles and an unknown temporal energy surge (later linked to a microscopic singularity)"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "O'Brien pieces together that the transporter beam was redirected through time (not space), meaning his ship stranded the command crew centuries in the past\u2014an engineering nightmare with enormous personal and ethical stakes.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Microscopic singularity temporal surge + chroniton particle temporal polarization from the Defiant\u2019s cloaking device residues"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "O'Brien faces a no-win recovery scenario: he can theoretically send rescuers through time, but he doesn't know exactly when Sisko\u2019s team landed, and they only have enough polarized chronitons for a handful of attempts\u2014meaning a high chance of losing more people in time.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Limited supply of polarized chroniton particles + uncertainty of the target time period"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "Starfleet blocks Kira and O'Brien\u2019s rescue plan as 'too risky,' leaving O'Brien trapped watching the crisis escalate while higher command refuses action\u2014then communications abruptly fail and the wider situation becomes far worse.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Starfleet command decision (standing down the rescue) followed by timeline alteration effects"
+    },
+    {
+      "episode": "457",
+      "title": "Past Tense part 1",
+      "series": "ds9",
+      "description": "O'Brien discovers evidence the timeline has been altered: Earth\u2019s Federation infrastructure is gone (satellites, spacedocks, Utopia Planitia, Starfleet Headquarters), and the only signals are Romulan\u2014forcing him to conclude Sisko\u2019s team must have changed history and that the Defiant may be 'all that's left of Starfleet.'",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Temporal alteration caused by events in the past (triggered by the transporter time displacement); possible subspace bubble isolating the Defiant"
+    },
+    {
+      "episode": "461",
+      "title": "Destiny",
+      "series": "ds9",
+      "description": "O'Brien is professionally humiliated and emotionally rattled when his phaser modifications apparently catastrophically fail during the attempt to destroy the rogue comet\u2014he believes he made an absurd, rookie-level mistake that endangers the wormhole and everyone on board.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Dejar\u2019s sabotage (Obsidian Order), compounded by the high-stakes crisis and O'Brien initially thinking it was his own error"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Suffers a plasma conduit blowout while working, leaving him on the Ops floor in pain with radiation poisoning and requiring medical treatment and restricted duty.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Plasma conduit blowout / ionising radiation exposure during repair work"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Begins uncontrollably time-shifting and experiencing intense, reality-bending d\u00e9j\u00e0 vu\u2014watching and interacting with a future version of himself\u2014paired with painful spasms and fear that his perceptions (and life) are coming apart.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Temporal displacement effects linked to radiation in his body and a nearby quantum singularity"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Learns the time-shifting is physically damaging his nervous system and may become irreversible or fatal if it continues.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Cumulative neurological injury from repeated temporal displacement"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Witnesses his own death: he time-shifts to a moment where he sees another O'Brien shot by a booby-trapped wall panel and realizes that 'in a few hours' he will die the same way.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Booby-trapped wall panel weapon (planted by station infiltrators) plus the forced time shift that makes him witness it"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Expresses profound existential dread from the experience of feeling his own corpse\u2014describing checking his neck for a pulse 'that wasn't there'\u2014and being shaken by the intimacy of watching himself die.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "The time shifts forcing him to experience/remember his own death"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Time-shifts to a future where he is already dead on an Infirmary bed, then confronts Bashir performing his autopsy; is told the doctor missed hidden brainstem arterial damage until it was too late.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Radiation damage leading to fatal basilar artery failure; the time shift that forces him to witness the aftermath"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "Voluntarily agrees to be injected with toxic delta-series radioisotopes to force another time jump, fully aware it could cause permanent nervous-system damage or kill him; records/mentions a message for Keiko 'if' something happens.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Self-chosen extreme radiation exposure as a last-resort plan to prevent station-wide catastrophe"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "In the future attack scenario, collapses in agony from severe radiation poisoning while the station comes under Romulan assault; realizes he cannot survive another shift and effectively hands off his mission (and his place in time) to his future self.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Severe radiation poisoning plus the stress/violence of the Romulan attack timeline"
+    },
+    {
+      "episode": "463",
+      "title": "Visionary",
+      "series": "ds9",
+      "description": "After the crisis, suffers an identity/reality fracture: he retains memories of events that, in this timeline, 'his' body may not have lived through, leaving him disturbed that he might be the wrong Miles O'Brien living someone else\u2019s life.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Temporal mechanics/time shifts causing mismatched memories and continuity of self"
+    },
+    {
+      "episode": "464",
+      "title": "Distant Voices",
+      "series": "ds9",
+      "description": "O'Brien is manifested as a hostile, pessimistic 'voice' in Bashir\u2019s coma-mind and is repeatedly treated as a coward/obstructionist, blamed for failures, and suspected of being unhelpful or complicit\u2014an ego-fragment version of him that\u2019s demeaned and used as a symbol of doubt and disbelief rather than the competent, steady Chief he is in reality.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "Bashir\u2019s telepathic coma construct (caused by Lethean telepathic assault); other manifested crew aspects (Kira/Odo/Dax) verbally attack him"
+    },
+    {
+      "episode": "466",
+      "title": "Through The Looking",
+      "series": "ds9",
+      "description": "Mirror-universe O'Brien abducts Sisko at phaserpoint, hijacks DS9 systems, and forces an illegal transport to the Mirror Universe\u2014risking immediate lethal retaliation on the station and committing himself to a desperate rebellion cause.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Mirror Miles O'Brien (\"Smiley\") and the desperation of the Terran Rebellion"
+    },
+    {
+      "episode": "466",
+      "title": "Through The Looking",
+      "series": "ds9",
+      "description": "Mirror O'Brien is captured by the Intendant and condemned as a Terran slave, then is dragged to ore processing to be 'reminded where he belongs'\u2014explicit imprisonment/dehumanization with implied brutal forced labor.",
+      "type": "false_accusation",
+      "severity": "severe",
+      "inflicted_by": "Intendant Kira, Alliance guards, and the Alliance slave system"
+    },
+    {
+      "episode": "466",
+      "title": "Through The Looking",
+      "series": "ds9",
+      "description": "In ore processing, O'Brien is under armed guard and threatened while performing dangerous sabotage; he is confronted and forced to improvise, then incapacitates a Cardassian overseer to avoid being stopped\u2014escalating to violent, life-or-death escape conditions.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Alliance security/overseers and the station\u2019s captivity conditions"
+    },
+    {
+      "episode": "466",
+      "title": "Through The Looking",
+      "series": "ds9",
+      "description": "O'Brien is caught in an active manhunt and firefight while escorting Sisko/Jennifer; he warns that surrender means execution, and later must sprint into weapons fire to manually seal the ore-processing doors\u2014narrowly avoiding being shot and trapped.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Kira\u2019s security forces and the station lockdown"
+    },
+    {
+      "episode": "470",
+      "title": "Shakaar",
+      "series": "ds9",
+      "description": "O'Brien's shoulder catastrophically fails mid-darts match: it pops out of its socket and Bashir diagnoses a rotator cuff tear with severe degenerative damage requiring surgery (possible replacement of the humeral socket). This abruptly ends his long winning streak and forces immediate medical intervention.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Accidental overuse/degenerative damage culminating in an awkward movement while playing darts (no intentional attacker); exacerbated by the ongoing streak/pressure to keep playing."
+    },
+    {
+      "episode": "470",
+      "title": "Shakaar",
+      "series": "ds9",
+      "description": "Post-surgery emotional/psychological letdown: O'Brien realizes he's \"out of the zone\" and believes he may never experience that peak performance state again, mourning the loss of the streak and the feeling that came with it.",
+      "type": "psychological_trauma",
+      "severity": "minor",
+      "inflicted_by": "Aftereffects of injury/surgery and the abrupt end of his unusual run of confidence/skill."
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien is physically injured when an unknown sabotaging device throws up a forcefield and zaps him as he and Dax try to remove it, signaling the ship is being actively booby-trapped around him.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Dominion changeling sabotage device/forcefield"
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien becomes a prime suspect for sabotage when the crew scans for tetryon particles and he (and Dax) test positive due to their investigation\u2014putting his reputation and freedom at risk in a high-stakes paranoia situation.",
+      "type": "false_accusation",
+      "severity": "moderate",
+      "inflicted_by": "Circumstantial evidence created by changeling sabotage; internal security response"
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien discovers Dax unconscious in Engineering after a changeling attack while he was briefly away, forcing him into crisis triage and adding guilt/pressure as the ship spirals out of control.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Dominion changeling (physical attack on Dax; broader sabotage)"
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien is forced into a no-win engineering race against the clock: the Defiant is on an automated attack run, evacuation is impossible, and Sisko prepares to destroy the ship if O'Brien can\u2019t regain control in time\u2014placing the lives of everyone aboard on his success or failure.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Dominion changeling sabotage; Sisko\u2019s forced contingency (auto-destruct)"
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien faces lethal engineering hazards (warp core field breach/radiation risk) as he deliberately triggers a device that could drop the warp core\u2019s protective field, potentially cooking and irradiating everyone in Engineering, because it's the only way to break the changeling's control.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Ship systems compromised by changeling sabotage; warp core exposure risk"
+    },
+    {
+      "episode": "472",
+      "title": "The Adversary",
+      "series": "ds9",
+      "description": "O'Brien is physically assaulted and knocked unconscious by the Founder during the Engineering lockdown, at the worst possible moment (blast doors dropping, auto-destruct counting down), risking mission failure and everyone\u2019s death.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Dominion Founder (changeling infiltrator)"
+    },
+    {
+      "episode": "473",
+      "title": "The Way of the Warrior",
+      "series": "ds9",
+      "description": "O'Brien is in the middle of the station-wide Klingon assault; during the close-quarters boarding action he\u2019s overwhelmed/downed in Ops and only survives because Worf intervenes.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Klingon boarding party during the attack on Ops"
+    },
+    {
+      "episode": "473",
+      "title": "The Way of the Warrior",
+      "series": "ds9",
+      "description": "Under extreme pressure during the battle, O'Brien struggles to keep DS9\u2019s shields operational and openly indicates he doesn\u2019t know how long they\u2019ll hold, reflecting imminent risk of station loss and mass casualties.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Sustained Klingon fleet attack causing system failures and imminent collapse of defenses"
+    },
+    {
+      "episode": "475",
+      "title": "Hippocratic Oath",
+      "series": "ds9",
+      "description": "Runabout is attacked by a plasma field; O'Brien loses main power, can't break free, and crash-lands through treetops, narrowly getting them down alive.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Plasma field/unknown hostile energy phenomenon in the Bopak system"
+    },
+    {
+      "episode": "475",
+      "title": "Hippocratic Oath",
+      "series": "ds9",
+      "description": "Captured by Jem'Hadar; singled out as a 'priority target' and explicitly told he will be killed first.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Goran'Agar and his Jem'Hadar unit"
+    },
+    {
+      "episode": "475",
+      "title": "Hippocratic Oath",
+      "series": "ds9",
+      "description": "Escape attempt is discovered; O'Brien is violently assaulted\u2014grabbed by the throat and thrown onto a table\u2014while Bashir is held at gunpoint.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Arak'Taral (Jem'Hadar) during escape-plan discovery"
+    },
+    {
+      "episode": "475",
+      "title": "Hippocratic Oath",
+      "series": "ds9",
+      "description": "Internal conflict and breakdown of trust with Bashir: O'Brien is ordered to assist the Jem'Hadar against his judgment; he feels forced to comply and later admits he chose disobedience to save Bashir, resulting in a bitter rupture of their friendship.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Bashir's command decision; the coercive hostage situation surrounding them"
+    },
+    {
+      "episode": "475",
+      "title": "Hippocratic Oath",
+      "series": "ds9",
+      "description": "O'Brien escapes alone via the runabout transporter, triggering a manhunt by Jem'Hadar who may no longer obey orders to keep him alive\u2014effectively making his capture/execution likely if found.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Jem'Hadar pursuit and collapsing command discipline within their unit"
+    },
+    {
+      "episode": "475",
+      "title": "Hippocratic Oath",
+      "series": "ds9",
+      "description": "O'Brien is physically knocked down by Goran'Agar during the confrontation at the lab after O'Brien destroys the research equipment, reinforcing his helplessness as a captive even while trying to force an escape.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Goran'Agar (Jem'Hadar)"
+    },
+    {
+      "episode": "479",
+      "title": "Starship Down",
+      "series": "ds9",
+      "description": "O'Brien is ordered to take the Defiant into the atmosphere of a Class-J gas giant (a situation the ship \"wasn't built for\"), forcing him to scramble to boost structural integrity while the hull is under crushing pressure and systems overload.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Sisko's tactical decision + extreme atmospheric conditions of the gas giant + Jem'Hadar pursuit"
+    },
+    {
+      "episode": "479",
+      "title": "Starship Down",
+      "series": "ds9",
+      "description": "Engineering systems overload and impulse power fails as the Defiant loses altitude toward catastrophic hull collapse; O'Brien reports primary ODN line overloads and races against time to restore power.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Atmospheric stress + battle damage/overloads to power distribution (ODN)"
+    },
+    {
+      "episode": "479",
+      "title": "Starship Down",
+      "series": "ds9",
+      "description": "Sisko demands O'Brien turn two atmospheric probes into improvised weapons on an accelerated deadline (\"You've got ten\"), increasing pressure and risk while the ship is already failing.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Jem'Hadar threat + Sisko's time-critical order"
+    },
+    {
+      "episode": "479",
+      "title": "Starship Down",
+      "series": "ds9",
+      "description": "A violent Jem'Hadar attack apparently wipes out the bridge; O'Brien tries comms repeatedly, gets no response, and concludes (prematurely) that everyone on the bridge may be dead\u2014an acute moment of dread and shock.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Jem'Hadar ambush + shipwide power/comm failure"
+    },
+    {
+      "episode": "487",
+      "title": "The Sons of Mogh",
+      "series": "ds9",
+      "description": "O'Brien and Kira stumble into a dangerous Klingon operation near Bajoran space: a nearby high-energy discharge, a Klingon Bird-of-Prey decloaks, and the Korinar threatens them at disruptor-point while ordering them out of the area.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "IKS Korinar (Klingon military intimidation)"
+    },
+    {
+      "episode": "488",
+      "title": "Bar Association",
+      "series": "ds9",
+      "description": "Bashir diagnoses and removes a growing sebaceous cyst on the back of O'Brien's neck; O'Brien is grossed out and distressed, insisting it be removed immediately.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Medical condition (sebaceous cyst) and Bashir's flippant bedside manner"
+    },
+    {
+      "episode": "488",
+      "title": "Bar Association",
+      "series": "ds9",
+      "description": "O'Brien is arrested and locked in a holding cell overnight after a Promenade altercation involving Worf and Bashir; Bashir is visibly injured (cut forehead), and O'Brien is blamed as part of the brawl.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "Escalating conflict with Worf during the strike tensions; station disciplinary action (Sisko/Odo)"
+    },
+    {
+      "episode": "489",
+      "title": "Accession",
+      "series": "ds9",
+      "description": "O'Brien struggles with unexpected news of Keiko's sudden pregnancy, privately showing anxiety about losing the small amount of couple-time he\u2019d just begun to regain (anticipating renewed sleepless nights and strain), while trying to present happiness to others.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Life circumstances / unexpected timing of pregnancy"
+    },
+    {
+      "episode": "489",
+      "title": "Accession",
+      "series": "ds9",
+      "description": "O'Brien is stuck in lonely domestic duty while Keiko immediately returns to intensive work, leaving him to entertain Molly and quietly mourn the loss of his own leisure/identity (symbolized by staring longingly at his unused holosuite costume).",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Family/work demands and shifting household roles"
+    },
+    {
+      "episode": "489",
+      "title": "Accession",
+      "series": "ds9",
+      "description": "O'Brien experiences loss of companionship and isolation as his friendship routine with Bashir (darts/holosuite time) collapses; he\u2019s left on the outside while Bashir plays with others, and O\u2019Brien resigns himself to going straight home.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Changing circumstances (Keiko\u2019s return/pregnancy, time pressures) and social drift"
+    },
+    {
+      "episode": "489",
+      "title": "Accession",
+      "series": "ds9",
+      "description": "O'Brien is framed (by Keiko) as the one who is 'really depressed,' revealing his emotional low point and how visible his unhappiness has become\u2014while he himself has been minimizing/denying it.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Accumulated stress and loneliness from family/work pressures; Keiko\u2019s intervention"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "O'Brien is subjected to an Argrathi 'correction' that implants/creates twenty years of incarceration memories in only a few hours, including pain, deprivation, and psychological conditioning\u2014leaving him with fully real trauma despite it being an artificial reality.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Argrathi Authority \u2018correction\u2019 technology and penal system"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Severe post-incarceration trauma: hypervigilance, dissociation, sleep disruption, and institutionalized behavior (hoarding/saving food, sleeping on the floor), showing he cannot re-adapt to family life.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Aftereffects of Argrathi correction/implanted prison experience"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Hallucinations/flashback intrusions of Ee'Char (his prison companion) in real life, indicating a break with reality and persistent trauma bonding.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Psychological damage from the correction (PTSD with hallucinations)"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Relationships deteriorate under trauma: O'Brien lashes out at Bashir (rejecting help and friendship) and becomes increasingly isolated and hostile.",
+      "type": "relationship_strain",
+      "severity": "severe",
+      "inflicted_by": "PTSD symptoms; institutional response (medical oversight) exacerbating his feeling of loss of control"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Professional removal and loss of agency: Sisko relieves O'Brien of duty and threatens confinement to the infirmary unless he complies with daily counseling\u2014deepening his shame and instability.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Command decision under medical advice; consequences of his trauma symptoms"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Family endangered by O'Brien's instability: he nearly strikes Molly and frightens Keiko, demonstrating genuine risk of domestic harm from his trauma-driven rage.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "PTSD/anger dysregulation from correction"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Suicidal crisis: O'Brien steals a phaser, sets it to maximum, and prepares to kill himself\u2014framing it as protecting his family from him.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Severe depression, guilt, and fear stemming from the correction; access to station weapons"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Traumatic guilt and moral injury: in prison memories, starvation and paranoia drive O'Brien to violently attack and accidentally kill Ee'Char\u2014his best friend\u2014then discovers Ee'Char was hiding food to share. The guilt persists as if it truly happened.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Argrathi correction scenario designed to break him; starvation/deprivation stress within the simulation"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "Violent outbursts and loss of control: O'Brien manhandles Quark and threatens to break his bones, showing how prison conditioning has warped his behavior and relationships.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Trauma-driven irritability and aggression; triggers in social environment"
+    },
+    {
+      "episode": "491",
+      "title": "Hard Time",
+      "series": "ds9",
+      "description": "After being talked down, O'Brien begins ongoing treatment with medication; the doctor explicitly states there is no cure and the memories and guilt will remain\u2014only managed over time.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Irreversible nature of the correction\u2019s psychological damage"
+    },
+    {
+      "episode": "492",
+      "title": "Shattered Mirror",
+      "series": "ds9",
+      "description": "Mirror-universe O'Brien ('Smiley') kidnaps/holds Captain Sisko at gunpoint as leverage, refusing to let him leave and using Jake as bait\u2014placing O'Brien in the role of captor and coercer in a life-or-death wartime scheme.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Mirror-universe O'Brien (Smiley) and rebel guards; the looming Alliance fleet"
+    },
+    {
+      "episode": "496",
+      "title": "To The Death",
+      "series": "ds9",
+      "description": "O'Brien is reminded of the constant threat of death on missions and records yet another 'goodbye message' for Keiko and Molly, terrified that this will be the one they finally have to watch/listen to. It underscores ongoing anxiety about dying and leaving his family behind.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "The war/missions against the Dominion; repeated life-threatening deployments"
+    },
+    {
+      "episode": "496",
+      "title": "To The Death",
+      "series": "ds9",
+      "description": "During combat planning/training with Jem'Hadar, O'Brien is directly confronted with their suicidal doctrine and contempt for Federation soldiers. He is pressured toward a 'blow it up while you're still in it' mindset and openly faces the idea of dying to accomplish the mission.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Omet'iklan/Jem'Hadar doctrine and the mission\u2019s lethal stakes"
+    },
+    {
+      "episode": "496",
+      "title": "To The Death",
+      "series": "ds9",
+      "description": "On Vandros IV, O'Brien's weapon abruptly fails along with the rest of the team's rifles, leaving him effectively defenseless just as renegade Jem'Hadar attack with blades. The sudden loss of ranged weapons creates immediate life-or-death peril.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "The Iconian Gateway's dampening field (environmental/tech interference) and incoming renegade Jem'Hadar attack"
+    },
+    {
+      "episode": "497",
+      "title": "Body Parts",
+      "series": "ds9",
+      "description": "Keiko is gravely injured in the Volga accident (concussion, broken ribs, internal hemorrhaging), and O'Brien rushes to the infirmary terrified for both her and their unborn child.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Runabout accident in an asteroid field (deflectors overwhelmed; fuel pod explosion)"
+    },
+    {
+      "episode": "497",
+      "title": "Body Parts",
+      "series": "ds9",
+      "description": "O'Brien learns their unborn child had to be surgically transferred into Kira's womb, meaning Keiko can\u2019t carry to term\u2014Kira will have to have 'his baby,' creating a profound loss of normal parenthood and a long, intimate dependency on a friend/colleague.",
+      "type": "family_transformed",
+      "severity": "extreme",
+      "inflicted_by": "Medical emergency caused by the accident; biological incompatibilities/risks of re-transfer"
+    },
+    {
+      "episode": "497",
+      "title": "Body Parts",
+      "series": "ds9",
+      "description": "Keiko and O'Brien experience emotional strain and grief over being separated from their own unborn child, needing to 'make appointments' to be with the baby; O'Brien admits he has no solution.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Consequences of the emergency pregnancy transfer (situation/medical necessity)"
+    },
+    {
+      "episode": "499",
+      "title": "Apocalypse Rising",
+      "series": "ds9",
+      "description": "O'Brien undergoes surgical alteration to pass as a Klingon for an extremely high-risk infiltration into Ty'Gokor, putting him in a prolonged life-or-death situation behind enemy lines.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Starfleet orders / wartime circumstances; required surgical disguise"
+    },
+    {
+      "episode": "499",
+      "title": "Apocalypse Rising",
+      "series": "ds9",
+      "description": "O'Brien is physically roughed up during the Klingon initiation revelry at Ty'Gokor (headbutted on entry), adding to his physical discomfort while undercover.",
+      "type": "physical_injury",
+      "severity": "minor",
+      "inflicted_by": "Random Klingon reveler / hostile environment"
+    },
+    {
+      "episode": "499",
+      "title": "Apocalypse Rising",
+      "series": "ds9",
+      "description": "O'Brien is exposed when the team is discovered; he is captured, thrown into a Klingon prison cell, and faces imminent execution as a failed infiltrator/accused spy.",
+      "type": "false_accusation",
+      "severity": "severe",
+      "inflicted_by": "Martok (later revealed as a Changeling) and Klingon security apparatus"
+    },
+    {
+      "episode": "500",
+      "title": "The Ship",
+      "series": "ds9",
+      "description": "O'Brien is attacked at close quarters inside the crashed Jem'Hadar ship; a Jem'Hadar infiltrator ambushes him and Dax, knocks Dax unconscious, and is about to stab O'Brien before Muniz shoots the attacker.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "A Jem'Hadar infiltrator (Dominion)"
+    },
+    {
+      "episode": "500",
+      "title": "The Ship",
+      "series": "ds9",
+      "description": "O'Brien is forced into an impossible triage situation with Muniz: he tries to stop Muniz's catastrophic bleeding without proper medical supplies, using his own clothing as bandages, while simultaneously being ordered to abandon bedside care to restore the ship's power/defenses.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Jem'Hadar attack; lack of medical resources; Sisko's command necessity under siege"
+    },
+    {
+      "episode": "500",
+      "title": "The Ship",
+      "series": "ds9",
+      "description": "O'Brien experiences acute emotional distress and anger as Worf advocates letting Muniz \"prepare for death\" and even suggests killing Muniz as a mercy; the argument escalates until O'Brien takes a swing at Worf.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Worf's fatalism/advocacy of mercy killing under siege stress"
+    },
+    {
+      "episode": "500",
+      "title": "The Ship",
+      "series": "ds9",
+      "description": "O'Brien participates in a dangerous, high-stakes attempt to launch the wrecked Jem'Hadar ship; systems destabilize, a console explodes, and O'Brien has to call for an emergency shutdown to avoid a core breach, leaving them trapped again and scrambling under time pressure.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Damaged alien systems; bombardment pressure forcing rushed repairs/operation"
+    },
+    {
+      "episode": "500",
+      "title": "The Ship",
+      "series": "ds9",
+      "description": "Muniz dies despite O'Brien's efforts; afterward O'Brien privately grieves, talking to Muniz's body/torpedo casing and performing a vigil-like farewell, conveying loss and survivor's guilt.",
+      "type": "loss_and_grief",
+      "severity": "severe",
+      "inflicted_by": "Fatal Jem'Hadar wound and prolonged lack of medical treatment"
+    },
+    {
+      "episode": "501",
+      "title": "Looking for Par'Mach",
+      "series": "ds9",
+      "description": "Domestic/relationship strain: Keiko and Miles are loudly arguing at home (enough that Bashir and Quark can hear it in the corridor), with the dispute framed as Keiko feeling Miles is controlling and Miles feeling she\u2019s overreacting. Even though it\u2019s later revealed the argument is actually between Miles and Kira (about her pregnancy risks), the episode explicitly presents the O\u2019Brien household as tense and conflict-filled.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Keiko O'Brien / domestic conflict (triggered by pregnancy-related stress and boundaries)"
+    },
+    {
+      "episode": "501",
+      "title": "Looking for Par'Mach",
+      "series": "ds9",
+      "description": "Awkward boundary stress and marital jeopardy vibes: Miles is placed in intimate caretaker situations with Kira (helping her out of the bathtub; managing pregnancy symptoms/medications), then has to justify it to Bashir while knowing how it could look to Keiko. This is an ongoing stressor that puts him in a no-win social/relationship position.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Kira\u2019s pregnancy circumstances + Bashir\u2019s needling + the situation itself"
+    },
+    {
+      "episode": "501",
+      "title": "Looking for Par'Mach",
+      "series": "ds9",
+      "description": "Emotional/relationship discomfort: While massaging Kira, Miles and Kira slip into a moment of romantic-seeming intimacy (talking about daydreaming of home, taking leave together to Ireland), which abruptly becomes embarrassing when Keiko walks in on the vibe shift. Miles is caught in a situation where genuine warmth can be misread as emotional infidelity.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "The intimate caretaker setup + Keiko\u2019s sudden entrance + unspoken feelings/chemistry"
+    },
+    {
+      "episode": "501",
+      "title": "Looking for Par'Mach",
+      "series": "ds9",
+      "description": "Coerced into a compromising escort role: Keiko pressures Miles into accompanying Kira alone to Bajor \u2018just in case\u2019 she goes into labour, despite both Miles and Kira clearly not wanting this. This forces Miles into a high-risk, perception-damaging situation (alone trip with another woman who is pregnant with his child), amplifying anxiety about marital trust and boundaries.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Keiko\u2019s insistence / pregnancy duty expectations"
+    },
+    {
+      "episode": "501",
+      "title": "Looking for Par'Mach",
+      "series": "ds9",
+      "description": "No-win romantic/ethical trap and near-affair avoidance: On the runabout, Miles realizes the Bajoran cottage is an isolated, explicitly romantic setting and panics; he and Kira agree they must not go because it risks crossing a line and damaging Keiko\u2019s marriage. The scene underscores Miles\u2019 emotional distress and fear of acting wrongly despite having done nothing overtly wrong.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Circumstances of Kira carrying his child + Keiko\u2019s push + romantic isolation setup"
+    },
+    {
+      "episode": "503",
+      "title": "Trials and",
+      "series": "ds9",
+      "description": "O'Brien is caught in the K-7 bar brawl / security roundup and is arrested and questioned by Captain Kirk\u2019s crew, forced to maintain a cover identity and avoid altering the timeline while under suspicion.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "K-7 bar brawl circumstances; Enterprise security; timeline constraints (temporal prime directive pressure)"
+    },
+    {
+      "episode": "503",
+      "title": "Trials and",
+      "series": "ds9",
+      "description": "O'Brien is ordered into a nearly impossible manual search task: scan every tribble on K-7 for an explosive, as the tribble population explodes into the thousands/hundreds of thousands, creating a race-against-time scenario where failure could mean Kirk\u2019s death and major timeline damage.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Arne Darvin\u2019s tribble bomb plot; tribbles\u2019 rapid reproduction; limited sensor access on K-7"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "Keiko is possessed by a non-corporeal entity that takes her body hostage and forces O'Brien to comply with demands under threat of killing her instantly (stopping her heart, causing brain hemorrhage). O'Brien is trapped into obedience and secrecy because any attempt to seek help risks Keiko\u2019s immediate death.",
+      "type": "family_transformed",
+      "severity": "extreme",
+      "inflicted_by": "A Pah-wraith (non-corporeal entity) possessing Keiko"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien is forced to share a bed and maintain normal domestic life (including hosting his own birthday party) while the entity puppeteers Keiko, using intimacy, guests, and Molly as leverage to prevent him from seeking help\u2014creating sustained fear, revulsion, and hypervigilant performance under surveillance.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Pah-wraith manipulating Keiko\u2019s body and O\u2019Brien\u2019s social environment"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien considers incapacitating Keiko (stasis, anesthetic gas, phaser stun) and realizes even the fastest option gives the entity enough time to kill her\u2014forcing him to confront a no-win choice where trying to save her could be what kills her.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Pah-wraith's 'kill-switch' threat combined with Keiko's bodily fragility"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "When O'Brien tries to reach Sisko to get help, the entity retaliates by making Keiko fall from the upper level of the Promenade, severely injuring her (broken femur, skull fracture) and reinforcing that any resistance will physically harm or kill his wife.",
+      "type": "family_endangered",
+      "severity": "extreme",
+      "inflicted_by": "Pah-wraith using Keiko's body to punish O'Brien"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "At Keiko\u2019s bedside, the possessor directly threatens that Keiko\u2019s body cannot take more damage and imposes an impossible deadline (13 hours) to complete the real work\u2014explicitly leveraging her continued injury and vulnerability to force O'Brien into frantic compliance.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Pah-wraith coercion"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien is compelled to endanger the station and the Bajoran Prophets by secretly reconfiguring systems into a chroniton beam meant to kill the wormhole aliens, while simultaneously engineering a cover story (framing Rom) and enduring active suspicion from his command staff.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Pah-wraith coercion; institutional pressure/suspicion from Sisko/Odo/security"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "The possessor weaponizes Molly emotionally (and implicitly physically) to control O'Brien, including precise tracking of his deadline and a moment of pain inflicted during grooming, while O'Brien is forced to reassure Molly and keep her unaware.",
+      "type": "family_endangered",
+      "severity": "moderate",
+      "inflicted_by": "Pah-wraith leveraging Keiko\u2019s role as mother to manipulate O'Brien"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien assaults Odo (knocking him unconscious) to buy time and prevent discovery, driven into morally compromising action by the coercion and the ticking deadline.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Pah-wraith-created coercive scenario; Odo\u2019s investigation pressure"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien is forced to pilot Keiko (still possessed) to the wormhole to carry out mass murder of the Prophets, while being ordered around and contacted by Sisko\u2014an immediate life-or-death crisis where the wrong move could doom Keiko, the station, and Bajor\u2019s faith.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Pah-wraith; escalating crisis with DS9 command"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "O'Brien succeeds in expelling the entity by redirecting the chroniton beam through the runabout into Keiko's body, causing her intense pain and collapse\u2014saving her life but at the cost of subjecting her (and himself) to a terrifying near-fatal exorcism-like event.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Chroniton beam (O'Brien\u2019s countermeasure) used against the Pah-wraith inhabiting Keiko"
+    },
+    {
+      "episode": "504",
+      "title": "The Assignment",
+      "series": "ds9",
+      "description": "Aftermath trauma: Keiko describes being trapped inside her own mind/body while the entity used her\u2014validating the prolonged violation O'Brien witnessed and fought through, leaving both with lingering psychological scars.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Pah-wraith possession"
+    },
+    {
+      "episode": "510",
+      "title": "The Begotten",
+      "series": "ds9",
+      "description": "O'Brien gets roped into Kira's prolonged Bajoran birth ritual support and is visibly stressed/frustrated when the labor goes on for hours longer than expected, feeling something is wrong and blaming Shakaar's absence for Kira not relaxing.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "The prolonged/uncertain labor situation and Shakaar's late arrival (circumstances)"
+    },
+    {
+      "episode": "510",
+      "title": "The Begotten",
+      "series": "ds9",
+      "description": "O'Brien and Keiko experience a sharp interpersonal clash with Shakaar during Kira's late pregnancy: O'Brien is over-involved/controlling (massage advice, warning she can't stand), Shakaar asserts boundaries, and the tension escalates into a petty but real conflict that jeopardizes their ability to support Kira.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Mutual conflict with Shakaar under pregnancy stress (circumstances)"
+    },
+    {
+      "episode": "510",
+      "title": "The Begotten",
+      "series": "ds9",
+      "description": "O'Brien gets kicked out of the birthing room at the critical moment after escalating a territorial argument with Shakaar, missing part of the delivery process he feels emotionally invested in (since it's 'his baby' in the surrogate sense).",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Conflict with Shakaar and Kira's (understandable) boundary-setting under labor stress"
+    },
+    {
+      "episode": "510",
+      "title": "The Begotten",
+      "series": "ds9",
+      "description": "Post-expulsion, O'Brien has a direct hostile exchange with Shakaar in the corridor, crystallizing the relationship fracture and humiliation of being removed from the birth.",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Shakaar (interpersonal conflict) and the stressful circumstances"
+    },
+    {
+      "episode": "513",
+      "title": "By Inferno's Light",
+      "series": "ds9",
+      "description": "O'Brien discovers the station\u2019s graviton emitter array was sabotaged, causing their attempt to collapse (and permanently close) the wormhole to backfire\u2014stabilizing it instead and enabling Dominion reinforcement access. He\u2019s left facing the catastrophic consequences of an irreversible mistake inflicted by an unseen infiltrator.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "A saboteur (later understood to be a Changeling infiltrator) who altered the emitter array"
+    },
+    {
+      "episode": "513",
+      "title": "By Inferno's Light",
+      "series": "ds9",
+      "description": "O'Brien is forced to operate under prolonged, high-stakes paranoia when evidence points to an infiltrator aboard DS9 (blood screenings, missing engineer, replicated components wiped). His close working environment has been compromised, and he has to proceed knowing anyone could be a Changeling.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Changeling infiltration and sabotage campaign"
+    },
+    {
+      "episode": "513",
+      "title": "By Inferno's Light",
+      "series": "ds9",
+      "description": "O'Brien\u2019s family is evacuated off-station due to imminent war and station danger; he\u2019s specifically worried about Molly being old enough to understand and be frightened, adding helpless parental anxiety on top of his operational burden.",
+      "type": "family_endangered",
+      "severity": "moderate",
+      "inflicted_by": "Dominion/Cardassian threat and the escalating war situation forcing evacuation"
+    },
+    {
+      "episode": "513",
+      "title": "By Inferno's Light",
+      "series": "ds9",
+      "description": "O'Brien is unknowingly socially and professionally manipulated for weeks by a Changeling impersonating Dr. Bashir\u2014learning afterward that he trusted and interacted with an infiltrator who used that access to attempt mass destruction (the Yukon sun-bomb plot). The realization reframes weeks of his life as compromised, violating trust and safety.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Changeling impostor posing as Dr. Julian Bashir"
+    },
+    {
+      "episode": "514",
+      "title": "Doctor Bashir, I",
+      "series": "ds9",
+      "description": "O'Brien is complicit (at least by inaction) in Zimmerman running the LMH program while Bashir's parents unexpectedly walk in, resulting in Bashir's parents being humiliated on a holorecording experiment. Bashir later confronts O'Brien, accusing him of laughing while his parents 'made fools of themselves,' creating guilt and strain between friends.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Louis Zimmerman\u2019s unethical test; O'Brien's participation/allowing it to continue"
+    },
+    {
+      "episode": "516",
+      "title": "Business as Usual",
+      "series": "ds9",
+      "description": "Single-parent sleep deprivation and exhaustion while Keiko is away: Kirayoshi cries constantly unless O'Brien is holding him, leaving O'Brien looking terrible and unable to rest; he ultimately feels forced to bring the baby to work because he has no childcare.",
+      "type": "family_endangered",
+      "severity": "moderate",
+      "inflicted_by": "Circumstances (Keiko\u2019s absence, lack of babysitter) and Kirayoshi\u2019s extreme separation distress"
+    },
+    {
+      "episode": "516",
+      "title": "Business as Usual",
+      "series": "ds9",
+      "description": "Physical strain from nonstop carrying the baby: O'Brien admits he hasn\u2019t put Kirayoshi down for a week and is warned he already has a bad shoulder, implying worsening chronic pain/overuse while still being unable to set the baby down without triggering screaming.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Overuse/strain from constant carrying; baby\u2019s inability to self-soothe"
+    },
+    {
+      "episode": "516",
+      "title": "Business as Usual",
+      "series": "ds9",
+      "description": "Medical complaint from caregiving: O'Brien presents to Bashir with neck pain from the ongoing strain of carrying/holding Kirayoshi constantly, requiring medical attention (neural modulator).",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Physical overstrain from prolonged holding/sleep deprivation stress"
+    },
+    {
+      "episode": "516",
+      "title": "Business as Usual",
+      "series": "ds9",
+      "description": "Humiliating, desperate workaround at work: O'Brien puts his sleeping baby in the Ops \u2018pit\u2019 (work area below the main level) because the environmental hum/lights keep Kirayoshi asleep\u2014drawing the crew\u2019s attention and Sisko\u2019s reprimand and forcing O'Brien to confront how untenable his situation has become.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "No-win childcare situation created by Kirayoshi\u2019s constant crying and lack of support/resources"
+    },
+    {
+      "episode": "516",
+      "title": "Business as Usual",
+      "series": "ds9",
+      "description": "Acute exhaustion crash: After finally getting a brief calm moment (Worf holding Kirayoshi without triggering crying), O'Brien realizes the baby is quiet and immediately falls asleep mid-conversation\u2014showing severe fatigue from days of broken sleep and constant caregiving.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Sleep deprivation and sustained stress from solo parenting and constant crying"
+    },
+    {
+      "episode": "520",
+      "title": "Children of Time",
+      "series": "ds9",
+      "description": "Learns that in the \u2018original\u2019 timeline he\u2019s stranded on Gaia for the rest of his life, never sees Keiko and his children again, and eventually gives up and remarries (Rita Tannenbaum), with an entire bloodline descending from him (including multiple \u2018Molly\u2019 descendants).",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Temporal anomaly/energy barrier; the apparent \u2018fixed\u2019 timeline of the Defiant crash"
+    },
+    {
+      "episode": "520",
+      "title": "Children of Time",
+      "series": "ds9",
+      "description": "Forced into a moral no-win scenario: go home to his real family or allow 8,000 colonists (including O\u2019Brien descendants) to be erased; he angrily defends his right to return to Keiko and his kids, escalating into a personal fight with Worf.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Temporal paradox created by the colony\u2019s existence; pressure from Kira/Worf and the stakes of erasing lives"
+    },
+    {
+      "episode": "520",
+      "title": "Children of Time",
+      "series": "ds9",
+      "description": "Confronted face-to-face with \u2018Molly\u2019 descendants and the imminent erasure of their entire community; the personal contact breaks him and he reverses his stance, admitting they can\u2019t let the colonists die.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "The impending timeline collapse/nonexistence; emotional impact of meeting his descendants"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien leads a salvage team onto Empok Nor; their runabout is sabotaged and destroyed, trapping them on an abandoned, booby-trapped Cardassian station with hostile forces loose aboard.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Cardassian stasis-tube soldiers and/or Cardassian station sabotage/booby-traps"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "Two of O'Brien\u2019s team (Stolzoff and Pechetti) are brutally killed while under his command, turning the mission into a deadly nightmare and leaving him responsible for getting the survivors out.",
+      "type": "loss_and_grief",
+      "severity": "severe",
+      "inflicted_by": "Drugged Cardassian soldiers from the Third Battalion"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien\u2019s remaining crew continue to die (Boq'ta murdered; Amaro stabbed to death), and O'Brien realizes Garak has turned into the primary threat\u2014forcing O'Brien into a kill-or-be-killed posture against an ally.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Psychotropic-drug exposure causing Garak to become violently xenophobic/sadistic; Garak directly"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "Garak psychologically torments O'Brien by dredging up Setlik Three and accusing him of enjoying killing\u2014pushing O'Brien into anger, shame, and the fear that his wartime self is still inside him.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Garak (drugged), exploiting O'Brien\u2019s wartime trauma from Setlik Three"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien walks into a grotesque tableau: Garak has arranged the corpses of O'Brien\u2019s dead teammates (and the Cardassian soldiers) on the Promenade to \u2018watch\u2019\u2014a horror scene engineered to blame and break him.",
+      "type": "wtf",
+      "severity": "extreme",
+      "inflicted_by": "Garak (drugged) staging bodies as psychological warfare"
+    },
+    {
+      "episode": "522",
+      "title": "Empok Nor",
+      "series": "ds9",
+      "description": "O'Brien is forced into a brutal, personal fight with Garak while Nog is hostage; he takes repeated blows and has to use a risky phaser-overload blast to stop Garak\u2014nearly killing him and living with that intent.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Garak (drugged)"
+    },
+    {
+      "episode": "524",
+      "title": "Call To Arms",
+      "series": "ds9",
+      "description": "Keiko and the children have been evacuated to Earth for safety, leaving O'Brien separated from his family and emotionally distressed (missing them after only two days) amid an escalating war threat.",
+      "type": "family_endangered",
+      "severity": "moderate",
+      "inflicted_by": "The looming Dominion threat/impending war conditions forcing evacuation"
+    },
+    {
+      "episode": "524",
+      "title": "Call To Arms",
+      "series": "ds9",
+      "description": "O'Brien works under immediate life-or-death pressure aboard the Defiant while deploying the wormhole minefield, with enemy ships closing in and no ability to safely take evasive action without risking catastrophic premature detonation of the mines.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Dominion attack combined with the minefield deployment constraints"
+    },
+    {
+      "episode": "525",
+      "title": "A Time To Stand",
+      "series": "ds9",
+      "description": "O'Brien is visibly exhausted and emotionally fraying after months of continuous Dominion War retreat-and-engage fighting, snapping in front of Sisko and expressing bitterness and hopelessness about the slaughter and lack of progress.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Dominion War (prolonged combat stress, sleep deprivation, cumulative losses)"
+    },
+    {
+      "episode": "525",
+      "title": "A Time To Stand",
+      "series": "ds9",
+      "description": "O'Brien is caught in a sudden friendly-fire engagement when the USS Centaur mistakenly attacks their captured Jem'Hadar ship; the ship takes hits, systems are damaged, and they are forced into a risky border-crossing and return-fire situation while comms are down.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "USS Centaur (mistaken identity) and the inherent danger of operating a disguised enemy vessel with comms failure"
+    },
+    {
+      "episode": "525",
+      "title": "A Time To Stand",
+      "series": "ds9",
+      "description": "During the sabotage run on the ketracel-white depot, the bomb detonates early, slamming the ship with the edge of the blast; immediately afterward O'Brien reports catastrophic systems failure including loss of warp drive, effectively stranding them deep in enemy space with a projected seventeen-year sublight journey home.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Premature detonation/shockwave damage from their own explosive; enemy security net and hostile territory constraints"
+    },
+    {
+      "episode": "527",
+      "title": "Rocks And Shoals",
+      "series": "ds9",
+      "description": "Marooned after their runabout is disabled in an uncharted nebula and they crash/ditch on a hostile planet, leaving O'Brien stranded with no working systems and facing Jem'Hadar forces.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Uncharted dark-matter nebula/gravitational spike; wartime pursuit pressure; hostile environment"
+    },
+    {
+      "episode": "527",
+      "title": "Rocks And Shoals",
+      "series": "ds9",
+      "description": "Close-quarters ground engagement with Jem'Hadar forces while attempting to reach cover; O'Brien is under fire and forced into a life-or-death firefight on the shoreline.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Jem'Hadar attack (triggered by White withdrawal anxiety)"
+    },
+    {
+      "episode": "527",
+      "title": "Rocks And Shoals",
+      "series": "ds9",
+      "description": "Forced into an ethically brutal no-win scenario: participates in setting an ambush/crossfire designed to wipe out Jem'Hadar attackers, confronting the reality of killing trapped soldiers rather than winning a clean escape.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "War circumstances; Keevan\u2019s betrayal that engineers the massacre; Sisko\u2019s command decision"
+    },
+    {
+      "episode": "529",
+      "title": "Favour The Bold",
+      "series": "ds9",
+      "description": "O'Brien is on the Defiant while it is adrift, heavily damaged, venting plasma, with shields failing and weapons offline, making them a sitting duck as Jem'Hadar ships close to weapons range. He\u2019s forced to report how helpless they are seconds before an attack.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Dominion/Jem'Hadar attack and catastrophic ship damage"
+    },
+    {
+      "episode": "529",
+      "title": "Favour The Bold",
+      "series": "ds9",
+      "description": "O'Brien identifies an overwhelming Dominion fleet (1,254 ships) closing in\u2014confirming they are badly outnumbered and heading into a likely slaughter. This is a classic no-win setup where he has to be the bearer of terrifying odds.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Dominion war fleet / strategic situation of the war"
+    },
+    {
+      "episode": "530",
+      "title": "Sacrifice of Angels",
+      "series": "ds9",
+      "description": "O'Brien is on the Defiant during a massively outnumbered fleet engagement where Starfleet ships are destroyed around them and the Defiant is repeatedly battered, leaving them effectively alone and racing against the clock to stop the minefield detonation.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Dominion/Cardassian fleet superiority and the battle conditions"
+    },
+    {
+      "episode": "530",
+      "title": "Sacrifice of Angels",
+      "series": "ds9",
+      "description": "Communications are jammed mid-battle, isolating the Defiant from coordination with allied squadrons at a critical moment, increasing the odds of catastrophic loss.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Enemy electronic warfare (rotating EM pulse jamming)"
+    },
+    {
+      "episode": "530",
+      "title": "Sacrifice of Angels",
+      "series": "ds9",
+      "description": "The Defiant loses key defensive/offensive capabilities under fire: aft shields fail, forward shields drop dangerously low, and the cloaking device is destroyed\u2014leaving O'Brien and crew exposed in a losing fight.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Sustained enemy fire damaging ship systems"
+    },
+    {
+      "episode": "530",
+      "title": "Sacrifice of Angels",
+      "series": "ds9",
+      "description": "O'Brien faces an apparent suicide run: after the minefield detonates and Dominion reinforcements are expected, Sisko orders the Defiant into the wormhole anyway\u2014meaning O'Brien is preparing weapons for a hopeless one-ship-versus-thousands engagement.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Strategic desperation and imminent Dominion reinforcement threat"
+    },
+    {
+      "episode": "537",
+      "title": "One Little Ship",
+      "series": "ds9",
+      "description": "O'Brien is involuntarily miniaturized during the subspace anomaly mission and fears the change may be permanent when they discover they failed to re-enlarge after exiting the anomaly (reduced to roughly one centimetre).",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Subspace anomaly/miniaturisation field mechanics; mission circumstances"
+    },
+    {
+      "episode": "537",
+      "title": "One Little Ship",
+      "series": "ds9",
+      "description": "O'Brien and the others face imminent death when the Defiant\u2019s impulse prestart sequence superheats the plasma conduit they are flying through; O'Brien states plainly they will be vaporised if he can\u2019t find an exit, and they barely escape by ramming an inspection hatch as plasma flames chase them.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Defiant systems activation under Jem'Hadar control (impulse prestart)"
+    },
+    {
+      "episode": "537",
+      "title": "One Little Ship",
+      "series": "ds9",
+      "description": "O'Brien volunteers for an extremely dangerous EVA-like task inside the Defiant\u2019s bridge circuitry: he must leave the runabout and traverse live optronic circuitry at one-centimetre scale with only a temporary 'bubble' of air. He\u2019s at risk of suffocation and electrocution, becomes disoriented/hypoxic, and is shown gasping for air while rushing to complete the rewiring before passing out.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Miniaturization side-effects (unbreathable atmosphere at their scale), live electrical systems, time pressure while Defiant is under Jem'Hadar control"
+    },
+    {
+      "episode": "537",
+      "title": "One Little Ship",
+      "series": "ds9",
+      "description": "After the mission, O'Brien (and Bashir) appear to have not fully returned to normal size\u2014still a couple of centimetres shorter\u2014meaning the bizarre, invasive miniaturisation effects may be lingering and require immediate medical attention.",
+      "type": "wtf",
+      "severity": "moderate",
+      "inflicted_by": "Incomplete reversal of anomaly/miniaturisation process"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Forced to live undercover among Orion Syndicate criminals, repeatedly reminded that if his cover is blown he will be killed; he\u2019s pressured to take risks and prolong the assignment even after he\u2019s delivered the key intel.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Starfleet Intelligence (mission), Orion Syndicate (lethal threat)"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Emotional isolation and inability to contact Keiko: he asks for a way to tell his wife he\u2019s alive/okay and is refused for operational security.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Starfleet Intelligence operational restrictions (Chadwick)"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Witnesses brutal murder at close range and is powerless to stop it: Bilby shoots and then executes Yint, with O'Brien trying to intervene.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Bilby (Orion Syndicate violence)"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Watching an associate executed and realising how precarious his own position is: Flith is shot dead during a loyalty purge, and O'Brien is singled out as a suspected traitor.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Raimus\u2019s syndicate enforcement; Dominion Vorta influence; bartender as executioner"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Moral injury/betrayal by his own side: learns Starfleet Intelligence intends to let the Klingons kill Bilby\u2019s crew (rather than arrest), and that Chadwick lied to keep O'Brien compliant. O'Brien snaps and knocks Chadwick out.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Starfleet Intelligence (Chadwick)"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Crushing guilt and grief: O'Brien confesses his true identity to Bilby to try to save him; Bilby realises he\u2019s \u2018dead already\u2019 because he witnessed for O\u2019Brien, fears Syndicate retaliation against his family, and goes to his death. O'Brien later says he \u201ckilled him\u201d by betraying his trust.",
+      "type": "loss_and_grief",
+      "severity": "extreme",
+      "inflicted_by": "Starfleet Intelligence operation; Orion Syndicate code of \u2018witnessing\u2019; Dominion/Syndicate power structure"
+    },
+    {
+      "episode": "539",
+      "title": "Honour Among Thieves",
+      "series": "ds9",
+      "description": "Collateral family endangerment (through Bilby\u2019s plight) intensifies O\u2019Brien\u2019s moral anguish: Bilby explicitly says turning himself in would trigger the Syndicate to go after his wife and children, leaving O\u2019Brien trapped between saving Bilby and condemning an innocent family.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Orion Syndicate retaliation structure under Raimus"
+    },
+    {
+      "episode": "540",
+      "title": "Change Of Heart",
+      "series": "ds9",
+      "description": "Keiko has been away for six months, and O'Brien admits he\u2019s obsessively throwing himself into challenges (like beating Quark at tongo) specifically to keep his mind off her absence\u2014an understated but real emotional strain and loneliness.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Keiko\u2019s prolonged absence / separation (circumstances off-screen)"
+    },
+    {
+      "episode": "540",
+      "title": "Change Of Heart",
+      "series": "ds9",
+      "description": "O'Brien\u2019s plan to beat Quark collapses when Bashir gets manipulated and they lose their buy-in\u2014O'Brien is frustrated and disappointed, but it\u2019s mainly a bruised ego and a reminder that his chosen distraction isn\u2019t working.",
+      "type": "professional_indignity",
+      "severity": "minor",
+      "inflicted_by": "Quark (psychological gamesmanship during tongo)"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien\u2019s daughter Molly falls into an ancient time portal in front of him despite his attempt to grab her, instantly separating them and leaving her stranded ~300 years in the past.",
+      "type": "family_endangered",
+      "severity": "extreme",
+      "inflicted_by": "Ancient alien time portal/accident"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien endures prolonged helplessness and fear while obsessively trying to reactivate the unstable portal and retrieve Molly, under intense emotional strain with Keiko and a crying infant nearby.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Portal instability/unknown technology; crisis pressure"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "Instead of rescuing child-Molly, O'Brien brings back an eighteen-year-old feral Molly\u2014realizing he \u2018missed\u2019 ten years of her life\u2014forcing him and Keiko to face a traumatized stranger who is still their daughter.",
+      "type": "psychological_trauma",
+      "severity": "extreme",
+      "inflicted_by": "Temporal displacement error caused by portal/field instability"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien is physically injured when the feral Molly bites him during her panic response right after being brought back.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Traumatized Molly (fear response)"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien watches Molly\u2019s severe institutionalization risk unfold: she can\u2019t tolerate confinement, repeatedly slams into the holding-cell forcefield in a frantic attempt to get \u2018home,\u2019 while he begs to stop it and fears she\u2019ll die if kept caged.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Security confinement/forcefield; Molly\u2019s trauma"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien experiences intense parental horror and guilt when Molly, overwhelmed, becomes violent in public\u2014culminating in a stabbing\u2014and the station treats her as a dangerous criminal; he faces the prospect of her being incarcerated and taken away to a long-term care facility.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Molly\u2019s trauma; holosuite interruption; legal/medical system response"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "Major relationship strain and shared desperation: Keiko confronts O\u2019Brien for secretly planning something; he admits a plan with \u2018consequences,\u2019 leading to the agonizing decision to send Molly back alone into the past and destroy the portal\u2014accepting they will never see her again.",
+      "type": "relationship_strain",
+      "severity": "severe",
+      "inflicted_by": "Crisis pressure; no acceptable institutional options"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "O'Brien commits serious wrongdoing under duress\u2014drugging (hypo-spraying) a deputy and attempting to steal a runabout while carrying his sedated daughter\u2014putting his career, freedom, and identity at risk to save Molly from confinement.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Institutional constraints; imminent separation from Molly"
+    },
+    {
+      "episode": "548",
+      "title": "Time's Orphan",
+      "series": "ds9",
+      "description": "Heartbreaking parental sacrifice: O\u2019Brien sends the older Molly back through the portal to the past\u2014effectively choosing to lose her forever\u2014while Keiko cries; he prepares to destroy the portal as she steps through, and she comforts them with \u2018Molly loves you\u2019 before erasing herself from existence.",
+      "type": "loss_and_grief",
+      "severity": "extreme",
+      "inflicted_by": "Time paradox/portal; necessity of preventing her capture and confinement"
+    },
+    {
+      "episode": "549",
+      "title": "The Sound Of Her Voice",
+      "series": "ds9",
+      "description": "O'Brien absorbs and internalizes Lisa Cusak\u2019s repeated distress calls for days, listening to her fear of dying alone while he cannot answer her\u2014creating helplessness and obsessive guilt as he fails to establish two-way communications.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Technical limitations/rotating subspace frequency; Lisa\u2019s ongoing pleas; the situation of a stranded officer"
+    },
+    {
+      "episode": "549",
+      "title": "The Sound Of Her Voice",
+      "series": "ds9",
+      "description": "Combat-stress and emotional isolation: O\u2019Brien confides he feels detached from everyone, fearing people won\u2019t be there tomorrow, and admits he can\u2019t talk to friends or his wife about it\u2014an explicit war-related mental health crisis.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "The Dominion War; prolonged combat exposure; fear of loss"
+    },
+    {
+      "episode": "549",
+      "title": "The Sound Of Her Voice",
+      "series": "ds9",
+      "description": "No-win rescue scenario: O\u2019Brien proposes pushing Defiant past safe limits (bleeding power from phaser reserves) to save Lisa, knowingly risking the ship \u2018tearing herself apart\u2019 and leaving them vulnerable\u2014stakes-laden responsibility and moral pressure.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Time pressure of Lisa\u2019s dying window; Defiant\u2019s structural limits; wartime threat environment"
+    },
+    {
+      "episode": "549",
+      "title": "The Sound Of Her Voice",
+      "series": "ds9",
+      "description": "High-risk barrier penetration and potential crash: O\u2019Brien is on the shuttle as it\u2019s violently damaged entering the metrion radiation barrier (shield failure, power grid offline, navigation compromised), facing a real possibility of dying like the Olympia crew.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Metrion radiation barrier/gravimetric stresses; mission necessity"
+    },
+    {
+      "episode": "549",
+      "title": "The Sound Of Her Voice",
+      "series": "ds9",
+      "description": "Crushing reveal and grief: After days of bonding and trying to save Lisa, O\u2019Brien learns she\u2019s been dead for over three years\u2014meaning his efforts couldn\u2019t possibly succeed. He must process the surreal time-shift tragedy and mourn a friend he never met in person.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Metrion radiation barrier causing time-shifted subspace signals; fate/time paradox"
+    },
+    {
+      "episode": "551",
+      "title": "Image In The Sand",
+      "series": "ds9",
+      "description": "O'Brien signs on to accompany Dr. Bashir on what they openly acknowledge is likely a suicidal combat mission (to help Worf 'win a great battle' so Jadzia can enter Sto-vo-kor), knowingly putting his own life at risk purely out of loyalty and protectiveness toward his friend.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Wartime conditions and Bashir's decision to join a high-risk Klingon mission; Worf's grief-driven belief system"
+    },
+    {
+      "episode": "551",
+      "title": "Image In The Sand",
+      "series": "ds9",
+      "description": "O'Brien is left visibly wrecked (hangover/sickness) after trying to drink competitively with Worf as part of an intervention attempt\u2014minor physical suffering used as the price of helping a traumatized friend.",
+      "type": "physical_injury",
+      "severity": "minor",
+      "inflicted_by": "Alcohol overconsumption from trying to keep pace with a Klingon (self-inflicted during a support attempt)"
+    },
+    {
+      "episode": "554",
+      "title": "Take Me Out To The",
+      "series": "ds9",
+      "description": "O'Brien suffers a serious baseball-practice injury (torn rotator cuff/shoulder damage) that sidelines him from playing, costing him a spot at third base and forcing him into a coaching role instead of participating.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Accident during baseball practice/training; overexertion and inexperience with the sport"
+    },
+    {
+      "episode": "555",
+      "title": "Chrysalis",
+      "series": "ds9",
+      "description": "Bashir blows off O'Brien\u2019s planned Thursday holosuite/drinks hangout (O\u2019Brien has been waiting all night), leaving O\u2019Brien sitting alone for hours and feeling deprioritized despite trying to be supportive.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Bashir\u2019s distraction/forgetfulness due to Sarina and his own emotional investment"
+    },
+    {
+      "episode": "556",
+      "title": "Treachery, Faith and",
+      "series": "ds9",
+      "description": "Sisko imposes an impossible deadline: O\u2019Brien is ordered to replace the Defiant\u2019s graviton stabiliser in three days despite supply saying it will take three weeks, setting him up for failure and intense pressure.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Captain Sisko / wartime operational pressure / supply shortage"
+    },
+    {
+      "episode": "556",
+      "title": "Treachery, Faith and",
+      "series": "ds9",
+      "description": "O\u2019Brien\u2019s authorization code is abused by Nog, creating a crisis: the Captain\u2019s desk is removed from Sisko\u2019s office (and later replaced with a wrong desk), leaving O\u2019Brien facing Kira\u2019s wrath and the looming threat of Sisko\u2019s return.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "Nog (misuse of O\u2019Brien\u2019s authorization code)"
+    },
+    {
+      "episode": "556",
+      "title": "Treachery, Faith and",
+      "series": "ds9",
+      "description": "The situation escalates when Martok\u2019s personal shipment goes missing under O\u2019Brien\u2019s authorization, and Martok implicitly threatens consequences unless it\u2019s recovered by the next day.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Nog (continued use of O\u2019Brien\u2019s authorization code), compounded by Martok\u2019s authority and anger"
+    },
+    {
+      "episode": "556",
+      "title": "Treachery, Faith and",
+      "series": "ds9",
+      "description": "O\u2019Brien is trapped in escalating fallout as Sisko returns and immediately tightens the screws again: despite the stabiliser chaos, Sisko demands it online in two hours (not eight), forcing O\u2019Brien into another no-win crunch.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Captain Sisko / wartime tempo / command pressure"
+    },
+    {
+      "episode": "561",
+      "title": "Prodigal Daughter",
+      "series": "ds9",
+      "description": "O'Brien goes missing on New Sydney while trying to track down Morica Bilby. He is found being beaten by Nausicaans and brought in wearing handcuffs, visibly injured (bruised/beaten, jaw hit).",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Orion Syndicate enforcers (Nausicaans) and rough handling by local police (Fuchida hits him in the jaw; he is cuffed)."
+    },
+    {
+      "episode": "561",
+      "title": "Prodigal Daughter",
+      "series": "ds9",
+      "description": "O'Brien discovers Morica Bilby is dead and personally handles the grim details: he finds her partially decomposed body in an industrially polluted river and confirms her identity via DNA scan, concluding she was murdered by the Orion Syndicate.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "Orion Syndicate violence (implied murder) and the traumatic circumstances of the discovery (corpse in solvent-contaminated river)."
+    },
+    {
+      "episode": "561",
+      "title": "Prodigal Daughter",
+      "series": "ds9",
+      "description": "O'Brien is put into a no-win situation: he tries to investigate Morica's death without jurisdiction on a non-Federation world, is physically attacked for it, and is warned by an Orion Syndicate agent (Bokar) to leave the system 'before something happens to him.'",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Orion Syndicate influence and New Sydney's limited/hostile law enforcement environment."
+    },
+    {
+      "episode": "566",
+      "title": "Badda-Bing, Badda-Bang",
+      "series": "ds9",
+      "description": "O'Brien discovers the holosuite is malfunctioning in a way he can't override: his attempts to delete Frankie Eyes/Cicci and freeze the program fail, leaving him unable to protect Vic or control the environment without wiping Vic's memory (effectively killing Vic as a person). He\u2019s forced to choose between 'fixing' the system and preserving Vic\u2019s continuity.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Felix\u2019s hidden 'jack-in-the-box' code / holosuite malfunction constraints"
+    },
+    {
+      "episode": "566",
+      "title": "Badda-Bing, Badda-Bang",
+      "series": "ds9",
+      "description": "During the casino heist distraction, O'Brien is made the fall guy in a staged accusation and is hauled off for a humiliating 'security' procedure: he\u2019s taken away to be strip-searched.",
+      "type": "professional_indignity",
+      "severity": "moderate",
+      "inflicted_by": "The holosuite casino security response (triggered by the crew\u2019s plan)"
+    },
+    {
+      "episode": "570",
+      "title": "The Changing Face of",
+      "series": "ds9",
+      "description": "Helplessly watches the Defiant get crippled by the Breen energy-dissipater weapon; can\u2019t restore power, then has to abandon ship moments before it explodes\u2014losing the ship he serves on and barely escaping with his life.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Breen energy dissipater weapon / Dominion-Breen forces in the Chin'toka battle"
+    },
+    {
+      "episode": "571",
+      "title": "When It Rains...",
+      "series": "ds9",
+      "description": "O'Brien helps Bashir piece together that Section 31 likely created the morphogenic virus, deliberately infected Odo, and used him as an unwitting carrier\u2014meaning Odo is being left to die and that Starfleet/Section 31 are covering up an attempted genocide. O'Brien is forced into a paranoid, high-stakes conspiracy where even involving Sisko could get them stopped (or worse).",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Section 31 (implied) and Starfleet\u2019s classification/cover-up apparatus"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "Sloan uses a veiled threat against Keiko and O\u2019Brien\u2019s children to intimidate him while Sloan is trapped on a biobed under forcefield.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Luther Sloan / Section 31 intimidation tactics"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "O\u2019Brien is shot in the ribs (and experiences full pain) while trapped inside Sloan\u2019s mindscape, during an armed confrontation with a Section 31 \u2018agent\u2019.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Sloan\u2019s mind/defenses manifesting as a Section 31 agent; mental-link sensory feedback"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "O\u2019Brien faces imminent death when Bashir becomes too weak to trigger the exit mechanism from the mind-link; O\u2019Brien believes they may die trapped in Sloan\u2019s mind, and worries about Keiko and the kids not knowing why he\u2019s gone.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Sloan\u2019s collapsing brain + mind-link mechanism; injury-induced weakness preventing escape"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "Relationship strain surfaces under crisis: O\u2019Brien fixates on Keiko and the children as he anticipates dying, and clashes with Bashir during a raw exchange that touches a long-running sore point (\u201cShe always said I liked you more than I liked her\u201d).",
+      "type": "relationship_strain",
+      "severity": "moderate",
+      "inflicted_by": "Crisis-induced stress and perceived impending death; emotional pressure of the situation"
+    },
+    {
+      "episode": "573",
+      "title": "Extreme Measures",
+      "series": "ds9",
+      "description": "Reality-breaking psychological ordeal: O\u2019Brien realizes their \u2018return\u2019 to normal life is a fabrication\u2014Sloan is still manipulating their perceptions, and the environment destabilizes as Sloan\u2019s mind dies, forcing O\u2019Brien through a collapsing, violent mindscape while racing the clock.",
+      "type": "wtf",
+      "severity": "severe",
+      "inflicted_by": "Sloan\u2019s mind using their memories; mental link persisting as Sloan dies"
+    },
+    {
+      "episode": "575",
+      "title": "What You Leave Behind",
+      "series": "ds9",
+      "description": "During the final battle above Cardassia, O'Brien suffers a serious shoulder injury (likely dislocation or similar), requiring on-the-spot treatment by Bashir while the Defiant is being rocked by impacts. He\u2019s in pain, under fire, and forced to keep working until Sisko orders him to Sickbay.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Dominion/Breen battle damage to the Defiant (combat impacts)"
+    },
+    {
+      "episode": "575",
+      "title": "What You Leave Behind",
+      "series": "ds9",
+      "description": "O'Brien faces the emotional pain of leaving DS9 and separating from his closest friendship (Bashir). In the middle of combat, he breaks the news that he\u2019s moving back to Earth after the war\u2014an abrupt, high-stress goodbye moment that hits both of them hard.",
+      "type": "psychological_trauma",
+      "severity": "moderate",
+      "inflicted_by": "War-driven life changes / impending separation"
+    },
+    {
+      "episode": "575",
+      "title": "What You Leave Behind",
+      "series": "ds9",
+      "description": "O\u2019Brien experiences significant family-separation stress: he prepares to go into a potentially fatal final battle while trying to \u2018parent\u2019 from a distance\u2014reminding Keiko about Kirayoshi\u2019s checkup, warning Keiko not to stay up too late, and repeatedly worrying despite her reassurance. The scene underscores the danger to him (and what it would mean for his family) as he departs for combat.",
+      "type": "family_endangered",
+      "severity": "moderate",
+      "inflicted_by": "Dominion War / imminent combat deployment"
+    },
+    {
+      "episode": "133",
+      "title": "Unnatural Selection",
+      "series": "tng",
+      "description": "O'Brien must execute a high-stakes quarantine transport using styrolite/stasis timing adjustments, where being even slightly wrong could expose the Enterprise to the same rapid-aging plague that killed the Lantree crew. The situation carries implicit life-or-death pressure and fear of catastrophic failure, even though he is not personally infected.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "The unknown contagion/rapid-aging crisis and quarantine conditions; command urgency"
+    },
+    {
+      "episode": "133",
+      "title": "Unnatural Selection",
+      "series": "tng",
+      "description": "O'Brien realizes the transporter biofilter is useless against the outbreak, meaning normal safety measures cannot protect the crew. He has to deliver the bad news and help improvise a risky, unprecedented workaround under time pressure as Pulaski rapidly ages off-ship.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Unknown pathogen effects that bypass transporter biofilters; the emergency involving Pulaski"
+    },
+    {
+      "episode": "133",
+      "title": "Unnatural Selection",
+      "series": "tng",
+      "description": "O'Brien undertakes dangerous, irreversible transporter modifications where failure would effectively kill Pulaski (no reverse-transport possible). He has to proceed knowing the transport is 'one way only' and watch Pulaski begin materializing as an aged body before the fix finally takes, narrowly averting her death.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "The rapid-aging genetic alteration; constraints of transporter technology; time pressure"
+    },
+    {
+      "episode": "186",
+      "title": "The Wounded",
+      "series": "tng",
+      "description": "O'Brien is forced to relive and confess a formative wartime trauma: during the Setlik III massacre aftermath he killed a Cardassian soldier at maximum phaser setting, watching him be incinerated in front of terrified civilians. He frames it as losing a part of himself\u2014\"what I became because of you\"\u2014showing lasting psychological damage and moral injury.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "The Cardassian-Federation war and the Setlik III raid; the immediate trigger is combat with Cardassian soldiers and civilian massacre conditions."
+    },
+    {
+      "episode": "186",
+      "title": "The Wounded",
+      "series": "tng",
+      "description": "O'Brien is pulled back into wartime grief and survivor memory when Maxwell quizzes him about Setlik\u2014confirming the death of their comrade Will 'Stompie' Kayden\u2014and has O'Brien sing their war song with him. This forces O'Brien to re-engage with loss and the emotional residue of the massacre-era fighting.",
+      "type": "loss_and_grief",
+      "severity": "moderate",
+      "inflicted_by": "Maxwell's obsession with the past and the Setlik III trauma; the underlying cause is the war and the death of comrades."
+    },
+    {
+      "episode": "186",
+      "title": "The Wounded",
+      "series": "tng",
+      "description": "O'Brien is placed in an impossible, high-stakes position: to prevent a firefight that could spark a war, he volunteers to beam through the Phoenix's shield cycle window and boards Maxwell's ship unarmed, immediately facing Maxwell at phaser-point. His life is at risk and he must emotionally de-escalate his former captain under extreme pressure.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Maxwell's mutiny/escalation; the broader Federation-Cardassian crisis; immediate threat is Maxwell holding him at gunpoint."
+    },
+    {
+      "episode": "205",
+      "title": "Disaster",
+      "series": "tng",
+      "description": "O'Brien is on the Bridge when the Enterprise is struck by a quantum filament; primary life support fails, the ship goes dark, key systems go offline, and he immediately finds Lieutenant Monroe dead while the Bridge crew is trapped and cut off from the rest of the ship by automatic confinement/isolation bulkheads.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Quantum filament impact; automated confinement/isolation protocols; cascading system failures"
+    },
+    {
+      "episode": "205",
+      "title": "Disaster",
+      "series": "tng",
+      "description": "O'Brien is unable to determine whether Keiko survived the disaster and learns sensors can\u2019t localize life signs to Ten Forward; he\u2019s left in agonizing uncertainty about his heavily pregnant wife\u2019s status.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Shipwide sensor/computer failures caused by the quantum filament damage"
+    },
+    {
+      "episode": "205",
+      "title": "Disaster",
+      "series": "tng",
+      "description": "O'Brien faces a no-win ethical crisis as the antimatter containment field fails; Ensign Ro urges immediate saucer separation (effectively abandoning anyone in the drive section). O\u2019Brien is forced to argue against sacrificing possible survivors\u2014implicitly including colleagues\u2014while knowing delay could kill everyone if the ship explodes.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Antimatter containment failure triggered by the quantum filament; command pressure from Ro\u2019s utilitarian triage proposal"
+    },
+    {
+      "episode": "205",
+      "title": "Disaster",
+      "series": "tng",
+      "description": "O\u2019Brien is on the knife-edge of imminent shipwide annihilation: he diagnoses and manually counters a thermal inversion/overheat in the power coupling as the antimatter containment field nears collapse\u2014an 'any second now' scenario where failure means the Enterprise explodes.",
+      "type": "impossible_situation",
+      "severity": "extreme",
+      "inflicted_by": "Cascading containment/power coupling failure stemming from the filament-induced polarity shift"
+    },
+    {
+      "episode": "215",
+      "title": "Power Play",
+      "series": "tng",
+      "description": "O'Brien volunteers to beam down through extreme electromagnetic interference with only a pattern enhancer\u2014explicitly warned he could rematerialise 'in a million pieces'\u2014risking a lethal transport accident to rescue the crashed away team.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Hazardous EM interference on the moon; urgent rescue circumstances."
+    },
+    {
+      "episode": "215",
+      "title": "Power Play",
+      "series": "tng",
+      "description": "O'Brien is struck by lightning on the moon\u2019s surface during the extraction attempt, knocking him down in the middle of the storm front that carries the alien entities.",
+      "type": "physical_injury",
+      "severity": "moderate",
+      "inflicted_by": "Lightning/electromagnetic storm on the moon."
+    },
+    {
+      "episode": "215",
+      "title": "Power Play",
+      "series": "tng",
+      "description": "O'Brien is possessed by an anionic alien prisoner consciousness (Essex crew impersonation), losing control of his body and being forced to participate in violence, hostage-taking, and threats against crewmates and civilians.",
+      "type": "psychological_trauma",
+      "severity": "severe",
+      "inflicted_by": "Anionic energy lifeforms/prisoner entities from the moon superimposing neural patterns during transport."
+    },
+    {
+      "episode": "215",
+      "title": "Power Play",
+      "series": "tng",
+      "description": "O'Brien terrorises and psychologically violates his wife Keiko while possessed\u2014forcing her to the floor at phaser-point in Ten Forward, then later dredging up intimate memories (bracelet/early romance) and attempts to kiss her against her will, frightening her into screaming for him to get away.",
+      "type": "relationship_strain",
+      "severity": "severe",
+      "inflicted_by": "Possessing entity using O'Brien\u2019s memories and body to control and intimidate Keiko."
+    },
+    {
+      "episode": "215",
+      "title": "Power Play",
+      "series": "tng",
+      "description": "O'Brien\u2019s child is directly endangered during the siege: Molly is present in Ten Forward amid a phaser firefight, then is seized/used as leverage during the 'pick one to die' ultimatum, with possessed O'Brien helping facilitate her being taken as a hostage.",
+      "type": "family_endangered",
+      "severity": "severe",
+      "inflicted_by": "Possessed Troi/Data/O'Brien and their hostage-taking tactics; broader firefight conditions."
+    },
+    {
+      "episode": "215",
+      "title": "Power Play",
+      "series": "tng",
+      "description": "O'Brien is subjected to an attempted exorcism via plasma shock: he visibly writhes in agony as the forced 'pain receptors' tactic is used to drive the entity out of him\u2014only for the energy to re-enter when the attempt is aborted.",
+      "type": "physical_injury",
+      "severity": "severe",
+      "inflicted_by": "Enterprise crew\u2019s forced pain-induction plan (plasma shock) to expel the entities; tactical timing failure leads to repeat violation as entities re-enter."
+    },
+    {
+      "episode": "228",
+      "title": "Realm of Fear",
+      "series": "tng",
+      "description": "O'Brien is compelled to run a highly unstable \u2018bridged\u2019 transport into the plasma streamer\u2019s interference, with the explicit warning that return transport may fail; he has to calmly minimize the danger while sending the away team one-by-one through a longer, rougher transport cycle.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Plasma streamer ionic interference; mission urgency/command orders"
+    },
+    {
+      "episode": "228",
+      "title": "Realm of Fear",
+      "series": "tng",
+      "description": "O'Brien is placed in a tense, ethically fraught position when Barclay\u2014agitated and desperate\u2014orders an unnecessary back-and-forth transport and demands O\u2019Brien deliberately recreate an in-beam ionic fluctuation, increasing the risk of contamination/accident.",
+      "type": "impossible_situation",
+      "severity": "moderate",
+      "inflicted_by": "Barclay\u2019s panic-driven insistence; the dangerous transporter conditions"
+    },
+    {
+      "episode": "228",
+      "title": "Realm of Fear",
+      "series": "tng",
+      "description": "O'Brien has to hold Barclay \u2018suspended\u2019 in the transporter at degrading signal resolution\u2014an explicitly life-threatening transport condition where pattern loss becomes possible\u2014while senior staff push for more dispersion. He is the one watching the readouts hit critical thresholds and repeatedly warns they must rematerialize before Barclay is lost.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Alien microbes/streamer contamination driving the procedure; La Forge\u2019s demands to push dispersion; transporter physics limits"
+    },
+    {
+      "episode": "228",
+      "title": "Realm of Fear",
+      "series": "tng",
+      "description": "During the suspended transport, O\u2019Brien detects an alarming mass increase (\u2018something in the beam\u2019) and has to respond in real time to a transporter-room emergency\u2014force fields, security call, and a risky rematerialization\u2014culminating in unexpected materialization of Barclay holding a lost Yosemite crewmember.",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Alien microbes and residual plasma-streamer energy affecting the transporter buffer"
+    },
+    {
+      "episode": "233",
+      "title": "Rascals",
+      "series": "tng",
+      "description": "O'Brien is unable to get a transporter pattern lock on the shuttle crew as the shuttle is coming apart, then successfully beams them out but reports a major mass discrepancy and fears he may have lost one of them (life-or-death, high-stakes transporter failure under extreme time pressure).",
+      "type": "impossible_situation",
+      "severity": "severe",
+      "inflicted_by": "Energy field/molecular reversion field interference masking the transporter patterns; ticking clock as the shuttle disintegrates"
+    },
+    {
+      "episode": "233",
+      "title": "Rascals",
+      "series": "tng",
+      "description": "Keiko is transformed into a child, creating acute marital strain and ethical/emotional distress for O'Brien: he cannot relate to her as a spouse in a child's body, pulls away from her physical affection, and they confront the possibility the change could be permanent, threatening their marriage and family stability (including parenting their daughter).",
+      "type": "relationship_strain",
+      "severity": "severe",
+      "inflicted_by": "Transporter accident caused by the reversion field eliminating key developmental sequences; the resulting de-aging"
+    },
+    {
+      "episode": "233",
+      "title": "Rascals",
+      "series": "tng",
+      "description": "O'Brien is captured during the Ferengi takeover and held at phaser-point under guard in the transporter room, forced into compliance as the Ferengi commandeer the ship and begin transporting the adult crew to the surface as slave labor.",
+      "type": "false_accusation",
+      "severity": "moderate",
+      "inflicted_by": "Ferengi raiders under DaiMon Lurin"
+    }
+  ]
+}

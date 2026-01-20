@@ -1,0 +1,88 @@
+{
+  "episode_num": "531",
+  "episode_title": "You Are Cordially",
+  "moments": [
+    {
+      "description": "Martok characterizes Worf as obsessively single-minded about his wedding and then about Alexander, implying Worf’s focus comes in intense bursts rather than steady, healthy engagement—more fixation than consistent parenting.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Sisko meets Martok; Martok discusses Worf’s behavior aboard the Rotarran leading up to the wedding and Alexander’s arrival.",
+      "alexander_reaction": "not present",
+      "worf_justification": "not present (Martok’s observation)",
+      "lines": [
+        "MARTOK: At least if he's busy he'll stop going on about this wedding of his.",
+        "MARTOK: There were times aboard the Rotarran he nearly drove me mad. Until his son arrived, it was all he could talk about. Then Alexander became all he could talk about. The man is nothing if not single-minded."
+      ]
+    },
+    {
+      "description": "Worf is already planning around Alexander’s departure in a way that underscores how little time he expects to have with his son (“it may be a long time before you see him again”), normalizing long separations rather than addressing them. The scene highlights Worf’s pattern of distance/absence from Alexander even when he’s physically present.",
+      "fail_type": "absence",
+      "severity": "moderate",
+      "context": "At Quark’s, Dax pushes to move the wedding to DS9 specifically so Alexander can attend before he ships out.",
+      "alexander_reaction": "Happy and eager to be included; accepts role enthusiastically.",
+      "worf_justification": "Implicit resignation to duty/assignments (accepting that he may not see Alexander for a long time).",
+      "lines": [
+        "DAX: ...let's do it here. This week, before Alexander leaves.",
+        "DAX: ...it may be a long time before you see him again.",
+        "WORF: ...I want you to be my Tawi'Yan.",
+        "ALEXANDER: Me? Really? Oh, that's great!"
+      ]
+    },
+    {
+      "description": "Worf enforces rigid Klingon ritual rules in a cold, authoritarian way with Alexander during Kal’Hyah (no food, multi-day fast, endurance trials), pushing ‘warrior’ deprivation expectations onto a son who openly admits he barely knows Klingon culture. This prioritizes tradition over Alexander’s wellbeing and sets him up for failure/embarrassment.",
+      "fail_type": "impossible_expectations",
+      "severity": "moderate",
+      "context": "Holosuite Kal’Hyah trial begins; Alexander is present with the older officers and is clearly out of his depth culturally/physically.",
+      "alexander_reaction": "Tries to participate anyway; later struggles physically and passes out but insists on continuing.",
+      "worf_justification": "Klingon tradition/ritual necessity: “the path of clarity,” “six trials,” fasting.",
+      "lines": [
+        "ALEXANDER: You're asking me? I can barely say my name in Klingon.",
+        "WORF: The food is not to be eaten.",
+        "WORF: It is here to tempt us into breaking our fast.",
+        "WORF: There are six trials we must face on the path to Kal'Hyah... deprivation...",
+        "WORF: Blood, pain, sacrifice, anguish and death."
+      ]
+    },
+    {
+      "description": "Alexander visibly collapses under the ordeal; Worf’s response is to intensify the trial anyway, showing emotional distance and prioritizing endurance ritual over his son’s safety/limits.",
+      "fail_type": "prioritizing_honor",
+      "severity": "severe",
+      "context": "Holosuite cave during Kal’Hyah; Alexander has passed out from heat/fasting. Bashir and O’Brien suggest reducing the heat.",
+      "alexander_reaction": "Disoriented (“Grandma?”), asks for water, then overcompensates by demanding the fire be stoked and insisting he’ll endure.",
+      "worf_justification": "Compliance with the ritual and Alexander’s stated wish to continue; honoring the trial’s purpose.",
+      "lines": [
+        "(Alexander has passed out.)",
+        "O'BRIEN: Maybe we should turn down the heat, you know, for Alexander's sake.",
+        "ALEXANDER: ...I just need some water.",
+        "MARTOK: The whole point is to push yourself to the limits of your endurance.",
+        "ALEXANDER: ...Stoke the fire again!",
+        "WORF: As you wish."
+      ]
+    },
+    {
+      "description": "Worf models an extreme, self-harming warrior ethos in front of Alexander—framing the pre-wedding ‘journey’ as blood, pain, anguish, death—reinforcing toxic Klingon masculinity and the idea that suffering is virtue. This is poor role-modeling for a damaged, approval-seeking son.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Kal’Hyah sequence; Worf leads the trials and announces ‘trial of blood’ while Alexander participates alongside senior officers.",
+      "alexander_reaction": "Present; earlier tries to prove himself despite physical limits.",
+      "worf_justification": "Klingon cultural tradition; spiritual journey required for marriage.",
+      "lines": [
+        "WORF: There are six trials... Blood, pain, sacrifice, anguish and death.",
+        "WORF: Now begins the trial of blood.",
+        "MARTOK: Let rivers flow from our veins."
+      ]
+    },
+    {
+      "description": "When the wedding status whiplashes due to Worf’s stubbornness, Alexander anxiously asks what happened. Worf responds with confusing, evasive phrasing that avoids owning his part (“She refused to not change her mind”), offering Alexander no emotional clarity and modeling deflection rather than accountability.",
+      "fail_type": "emotional_neglect",
+      "severity": "mild",
+      "context": "Quark’s: Sisko/Martok indicate the wedding is back on; Worf returns and immediately contradicts that, creating chaos. Alexander tries to understand.",
+      "alexander_reaction": "Concerned/confused; seeks information and stability: “Father, what happened?”",
+      "worf_justification": "Implied blame-shifting onto Dax; pride/tradition conflict.",
+      "lines": [
+        "ALEXANDER: Father, what happened?",
+        "WORF: She refused to not change her mind. The wedding is still off."
+      ]
+    }
+  ]
+}

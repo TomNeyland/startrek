@@ -1,0 +1,16 @@
+{
+  "episode_num": "51",
+  "episode_title": "Return To Tomorrow",
+  "creatures": [
+    {
+      "name": "insects",
+      "creature_type": "animal",
+      "context": "Used in a simile by McCoy to compare humans with the powerful alien minds encountered on the dead planet.",
+      "description": "An order of invertebrate insects; used here as a metaphor to show relative size/power.",
+      "lines": [
+        "They're giants, and we're insects beside them."
+      ],
+      "is_simile": true
+    }
+  ]
+}

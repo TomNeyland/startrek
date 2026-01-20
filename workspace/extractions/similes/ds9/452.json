@@ -1,0 +1,15 @@
+{
+  "episode_num": "452",
+  "episode_title": "The Abandoned",
+  "series": "ds9",
+  "similes": [
+    {
+      "line": "anything as complex as a humanoid.",
+      "speaker": "UNKNOWN",
+      "adjective": "complex",
+      "referent": "humanoid",
+      "referent_type": "fauna",
+      "is_scifi": true
+    }
+  ]
+}

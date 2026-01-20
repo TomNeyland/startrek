@@ -1,0 +1,36 @@
+{
+  "episode_num": "14",
+  "episode_title": "The Galileo Seven",
+  "creatures": [
+    {
+      "name": "giant ape",
+      "creature_type": "animal",
+      "context": "Latimer is attacked on Taurus Two; Gaetano describes the attacker as 'like a giant ape' in conversation.",
+      "description": "An ape-like predator encountered on Taurus Two; described as giant by Gaetano's observation.",
+      "lines": [
+        "GAETANO: It was like a giant ape."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "Huge, furry anthropoid creatures",
+      "creature_type": "monster",
+      "context": "Kelowitz reports encountering large, furry anthropoid life forms on Taurus Two during the stand-off.",
+      "description": "Alien life forms, anthropoid, much larger than Earth life; up to ten to twelve feet tall; resemble apes.",
+      "lines": [
+        "KELOWITZ [on monitor]: Kelowitz, Captain. We were attacked, Captain. Huge, furry creatures. I checked with astral anthropology, and they're order 480G, anthropoid. Similar to life forms discovered on Hansen's Planet, but much larger. Ten, twelve feet in height."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "furry friends",
+      "creature_type": "monster",
+      "context": "Dr. McCoy calls the aliens 'furry friends' during a moment of conversation.",
+      "description": "Same alien life forms described as furry by the crew; the term 'furry friends' is used colloquially.",
+      "lines": [
+        "MCCOY: And you've brought our furry friends down on us."
+      ],
+      "is_simile": false
+    }
+  ]
+}

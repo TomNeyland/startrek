@@ -1,0 +1,94 @@
+[
+  {
+    "name": "tiger",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "102",
+    "context": "Torres is pacing in her quarters, described with the simile \u201clike a caged tiger\u201d to show her agitati",
+    "is_simile": true,
+    "lines": [
+      "B'Elanna is pacing like a caged tiger."
+    ]
+  },
+  {
+    "name": "chipmunk",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "102",
+    "context": "The Emergency Medical Hologram's voice is described as sounding like a Chipmunk while in Sickbay/Bri",
+    "is_simile": true,
+    "lines": [
+      "He also sounds rather like a Chipmunk."
+    ]
+  },
+  {
+    "name": "Drakian forest dwellers",
+    "type": "other",
+    "series": "voyager",
+    "episode": "103",
+    "context": "Kes mentions telepathic visions and Neelix adds that Drakian forest dwellers are a tribe with parano",
+    "is_simile": true,
+    "lines": [
+      "KES: Telepathy is a message, words, a voice. What you're describing, why, its almost like the visions of Drakian forest dwellers.",
+      "NEELIX: A tribe with para-normal abilities. They can walk into an empty room"
+    ]
+  },
+  {
+    "name": "Rectillian vulture",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "104",
+    "context": "Neelix uses a simile comparing Paris's intervention to a Rectillian vulture after Neelix loses his l",
+    "is_simile": true,
+    "lines": [
+      "NEELIX: Oh, fine. I have a little accident, I lose a pair of lungs, and the next thing I know Paris is swooping in like a Rectillian vulture."
+    ]
+  },
+  {
+    "name": "dog",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "105",
+    "context": "Several dog-related references occur during the episode, including metaphors and personal anecdotes ",
+    "is_simile": true,
+    "lines": [
+      "PARIS: That's sort of like asking a hurt dog not to bite you while you tend to its wounds.",
+      "JANEWAY: You like dogs, Mister Paris?",
+      "PARIS: Yes, ma'am. I always had a dog.",
+      "JANEWAY: I like dogs, too. When I had to clean out a cut on my dog's leg, I needed to create a little diversion first to take her mind off it."
+    ]
+  },
+  {
+    "name": "Jonah and the whale",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "105",
+    "context": "Janeway uses a biblical reference to a whale to encourage Neelix to go into the nebula mission; it i",
+    "is_simile": true,
+    "lines": [
+      "JANEWAY: All our crews are busy preparing for this mission. I'm not pulling them off their duties to prepare your ship for launch. And I'm not going drop you off on the side of the road every time we hit a bump. When we finished, if you want to leave that's your business, but for the moment, find yourself a seat with a good view, because just like Jonah and the whale, you're going in."
+    ]
+  },
+  {
+    "name": "vakol fish",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "110",
+    "context": "Neelix warns about the planet's edible fruit and uses a simile referencing a vakol fish to describe ",
+    "is_simile": true,
+    "lines": [
+      "NEELIX: Kaylos. Ah. Aren't they gorgeous? One bite'll kill you. Puff you up like a vakol fish."
+    ]
+  },
+  {
+    "name": "tik'kah cats",
+    "type": "animal",
+    "series": "voyager",
+    "episode": "113",
+    "context": "B'Elanna uses a simile, comparing their fear to frightened tik'kah cats doing nothing.",
+    "is_simile": true,
+    "lines": [
+      "Maybe not. Maybe we'll die in the attempt. But that's better than sitting here like frightened tik'kah cats doing nothing."
+    ]
+  }
+]

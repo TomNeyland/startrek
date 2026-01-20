@@ -1,0 +1,20 @@
+{
+  "episode_num": "614",
+  "episode_title": "Collective",
+  "creatures": [
+    {
+      "name": "pathogen",
+      "creature_type": "microorganism",
+      "context": "Mentioned in Sickbay/Bridge as a potential biological weapon against the Borg, introduced during the discussion of what they had learned from the Borg and the threat they faced.",
+      "description": "A space-borne virus that adapted to Borg physiology. It's inert now, but in its virulent state it attacked the drones and killed them.",
+      "lines": [
+        "JANEWAY: The pathogen?",
+        "JANEWAY: A pathogen.",
+        "TUVOK: Does this pathogen only target the Borg?",
+        "TUVOK: If we can revive the pathogen and reintroduce it, we could neutralise the drones without harming the away team.",
+        "JANEWAY: I want that pathogen as an option, Doctor, but I won't consider using it until I've seen these drones for myself. Think you can arrange that? Then you're with me."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "episode_num": "154",
+  "episode_title": "Booby Trap",
+  "creatures": [
+    {
+      "name": "bat",
+      "creature_type": "animal",
+      "context": "Geordi's line uses a simile to describe how fast the Enterprise should be moving, saying they should be going like a bat out of hell.",
+      "description": "A flying mammal; used in a simile to convey speed.",
+      "lines": [
+        "LAFORGE: Commander, we should be going like a bat out of hell."
+      ],
+      "is_simile": true
+    },
+    {
+      "name": "booby",
+      "creature_type": "animal",
+      "context": "The crew discusses an ancient trap and uses the term 'booby trap' in reference to the danger.",
+      "description": "A seabird; here referenced only as part of the term 'booby trap' rather than described as an actual animal.",
+      "lines": [
+        "PICARD: Is it possible we've fallen into the same snare that killed them? A thousand year old booby trap?",
+        "PICARD: Number One, make sure that booby trap doesn't bother anyone again."
+      ],
+      "is_simile": false
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "episode_num": "496",
+  "episode_title": "To The Death",
+  "moments": [
+    {
+      "description": "Worf escalates a briefing-room insult exchange into a physical chokehold against a Jem'Hadar (Toman'torax), requiring Sisko to break it up—modeling impulsive, honor-provoked violence in a professional setting.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Joint mission briefing with Weyoun/Omet'iklan’s Jem'Hadar; the Jem'Hadar taunt Worf as cowardly and predict Klingon defeat. Worf responds physically instead of de-escalating.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied defense of Klingon honor/courage in response to provocation.",
+      "lines": [
+        "TOMAN'TORAX: \"Yes. He has the look of a warrior but the heart of a coward.\"",
+        "WORF: \"If you would like to test my courage, I\"",
+        "(Worf grabs the Jem'Hadar around the neck...)",
+        "SISKO: \"Worf, let him go!\""
+      ]
+    },
+    {
+      "description": "Worf insists that lying to the Jem'Hadar about the true objective is 'not honourable,' prioritizing personal honor-code purity over pragmatic mission requirements and crew safety.",
+      "fail_type": "prioritizing_honor",
+      "severity": "mild",
+      "context": "Senior staff debate the ethics/risks of deceiving allied Jem'Hadar about the Gateway. Worf frames deception as dishonorable despite the strategic necessity.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Klingon concept of honor; deception is dishonorable.",
+      "lines": [
+        "WORF: \"You're asking us to lie to them about our mission. It is not honourable.\""
+      ]
+    },
+    {
+      "description": "Worf starts (or at least owns) a barroom-style brawl with Jem'Hadar after striking Toman'torax when he grabs O'Brien—leading to Worf being confined to quarters. This reinforces Worf's pattern of answering provocation with fists as 'discipline,' rather than restraint.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "Mess hall tension during joint training; Jem'Hadar belittle Starfleet as cowards. Toman'torax grabs O'Brien; Worf punches him and a wider fight erupts; Omet'iklan executes his own man; Sisko disciplines Worf.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Protecting a crewmate/honor response to disrespect and physical intimidation; he later accepts punishment without protest.",
+      "lines": [
+        "TOMAN'TORAX: \"Let's go. You can practice running away.\"",
+        "(Toman'torax grabs O'Brien's shoulder so Worf hits Toman'torax.)",
+        "SISKO: \"Now, I want to know who started this.\"",
+        "WORF: \"I did.\"",
+        "SISKO: \"Mister Worf, when not on duty, you are confined to quarters for the remainder of this mission.\"",
+        "WORF: \"Yes, sir.\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_num": "312",
+  "episode_title": "Unity",
+  "moments": [
+    {
+      "lines": [
+        "Red Alert! All stop, shields to maximum, standby all weapons."
+      ],
+      "context": " Voyager encounters the Borg Cube in space; Janeway raises the alert and orders defensive readiness as they assess the threat.",
+      "target": "Borg Cube (Borg ship)",
+      "reason": "To defend Voyager against the potential Borg threat and prepare for possible engagement.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Mister McKenzie, full power to the shields. Arm all phaser banks and prepare to fire."
+      ],
+      "context": "Following the detection of the Borg ship and its threatening posture, Voyager commits to an aggressive defensive action.",
+      "target": "Borg Cube (Borg ship)",
+      "reason": "To engage or threaten the Borg vessel to prevent collision or assimilation and gain tactical advantage.",
+      "violence_type": "order_to_fire"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "episode_num": "711",
+  "episode_title": "Repentance",
+  "moments": [
+    {
+      "lines": [
+        "JANEWAY: Evasive manoeuvres. Target their weapons."
+      ],
+      "context": "Bridge battle on Voyager; Janeway orders the ship to weaponize and disable the Nygean vessel.",
+      "target": "Nygean vessel",
+      "reason": "To disable the enemy's weapons and gain a tactical advantage.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Target their transporter array."
+      ],
+      "context": "Continuing engagement; the Nygean ship is attempting to transport away a prisoner.",
+      "target": "Nygean transporter array",
+      "reason": "To prevent the prisoners from being transported off Voyager.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "JANEWAY: Not as long as you're aboard my ship. I won't risk any more violence."
+      ],
+      "context": "After Nygean violence against Iko, Janeway asserts control over the Nygeans aboard Voyager.",
+      "target": "Warden Yediq and Nygean guards aboard Voyager",
+      "reason": "To prevent further violence and protect Voyager and its crew.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

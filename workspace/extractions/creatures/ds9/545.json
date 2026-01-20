@@ -1,0 +1,38 @@
+{
+  "episode_num": "545",
+  "episode_title": "The Reckoning",
+  "creatures": [
+    {
+      "name": "bats",
+      "creature_type": "animal",
+      "context": "Bats are mentioned in a scene beneath the Temple of B'hala as the characters discuss their surroundings.",
+      "description": "A group of bats in the tunnels beneath the temple; they are noted as something not to worry about.",
+      "lines": [
+        "KORAL: Oh, don't let the bats bother you.",
+        "KIRA: Don't worry, they rarely bite."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Kosst Amojan",
+      "creature_type": "mythological",
+      "context": "During the Promenade sequence of the possession arc, Kosst Amojan is named as the demon that has chosen a vessel.",
+      "description": "A Bajoran demon, referenced as the 'Evil One' in prophecy; the demon will inhabit a corporeal vessel.",
+      "lines": [
+        "KIRA: Kosst Amojan has chosen its vessel."
+      ],
+      "is_simile": false
+    },
+    {
+      "name": "Pah-wraith",
+      "creature_type": "mythological",
+      "context": "In conversation about the demon that will inhabit bodies during the reckoning, the Pah-wraith is named and discussed as the demon from Bajoran prophecy.",
+      "description": "A demon banished from the Celestial Temple; the Evil One in Bajoran myth, able to take corporeal form.",
+      "lines": [
+        "WINN: The Evil One. A Pah-wraith banished from the Celestial Temple.",
+        "SISKO: You're saying a Pah-wraith will take corporeal form as well?"
+      ],
+      "is_simile": false
+    }
+  ]
+}

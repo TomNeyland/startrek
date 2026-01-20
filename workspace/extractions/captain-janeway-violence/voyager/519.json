@@ -1,0 +1,51 @@
+{
+  "episode_num": "519",
+  "episode_title": "Think Tank",
+  "moments": [
+    {
+      "lines": [
+        "We're far from defenceless. Why don't you save yourself some trouble."
+      ],
+      "context": "During the Hazari encounter, Janeway reasserts Voyager's readiness and warns the Hazari to back off.",
+      "target": "Hazari vessel",
+      "reason": "To intimidate and deter the Hazari from pressing their attack.",
+      "violence_type": "intimidation"
+    },
+    {
+      "lines": [
+        "Charge phaser banks to full power."
+      ],
+      "context": "In response to the Hazari threat, Janeway orders weapons ready as a deterrent.",
+      "target": "Hazari vessel",
+      "reason": "Deterrence and readiness to engage if necessary.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Go to warp one on my command. Fire."
+      ],
+      "context": "Voyager is pursued by Hazari; Janeway directs a warp maneuver and fire to break pursuit.",
+      "target": "Hazari vessel",
+      "reason": "Escape and disrupt the pursuit by firing on the Hazari ship.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "Detonate the spatial charges."
+      ],
+      "context": "Voyager uses spatial charges to damage and dislodge the Hazari vessel.",
+      "target": "Hazari vessel",
+      "reason": "To damage and disable the Hazari ship and break pursuit.",
+      "violence_type": "order_to_fire"
+    },
+    {
+      "lines": [
+        "You've left me no choice. I suggest you back off if you want to save your own ship. End transmission."
+      ],
+      "context": "Hazari threats escalate; Janeway issues a final ultimatum.",
+      "target": "Hazari vessel",
+      "reason": "Ultimatum to deter further aggression and avoid escalation.",
+      "violence_type": "ultimatum"
+    }
+  ]
+}

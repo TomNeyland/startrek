@@ -1,0 +1,38 @@
+{
+  "episode_num": "173",
+  "episode_title": "Transfigurations",
+  "moments": [
+    {
+      "description": "Worf gives Geordi aggressive, stereotypically Klingon romantic advice (\"let her see the fire in your eyes,\" \"it is the scent that first speaks of love\"), positioning himself as a teacher in intimacy while being emotionally blunt and performative about relationships.",
+      "fail_type": "bad_role_model",
+      "severity": "mild",
+      "context": "In Ten Forward, Geordi is nervous about approaching Christi Henshaw; Worf encourages a domineering, instinct-driven approach to romance rather than communication or empathy.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Implied Klingon cultural norms about courtship being primal/instinctual; confidence through intimidation/display rather than emotional connection.",
+      "lines": [
+        "WORF: Why not?",
+        "LAFORGE: Because she'll see.",
+        "WORF: Good. You must let her see the fire in your eyes.",
+        "WORF: Words come later. It is the scent that first speaks of love.",
+        "WORF: I have much to teach you about women.",
+        "WORF: I've been tutoring him. He learns very quickly."
+      ]
+    },
+    {
+      "description": "Worf immediately escalates to force during the shuttlebay incident, issuing shouted commands and physically advancing on a terrified, unstable John Doe; his confrontational posture helps trigger the energy backlash that gets him 'killed,' creating an unnecessary crisis others then have to clean up.",
+      "fail_type": "bad_role_model",
+      "severity": "moderate",
+      "context": "John Doe, mid-metamorphosis and panicking, tries to access a shuttle. Crusher follows to de-escalate, while Worf leads security response and confronts John at close range.",
+      "alexander_reaction": "not present",
+      "worf_justification": "Security duty and control-through-force mindset; frames coercion as necessary to return John to Sickbay and protect the ship.",
+      "lines": [
+        "WORF: Leave the control booth immediately!",
+        "WORF: Step away from the controls.",
+        "WORF: I have no wish to harm you, but you must return to Sickbay immediately.",
+        "JOHN: No. Do not come any closer. I cannot control over what is happening to me.",
+        "(\"There is a massive golden glow... pushes Worf over the railing\")",
+        "CRUSHER: His neck is broken. No life signs."
+      ]
+    }
+  ]
+}
